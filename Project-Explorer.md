@@ -1,14 +1,14 @@
-The Project Explorer view displays detailed contents of the currently active project. To open the Project Explorer, click **Window -> Project Explorer**.
+The **Project Explorer** view displays detailed contents of the currently active project. To open the **Project Explorer**, click **Window** -> **Project Explorer**.
 
 ![](images/ug/Project_Explorer-view.png)
 
 For information on how to change the view layout, please see the [Application Window Overview](Application-Window-Overview) article.
 
-The title of the Project Explorer includes the name of the project: Project – [Project name]. **General** is a project that initially exists in the system by default.
+The title of the **Project Explorer** includes the name of the project: Project – [Project name]. **General** is a project that initially exists in the system by default.
 
-The Project Explorer displays the content of a project with metadata. The content includes: **Bookmarks**, **ER Diagrams**, and **Scripts**. The metadata appears in columns which you can hide or show.
+The **Project Explorer** displays the content of a project with metadata. The content includes: [**Bookmarks**](Bookmarks), [**ER Diagrams**](ER-Diagrams), and [**Scripts**](Script-Management). The metadata appears in columns which you can hide or show.
 
-The Project Explorer view provides a toolbar that contains the following buttons:
+The **Project Explorer** view provides a toolbar that contains the following buttons:
 
 Button|Name|Description
 ------|----|-----------

@@ -168,4 +168,4 @@ You can delete an index either through the **Properties Editor** or the **Databa
 
 <br><br><br><br>
 **Further Reading:**<br>
-[New Table Creation](New-Table-Creation) | [Creating columns](Creating-columns) | [Implementing Constraints](Implementing-Constraints) | [Utilizing foreign keys](Utilizing-Foreign-Keys) | [Creating indexes](Creating-Indexes.md) | Incorporating triggers
+[New Table Creation](New-Table-Creation) | [Creating columns](Creating-columns) | [Implementing Constraints](Implementing-Constraints) | [Utilizing foreign keys](Utilizing-Foreign-Keys) | [Creating indexes](Creating-Indexes) | Incorporating triggers

@@ -177,9 +177,9 @@ Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific c
 
  Category            | Feature                                           
 ---------------------|---------------------------------------------------
-| Data Types          | [PostgreSQL Arrays](PostgreSQL-Arrays.md)         |
+| Data Types          | [PostgreSQL Arrays](PostgreSQL-Arrays)         |
 |                     | PostgreSQL Structures                             |
-| Extensions          | [PostgreSQL Extensions](PostgreSQL-Extensions.md) |
+| Extensions          | [PostgreSQL Extensions](PostgreSQL-Extensions) |
 | Security            | PostgreSQL Permissions                            |
 |                     | PostgreSQL Policies                               |
 |                     | PostgreSQL Roles                                  |
