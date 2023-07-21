@@ -101,3 +101,27 @@ Or you can add the necessary dependencies manually.
 Small tip: If you added a new plugin and you are confident that it should work, but after the project building you do not see the changes - perhaps the plugin is not marked in the tab Plug-ins.
 
   ![](images/development/eclipse/debug-plugins-add.png)
+  
+### Troubleshooting
+Sometimes you may encounter `Conflicting lifecycle mapping metadata` errors.
+
+![](images/development/eclipse/conflicting-lifecycle-mapping-metadata.png)
+
+To solve it, you need to create the file `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core` with following data:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<lifecycleMappingMetadata>
+  <lifecycleMappingFilters>
+    <lifecycleMappingFilter>
+      <symbolicName>org.eclipse.m2e.pde.connector</symbolicName>
+      <versionRange>[2.1.2,)</versionRange>
+      <packagingTypes>
+        <packagingType>eclipse-test-plugin</packagingType>
+        <packagingType>eclipse-plugin</packagingType>
+        <packagingType>eclipse-feature</packagingType>
+      </packagingTypes>
+    </lifecycleMappingFilter>
+  </lifecycleMappingFilters>
+</lifecycleMappingMetadata>
+```
