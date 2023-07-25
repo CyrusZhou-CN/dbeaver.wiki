@@ -21,16 +21,16 @@ some.other.key=value2
 ```  
 
 ### Table of contents:
-* [Default navigator view for new connections](#Default-navigator-view-for-new-connections)
-* [Miscellaneous navigator settings](#Miscellaneous-navigator-settings)
-* [Default transaction settings](#Default-transaction-settings)
-* [Metadata settings](#Metadata-settings)
-* [Query manager settings](#Query-manager-settings)
-* [Database Navigator settings](#Database-Navigator-settings)
-* [Error Logs settings](#Error-Logs-settings)
-* [User Interface settings](#User-Interface-settings)
-* [SQL Editor settings](#SQL-Editor-settings)
-* [Data Editor settings](#Data-Editor-settings)
+* [Default navigator view for new connections](#default-navigator-view-for-new-connections)
+* [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
+* [Default transaction settings](#default-transaction-settings)
+* [Metadata settings](#metadata-settings)
+* [Query manager settings](#query-manager-settings)
+* [Database Navigator settings](#database-navigator-settings)
+* [Error Logs settings](#error-logs-settings)
+* [User Interface settings](#user-interface-settings)
+* [SQL Editor settings](#sql-editor-settings)
+* [Data Editor settings](#data-editor-settings)
 
 ## Preferences
 
