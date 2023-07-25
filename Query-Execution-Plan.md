@@ -14,6 +14,7 @@ This feature is supported for the following data sources:
 * Microsoft SQL Server <img src="images/commercial.png" vspace="4" align="top"/>
 * MySQL
 * Netezza <img src="images/commercial.png" vspace="4" align="top"/>
+* Vertica <img src="images/commercial.png" vspace="4" align="top"/>
 * OceanBase
 * Ocient
 * Oracle
