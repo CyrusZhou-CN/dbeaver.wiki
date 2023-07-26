@@ -8,14 +8,15 @@ plus:
 - All popular JDBC drivers are included in the EE distribution so you will not need to download/configure them separately.
 - Support of Databases:
 
- Cloud Databases  | NoSQL Databases | Embedded                                 
-------------------|-----------------|------------------------------------------
- Apache Cassandra | Google BigTable | WMI (Windows Management Instrumentation) 
- MongoDB          | AWS Keyspaces   
- InfluxDB         | AWS DocumentDB  
- Couchbase        | AWS Timestream  
- CouchDB          | AWS DynamoDB    
- Yugabyte CQL     | Redis
+Cloud Databases  | NoSQL Databases | Embedded                                 
+|------------------|-----------------|------------------------------------------
+| Apache Cassandra | Google BigTable | WMI (Windows Management Instrumentation) |
+| MongoDB          | AWS Keyspaces   ||
+| InfluxDB         | AWS DocumentDB  ||
+| Couchbase        | AWS Timestream  ||
+| CouchDB          | AWS DynamoDB    ||
+| Yugabyte CQL     | AWS Neptune     ||
+|                  | Redis           ||
 
 - Additional EE plugins:
   - Office formats support (XLS) for data import

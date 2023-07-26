@@ -9,13 +9,14 @@ version plus:
 - Support of Databases:
 
  Cloud Databases  | NoSQL Databases | Embedded                                 
-------------------|-----------------|------------------------------------------
- Apache Cassandra | Google BigTable | WMI (Windows Management Instrumentation) 
- MongoDB          | AWS Keyspaces   
- InfluxDB         | AWS DocumentDB  
- Couchbase        | AWS Timestream  
- CouchDB          | AWS DynamoDB    
- Yugabyte CQL     | Redis
+|------------------|-----------------|------------------------------------------
+| Apache Cassandra | Google BigTable | WMI (Windows Management Instrumentation) |
+| MongoDB          | AWS Keyspaces   ||
+| InfluxDB         | AWS DocumentDB  ||
+| Couchbase        | AWS Timestream  ||
+| CouchDB          | AWS DynamoDB    ||
+| Yugabyte CQL     | AWS Neptune     ||
+|                  | Redis           ||
 
 - Additional UE plugins:
   - Office formats support (XLS) for data import

@@ -123,7 +123,7 @@
 - AWS (Amazon Web Services)
   - [[DynamoDB|AWS DynamoDB]] <img src="images/commercial_big.png" align="top" height="16">
   - [[DocumentDB|AWS DocumentDB]] <img src="images/commercial_big.png" align="top" height="16">
-  - [[Athena|AWS Athena]] <img src="images/commercial_big.png" align="top" height="16">
+  - [[Athena|AWS Athena]] <img src="images/commercial_big.png" align="top" height="16"> <!--CMD:SKIP-->
   - [[Keyspaces|AWS Keyspaces]] <img src="images/commercial_big.png" align="top" height="16">
 - GCP (Google Cloud Platform)
   - [[Bigtable|Google Bigtable]] <img src="images/commercial_big.png" align="top" height="16">
