@@ -70,3 +70,4 @@ As of now, it's available for the following database drivers:
 - SQL Server
 - SQLite
 - MySQL
+- Amazon Redshift
