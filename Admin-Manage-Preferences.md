@@ -49,7 +49,7 @@ navigator.settings.default.mergeEntities|boolean|`false`|`true`, `false`|Control
 
 For more information, please see [Simple and Advanced View](Simple-and-Advanced-View).
 
-### Miscellaneous [navigator settings](Database-Navigator)
+### Miscellaneous navigator settings
 
 Name|Type|Default Value|Allowed Values|Description
 ----|----|-------------|--------------|-----------
@@ -58,7 +58,7 @@ navigator.show.folder.placeholders | boolean | `true` | `true`, `false` | Displa
 navigator.sort.case.insensitive | boolean | `true` | `true`, `false` | Sorts items in case-insensitive mode.
 navigator.sort.forlers.first | boolean | `true` | `true`, `false` | Shows folders first.
 
-### Default [transaction settings](Auto-and-Manual-Commit-Modes)
+### Default transaction settings
 
 Name|Type|Default Value|Allowed Values|Description
 ----|----|-------------|--------------|-----------
@@ -77,7 +77,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  database.props.expensive          | boolean | `true`          | `true`, `false`   | Enables display of row count for tables.                                                                                                  
  database.meta.server.side.filters | boolean | `true`          | `true`, `false`   | Enables filtering on the server side.                                                                                                                                                  
 
-### [Query manager](Query-Manager) settings
+### Query manager settings
 
  Name            | Type    | Default Value | Allowed Values                                                     | Description                                           
 -----------------|---------|---------------|--------------------------------------------------------------------|-------------------------------------------------------
@@ -88,7 +88,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  qm.logDirectory | string  | [workspace directory](Workspace-Location)           | string value                                                       | Folder location for saving logs.          
  qm.historyDays  | integer | `90`           | integer value                                                      | Number of days for storing logs.          
 
-### [Database Navigator](Database-Navigator) settings
+### Database Navigator settings
 
  Name                                  | Type    | Default Value   | Allowed Values                                                                                                                       | Description                                                    
 ---------------------------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------
@@ -111,7 +111,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  navigator.long.list.fetch.size        | integer | `5000`            | integer values                                                                                                                       | Determines nodes limit for Navigator tree.                              
  navigator.restore.state.depth         | integer | `0`               | integer values                                                                                                                       | Restores the navigator expanded state up to a certain depth. 
 
-### [Error Logs](Log-files) settings
+### Error Logs settings
 
  Name                       | Type    | Default Value                              | Allowed Values  | Description                                 
 ----------------------------|---------|--------------------------------------------|-----------------|---------------------------------------------
@@ -130,7 +130,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  notifications.enabled    | boolean | `true`          | `true`, `false`                                                                   | Determines whether notification popups are allowed to appear.                     
  notifications.closeDelay | integer | `3000`          | integer values                                                                    | Defines the timeout (in ms) before a notification will disappear. 
 
-### [SQL Editor](SQL-Editor) settings
+### SQL Editor settings
 
  Name                                                  | Type    | Default Value | Allowed Values                         | Description                                                                    
 -------------------------------------------------------|---------|---------------|----------------------------------------|--------------------------------------------------------------------------------
@@ -162,7 +162,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  script.auto.folders                                   | boolean | `false`         | `true`, `false`                        | Creates script folder for each connection.                      
 
 
-### [Data Editor](Data-Editor) settings
+### Data Editor settings
 
  Name                                | Type    | Default Value                | Allowed Values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Description                                                                    
 -----------------------------------|---------|------------------------------|---------|------------------------
