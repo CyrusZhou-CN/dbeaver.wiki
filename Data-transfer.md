@@ -71,7 +71,6 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
 3. Select the input `CSV` file for each table you want to import. You can change the Importer settings (format specific) during this step:
 
-
    ![](images/dt/dt-import-files.png)
 
 4. Set CSV-to-table mappings.
@@ -153,30 +152,30 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
 
 2) In the window that appears, select `XML` and then click **Next**.
 
-    ![](images/dt/xml/dt-xml-import-source.png)
+   ![](images/dt/xml/dt-xml-import-source.png)
 
 3) In the following window, select the `XML` file that contains the data you want to import, then click **Next**.
 
-    ![](images/dt/xml/dt-xml-input-file.png)
+   ![](images/dt/xml/dt-xml-input-file.png)
 
 4) In the next window,w set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-define-data-mapping).
 
-    ![](images/dt/xml/dt-xml-table-mapping.png)
+   ![](images/dt/xml/dt-xml-table-mapping.png)
 
 5) select your data load settings in the subsequent window, and then click **Next**. For more information, please refer to our article's section [**Data load settings**](Data-migration#data-load-settings).
 
-    ![](images/dt/xml/dt-xml-data-load-settings.png)
+   ![](images/dt/xml/dt-xml-data-load-settings.png)
 
 6) In the final window, you can review all the settings you selected earlier. If you missed something, you can go back
    and adjust it. Once you are happy with everything, finish the import by clicking **Proceed**.
 
-    ![](images/dt/xml/dt-xml-confirm.png)
+   ![](images/dt/xml/dt-xml-confirm.png)
 
 7) If the file is valid and there are no errors, you will see a notification window with information about the completion
    of the task. You can keep working with your database during export, as the data
    loading will be performed in the background.
 
-    ![](images/dt/xml/dt-xml-complete.png)
+   ![](images/dt/xml/dt-xml-complete.png)
 
 ### Importing data from the database table
 
