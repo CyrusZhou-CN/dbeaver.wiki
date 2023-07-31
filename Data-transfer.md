@@ -143,6 +143,13 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
 
    ![](images/dt/xlsx/dt-xlsx-completed.png)
 
+#### Additional features
+
+When importing from Excel files, DBeaver provides additional features to enhance your data transfer experience:
+
+- **Allow importing multiple sheets into different tables**: DBeaver allows you to import multiple sheets from a single
+  `XLSX` file into different tables in your database.
+
 ### Importing data from XML file
 
 1) Select the database table (or tables) where you want to import data. Do this by right-clicking on the table name in

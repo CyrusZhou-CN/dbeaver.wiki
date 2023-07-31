@@ -155,7 +155,7 @@ If you mostly use keyboard, to get more shortcuts you can switch default key sch
 |Ctrl+Shift+/|⌃⇧/|Add or remove multi line comment|
 |CTRL+Alt+6|⌃⌥6|Switch active SQL editor panel|
 |Ctrl+6|⌃6|Show/hide results panel|
-|Ctrl+Shift+|⌃⇧|Close results tab|
+|Ctrl+Shift+\|⌃⇧\|Close results tab|
 |Ctrl+Shift+F|⌃⇧F|Format text|
 |Ctrl+Alt+'|⌃⌥'|Select value of the selected SQL expression|
 |Ctrl+Shift+E|⌃⇧E|Explain execution plan|
