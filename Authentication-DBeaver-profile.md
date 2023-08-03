@@ -4,7 +4,7 @@ DBeaver offers a feature for setting up authentication profiles. This DBeaver Pr
 database management by allowing the creation of unique profiles for each authentication method. It effectively reduces
 the complexity and increases the efficiency of managing database connections.
 
-![](/images/auth_methods/DBeaver_profile/dbeaver-profile-authentification-configuration.png)
+![](images/auth_methods/DBeaver_profile/dbeaver-profile-authentification-configuration.png)
 
 ## Settings
 
@@ -13,7 +13,7 @@ the complexity and increases the efficiency of managing database connections.
 3) If you don't have a profile yet, click the **Manage profiles** button to start creating a new one.
 4) In the window that opens, click the **Create button** and name your profile as per your preference.
 
-    ![](/images/auth_methods/DBeaver_profile/dbeaver-profile-creation.png)
+    ![](images/auth_methods/DBeaver_profile/dbeaver-profile-creation.png)
 
 5) Select the type of authentication from the available options and fill out the required fields.
    <br><br>**Tip**: If you check the **Save credentials locally** option, you will not be asked to input your credentials every
