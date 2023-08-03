@@ -31,6 +31,7 @@ some.other.key=value2
 * [User Interface settings](#user-interface-settings)
 * [SQL Editor settings](#sql-editor-settings)
 * [Data Editor settings](#data-editor-settings)
+* [Drivers settings](#drivers-settings)
 
 ## Preferences
 
@@ -256,3 +257,16 @@ The preferences of **GIS Viewer** from **Data Editor** you can find in the `org.
 gis.view.minZoomLevel | integer  | `0`           | integer values                                                     | Determines the maximum level of zoom.
 gis.view.maxObjectsRender | integer  | `10000`       | integer values                                                     | Determines the maximum number of objects that can be displayed.
 gis.view.defaultSRID | integer  | `4326`        | integer values                                                     | Determines the default Spatial Reference Identifier (SRID).   
+
+## Drivers settings
+
+| Name                        | Type    | Default Value                    | Allowed Values | Description                                                               |
+|-----------------------------|---------|----------------------------------|----------------|---------------------------------------------------------------------------|
+| ui.drivers.home             | string  | `path/to/DBeaverData/drivers`    | string values  | Specifies the local folder for driver storage.                            |
+| ui.proxy.host               | string  | ``                               | string values  | Identifies the host for the HTTP proxy when downloading drivers.          |
+| ui.proxy.port               | integer | `1080`                           | integer values | Specifies the port number used by the HTTP proxy during driver downloads. |
+| ui.proxy.user               | string  | ``                               | string values  | Determines the username for accessing proxy during driver downloads.      |
+| ui.proxy.password           | string  | ``                               | string values  | Sets the password required for the proxy during driver downloads.         |
+| ui.drivers.sources          | string  | `https://dbeaver.io/files/jdbc/` | string values  | Provides the URL where driver files can be downloaded.                    |
+| ui.drivers.global.libraries | string  | ``                               | string values  | Defines the global classpath from which global libraries can be loaded.   |
+| ui.drivers.version.update  | boolean | `false`                          | `true`, `false`    | Determines whether the system checks for new driver versions.|
