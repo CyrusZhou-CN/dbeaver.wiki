@@ -149,7 +149,7 @@ Additional features compatible with MySQL, but not exclusive to it:
 |---------------------|-------------------------------------------------|
 | Data Transfer       | [Data Import](Data-transfer#import-data)     |
 |                     | [Data Export](Data-transfer#export-data)     |
-| Session Management  | Session Manager                                 |
+| Session Management  | [Session Manager](Session-Manager-Guide)     |
 | Backup and Restore  | [How to Backup/Restore data](Backup-Restore) |
 | Schema Management   | [Schema Compare ](Schema-compare)            |
 | Data Visualization  | [GIS Guide](Working-with-Spatial-GIS-data)   |

@@ -173,17 +173,17 @@ For a practical guide on creating new tables and working with various database o
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
 Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific capabilities, such as:
 
- Category            | Feature                                           
----------------------|---------------------------------------------------
-| Data Types          | [PostgreSQL Arrays](PostgreSQL-Arrays)         |
-|                     | PostgreSQL Structures                             |
-| Extensions          | [PostgreSQL Extensions](PostgreSQL-Extensions) |
-| Security            | PostgreSQL Permissions                            |
-|                     | PostgreSQL Policies                               |
-|                     | PostgreSQL Roles                                  |
-| Data Organization   | PostgreSQL Partitions                             |
-| Database Management | PostgreSQL Dependencies                           |
-|                     | PostgreSQL Tools                                  |
+ Category            | Feature                                                          
+---------------------|------------------------------------------------------------------
+| Data Types          | [PostgreSQL Arrays](PostgreSQL-Arrays)                        |
+|                     | PostgreSQL Structures                                            |
+| Extensions          | [PostgreSQL Extensions](PostgreSQL-Extensions)                |
+| Security            | PostgreSQL Permissions                                           |
+|                     | PostgreSQL Policies                                              |
+|                     | PostgreSQL Roles                                                 |
+| Data Organization   | [PostgreSQL Partitions](How-to-work-with-database-Partitions) |
+| Database Management | PostgreSQL Dependencies                                          |
+|                     | PostgreSQL Tools                                                 |
 
 Additional features compatible with PostgreSQL, but not exclusive to it:
 
@@ -191,7 +191,7 @@ Additional features compatible with PostgreSQL, but not exclusive to it:
 --------------------|-------------------------------------------------
 | Data Transfer      | [Data Import](Data-transfer#import-data)     |
 |                    | [Data Export](Data-transfer#export-data)     |
-| Session Management | Session Manager                                 |
+| Session Management | [Session Manager](Session-Manager-Guide)     |
 | Lock Management    | Lock Manager                                    |
 | Backup and Restore | [How to Backup/Restore data](Backup-Restore) |
 | Schema Management  | [Schema Compare](Schema-compare)             |

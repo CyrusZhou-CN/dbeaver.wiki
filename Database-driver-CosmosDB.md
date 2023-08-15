@@ -19,7 +19,7 @@ tunneling or [SOCKS proxy](Proxy-configuration).
 
 ### Session Manager
 
-Unlike MongoDB, CosmosDB does not have a Session Manager in DBeaver. This means that you would not be able to manage server
+Unlike MongoDB, CosmosDB does not have a [Session Manager](Session-Manager-Guide) in DBeaver. This means that you would not be able to manage server
 sessions directly within DBeaver when using CosmosDB.
 
 ### Azure Connection
