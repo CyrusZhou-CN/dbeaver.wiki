@@ -130,6 +130,7 @@
   - [[Bigtable|Google Bigtable]] <img src="images/commercial_big.png" align="top" height="16">
 - [[Couchbase]] <img src="images/commercial_big.png" align="top" height="16">
 - [[CouchDB]] <img src="images/commercial_big.png" align="top" height="16">
+- [[CosmosDB|Database driver CosmosDB]]
 - [[Apache Hive/Spark/Impala|Apache Hive]] <img src="images/commercial_big.png" align="top" height="16">
 - [[Netezza]] <img src="images/commercial_big.png" align="top" height="16">
 - [[Oracle]] <img src="images/commercial_big.png" align="top" height="16">
