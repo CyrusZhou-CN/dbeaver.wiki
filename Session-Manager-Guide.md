@@ -15,13 +15,21 @@ Once you have opened the **Session Manager**, you will have access to a variety 
 To access these functionalities, you must right-click on the desired session, or select the session and use the
 buttons in the bottom toolbar of the Editor. Here is a rundown of the buttons and their functionalities:
 
-| Button                          | Image                                                                      | Description                                                                            |
-|---------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| **Kill Session**                | ![](images/ug/tools/session_manager/kill-session-button.png)               | Terminates the selected session forcefully.                                            |
-| **Disconnect Session**          | ![](images/ug/tools/session_manager/disconnect-session-button.png)         | Disconnects the selected session from the server.                                      |
-| **Show Active/All Connections** | ![](images/ug/tools/session_manager/show-all-connection-button.png)        | Toggles between displaying only the active sessions and all sessions in your database. |
-| **Show Background**             | ![](images/ug/tools/session_manager/show-background-connection-button.png) | Reveals background processes that are running in the session.                          |
-| **Show Inactive**               | ![](images/ug/tools/session_manager/show-inactive-connection-button.png)   | Shows the sessions that are currently inactive in your database.                       |
-| **Refresh**                     | ![](images/ug/tools/session_manager/refresh-sessions-button.png)           | Updates the session list to reflect the current state of the database.                 |
-| **Configure Auto-Refresh**      | ![](images/ug/tools/session_manager/configure-auto-refresh-button.png)     | Allows you to set up automatic refreshing of the session list.                         |
-| **SQL Script**                  | ![](images/ug/tools/session_manager/sql-button.png)                        | Calls a SQL script that will display sessions in a table format.                       |
+| Button                          | Image                                                                                                               | Description                                                                            |
+|---------------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| **Kill Session**                | <img src="images/ug/tools/session_manager/kill-session-button.png" style="width:73px; height:20px"/>                | Terminates the selected session forcefully.                                            |
+| **Disconnect Session**          | <img src="images/ug/tools/session_manager/disconnect-session-button.png" style="width:109px; height:20px"/>         | Disconnects the selected session from the server.                                      |
+| **Show Active/All Connections** | <img src="images/ug/tools/session_manager/show-all-connection-button.png" style="width:166px; height:20px"/>        | Toggles between displaying only the active sessions and all sessions in your database. |
+| **Show Background**             | <img src="images/ug/tools/session_manager/show-background-connection-button.png" style="width:103px; height:20px"/> | Reveals background processes that are running in the session.                          |
+| **Show Inactive**               | <img src="images/ug/tools/session_manager/show-inactive-connection-button.png" style="width:82px; height:20px"/>    | Shows the sessions that are currently inactive in your database.                       |
+| **Refresh**                     | <img src="images/ug/tools/session_manager/refresh-sessions-button.png" style="width:82px; height:20px"/>            | Updates the session list to reflect the current state of the database.                 |
+| **Configure Auto-Refresh**      | <img src="images/ug/tools/session_manager/configure-auto-refresh-button.png" style="width:20px; height:20px"/>      | Allows you to set up automatic refreshing of the session list.                         |
+| **SQL Script**                  | <img src="images/ug/tools/session_manager/sql-button.png" style="width:44px; height:20px"/>                         | Calls a SQL script that will display sessions in a table format.                       |
+
+
+
+
+
+
+
+
