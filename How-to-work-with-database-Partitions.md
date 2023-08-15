@@ -9,12 +9,12 @@ may vary among those that do. Always refer to your specific DBMS documentation t
 
 1) The first step to creating Partitions is to [create a table](New-Table-Creation). Consider a table with the following columns:
 
-    ```sql
-    orderid int4,
-    customerid int4,
-    orderdate date,
-    year int4
-    ```
+```sql
+orderid int4,
+customerid int4,
+orderdate date,
+year int4
+```
 
 2) Next, go to the **Properties** tab, and find the **Partition by** field. Here, you need to specify the Partition
    criteria. For instance, to Partition the data based on the `year` column, you can use `RANGE (year)`.
@@ -31,20 +31,20 @@ type of your database.
 1) Here's an example of how to create a partitioned table `orders` based on a range of Partition on
 the `year` column using PostgreSQL syntax:
 
-   ```sql
-   CREATE TABLE orders (
-       orderid int NOT NULL,
-       customerid int NOT NULL,
-       orderdate date NOT NULL,
-       "year" int NOT NULL
-   ) PARTITION BY RANGE ("year");
-   ```
+```sql
+CREATE TABLE orders (
+    orderid int NOT NULL,
+    customerid int NOT NULL,
+    orderdate date NOT NULL,
+    "year" int NOT NULL
+) PARTITION BY RANGE ("year");
+```
 
 2) Next, you would create Partitions within this table. For instance, if you want to create a Partition for the year `2023`:
 
-   ```sql
-   CREATE TABLE orders_2023 PARTITION OF orders FOR VALUES FROM (2023) TO (2024);
-   ```
+```sql
+CREATE TABLE orders_2023 PARTITION OF orders FOR VALUES FROM (2023) TO (2024);
+```
 
 ### Saving changes
 
@@ -68,12 +68,12 @@ Consider the table you created before, partitioned by `RANGE (year)` with a Part
 
 1) To insert data into the table, you would use a regular `INSERT` statement:
 
-   ```sql
-   INSERT INTO orders (orderid, customerid, orderdate, "year")
-   VALUES (1, 101, '2023-01-01', 2023),
-          (2, 102, '2023-06-01', 2023),
-          (3, 103, '2024-01-01', 2024);
-   ```
+```sql
+INSERT INTO orders (orderid, customerid, orderdate, "year")
+VALUES (1, 101, '2023-01-01', 2023),
+       (2, 102, '2023-06-01', 2023),
+       (3, 103, '2024-01-01', 2024);
+```
    
    Each row of data would be automatically directed to the appropriate Partition based on the year value. For instance, the
    first two rows would be stored in the Partition for `2023`, and the third would be stored in the Partition for `2024`.
@@ -81,11 +81,11 @@ Consider the table you created before, partitioned by `RANGE (year)` with a Part
 
 2) To retrieve data from your partitioned table, you use a standard `SELECT` statement:
 
-   ```sql
-   SELECT *
-   FROM orders
-   WHERE year = 2023;
-   ```
+```sql
+SELECT *
+FROM orders
+WHERE year = 2023;
+```
    
    This will return all rows from the `2023` Partition.
 

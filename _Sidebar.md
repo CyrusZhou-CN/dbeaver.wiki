@@ -116,6 +116,7 @@
 
 #### Databases support
 - [[PostgreSQL|Database driver PostgreSQL]]
+- [[MySQL|Database driver MySQL]]
 - [[MongoDB]] <img src="images/commercial_big.png" align="top" height="16">
 - [[Cassandra]] <img src="images/commercial_big.png" align="top" height="16">
 - [[InfluxDB]] <img src="images/commercial_big.png" align="top" height="16">

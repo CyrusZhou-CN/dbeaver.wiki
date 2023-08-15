@@ -4,7 +4,9 @@ disconnect, view and search for sessions, as well as perform several other actio
 To open the Session Manager:
 
 1) In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
+
 2) Go to the **Administer** section.
+
 3) Double-click on **Session Manager** or right-click and select **View Session Manager**.
 
 ![](images/ug/tools/session_manager/session-manager-editor.png)

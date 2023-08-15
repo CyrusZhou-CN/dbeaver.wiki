@@ -14,12 +14,13 @@ You might not find a preference file you are interested in, if it has not been c
 
 You can easily import and export your workspace configuration. Follow the steps below to perform these actions:
 
-1) Go to **File** -> **Import** (for importing) or **Export** (for exporting).
-2) In the opened window, select **DBeaver**, then choose **Preferences** from the nested menu.
-3) In the new window:
-   * For importing, navigate to the location where the configuration file is stored, select the file, and click **Finish**.
-   * For exporting, choose the destination where you want to save the configuration file, and click **Finish**.
-4) If you are importing, DBeaver will prompt you to restart the application to apply the changes. Confirm the restart to
+1. Go to **File** -> **Import** (for importing) or **Export** (for exporting).<br>
+2. In the opened window, select **DBeaver**, then choose **Preferences** from the nested menu.<br>
+3. In the new window:<br>
+   - For importing, navigate to the location where the configuration file is stored, select the file, and click **Finish**.
+   - For exporting, choose the destination where you want to save the configuration file, and click **Finish**.<br>
+
+4. If you are importing, DBeaver will prompt you to restart the application to apply the changes. Confirm the restart to
   complete the import process.
 
 
