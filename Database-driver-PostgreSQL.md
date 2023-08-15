@@ -1,13 +1,13 @@
 ## Overview
 
-This guide provides instructions for setting up and using PostgreSQL with DBeaver.
+This guide provides instructions on how to set up and use PostgreSQL with DBeaver.
 
 DBeaver offers extensive support for PostgreSQL, but it might not cover all possible functionalities. If DBeaver is
 missing a feature you need, please submit a request through our [GitHub page](https://github.com/dbeaver/dbeaver/issues/new/choose).
-If you're a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. For 
+If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. For 
 guidelines on how to do this, check out our [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
 
-Before you start, you must create a connection in DBeaver and select PostgreSQL. If you haven't done this, please refer to
+Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
 our [Database Connection](Connect-to-Database) article.
 
 DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
@@ -20,7 +20,7 @@ DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL 
 ### Table of contents:
 
 - [Setting Up](#setting-up) 
-  - [PostgreSQL connection settings](#postgresql-connection-settings)
+  - [PostgreSQL's connection settings](#postgresql-connection-settings)
     - [Connection details](#connection-details)
   - [PostgreSQL driver properties](#postgresql-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
@@ -36,7 +36,7 @@ configuration of secure connections using SSH, proxies, SSL, and the setup of OD
 
 ### PostgreSQL connection settings
 
-In this subsection, we'll outline the settings for establishing a direct connection to a PostgreSQL database using DBeaver.
+In this subsection, we will outline the settings for establishing a direct connection to a PostgreSQL database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your PostgreSQL database.
 
 1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
@@ -47,8 +47,8 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 ---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  **Connect by (Host/URL)** | Choose whether you want to connect using a host or a URL.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
  **Driver Type**           | [Select the appropriate driver](#odbc-and-jdbc-driver-configuration) for your PostgreSQL database.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
- **URL**                   | If you're connecting via URL, enter the URL of your PostgreSQL database here. This field is hidden if you're connecting via the host.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
- **Host**                  | If you're connecting via host, enter the host address of your PostgreSQL database here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+ **URL**                   | If you are connecting via URL, enter the URL of your PostgreSQL database here. This field is hidden if you are connecting via the host.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+ **Host**                  | If you are connecting via host, enter the host address of your PostgreSQL database here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
  **Database**              | Enter the name of the PostgreSQL database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
  **Port**                  | Enter the port number for your PostgreSQL database. The default PostgreSQL port is `5432`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
  **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Native Database Authentication](Authentication-PostgreSQL-Database-Native)<br>    - [AWS RDS IAM Authentication](AWS-Credentials) <img src="images/commercial.png" align="top" vspace="4"/><br> - Azure AD Authentication for PostgreSQL <img src="images/commercial.png" align="top" vspace="4"/><br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" align="top" vspace="4"/><br>  - [PostgreSQL Kerberos Authentication](Kerberos-Authentication) <img src="images/commercial.png" align="top" vspace="4"/><br>- [PostgreSQL PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI Authentication](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" align="top" vspace="4"/><br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). 
@@ -101,15 +101,15 @@ For a complete walkthrough on setting up PostgreSQL JDBC and ODBC drivers proper
 [PostgreSQL JDBC documentation](https://jdbc.postgresql.org/documentation/use/) and [PostgreSQL ODBC documentation](https://odbc.postgresql.org/).
 These guides detail each driver's properties and how they can be used to optimize PostgreSQL database connections. 
 
-You can customize the PostgreSQL driver in DBeaver via the **Edit Driver** page, accessible by clicking on the <kbd>Driver
-Settings</kbd> button on the first page of the driver settings. This page offers a range of settings that can influence your
+You can customize the PostgreSQL driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
+Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 PostgreSQL database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing PostgreSQL database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your PostgreSQL database using native ODBC drivers, offering an alternative when
-specific DBeaver drivers aren't available.
+specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
@@ -160,13 +160,17 @@ various PostgreSQL metadata types, allowing you to interact with a wide variety 
       - Tablespaces
     - Event Triggers
     - Extensions
+- Administer
+  - Jobs
+  - Session Manager
+  - Lock Manager
 
 For a practical guide on creating new tables and working with various database objects in PostgreSQL, check out our
 [tutorial](New-Table-Creation).
 
 ### PostgreSQL Features in DBeaver
 
-DBeaver isn't limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
+DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
 Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific capabilities, such as:
 
  Category            | Feature                                           
@@ -183,15 +187,15 @@ Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific c
 
 Additional features compatible with PostgreSQL, but not exclusive to it:
 
- Category           | Feature                                    
---------------------|--------------------------------------------
-| Data Transfer      | [Data Import](Data-transfer#import-data)   |
-|                    | [Data Export](Data-transfer#export-data)   |
-| Session Management | Session Manager                            |
-| Lock Management    | Lock Manager                               |
-| Backup and Restore | [How to Backup/Restore data](Backup-Restore)|
-| Schema Management  | [Schema Compare](Schema-compare)           |
-| Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data) |
-|                    | [ERD Guide](ER-Diagrams)                   |
+ Category           | Feature                                         
+--------------------|-------------------------------------------------
+| Data Transfer      | [Data Import](Data-transfer#import-data)     |
+|                    | [Data Export](Data-transfer#export-data)     |
+| Session Management | Session Manager                                 |
+| Lock Management    | Lock Manager                                    |
+| Backup and Restore | [How to Backup/Restore data](Backup-Restore) |
+| Schema Management  | [Schema Compare](Schema-compare)             |
+| Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
+|                    | [ERD Guide](ER-Diagrams)                     |
 
 

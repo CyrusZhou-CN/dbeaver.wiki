@@ -6,8 +6,8 @@ You can use the `dbeaver-cli.exe [parameters]` executable. This executable does 
 ### Mac:
 Parameters can be passed to DBeaver in one of two ways:
 
-- Use the open command followed by the `-a` flag and the name of the application, along with any necessary arguments. Depending on the version of DBeaver, you might need to specify `DBeaver.app`, `DBeaverEE.app`, `DBeaverLite.app`, or `DBeaverUltimate.app`. For example: `open -a "DBeaver.app" --args [parameters]`. <br>**Note**: This method does not display output messages.
-- Pass parameters directly to the DBeaver executable in the terminal using the path where the `.app` file is located. For example: `/Application/Dbeaver.app/Content/MacOS/dbeaver [parameters]`. This method does not spawn a new window, so you can see the output messages.
+- Use the open command followed by the `-a` flag and the name of the application, along with any necessary arguments. Depending on the version of DBeaver, you might need to specify `DBeaver.app`, `DBeaverLite.app`, `DBeaverEE.app`, `DBeaverUltimate.app`, or `DBeaverTeam.app`. For example: `open -a "DBeaver.app" --args [parameters]`. <br>**Note**: This method does not redirect logging messages, stdout, and stderr to the terminal.
+- Pass parameters directly to the DBeaver executable in the terminal using the path where the `.app` file is located. For example: `/Application/DBeaver.app/Content/MacOS/dbeaver [parameters]`. This method redirects logging messages, stdout, and stderr to the terminal.
 
 <br><br>
 For both Windows and Mac, parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the file, with each parameter on its own line.
@@ -27,9 +27,9 @@ Name|Value|Example
 -reuseWorkspace|Forces reuse of single workspace by multiple DBeaver instances|
 -newInstance|Forces new DBeaver instance creation (do not try to reuse already running one)|
 -bringToFront|Brings the DBeaver window on top of other applications|
--var <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>|Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with "-var". Used right before -runTask. Template: `-var variableName=variableValue`|`-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>EE version only.
+-var <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>|Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with "-var". Used right before -runTask. Template: `-var variableName=variableValue`|`-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.
 -vars|Path to a property file with variables|`-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file)
--runTask <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>EE version only. See [[task scheduler]].
+-runTask <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>PRO versions only. See [[task scheduler]].
 -license <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>|Path to the license file|`-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.
 
 
@@ -45,8 +45,8 @@ Name|Value|Example
 
 ### VM arguments
 
-You can pass any advanced Java parameters supported by your local JVM (Oracle, OpenJDK, IBM, etc).  
-Parameters supported by Oracle JVM (11): `https://docs.oracle.com/en/java/javase/11/tools/java.html`
+You can pass any advanced Java parameters supported by your local JVM.
+Parameters supported by HotSpot JVM (17): `https://docs.oracle.com/en/java/javase/17/docs/specs/man/java.html`
 
 Parameters supported by all JVMs:
 

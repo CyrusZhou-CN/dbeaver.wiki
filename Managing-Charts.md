@@ -1,89 +1,113 @@
-**Note: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-The default grid view of the query resulting data is not very impressive, especially to business analysts and other users. The **Charts** feature lets you quickly and easily  turn your SELECT queries' output into a colorized bar chart.
+The default grid view of query results may look unremarkable. Use DBeaver's Charts feature to transform your `SELECT`
+queries into colorized charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
 
-![](images/charts/sample_bar_chart.png)
-
-You can easily visualize your data by creating a chart bar both in **SQL Editor** and **Data Editor**. 
+Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-Editor) or [Grouping Panel](Panels#grouping-panel).
+It's a quick and simple way to bring your data to life.
 
 ## Creating Charts In SQL Editor
 
-Visual representation of vast data permits the analytical reasoning process to become faster and more focused. Charts make it easy for analysts to perceive salient aspects of their data quickly.
+Visualizing large data sets makes your analysis faster and more precise. Charts let you grasp important details quickly.
 
-To build a bar chart in the **SQL Editor**, press the **Charts** button ![](images/charts/charts_icon.png) on the left vertical toolbar of the query results area. 
-
-![](images/charts/chart_button_SQLeditor_toolbar.png)
-
-A bar chart will be created.
+To create a chart in the **SQL Editor**, click the **Charts** button ![](images/charts/charts_icon.png) on the left
+vertical toolbar of the query results area. Your data instantly transforms into a visual representation.
 
 ![](images/charts/chart_SQLeditor_generated.png)
 
 ## Creating Charts In Data Editor
 
-Charts can be very helpful for visualizing structured analytical data stored as **Views**, for example. 
+Charts are a powerful tool for visualizing structured analytical data, such as those stored in Views.
 
-You can also create a chart for any table but you have to structure its data by first sorting and applying various filters to its columns. All the structural changes you make will then affect the chart you build. This way you can adjust the chart representation to the desired one. 
+If you want to create a chart for a table, it requires some preparation. First, sort and apply various [filters](Data-Filters) to the
+table's columns to structure the data. These changes directly affect the appearance of the chart, enabling you to
+customize the visual representation to fit your needs.
 
-To build a chart in the **Data Editor**, press the **Charts** button ![](images/charts/charts_icon.png) in the left vertical toolbar.
+To build a chart using the **Data Editor**, simply press the **Charts** button ![](images/charts/charts_icon.png) located
+in the left vertical toolbar. A chart based on your structured data will be created.
 
-![](images/charts/chart_button_DE_toolbar.png)
+![](images/charts/chart_data_editor_generated.png)
 
-А bar chart will be created.
+**Note**: By default, the data for Y-axis is taken from the first column of the table containing numeric values.
 
-![](images/charts/chart_DE_generated.png)
+## Creating Charts In Grouping Panel
 
-Note, that by default, the data for axis Y is taken from the first column of the table containing numeric values. 
+The **Charts** feature also works with analytical tools like the **Grouping Panel**. When building a chart for a table that
+contains grouping results for one or more columns, you can easily switch the source data for the X and Y axes by
+changing the columns in the Charts Editor.
 
-## Creating Charts In Grouping Panel 
+To create a chart in the **Grouping Panel**, simply press the **Charts** button ![](images/charts/charts_icon.png) on
+the left vertical toolbar
 
-An analytical tool such as the [Grouping Panel](Panels#grouping-panel) also supports the **Charts** feature. In a chart built for a table containing the grouping results for one or more columns of a data table, you can easily change axis X and axis Y source data by switching the columns in the **Charts Editor**.
-
-To build a chart in the **Grouping Panel**, press the **Charts** button ![](images/charts/charts_icon.png) on the left vertical toolbar.
-
-![](images/charts/chart_button_GP.png)
+![](images/charts/chart_grouping_panel_generated.png)
 
 ## Editing Chart Settings
 
-To edit the chart settings select the **Charts...** option in the chart's context menu and the **Chart Editor** will appear. 
+To edit the chart settings, right-click inside the chart area to open the chart's context menu, and then select the
+**Settings** option. The **Chart Editor** will appear, allowing you to make adjustments.
 
-![](images/charts/charts_context_menu.png)
+![](images/charts/charts_settings.png)
 
 The following chart settings can be adjusted:
 
 ### Setting Axis X
-1. In the **Column** drop down list of available columns select a column whose data will be used on axis X of the bar chart. Make sure you choose unique columns for X axis.
-2. Define a user-friendly axis name in the **Label** text field.
+
+* In the **Column** drop down list of available columns select a column whose data will be used on X-axis of the bar
+   chart. Make sure you choose unique columns for X-axis.
+* Define a user-friendly axis name in the **Label** text field.
 
 ### Setting Axis Y
-1. In the **Column** drop down list of available columns, select a column whose data will be used on axis Y of the bar chart. **Note**, that only columns containing numeric data can be used for axis Y. 
-2. Define a user-friendly axis name in the **Label** text field.
+
+* In the **Column** drop down list of available columns, select a column whose data will be used on Y-axis of the bar
+   chart.<br> **Note**, that only numeric and string columns can be used for Y-axis.
+* Define a user-friendly axis name in the **Label** text field.
+* For advanced customization, you can use the **Parse value with regex** option. Regular expressions (regex) allow you to
+   filter, match, or manipulate the column values according to specific patterns or criteria. This functionality offers
+   precise control over the data displayed on the Y-axis, enabling you to create more refined visual representations. If
+   you're unfamiliar with regular expressions, the [Regular Expressions Tutorial](https://www.regular-expressions.info/tutorial.html) 
+   provides comprehensive guidance and examples.
 
 ### Setting Other Options
 
-You can also set the following chart options: 
+You can also set the following chart options:
 
-* Sample count - maximum number of columns used for building a chart;
-* Row count - maximum number of rows used for building a chart;
-* Sample function - an aggregate function where the values of multiple rows are grouped together to form a single summary value displayed on axis Y.
+* **Sample count** - maximum number of columns used for building a chart.
+* **Row count** - maximum number of rows used for building a chart.
+* **Chart Type** - you can choose how the data will be visualized in **Bar**, **Line**, or **Pie** formats.
+* **Sample function** - an aggregate function where the values of multiple rows are grouped together to form a single
+  summary value displayed on Y-axis.
 
 The following sample functions are supported:
 
-Name|Description
-----|-----------
-**AVG** | Average value
-**SUM** | The sum of all values
-**FIRST** | The first value
-**LAST** | The last value
-**COUNT** | Total count of all values
+ Name      | Description               
+-----------|---------------------------
+ **AVG**   | Average value             
+ **SUM**   | The sum of all values     
+ **FIRST** | The first value           
+ **LAST**  | The last value            
+ **COUNT** | Total count of all values 
+ **MIN**   | The minimum value         
+ **MAX**   | The maximum value         
 
-## Copying to clipboard 
+
+#### Copying to clipboard
 
 You can copy a chart to a clipboard by selecting the **Copy to clipboard** option in the chart's context menu.
 
-## Exporting Charts 
+#### Exporting Charts
 
-You can export а chart into PNG format by selecting the **Save as...** option in the chart's context menu.
+You can export а chart into `PNG` format by selecting the **Save as...** option in the chart's context menu.
 
-## Printing Charts 
+#### Printing Charts
 
 You can print а chart by selecting the **Print...** option in the chart's context menu.
+
+#### Zooming and Viewing Options
+In the chart's context menu, you will find additional options for interacting with the chart:
+
+* **Zoom in**: Enlarge the view of the chart.
+* **Zoom out**: Reduce the view of the chart.
+* **Zoom Reset**: Return to the default zoom level.
+* **View as**: Change the visualization format of the chart. A submenu will appear, allowing you to select between
+**Bar**, **Line**, or **Pie** formats.
