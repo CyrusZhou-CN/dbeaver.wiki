@@ -18,8 +18,10 @@ year int4
 
 2) Next, go to the **Properties** tab, and find the **Partition by** field. Here, you need to specify the Partition
    criteria. For instance, to Partition the data based on the `year` column, you can use `RANGE (year)`.
+
 3) Navigate to the **Partitions** in tabbed Editors. Right-click and select **Create New Partition**. This action will open
    a new **Partition** table window.
+
 4) In the new window, specify the **Partition Expression**. This expression defines the boundaries for the
    Partition. For example, to create a Partition for the years `2023` and `2024`, you can use `FOR VALUES FROM (2023) TO (2024)`.
 
@@ -98,10 +100,12 @@ deleting a Partition.
 
 ### Database Navigator
 1) In the **Database Navigator**, expand the table which contains the Partition you want to delete.
+
 2) Right-click on the Partition, then click **Delete**.
 
 ### Properties Editor
 1) Go to the **Partitions** tab of the Properties Editor for your table.
+
 2) Right-click on the Partition, then click **Delete**.
 
 ### SQL Editor
