@@ -1,4 +1,5 @@
-**Note: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 
 ODBC allows you to create a connection to almost any database in DBeaver by using native ODBC drivers. You can use it as an alternative to DBeaver drivers or if DBeaver does not have a driver for your database.
@@ -65,9 +66,14 @@ To do so, open existing connection and choose **ODBC** as the driver type from t
 ![](images/odbc/odbc-connection-substitution.png)
 
 As of now, it's available for the following database drivers:
-- DB2
-- PostgreSQL
+- Oracle
+- Postgres
+- Mysql
+- Mariya DB
 - SQL Server
-- SQLite
-- MySQL
+- DB2
+- IBM iSeries
+- BigQuery
 - Amazon Redshift
+- SQlite
+- Snowflake

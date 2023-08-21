@@ -52,4 +52,3 @@ To remove one or more of the previous search queries:
 To clear the history by removing all previous queries, click the arrow next to the **Show Previous Searches** button on the toolbar and then click **Clear History** on the dropdown menu.
 
 
-

@@ -33,4 +33,3 @@ For more information about managing templates, please visit [Eclipse Website](ht
 |${catalog} | Takes the catalog name |
 |${table} | Takes the current table name (from the active catalog/schema) |
 |${column} | Takes the column name (from the current table) |
-

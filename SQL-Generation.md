@@ -10,4 +10,3 @@ To use table names in the format '[schema name].[table name]', select the **Use 
 To wrap the SQL query into one line, select the **Compact SQL** checkbox:
 
 ![](images/ug/Generated_SQL-window-checkboxes.png)
-

@@ -1,4 +1,5 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -17,13 +18,14 @@ settings.
 
 | Setting                      | Description                                                                                                                                                                                                                      |
 |------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Credentials**              | Choose between [Access/secret keys](#access-keys), [AWS profile](#aws-profiles), or [Default credentials](#default-credentials) for the type of IAM credentials configuration                                                    |
-| **User**                     | Input your username                                                                                                                                                                                                              |
-| **Region**                   | Optional field to specify the AWS region. If not specified, the global region will be used                                                                                                                                       |
-| **Access key**               | AWS Access key                                                                                                                                                                                                                   |
-| **Secret key**               | AWS Secret key                                                                                                                                                                                                                   |
-| **Save credentials locally** | Check this box if you want to save your password locally                                                                                                                                                                         |
-| **3rd party account**        | Check this box if you want to access using a 3rd party role-based account                                                                                                                                                        |
+| **Credentials**              | Choose between [Access/secret keys](#access-keys), [AWS profile](#aws-profiles), or [Default credentials](#default-credentials) for the type of IAM credentials configuration.                                                   |
+| **User**                     | Input your username.                                                                                                                                                                                                             |
+| **Region**                   | Optional field to specify the AWS region. If not specified, the global region will be used.                                                                                                                                      |
+| **Access key**               | AWS Access key.                                                                                                                                                                                                                  |
+| **Secret key**               | AWS Secret key.                                                                                                                                                                                                                  |
+| **Role name**                | Input the name of the role you want to use.                                                                                                                                                                                      |
+| **Save credentials locally** | Check this box if you want to save your password locally.                                                                                                                                                                        |
+| **3rd party account**        | Check this box if you want to access using a 3rd party role-based account.                                                                                                                                                       |
 | **Use AWS Secrets Manager**  | Check this box if you want to connect to [AWS Secrets Manager](#aws-secrets-manager) to access the database credentials. When selected, a field **Secret Name** will appear where you can input the name of your **AWS Secret**. |
 
 ## Credentials

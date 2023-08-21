@@ -188,4 +188,3 @@ SELECT value FROM dates
 WHERE value > ISODate(1526659200000)
 ORDER BY value DESC
 ```
-

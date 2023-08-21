@@ -35,9 +35,12 @@ Note: in order to activate/update a license DBeaver only needs to access the web
 
 You can configure proxy settings for an individual connection.  
 
-**Note: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.**
+1) **Add a Network Handler - Proxy**: To do this, click on the **Network configurations...** button and select **Proxy**.
+   
+   ![](images/ug/network/add-proxy.png)
+2) **Set the Proxy Settings**: After selecting **Proxy**, a **Proxy** tab will appear in the menu at the top. You may set the proxy
+   settings manually or use the active OS/web browser settings from this tab.
 
-You may set the proxy settings manually or use the active OS/web browser settings:
+   ![](images/ug/network/connection-proxy.png)
 
-![](images/ug/network/connection-proxy.png)
-
+**Note**: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.

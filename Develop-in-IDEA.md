@@ -77,4 +77,3 @@ x86_64` You may need to replace them. Fortunately, Eclipse debug configuration u
 ## Problems
 Most likely, something will go wrong as these instructions are quite long. Do not be afraid to recheck the configuration and try again.
 If nothing helps - do not hesitate to ask at <a href="/dbeaver/dbeaver/issues/">tickets</a>.
-

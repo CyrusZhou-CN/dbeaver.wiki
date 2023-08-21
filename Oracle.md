@@ -1,110 +1,197 @@
-## Connecting to Oracle databases
+## Overview
 
-There are several ways to configure a database connection and several ways to perform an authentication.
+This guide provides instructions for setting up and using Oracle with DBeaver.
 
-![](images/database/oracle/connection-page.png)
+Before you start, you must create a connection in DBeaver and select Oracle. If you haven't done this, please refer to
+our [Database Connection](Connect-to-Database) article.
 
-## Configuration types 
+DBeaver interacts with the Oracle server using a specific driver. It also supports Oracle cloud database extensions such
+as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through [Cloud Explorer](Cloud-Explorer).
 
-### Basic connections
+![](images/database/oracle/oracle-driver.png)
 
-Host/port based configuration
+### Table of contents:
 
-Parameter | Description | Example
-----|-----|----
-Host | Server host name | 192.168.1.25
-Post number | Server listener port | 1521 (default)
-Database | Service or SID name | ORCL
-Service/SID | It depends on the server configuration.<br/>SID must be selected for some servers and the Service Name for others | SID
+- [Setting Up](#setting-up) 
+  - [Oracle connection settings](#oracle-connection-settings)
+    - [Connection details](#connection-details)
+  - [Oracle driver properties](#oracle-driver-properties)
+  - [Secure Connection Configurations](#secure-connection-configurations)
+- [Powering Oracle with DBeaver](#powering-oracle-with-dbeaver).
+  - [Oracle database objects](#oracle-database-objects)
+  - [Oracle Features in DBeaver](#oracle-features-in-dbeaver)
 
-### TNS
+## Setting Up
 
-TNS configuration is the simplest but it requires you to have the `tnsnames.ora` file somewhere on your disk.
-tnsnames.ora contains information about all accessible Oracle server connections.
-DBeaver can determine the default location of this file but sometimes you will need to manually specify it.
+This section provides an overview of DBeaver's settings for establishing a direct connection and the
+configuration of secure connections using SSH, proxies, and the driver setup for Oracle.
 
-Parameter | Description | Example
-----|-----|----
-Network Alias | Name of configuration from tnsnames.ora | ORCL1
-TNS names path | Path to `tnsnames.ora` file.<br/> By default, it is got from the TNS_ADMIN environment variable or from Windows' registry | c:\oracle\network\admin
+### Oracle connection settings
 
-### Custom URL
+In this subsection, we'll outline the settings for establishing a direct connection to a Oracle database using DBeaver.
+Correctly configuring your connection ensures seamless interaction between DBeaver and your Oracle database.
 
-For more a sophisticated configuration, you can specify the full JDBC URL manually (see [Data Sources and URLs](https://docs.oracle.com/database/121/JJDBC/urls.htm#JJDBC28270)). 
+1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
-Sample URL (Oracle Cloud):  
-`jdbc:oracle:thin:@(description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-ashburn-1.oraclecloud.com))(connect_data=(service_name=xxxxxxxxxxxxxxxxx_high.adb.oraclecloud.com))(security=(ssl_server_cert_dn="CN=adwc.uscom-east-1.oraclecloud.com, OU=Oracle BMCS US, O=Oracle Corporation, L=Redwood City, ST=California, C=US")))`
+![](images/database/oracle/oracle-connection-main.png)
 
-## Authentication
+| Field                      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Host**                   | If you're connecting via host, enter the host address of your Oracle database here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Database**               | Enter the name of the Oracle database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Port**                   | Enter the port number for your Oracle database. The default Oracle port is `1521`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Connection identifiers** | Choose whether you want to connect using a `Service name` or a `SID` identifier.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Authentication**         | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Oracle Database Native](Authentication-Database-Native)<br>    - [OS Authentication](Connecting-to-Oracle-databases#os-authentication) <img src="images/commercial.png" align="top" vspace="4"/><br> - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" align="top" vspace="4"/><br>  - [Oracle Kerberos Authentication](Kerberos-Authentication) <img src="images/commercial.png" align="top" vspace="4"/><br>  - [Oracle Wallet](Connecting-to-Oracle-databases#oracle-wallet-connection) <img src="images/commercial.png" align="top" vspace="4"/><br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
+| **Role**                   | Choose whether you want to connect using a `Normal`, `SYSDABA` or a `SYSOPER` role. For more details, you can refer to the official [Administering User Accounts and Security](https://docs.oracle.com/cd/E11882_01/server.112/e10897/users_secure.htm#ADMQS007) article.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Connection Details**     | Provide [additional connection details](#oracle-driver-properties) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Driver Name**            | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Driver Settings**        | If there are any [specific driver settings](#oracle-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-### Database
+2) The second page of the connection settings offers additional options that allow you to customize your further
+   connection to the Oracle database.
 
-Parameter | Description | Example
-----|-----|----
-User name| Database user name | SYS
-Password | Database user password | 
-Role | Role for connection.<br/>Roles SYSDBA and SYSOPER are needed for some administrative operations | Normal
-Save password | Saves the user/password information in the local DBeaver configuration | SID
+![](images/database/oracle/oracle-properties-page.png)
 
-### OS authentication
+| Field                                        | Description                                                                                                                                                                                                                              |
+|----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Language**                                 | Specify the Session Language.                                                                                                                                                                                                            |
+| **Territory**                                | Specify the Session Territory.                                                                                                                                                                                                           |
+| **NLS Date Format**                          | Specify NLS (National Language Support) Date Format. The default value of the `NLS_DATE_FORMAT` parameter is determined by the `TERRITORY` parameter.                                                                                    |
+| **NLS Timestamp Format**                     | Specify NLS Timestamp format. The default value of the `NLS_TIMESTAMP_FORMAT` parameter is determined by the `TERRITORY` parameter.                                                                                                      |
+| **Length semantics**                         | specify the length semantics for `VARCHAR2` and `CHAR` table columns, user-defined object attributes, and PL/SQL variables in database objects created in the session. The length semantics can be specified as either `BYTE` or `CHAR`. |
+| **Currency symbol**                          | Specify the Currency symbol.You can find out which currency symbol your current session uses by querying the `V$NLS_PARAMETERS` view.                                                                                                    |
+| **Show only connected user schema**          | Show only a scheme of a connected user in the [Database Navigator](Database-Navigator).                                                                                                                                               |
+| **Hide empty schemas**                       | Check existence of objects within schema and do not show empty schemas in tree. Enabled by default but it may cause performance problems on databases with very big number of objects.                                                   |
+| **Always show `DBA` objects**                | Always shows DBA-related metadata objects in tree even if user do not has `DBA` role.                                                                                                                                                    |
+| **Always use `DBA_*` views**                 | Use `DBA_*` views instead of `ALL_*` views wherever it is possible                                                                                                                                                                       |
+| **Use SYS schema prefix**                    | Use SYS schema prefix in all metadata queries. Otherwise use view names without explicit schema.                                                                                                                                         |
+| **Simple constraint reading query**          | Use simple metadata queries. May work slower but it is more stable for all Oracle versions.                                                                                                                                              |
+| **Use UNION for table metadata reading**     | Use legacy table metadata query. With `UNION` instead `JOIN`. It helps in some cases speed up reading of table data.                                                                                                                     |
+| **Search metadata in synonyms**              | Search for metadata in synonyms among other places. May significantly slow down metadata search as well as autocompletion.                                                                                                               |
+| **Use RULE hint for system catalog queries** | Adds `RULE` hint for some system catalog queries (like columns and constraints reading).It significantly increases performance on some Oracle databases (and decreases on others).                                                       |
+| **Show DATE values specifically as DATE**    | Show `DATE` data type values specifically as `DATE`, not as a `TIMESTAMP`.This setting will not work with disabled date/time formatting.                                                                                                 |
+| **Use metadata queries optimizer**           | Use metadata queries optimizer. May significantly improve metadata reading performance on some systems.                                                                                                                                  |
 
-The Oracle driver gets user information from the current OS user.  
-You do not need to explicitly specify any credentials.
+#### Connection details
 
-### Oracle Wallet
+The **Connection Details** section in DBeaver allows to customize your experience while working with Oracle database. This includes
+options for adjusting the **Navigator View**, setting up **Security** measures, applying **Filters**, configuring **Connection
+Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
+operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-**Note: This functionality is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Database Navigator](Database-Navigator)
+- Security Settings Guide
+- [Filters Settings Guide](Configure-Filters)
+- Connection Initialization Settings Guide
+- Shell Commands Guide
 
-A more secure way to connect is to use the Oracle Wallet. Wallet is a directory with security keys and some other optional connection information.
-Wallets are usually distributed as ZIP archives. You need to extract the ZIP archive to a folder on a disk and specify this folder in the `Wallet location` field.
+### Oracle driver properties
 
-Wallet may contain information about a database user. This, however, is optional. You will sometimes need to specify the user too.
+The settings for Oracle **Driver properties** enable you to adjust the performance of the Oracle driver.
+These adjustments can influence the efficiency, compatibility, and features of your Oracle database.
 
-Wallet may also contain a TNS configuration. If it does, you can use the TNS connection configuration easily by setting the `TNS path` to the same value as the `Wallet location`.
+For a complete walkthrough on setting up Oracle JDBC driver properties, you can refer to the official
+[Oracle JDBC documentation](https://docs.oracle.com/en/database/oracle/oracle-database/21/jajdb/oracle/jdbc/OracleConnection.html).
+These guide detail each driver's properties and how they can be used to optimize Oracle database connections. 
 
-Parameter | Description | Example
-----|-----|----
-User name, Password, Role| See <a href="#database">Database authentication</a> | 
-Wallet location | Oracle wallet directory | C:\oracle\network\wallet\example
-Wallet password | Optional. Some wallets are password-protected
+You can customize the Oracle driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
+Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
+Oracle database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+### Secure Connection Configurations
 
-### Kerberos
+DBeaver supports secure connections to your Oracle database. Guidance on configuring such connections, specifically
+**SSH** and **Proxy** connections, can be found in various referenced articles. For a comprehensive understanding, please
+refer to these articles:
 
-**Note: This functionality is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+- [**SSH Configuration**](SSH-Configuration).
 
-Kerberos is the most complicated authentication in Oracle.
-
-Parameter | Description | Example
-----|-----|----
-Username | Database user name | c##testuser
-Kerberos user | Kerberos / Active directory user name | testuser@THE-REALM
-Realm | Kerberos realm | THE-REALM
-KDC server | KDC server address | krb5.your-domain.com
-Password | Kerberos user password | 
+- [**Proxy Configuration**](Proxy-configuration).
 
 
-## Oracle Cloud connections
+## Powering Oracle with DBeaver
 
-DBeaver supports Oracle Cloud Autonomous databases connectivity.  
-There are two ways to authenticate:
+DBeaver provides a host of features designed for Oracle databases. This includes the ability to view and manage
+databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-### Plain URL connection
+### Oracle database objects
 
-- To use a plain URL connection you must enable the `Access control list` for the Oracle autonomous database. 
-- Then add your IP address to the IP list.  
-- Use the Custom connection configuration (<a href="#custom">URL</a>). You can copy the URL from the Oracle Cloud database page (link "DB Connection").
+DBeaver lets you view and manipulate a wide range of Oracle database objects. DBeaver has extensive support for
+various Oracle metadata types, allowing you to interact with a wide variety of database objects, such as:
 
-### Oracle Wallet connection
+- Schemas
+  - Tables
+    - Columns
+    - Constraints
+    - Foreign Keys
+    - References
+    - Triggers
+    - Indexes
+    - Dependencies
+  - Views
+  - Materialized Views
+  - Indexes
+  - Sequences
+  - Queues
+  - Types
+  - Packages
+  - Procedures
+  - Functions
+  - Synonyms
+  - Schema Triggers
+  - Table Triggers
+  - Database Links
+  - Java
+  - Jobs
+  - Scheduler
+    - Jobs
+    - Programs
+  - Recycle bin
+- Global metadata
+  - Types
+  - Public Synonyms
+  - Public Database Links
+  - User Recycle bin
+- Storage
+  - Tablespaces
+    - Files
+    - Objects
+- Security
+  - Users
+  - Roles
+  - Profiles
+- Administer
+  - Session Manager
+  - Locks Manager
 
-It is the default authentication type for the Oracle Cloud.  
-. 
-- Download Wallet from the Oracle Cloud website
-- Expand the wallet archive to a folder
-- Set <a href="#tns">TNS</a> configuration type
-- Set the `TNS path` to the wallet location directory
-- Choose the proper `Network Alias` from the drop-down menu
-- Set `Authentication` to the Oracle Wallet
-- Set the database user name and password (you can get them from the Oracle Cloud database information page)
-- Set the `Wallet location` to the wallet location directory
+### Oracle Features in DBeaver
+
+DBeaver isn't limited to typical SQL tasks. It also includes numerous unique features specifically for Oracle.
+Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capabilities, such as:
+
+| Category            | Feature                    |
+|---------------------|----------------------------|
+| Data Types          | Oracle Nested Tables       |
+| PL/SQL Support      | PL/SQL Procedures          |
+|                     | PL/SQL Functions           |
+| Security            | Oracle Permissions         |
+|                     | Oracle Profiles            |
+|                     | Oracle Roles               |
+| Data Organization   | Oracle Partitions          |
+| Database Management | Oracle Dependencies        |
+| Performance Tuning  | Oracle Performance Reports |
+|                     | Oracle Execution Plans     |
+
+Additional features compatible with Oracle, but not exclusive to it:
+
+| Category            | Feature                                         |
+|---------------------|-------------------------------------------------|
+| Data Transfer       | [Data Import](Data-transfer#import-data)     |
+|                     | [Data Export](Data-transfer#export-data)     |
+| Session Management  | Session Manager                                 |
+| Backup and Restore  | [How to Backup/Restore data](Backup-Restore) |
+| Schema Management   | [Schema Compare ](Schema-compare)            |
+| Data Visualization  | [GIS Guide](Working-with-Spatial-GIS-data)   |
+|                     | [ERD Guide](ER-Diagrams)                     |
 

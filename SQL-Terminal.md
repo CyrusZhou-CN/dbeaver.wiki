@@ -17,4 +17,3 @@ For each sql script file, it will be saved whether the SQL Terminal is enabled, 
 You can set up whether to enable or disable the SQL Terminal for new scripts by default in `Preferences->Editors->SQL Editor->SQL Terminal`.
 
 ![](images/sql_terminal/prefs.png)
-

@@ -60,4 +60,3 @@ To delete a connection type:
 2. In the Properties window, in the list of connection types, click the connection type to set the focus on it and then click the delete button under the list: ![](images/ug/Delete-connection-type-button.png)
 3. Click **Yes** in the confirmation dialog box to confirm the deletion. Otherwise, click **No**.
 4. Click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window.
-

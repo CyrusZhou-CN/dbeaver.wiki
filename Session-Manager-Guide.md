@@ -32,4 +32,3 @@ buttons in the bottom toolbar of the Editor. Here is a rundown of the buttons an
 
 
 
-

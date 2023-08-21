@@ -5,4 +5,3 @@ You can customize your SQL Editor toolbar to bring more commands with `Preferenc
 By default, only Execute SQL Statement, Execute SQL Script and Explain Execution plan are visible.
 
 
-

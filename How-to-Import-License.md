@@ -1,4 +1,5 @@
-**Note: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 * [Import from email](#import-from-email)
 * [Import from the personal account](#import-from-the-personal-account)

@@ -25,4 +25,3 @@ path, depending on its nature, either shows its children or opens an editor or a
 
 The Content Area and Toolbar are key parts of the Properties tab. The Content Area shows information about a database
 object and things like its sub-parts or DDL. The Toolbar has different tools on each tab to help with different tasks.
-

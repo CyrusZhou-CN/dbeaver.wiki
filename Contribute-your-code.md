@@ -53,4 +53,3 @@ IntelliJ IDEA code style can be found at: https://github.com/dbeaver/dbeaver-ide
 
 
 ## Code style
-

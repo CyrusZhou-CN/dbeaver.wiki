@@ -41,7 +41,8 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
 1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
-![](images/database/postgresql/postgre-connection-main-odbc.png)
+
+![](images/database/postgresql/postgre-connection-main.png)
 
  Field                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 ---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -197,5 +198,4 @@ Additional features compatible with PostgreSQL, but not exclusive to it:
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
-
 

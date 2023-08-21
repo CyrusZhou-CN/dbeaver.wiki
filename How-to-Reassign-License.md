@@ -1,4 +1,5 @@
-**Note: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 
 After purchasing a set of DBeaver licenses, you have to assign each license to an end user.
@@ -30,4 +31,3 @@ If you have a group or unlimited license, it is also possible to assign users. I
 The license will remain in your personal account. The end user's email will be in the end-user column on the Assignment tab.
 
 Also, the new license end user will be able to find the license in the personal account and [import it](https://dbeaver.com/docs/wiki/How-to-Import-License/) but the end user cannot change the license data. If the new license end-user has not been signed up on our website, the account will be created automatically. The new user will receive a welcome email with a link to set up a password while the previous user will receive an email that the license has been withdrawn.
-

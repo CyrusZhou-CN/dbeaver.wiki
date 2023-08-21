@@ -164,4 +164,3 @@ to maintain the integrity of your data and prevent unwanted changes. Here's what
 <br><br><br><br>
 **Further Reading:**<br>
 [New Table Creation](New-Table-Creation) | [Creating columns](Creating-columns) | Implementing Constraints | [Utilizing foreign keys](Utilizing-Foreign-Keys) | [Creating indexes](Creating-Indexes) | [Incorporating triggers](Incorporating-Triggers)
-

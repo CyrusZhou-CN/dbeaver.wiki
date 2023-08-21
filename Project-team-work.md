@@ -1,4 +1,5 @@
-**Note: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
+and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 DBeaver is fully integrated with the Git team work/version control system.
 You can keep your project configuration, scripts, diagrams, bookmarks and other artifacts in a Git repository.
@@ -109,5 +110,4 @@ More information can be found [here](https://wiki.eclipse.org/EGit/User_Guide#Co
 Right-click on a project in the **Project** Tab and select `Team - Pull` or right-click on a repository in the Git Repositories view and select **Pull** to pull new changes from the upstream branch that your local branch is tracking. 
 
 If no local change was made or you want to discard your local changes, use `Team - Reset`
-
 

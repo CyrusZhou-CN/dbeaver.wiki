@@ -36,4 +36,3 @@ from(bucket: "example-bucket")
     |> mean()
     |> yield(name: "_results")
 ```
-

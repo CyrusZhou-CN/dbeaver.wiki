@@ -207,29 +207,29 @@ See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Alt+Shift+Q, V|⌥⌘Q V|Shows a particular view (Variables)|
 
 ### Window
-|Shortcut for Windows/Linux|Shortcut for macOS|Action|
-|-------|-------|-------|
-|F12|⌘F12|Activate Editor|
-||⌘W|Closes the active Dialog|
-|Ctrl+3|⌘3|Find actions. Quickly access UI elements|
-|Ctrl+M|⌃M|Maximize/restore a state of active view or editor|
-|Ctrl+F6|⌘F6|Switch to the next editor|
-|Ctrl+F8|⌘F8|Switch to the next perspective|
-|Ctrl+F7|⌘F7|Switch to the next view|
-|Ctrl+Shift+F6|⇧⌘F6|Switch to the previous editor|
-|Ctrl+Shift+F8|⇧⌘F8|Switch to the previous perspective|
-|Ctrl+Shift+F7|⇧⌘F7|Switch to the previous view|
-|Ctrl+E|⌘E|Open the editor drop-down list|
-||⇧F10|Show the context menu|
-|Alt+Shift+F3|⌥⇧F3|Shows contribution information for the currently selected element|
-|Ctrl+Shift+L|⇧⌘L|Show the key assist dialog|
-|Ctrl+F10|⌘F10|Show the context menu for the ruler|
-|Alt+-|⇧⌘F10|Show the system menu|
-|Ctrl+F10|⌘F10|Show the view menu|
-|Ctrl+Shift+E|⇧⌘E|Switch to an editor|
-|Alt+F11|⌃⌘F|Toggles the window between full screen and normal|
-|Ctrl+_|⇧⌘-|Split or join the currently active editor (Horizontal)|
-|Ctrl+_|⇧⌘[|Split or join the currently active editor (Vertical)|
+| Shortcut for Windows/Linux |Shortcut for macOS|Action|
+|----------------------------|-------|-------|
+| F12                        |⌘F12|Activate Editor|
+|| ⌘W                         |Closes the active Dialog|
+| Ctrl+3                     |⌘3|Find actions. Quickly access UI elements|
+| Ctrl+M                     |⌃M|Maximize/restore a state of active view or editor|
+| Ctrl+F6                    |⌘F6|Switch to the next editor|
+| Ctrl+F8                    |⌘F8|Switch to the next perspective|
+| Ctrl+F7                    |⌘F7|Switch to the next view|
+| Ctrl+Shift+F6              |⇧⌘F6|Switch to the previous editor|
+| Ctrl+Shift+F8              |⇧⌘F8|Switch to the previous perspective|
+| Ctrl+Shift+F7              |⇧⌘F7|Switch to the previous view|
+| Ctrl+E                     |⌘E|Open the editor drop-down list|
+|                            |⇧F10|Show the context menu|
+| Alt+Shift+F3               |⌥⇧F3|Shows contribution information for the currently selected element|
+| Ctrl+Shift+L               |⇧⌘L|Show the key assist dialog|
+| Ctrl+F10                   |⌘F10|Show the context menu for the ruler|
+| Alt+-                      |⇧⌘F10|Show the system menu|
+| Ctrl+F10                   |⌘F10|Show the view menu|
+| Ctrl+Shift+E               |⇧⌘E|Switch to an editor|
+| Alt+F11                    |⌃⌘F|Toggles the window between full screen and normal|
+| Ctrl+_                     |⇧⌘-|Split or join the currently active editor (Horizontal)|
+| Ctrl+_                     |⇧⌘[|Split or join the currently active editor (Vertical)|
 
 ### Database Navigator
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
@@ -328,11 +328,14 @@ See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Ctrl+F9|⌃F9|Compile|
 
 ### Utility
-| Shortcut for Windows&Linux              | Shortcut for macOS |Action|
-|-------------------------------------|--------------------|-------|
-| Ctrl+Shift+C                        | ⌃⇧C                |Advanced Copy|
-| Ctrl+Shift+V                        | ⌃⇧V                |Paste with extra settings|
-| CTRL+ALT+PAGE_UP CTRL+ALT+PAGE_DOWN |                    |Switch between tabs in database object Properties view|
+
+| Shortcut for Windows&Linux          | Shortcut for macOS | Action                                                                                               |
+|-------------------------------------|--------------------|------------------------------------------------------------------------------------------------------|
+| Ctrl+Shift+C                        | ⌃⇧C                | Advanced Copy                                                                                        |
+| Ctrl+Shift+V                        | ⌃⇧V                | Paste with extra settings                                                                            |
+| CTRL+ALT+PAGE_UP CTRL+ALT+PAGE_DOWN |                    | Switch between tabs in database object Properties view                                               |
+| Alt+Insert                          | ⌘+N                | Create Object<br/> It is available both in the **Database Navigator** and the **Properties Editor**. |
+
 ### Help
 |Shortcut for Windows&Linux|Shortcut for macOS|Action|
 |-------|-------|-------|

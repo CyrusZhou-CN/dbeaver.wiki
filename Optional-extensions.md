@@ -58,4 +58,3 @@ With this extension, you can create working SQL queries using human language in 
 Marketplace URL: https://marketplace.eclipse.org/content/dbeaver-chatgpt  
 P2 repository URL: [https://dbeaver.io/update/ai/latest/](https://dbeaver.io/update/ai/latest/)
 
-

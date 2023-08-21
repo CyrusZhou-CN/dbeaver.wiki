@@ -83,4 +83,3 @@ You can modify the order of columns in the data table in two ways:
 1.	Click the icon in the column header and drag-and-drop the column to a new position.
 2.	To sort the column alphabetically, in the Result Set Order/Filter Settings window (open by clicking the Custom Filters button (![](images/ug/Filter-button.png)) in the top toolbar of the editor), click the Sort button (![](images/ug/Sort-button.png))
 3.	In the Result Set Order/Filter Settings window, click the column to set the focus to it and then move it using the navigation buttons: (![](images/ug/Move-up-down-buttons.png))
-

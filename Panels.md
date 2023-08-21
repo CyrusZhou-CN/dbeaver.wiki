@@ -21,19 +21,51 @@ You can also show and hide panels by clicking the **Configure** button (![](imag
 
 ## Value Viewer
 
-The Value viewer panel displays just one value that is currently in focus and allows editing.
- 
 ![](images/ug/Value-Viewer.png)
 
-The toolbar of the Value panel contains the following buttons:
+The  **Value Viewer** panel displays the value currently in focus and allows editing. The toolbar of the **Value Viewer**
+contains the following common buttons for all data types:
 
-Button|Name|Description
-------|----|-----------
-![](images/ug/XML_editor_icon.png)|**Content viewer settings**|Opens a menu with a set of options for content view change.
-![](images/ug/XML_editor_save_to_file_icon.png)|**Save to file...**|Allows saving the content to a local file. **NOTE**: This button is only available for XML, JSON and Binary content.
-![](images/ug/XML_editor_load_from_file_icon.png)|**Load from file...**| Allows uploading data from a local file. **NOTE**: This button is only available for XML,JSON and Binary content.
-![](images/ug/Apply-cell-value-button.png)|**Apply cell value**|Displays the data table changes in the Value viewer. **NOTE**: This button does not save changes made to the database. To save the changes in the database, you need to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor)..
-![](images/ug/Auto-apply-value-button.png)|**Auto-apply value**|Еnables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer.**NOTE**: This button does not save changes made to the database. To save the changes in the database, you need to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor).
+| Button                                                                             | Name                   | Description                                                                                                                                                                                                     |
+|------------------------------------------------------------------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <img src="images/ug/Apply-cell-value-button.png" style="width:19px; height:19px"/> | **Apply cell changes** | Displays the data table changes in the Value viewer.                                                                                                                                                            |
+| <img src="images/ug/Auto-apply-value-button.png" style="width:19px; height:19px"/> | **Auto-apply value**   | Enables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer. |
+
+**Note**: This buttons does not save changes made to the database. To save the changes in the database, you need to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor).   
+
+Additional buttons may appear depending on the specific data type being viewed (e.g., `Arrays`, `JSON`, `datetime`, Binary content).
+
+### Dictionary handling in Value Viewer
+
+The **Value Viewer** provides specific handling for dictionaries when dealing with foreign keys. If the 
+table contains foreign keys, the **Value Viewer** will display a dictionary with values. For data types that are not
+`string`, `numeric`, or `datetime`, only one value appear in the dictionary panel.
+
+#### Working with dictionaries
+
+When working with dictionaries in the **Value Viewer**, the following functionalities are available:
+
+* **Edit Value**: Displays the current value, which can also be edited within the **Value Viewer**.
+* **Dictionary** field: Displays the table referenced by the foreign key. Clicking on it will open a new tab with that table.
+* **Define Description** field: Clicking on this field will open a window where you can:
+  * Choose dictionary description columns or set custom criteria.
+  * Define a custom expression for description.
+  * Set a column delimiter.
+* **Search**: Allows you to type dictionary value or part of description string to search within the dictionary entries.
+
+#### Preferences Settings for dictionaries
+
+You can further customize the behavior of dictionaries in the Value Viewer by accessing the preferences settings. 
+Navigate to **Window** -> **Preferences** -> **Editors** -> **Data Editor** -> **Dictionaries**.
+
+Within these settings, you can configure the following options:
+
+* **Keywords for dictionary description columns**: Allows you to specify keywords that will be used for dictionary
+  description columns.
+* **Maximum amount of elements on a dictionary panel page**: This enables you to set a limit for the number of elements
+  displayed on a single page within the dictionary panel.
+
+These preferences provide additional control over how dictionaries are handled and displayed within the **Value Viewer**.
 
 ## Metadata Panel
 The Metadata panel displays metadata for each cell in the row containing the cell currently in focus. You can just view the metadata.

@@ -13,13 +13,18 @@ Note that you have to run the agent first before connecting to the database in D
 
 ## Configuring SSH
 
-SSH can either be configured individually for each connection in <kbd>Connection settings</kbd> &rArr; <kbd>SSH</kbd><sup>1</sup> or as a [network profile](Network-Profiles) which can be selected from the drop-down menu<sup>2</sup> on the same page mentioned earlier:
+SSH can either be configured individually for each connection in **Connection settings** -> **SSH** or as a network profile which can be selected from the drop-down menu on the same page mentioned earlier:
 
 ![](images/ug/network/ssh/ssh-configuration.png)
 
-In order to use SSH, you have to enable it first. After that, configure it for your needs, then click on <kbd>Test tunnel configuration</kbd> to test whether all parameters are valid or not.
+In order to use **SSH**, you have to enable it first. After that, configure it for your needs, then click on <kbd>Test
+tunnel configuration</kbd> to test whether all parameters are valid or not.
 
-It is often required to set the hostname to `localhost` in <kbd>Connection settings</kbd> &rArr; <kbd>Main</kbd>. SSH establishes a connection between two machines, authenticating each side to the other, and passing commands and output back and forth. After connecting to remote machine, all commands you execute are executed on that remote machine, so by having the host set to `localhost` you are opening a connection to the database on this remote machine, not on your local machine, and just redirect I/O to the latter. 
+It is often required to set the hostname to `localhost` in **Connection settings** -> **Main**. **SSH** establishes a
+connection between two machines, authenticating each side to the other, and passing commands and output back and forth.
+After connecting to remote machine, all commands you execute are executed on that remote machine, so by having the host
+set to `localhost` you are opening a connection to the database on this remote machine, not on your local machine, and
+just redirect I/O to the latter.
 
 ## Configuring Gateway Host
 
