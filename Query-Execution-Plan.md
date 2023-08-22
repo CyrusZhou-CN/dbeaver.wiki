@@ -5,16 +5,16 @@ This feature is supported for the following data sources:
 
 **The Execution plan for databases marked with a star is supported only in Lite, Enterprise and Ultimate editions**
 
-* ClickHouse <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
-* Couchbase <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+* ClickHouse ![](images/commercial.png)
+* Couchbase ![](images/commercial.png)
 * DB2 LUW
 * Exasol
 * Firebird
 * HSQLDB 
-* Microsoft SQL Server <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+* Microsoft SQL Server ![](images/commercial.png)
 * MySQL
-* Netezza <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
-* Vertica <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+* Netezza ![](images/commercial.png)
+* Vertica ![](images/commercial.png)
 * OceanBase
 * Ocient
 * Oracle
