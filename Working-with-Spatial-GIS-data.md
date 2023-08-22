@@ -8,8 +8,8 @@ DBeaver's support of spatial data covers the following databases:
 - SQLite (GeoPackage)
 - H2GIS
 - SAP HANA
-- Oracle <img src="images/commercial.png" align="top" vspace="4" style="width:16px; height:16px"/>
-- SQL Server <img src="images/commercial.png" align="top" vspace="4" style="width:16px; height:16px"/>
+- Oracle <img src='images/commercial.png'/>
+- SQL Server <img src='images/commercial.png'/>
 
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.

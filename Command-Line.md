@@ -27,10 +27,10 @@ Name|Value|Example
 -reuseWorkspace|Forces reuse of single workspace by multiple DBeaver instances|
 -newInstance|Forces new DBeaver instance creation (do not try to reuse already running one)|
 -bringToFront|Brings the DBeaver window on top of other applications|
--var <img src='images/commercial.png' style='width:12px; height:12px; vertical-align:top; margin-top:4px;'>|Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with "-var". Used right before -runTask. Template: `-var variableName=variableValue`|`-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.
+-var <img src='images/commercial.png'/>|Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with "-var". Used right before -runTask. Template: `-var variableName=variableValue`|`-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.
 -vars|Path to a property file with variables|`-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file)
--runTask <img src='images/commercial.png' style='width:12px; height:12px; vertical-align:top; margin-top:4px;'>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>PRO versions only. See [[task scheduler]].
--license <img src='images/commercial.png' style='width:12px; height:12px; vertical-align:top; margin-top:4px;'>|Path to the license file|`-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.
+-runTask <img src='images/commercial.png'/>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>PRO versions only. See [[task scheduler]].
+-license <img src='images/commercial.png'/>|Path to the license file|`-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.
 
 
 ## System parameters
