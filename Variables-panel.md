@@ -1,7 +1,7 @@
 You can see all of the currently assigned local variables for SQL Editor. You need to click a "Show SQL variables" button in the SQL editor.  
 A new tab alongside Output and Execution log panels will be opened with a list of assigned variables. On this panel, you can also show assigned parameters by clicking the corresponding button. (Note: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization))
-  
-![Show SQL variables button](https://i.imgur.com/EnjHqNK.png)
+
+![](images/ug/show-parameters.png)
   
 ### Manipulating variables
 
@@ -13,5 +13,5 @@ If you have a long list of variables, you can click a magnifying glass to initia
 ### Moving a panel
 
 Variables panel is always connected to output and execution log panels, but this group of tabs can be configured to be shown either at the right side of the editor or at the bottom alongside the results panel. By default, the panels are shown on the right side. To change their location you need to either check or uncheck <kbd>Show panels in result tabs</kbd> in the context menu.
-  
-![moving the panels](https://i.imgur.com/ljEkeLm.png)
+
+![](images/ug/show-panels-in-result-tab.png)
