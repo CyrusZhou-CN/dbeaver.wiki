@@ -32,8 +32,7 @@ Authenticator | Authenticator parameter/option | https://<okta_account_name>.okt
 
 ### Private key <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
-and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Parameter | Description | Example
 ----|-----|----
@@ -45,8 +44,7 @@ Role | Role for connection | SYS
 
 ### SSO (Browser) <img src="images/commercial_big.png" align="top" vspace="4" height="16"/>
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
-and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Connection with the help of an external browser will be used.
 

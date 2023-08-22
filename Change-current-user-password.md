@@ -4,12 +4,12 @@ Databases that support this feature:
 - PostgreSQL
 - Greenplum
 - Cockroach
-- Redshift <img src='images/commercial.png' vspace='4' align='top'/>
-- Netezza <img src='images/commercial.png' vspace='4' align='top'/>
+- Redshift <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'>
+- Netezza <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'>
 - SQL Server
 - Oracle
 - Exasol
-- Snowflake <img src='images/commercial.png' vspace='4' align='top'/>
+- Snowflake <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'>
 - Vertica
 
 ### Changing expired user password

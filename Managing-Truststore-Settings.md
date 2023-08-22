@@ -1,5 +1,4 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)
-and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 You can manage trust store settings in DBeaver to enable secured driver downloads and establish SSL connections. This is
 achieved by adding or removing certificates from the **Custom Truststore**. Certificates are integral to establishing secure

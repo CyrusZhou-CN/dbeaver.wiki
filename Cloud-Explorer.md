@@ -1,6 +1,5 @@
 **Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-
 ### Overview 
 
 **Cloud Explorer** offers deep integration with popular cloud service providers. As of the latest version, it supports
