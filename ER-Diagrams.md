@@ -84,7 +84,7 @@ Note: To use this feature on macOS, you may need to enable accessibilitу permis
 
 ### Other Functions:
 
-* Press `CTRL + SHIFT + ENTER` |`⌃ + SHIFT + ↩` to open the selected table diagram.
+* Press `CTRL + ENTER` |`⌃ + ↩` to open the selected table diagram.
 
 
 ## Diagram Export
