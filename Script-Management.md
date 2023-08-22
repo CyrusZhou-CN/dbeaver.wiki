@@ -37,7 +37,7 @@ If you want to revert all changes made to the current SQL script and return it t
 By default all of the scripts are saved to a "Scripts" folder located in your project inside the workspace directory. This can be changed by clicking the **Configure** button in [Project Explorer](Project-Explorer) view. There you can click on a folder's name an pick any other folder inside the Project.  
   
  
-![Configure](https://i.imgur.com/n4HO5J0.png) 
+![](images/ug/Configure-button-in-project-explorer.png)
   
 ![scripts](https://user-images.githubusercontent.com/49681450/234314001-d3965c2c-30c1-4e0d-a3d1-763242273f9c.png)
 

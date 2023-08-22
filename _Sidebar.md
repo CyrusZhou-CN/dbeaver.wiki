@@ -18,7 +18,7 @@
     - [[Data Refresh]]
     - [[Data Viewing and Editing]]
     - [[Panels]]
-    - [[Managing Charts]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+    - [[Managing Charts]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
     - [[Data Search]]
     - [[Data transfer]]
     - [[SQL Generation]]
@@ -30,7 +30,7 @@
   - [[ER Diagrams]]
     - [[Database Structure Diagrams]]
     - [[Custom Diagrams]]
-    - [[Edit mode]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+    - [[Edit mode]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - [[SQL Editor]]
   - [[Toolbar Customization]]
   - [[SQL Templates]]
@@ -41,7 +41,7 @@
   - [[SQL Terminal]]
   - [[Variables panel]]
   - [[Query Execution Plan]]
-  - [[Visual Query Builder]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[Visual Query Builder]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
   - [[Script Management]]
   - [[Client Side Commands|Client-side-scripting]]
     - [[Export Command|Export-Command]]
@@ -51,15 +51,15 @@
   - [[File Search]]
   - [[DB Full-Text Search]]
   - [[DB Metadata Search]]
-- [[Schema compare]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[Using Liquibase in DBeaver]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Data compare]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[MockData generation|Mock Data generation in DBeaver]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Spelling]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+- [[Schema compare]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[Using Liquibase in DBeaver]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Data compare]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[MockData generation|Mock Data generation in DBeaver]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Spelling]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - [[Dashboards, DB monitoring|Dashboards]]
 - [[Projects]]
-  - [[Project security]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[Team work (Git) | Project-team-work]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[Project security]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[Team work (Git) | Project-team-work]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - [[Security in PRO products | Security-in-DBeaver-PRO]]
 - [[Bookmarks]]
 - [[Shortcuts]]
@@ -77,7 +77,7 @@
   - Advanced settings
     - [[SSH Configuration]]
     - [[Proxy configuration]]
-    - [[Kerberos authentication]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+    - [[Kerberos authentication]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
     - [[Network Profiles]]
     - [[Separate Connections]] <!--CMD:SKIP-->
 - [[Connection Types]]
@@ -87,7 +87,7 @@
   - [[Pending transactions]]
 - Drivers
   - [[Database drivers]]
-  - [[JDBC-ODBC bridge|ODBC JDBC Driver]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[JDBC-ODBC bridge|ODBC JDBC Driver]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - Tasks
   - [[Data export/import|Data transfer]]
   - [[Data migration|Data migration]]
@@ -95,11 +95,11 @@
   - [[Database backup/restore|Backup Restore]]
   - [[Database maintenance tools|Maintenance tools]]
   - [[Task management|Task management]]
-  - [[Task scheduler]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[Composite tasks]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[Sending results by e-mail|Data transfer email]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[Task scheduler]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[Composite tasks]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[Sending results by e-mail|Data transfer email]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
   - [[Uploading result to external storage|Data transfer external storage]]
-- [[Cloud Explorer]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+- [[Cloud Explorer]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
   - [[AWS|AWS Cloud Explorer]]
   - [[AWS Credentials]]
   - [[AWS SSO]]
@@ -117,26 +117,26 @@
 #### Databases support
 - [[PostgreSQL|Database driver PostgreSQL]]
 - [[MySQL|Database driver MySQL]]
-- [[MongoDB]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Cassandra]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[InfluxDB]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Redis]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+- [[MongoDB]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Cassandra]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[InfluxDB]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Redis]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - AWS (Amazon Web Services)
-  - [[DynamoDB|AWS DynamoDB]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[DocumentDB|AWS DocumentDB]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-  - [[Athena|AWS Athena]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/> <!--CMD:SKIP-->
-  - [[Keyspaces|AWS Keyspaces]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[DynamoDB|AWS DynamoDB]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[DocumentDB|AWS DocumentDB]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+  - [[Athena|AWS Athena]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/> <!--CMD:SKIP-->
+  - [[Keyspaces|AWS Keyspaces]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - GCP (Google Cloud Platform)
-  - [[Bigtable|Google Bigtable]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Couchbase]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[CouchDB]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+  - [[Bigtable|Google Bigtable]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Couchbase]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[CouchDB]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 - [[CosmosDB|Database driver CosmosDB]]
-- [[Apache Hive/Spark/Impala|Apache Hive]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Netezza]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Oracle]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[SQLite Crypt]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Snowflake]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[Informix]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+- [[Apache Hive/Spark/Impala|Apache Hive]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Netezza]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Oracle]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[SQLite Crypt]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Snowflake]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[Informix]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 
 #### Customizing DBeaver
 - [[Changing interface language|UI-Language]]
@@ -162,10 +162,10 @@
 - [[Workspace]] <!--CMD:SKIP-->
 - [[Snap installation|Snap-installation]] <!--CMD:SKIP-->
 
-#### License management <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[License Administration]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[How to Import License]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
-- [[How to Reassign License]] <img src='images/commercial.png' vspace='4' align='top' style='width:12px; height:12px'/>
+#### License management <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[License Administration]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[How to Import License]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
+- [[How to Reassign License]] <img src='images/commercial.png' align='top' vspace='4' style='width:12px; height:12px'/>
 
 #### Tutorials
 - [[Connecting to Oracle Database using JDBC OCI driver]]
