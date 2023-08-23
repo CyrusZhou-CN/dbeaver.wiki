@@ -30,7 +30,7 @@ Save password | Saves the user/password information in the local DBeaver configu
 Role | Role for connection | SYS
 Authenticator | Authenticator parameter/option | https://<okta_account_name>.okta.com
 
-### Private key <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
+### Private key <img src="images/commercial.png"/>
 
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
@@ -42,7 +42,7 @@ Key Password | Private key password | *****
 Save password | Saves the user/password information in the local DBeaver configuration |
 Role | Role for connection | SYS
 
-### SSO (Browser) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
+### SSO (Browser) <img src="images/commercial.png"/>
 
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
@@ -53,7 +53,7 @@ Parameter | Description | Example
 Username| Database user name | ADMIN
 Role | Role for connection | SYS
 
-### DBeaver Profile <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
+### DBeaver Profile <img src="images/commercial.png"/>
 
 You can use preconfigured connection profile here.
 
@@ -67,11 +67,11 @@ DBeaver provides an opportunity to view and manipulate such types of metadata:
 - Tables
 - Views
 - Procedures and functions
-- Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
-- Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
-- Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
-- Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
-- Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;">
+- Sequences <img src="images/commercial.png"/>
+- Stages <img src="images/commercial.png"/>
+- Pipes <img src="images/commercial.png"/>
+- Streams <img src="images/commercial.png"/>
+- Tasks <img src="images/commercial.png"/>
 
 ![](images/database/snowflake/metadata-types.png)
 
