@@ -1,4 +1,4 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition)and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 The default grid view of query results may look unremarkable. Use DBeaver's Charts feature to transform your `SELECT`
 queries into colorized charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
