@@ -5,16 +5,16 @@ This feature is supported for the following data sources:
 
 **The Execution plan for databases marked with a star is supported only in Lite, Enterprise and Ultimate editions**
 
-* ClickHouse <img src="images/commercial.png"/>
-* Couchbase <img src="images/commercial.png"/>
+* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * DB2 LUW
 * Exasol
 * Firebird
 * HSQLDB 
-* Microsoft SQL Server <img src="images/commercial.png"/>
+* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * MySQL
-* Netezza <img src="images/commercial.png"/>
-* Vertica <img src="images/commercial.png"/>
+* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Vertica <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * OceanBase
 * Ocient
 * Oracle
@@ -32,7 +32,7 @@ You can click the rows of the execution plan to see their details (statistics) i
 To reevaluate the plan, click the **Reevaluate** button (![](images/ug/Refresh-projects-icon.png)).
 To see the source script on which the plan is based, click the **View Source** button (![](images/ug/View-Source-button.png)).
 
-### Advanced plan view <img src="images/commercial.png"/>
+### Advanced plan view <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 In DBeaver [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions you can use an advanced (graph) visualization of the execution plan.  
 This visualization shows the most expensive (cost-based) plan nodes. You can hide all irrelevant nodes (see node details), use horizontal or vertical plan layouts, export it to an image or save it as JSON to send to a colleague.

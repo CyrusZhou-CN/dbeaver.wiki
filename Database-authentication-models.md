@@ -12,7 +12,7 @@ Parameter | Description
 ---|---
 Model ID | postgres_pgpass
 
-### Kerberos <img src="images/commercial.png"/>
+### Kerberos <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 Parameter | Description
 ---|---
@@ -25,7 +25,7 @@ krb5.keytab_path | Keytab file path
 krb5.use_kinit | Force kinit utulity usage
 krb5.kdc_over_tcp | Force TCP/IP protocol usage (UDP is used by default)
 
-### Oracle Wallet <img src="images/commercial.png"/>
+### Oracle Wallet <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 Oracle Wallet authentication
 
@@ -51,7 +51,7 @@ Parameter | Description
 Model ID | oracle_native
 
 
-### AWS IAM auth <img src="images/commercial.png"/>
+### AWS IAM auth <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 AWS IAM authentication
 
