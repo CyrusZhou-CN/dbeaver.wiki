@@ -1,4 +1,4 @@
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions.
+**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://github.com/dbeaver/cloudbeaver/wiki/AWS-Cloud-explorer">CloudBeaver Enterprise</a>.
 
 ### Overview 
 
