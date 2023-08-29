@@ -1,3 +1,5 @@
+#### DBeaver Desktop Documentation
+
 #### General User Guide
 - [[Installation]]
 - [[Application Window Overview]]
