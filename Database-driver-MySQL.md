@@ -9,7 +9,7 @@ DBeaver interacts with the MySQL server using a specific driver. It supports all
 driver must be selected: use MySQL (old) for versions 4.x and earlier, MySQL 5 for 5.x versions, and MySQL for version 8
 and later. DBeaver also supports MySQL extensions such as NDB Cluster, OceanBase, and TiDB. For Google Cloud SQL,
 there is a dedicated Google Cloud SQL (MySQL) driver that supports MySQL version 8 and later. You must select the
-appropriate driver in the Select Database window for these extensions.
+appropriate driver in the **Connect to a database** window for these extensions.
 
 ![](images/database/mysql/mysql-drivers.png)
 

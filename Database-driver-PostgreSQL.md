@@ -13,7 +13,7 @@ our [Database Connection](Connect-to-Database) article.
 DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
 correct driver must be selected: use **PostgreSQL (old)** for versions below 8.x and **PostgreSQL** for newer versions.
 DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL for PostgreSQL** and 
-**Fujitsu Enterprise Postgres**. You must select the appropriate driver in the **Select Database** window for these extensions. 
+**Fujitsu Enterprise Postgres**. You must select the appropriate driver in the **Connect to a database** window for these extensions. 
 
 ![](images/database/postgresql/postgre-drivers.png)
 
