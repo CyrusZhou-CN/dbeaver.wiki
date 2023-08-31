@@ -51,7 +51,7 @@ You can see the request history in the **History** field. If you are using the P
 
 1. If using the Community edition, [install the extension](#install-gpt-extension).
 
-1. Open **Window** -> **Preferences** -> **Editors** -> **AI (GPT Chat)**. Click **Enable smart completion** if it's not on (as in the PRO versions).
+1. Open **Window** -> **Preferences** -> **General** -> **AI (ChatGPT)**. Click **Enable smart completion** if it's not on (as in the PRO versions).
 
 1. Copy the available AI secret key to the **API token** field and apply changes. [Where to find a secret key](#receive-api-key).  
 
@@ -111,9 +111,9 @@ WHERE g.Name = 'Blues';
 
 ## Configure
 
-You don't need to configure ChatGPT smart completion to use it. It's enough to [specify the API key](#get-started), and everything will work. However, if you have problems generating SQL queries or want to experiment, you can try changing some settings.
+You don't need to configure ChatGPT smart completion to use it. It's enough to [specify the API key](#getting-started), and everything will work. However, if you have problems generating SQL queries or want to experiment, you can try changing some settings.
 
-To configure this feature navigate to **Window** -> **Preferences** —> **Editors** —> **AI (GPT Chat)**.  
+To configure this feature navigate to **Window** -> **Preferences** —> **General** —> **AI (ChatGPT)**.  
 
 ![](images/ai/ai_smart_assistance_5.png)
 
@@ -167,7 +167,7 @@ That's all done. Open the SQL editor; in the left toolbar, you'll see the ChatGP
 
 ## Disable
 
-You can temporarily remove the ChatGPT icon from the SQL Editor toolbar. Move on **Window** -> **Preferences** —> **Editors** —> **AI (GPT chat)** and uncheck the **Enable smart completion** option. You can always enable it again.
+You can temporarily remove the ChatGPT icon from the SQL Editor toolbar. Move on **Window** -> **Preferences** —> **General** —> **AI (ChatGPT)** and uncheck the **Enable smart completion** option. You can always enable it again.
 
 You can permanently disable ChatGPT smart completion only in PRO versions. In this case, it cannot be enabled in Preferences.
 

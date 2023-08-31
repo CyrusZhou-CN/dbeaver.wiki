@@ -81,7 +81,7 @@ connection. Here's what you can configure:
 | **SSH Tunnel**        | Configure an [SSH tunnel](SSH-Configuration) if your database requires a secure connection.                      |
 | **SOCKS Proxy**       | [Set up a SOCKS proxy](Proxy-configuration) if you need to route the connection through a specific proxy server. |
 | **SSL Configuration** | Enable and [configure SSL](SSL-Configuration) if your connection requires encryption.                            |
-| **Kubernetes**        | Configure Kubernetes settings if your database is hosted within a Kubernetes cluster.                               |
+| **Kubernetes**        | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster.|
 
 
 ### Connection Details (name, type, etc.)

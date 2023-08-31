@@ -117,16 +117,16 @@ When you
 - Enable enterprise security for database credentials
 - Use Mail server authentication to send data transfer results over email
 
-Then these settings won't be accessible in scheduled tasks by default. But you can use defult OS-specific enryption for that. Master password won't be used so it is a bit less secure configuration (credentials are still encrypted but they may be stolen if hacker will gain access to your computer).  
+Then these settings won't be accessible in scheduled tasks by default. But you can use default OS-specific encryption for that. Master password won't be used, so it is a bit less secure configuration (credentials are still encrypted, but they may be stolen if hacker will gain access to your computer).  
  
 To enable this you need to:
 ![](images/secure-storage-OS.png)
 
-- Go to Prefefences->General->Security->Secure Storage
+- Go to Preferences->General->Security->Secure Storage
 - Disable "DBeaver Enterprise Password provider" and "UI prompt"
 - Update credentials you want to use for scheduled task:
    - For Mail profile you can open mail settings and click Ok
-   - For database credentials got to Preferences->Connections->Entrprise security and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
+   - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** -> **Enterprise security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
 
 
 

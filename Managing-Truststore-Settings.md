@@ -22,7 +22,7 @@ To modify or manage certificates, DBeaver provides the **Custom Truststore**.
 ### Import Certificates
 To import a certificate into the **Custom Truststore**, follow the steps below:
 
-1) Navigate to **Windows** -> **Preferences** -> **Connections** -> **Trust store** and click the **Import** button.
+1) Navigate to **Windows** -> **Preferences** -> **General** -> **Security** -> **Certificates Trust Store** and click the **Import** button.
 
 2) Browse your file system, locate the certificate file (`.cer` or `.crt`), and select it.  
 
