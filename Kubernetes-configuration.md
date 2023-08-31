@@ -49,7 +49,7 @@ To configure `kubectl` settings, you have two options:
 
 1) Click on **Configuration** button on the Kubernetes connection settings page to access the `kubectl` settings.
    
-3) Alternatively, navigate to **Window** -> **Preferences** -> **Connections** -> **Command Line Tools** -> **Kubernetes** to specify the
+2) Alternatively, navigate to **Window** -> **Preferences** -> **Connections** -> **Command Line Tools** -> **Kubernetes** to specify the
    path to your `kubectl` executable.
 
 ### Testing port forwarding
@@ -60,9 +60,9 @@ without exposing it to the outside world. Learn more in the [official Kubernetes
 
 To test port forwarding:
 
-1) Fill out the necessary Kubernetes settings as described in previous section.
+1) Fill out the necessary Kubernetes settings as described in the previous section.
    
-3) Click on the **Test port forwarding** button to initiate the port forwarding process.
+2) Click on the **Test port forwarding** button to initiate the port forwarding process.
 
 If the test is successful, this confirms that you can securely access the targeted Kubernetes resource from your local
 machine using the configured port settings.
