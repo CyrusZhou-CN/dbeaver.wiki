@@ -83,6 +83,7 @@
     - [[Network Profiles]]
     - [[Separate Connections]] <!--CMD:SKIP-->
 - [[Connection Types]]
+- [[Tableau|Tableau integration in DBeaver]]
 - Transactions
   - [[Auto and Manual Commit Modes]]
   - [[Transaction Log]]
