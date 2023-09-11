@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 ## Overview
 
 [Tableau](https://www.tableau.com/) is a leading data visualization and analytics platform that empowers you to connect, visualize, and share data
@@ -20,8 +22,8 @@ explores how DBeaver integrates with Tableau, enhancing the data manipulation pr
 
 ### Easy connection to existing databases
 
-DBeaver's integration with Tableau allows you to connect to databases already present in Tableau effortlessly. This
-seamless connection enables you to access and manage data without complex configurations or additional tools. 
+DBeaver's integration with Tableau allows you to connect effortlessly to databases already present in Tableau. This
+seamless connection enables you to access and manage data without complex configurations or additional tools.
 [Learn more about creating a connection](#creating-a-database-connection).
 
 ### Working with custom SQL queries
@@ -47,8 +49,8 @@ To configure Tableau credentials in DBeaver, follow these steps:
 
 ### Adding a Tableau Profile in DBeaver
 
-When you click on **Add Profile**, a **Create new Tableau profile** window will appear. Here's how to fill out the
-profile:
+When you click on **Add Profile**, a **Create new Tableau profile** window will appear. This is how you fill out the profile:
+
 
 ![](images/ug/tableau/create-new-profile-tableau.png)
 
@@ -71,7 +73,7 @@ can be found [in the official Tableau documentation](https://help.tableau.com/cu
 
 Creating a connection between DBeaver and Tableau is a straightforward process:
 
-1. In DBeaver [toolbar](Application-Window-Overview#toolbar), click on the **Show View (Tableau)** button 
+1. In the DBeaver [toolbar](Application-Window-Overview#toolbar), click on the **Show View (Tableau)** button 
    ![](images/ug/tableau/tableau-button.png). The Tableau view will open in the lower part of DBeaver, displaying your profiles.
 
 2. In your profile, select the desired database, right-click, and choose **Create Database Connection**.
@@ -104,7 +106,7 @@ workflow in Tableau.
 **Important**: The custom SQL query must already be configured in Tableau. More details can be
 found [in the official Tableau documentation](https://www.tableau.com/drive/custom-sql).
 
-Here's how to edit custom SQL queries using DBeaver:
+This is how you can edit custom SQL queries using DBeaver:
 
 1. In the Tableau view in DBeaver, select the Custom SQL query in your profile. You can double-click it, right-click and
    choose **Open Custom SQL**, or press the shortcut <kbd>F4</kbd>.
@@ -113,7 +115,7 @@ Here's how to edit custom SQL queries using DBeaver:
    necessary changes, utilize [grouping](Panels#grouping-panel), [filters](Data-Filters), and other
    functionalities, and save and execute the query to see the changes reflected in Tableau.
 
-**Note**: It's essential to save the query in DBeaver to ensure that the changes are also reflected and saved in Tableau.
+**Note**: It is essential to save the query in DBeaver to ensure that the changes are also reflected and saved in Tableau.
 
 ![](images/ug/tableau/custom-sql-query-tableau.png)
 
