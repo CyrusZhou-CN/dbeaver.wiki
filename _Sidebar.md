@@ -119,8 +119,8 @@
 - [[Team Edition|https://dbeaver.com/dbeaver-team-edition/]] <!--CMD:SKIP-->
 
 #### Databases support
-- Analytics
-  - [[Netezza]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Analytics <!--CMD:SKIP-->
+  - [[Netezza]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
 - Big Data / Hadoop
   - [[Apache Hive/Spark/Impala|Apache Hive]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Cloud
@@ -134,13 +134,13 @@
   - [[Snowflake]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Document-Oriented
   - [[Couchbase]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [[CouchDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[CouchDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[MongoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Key/Value
   - [[Cassandra]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Redis]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Relational
-  - [[Informix]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[Informix]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[MySQL|Database driver MySQL]]
   - [[Oracle]]
   - [[PostgreSQL|Database driver PostgreSQL]]
