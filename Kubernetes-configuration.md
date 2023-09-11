@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 In some scenarios, you may need to interact with databases that are part of a Kubernetes cluster. DBeaver offers a way
 to configure Kubernetes settings to facilitate this. Before proceeding, ensure that you meet the following
 prerequisites:
