@@ -119,36 +119,28 @@
 - [[Team Edition|https://dbeaver.com/dbeaver-team-edition/]] <!--CMD:SKIP-->
 
 #### Databases support
-- Analytics <!--CMD:SKIP-->
-  - [[Netezza]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
-- Big Data / Hadoop
+
+- Classic
   - [[Apache Hive/Spark/Impala|Apache Hive]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Cloud
-  - AWS (Amazon Web Services)
-    - [[Athena|AWS Athena]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
-    - [[DynamoDB|AWS DynamoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    - [[DocumentDB|AWS DocumentDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    - [[Keyspaces|AWS Keyspaces]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - GCP (Google Cloud Platform)
-    - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [[Snowflake]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Document-Oriented
+  - [[Cassandra]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Couchbase]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[CouchDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
-  - [[MongoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Key/Value
-  - [[Cassandra]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [[Redis]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Relational
   - [[Informix]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
+  - [[InfluxDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[MongoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[MySQL|Database driver MySQL]]
+  - [[Netezza]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[Oracle]]
   - [[PostgreSQL|Database driver PostgreSQL]]
+  - [[Redis]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Salesforce|Database driver Salesforce]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Cloud
+  - [[Athena|AWS Athena]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
+  - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[DocumentDB|AWS DocumentDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[DynamoDB|AWS DynamoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[Keyspaces|AWS Keyspaces]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Snowflake]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Time Series
-  - [[InfluxDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-
 
 #### Customizing DBeaver
 - [[Changing interface language|UI-Language]]

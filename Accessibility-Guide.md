@@ -45,7 +45,7 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 ### Colors and fonts
 
-**Themes**: If you need a high-contrast theme, the [Darkest Dark theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle) is the best one to use. You can [install it from the Eclipse Marketplace](Eclipse-extensions#install-process). You can also choose from three available color schemes in DBeaver: Classic, Light, or Dark. To select one of them, navigate to **Window -> Preferences –> User Interface –> Appearance**, and select **Enable theming**.
+**Themes**: DBeaver supports theme customization to enhance your user experience. Among the available options, DBeaver provides integration for the High-Contrast theme native to Windows systems. For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
 
 **Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface —> Appearance —> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Database Navigator** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
 
