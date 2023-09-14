@@ -76,6 +76,26 @@ MySQL| Properties | plugins/org.jkiss.dbeaver.ext.mysql/OSGI-INF/l10n/bundle.pro
 MySQL| Messages | plugins/org.jkiss.dbeaver.ext.mysql/src/org/jkiss/dbeaver/ext/mysql/MySQLResources.properties
 ..|..|The same for Oracle (ext.oracle), DB2 (ext.db2), Exasol (ext.exasol), PostgreSQL (ext.postgresql), and SQL Server (ext.mssql)
 
+### Important notice
+
+1. **Using placeholders in localization files**
+    
+    When localizing messages that include segments from the running application, you should use text placeholders instead of manually concatenating strings in the code.
+
+    A placeholder is a special marker represented as `{N}`, where `N` is a number starting from `0`. These placeholders are later replaced with provided values.
+
+    ```java
+    // Will result in "This is my text: hello from DBeaver"
+    NLS.bind("This is my text: {0} from {1}", "hello", "DBeaver");
+    ```
+
+2. **Dealing with single quotes**
+    
+    If you're editing the text manually and your message contains single quotes, you must double them:
+    - Wrong: `Can't delete '{0}'`
+    - Right: `Can''t delete ''{0}''`
+
+
 ### Testing your changes
 
 Once you have changed one of these resources, you might want to test your changes.
