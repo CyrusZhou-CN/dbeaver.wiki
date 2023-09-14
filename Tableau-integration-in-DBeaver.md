@@ -20,6 +20,9 @@ explores how DBeaver integrates with Tableau, enhancing the data manipulation pr
 
 ## Powering Tableau with DBeaver
 
+DBeaver's integration is compatible with both the On-premise and Cloud versions of Tableau, offering the following key 
+features:
+
 ### Easy connection to existing databases
 
 DBeaver's integration with Tableau allows you to connect effortlessly to databases already present in Tableau. This

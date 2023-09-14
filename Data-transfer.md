@@ -13,7 +13,7 @@ Data transfer is a crucial feature that enables you to export and import data in
 
 You can transfer data from one database to another or export it in different types and formats:
 - `CSV`
-- `XLSX` (Excel spreadsheet)
+- `XLSX` (Excel spreadsheet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - `HTML`
 - `XML`
 - `TXT`
@@ -98,6 +98,8 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
    ![](images/dt/dt_message-success_import.png)  
 
 ### Importing data from Excel file
+
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1) Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.
