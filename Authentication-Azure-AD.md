@@ -12,20 +12,9 @@ You can find detailed information about Azure's features and capabilities in the
 
 ## Settings
 
-To configure Azure AD authentication in DBeaver, follow these steps:
+To properly configure Azure AD authentication in DBeaver, you may go through a series of steps detailed in [our guide](Azure-Cloud-Explorer).
 
-1) Navigate to the **Cloud Explorer** tab, and under **Microsoft Azure**, fill in the **Client_id** field. This step is crucial as
-   it helps Azure identify your application. You can consult the [Cloud Explorer Guide](Cloud-Explorer#cloud-configuration) for a detailed guide on creating
-   connections.
-2) Once you've completed the first step, you'll notice **Azure configuration** appear in your configurations. This means
-   you've successfully set up your **Client_id**, and Azure recognizes your application.
-3) Within the drop-down menu, select the database you want to connect to and click on the button of the drop-down menu.
-   This action initiates the process of connecting your selected database to DBeaver.
-4) You will be redirected to the Microsoft authentication page. Here, you need to enter your login details - your
-   username and password.
-5) After successful authentication, return to DBeaver to continue working with your connected database.
-
-**Tip**: If you are part of an Azure AD Group, you will need to add the AD Group name to your **Connection configuration**. To do
-this, right-click on your database in the **Database Navigator** and select **Edit Connection**. In the dialog box that opens,
-go to the **Connection Settings** tab and add your AD Group name in the appropriate field. This is a step your admin might
-need to assist with.
+**Note**: If you belong to an Azure AD Group, you must add the **AD Group** name to your Connection
+configuration. This step, possibly requiring admin assistance, involves right-clicking on your database in the **Database
+Navigator** and selecting **Edit Connection**. In the ensuing dialog, navigate to the **Connection Settings** tab and input your
+**AD Group** name in the designated field.
