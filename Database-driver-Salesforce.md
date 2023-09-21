@@ -85,6 +85,8 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration).
 
+- [**Kubernetes Configuration**](Kubernetes-configuration).
+- 
 ## Powering Salesforce with DBeaver
 
 At the current version of DBeaver, the Salesforce database driver allows read-only access to its data, enabling

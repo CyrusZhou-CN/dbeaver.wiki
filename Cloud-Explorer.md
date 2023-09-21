@@ -1,17 +1,52 @@
 **Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://stage.dbeaver.com/docs/dbeaver/AWS-Cloud-Explorer">CloudBeaver Enterprise</a>.
 
+#### Table of contents
+- [Overview](#overview)
+- [Supported Databases](#supported-databases)
+- [Cloud configuration](#cloud-configuration)
+  - [Amazon Cloud Services](#amazon-cloud-services)
+  - [Google Cloud Platform](#google-cloud-platform)
+  - [Microsoft Azure](#microsoft-azure)
+- [Explorer](#explorer)
+- [Database cloud information](#database-cloud-information)
+
 ### Overview 
 
 **Cloud Explorer** offers deep integration with popular cloud service providers. As of the latest version, it supports
 Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure.
 
-With **Cloud Explorer**, you can set up your cloud access once and then easily browse, connect, and manage all your cloud
+With **Cloud Explorer**, you can set up your cloud access once and then easily browse, connect, and manage your cloud
 databases. It saves you from manually configuring each database connection, as it reads all database endpoint
 information directly from the cloud provider.
 
 Authentication is centralized. You use your cloud account to access your cloud databases. Before you start using **Cloud
 Explorer**, you need to set up your cloud provider access. This setup includes access credentials, availability zones for
 database search, and other cloud-specific settings.
+
+### Supported Databases
+
+The **Cloud Explorer** allows you to easily connect with and manage various databases. Here is the list of databases it supports:
+
+| Providers                 | Databases                    |
+|---------------------------|------------------------------|
+| **Amazon Web Services**   | PostgreSQL                   | 
+|                           | MySQL                        | 
+|                           | Amazon Redshift              | 
+|                           | Amazon Athena                | 
+|                           | Amazon DocumentDB            | 
+|                           | Amazon Keyspaces             | 
+|                           | Amazon ElastiCache for Redis | 
+|                           | Amazon Timestream            |
+|                           | Amazon Neptune               |
+| **Google Cloud Platform** | Microsoft SQL Server         |
+|                           | PostgreSQL                   |
+|                           | MySQL                        |
+|                           | Spanner                      |
+|                           | BigQuery                     |
+| **Microsoft Azure**       | Microsoft SQL Server         | 
+|                           | PostgreSQL                   |
+|                           | MySQL                        |
+|                           | CosmosDB                     |
 
 ### Cloud configuration
 
@@ -31,7 +66,7 @@ setting up your new cloud provider access according to your needs.
 
 Cloud configuration is different for each cloud service provider.
 
-#### **Amazon Cloud Services**
+#### Amazon Cloud Services
 
  Name                     | Description                                                                                                                                                                                      | Additional article                                                   
 --------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------
@@ -42,7 +77,7 @@ Cloud configuration is different for each cloud service provider.
 
 About permissions, read [AWS managed policies](AWS-Permissions) article. 
 
-#### **Google Cloud Platform**
+#### Google Cloud Platform
 
  Name                       | Description                                                                                                                 | Additional article                                             
 ----------------------------|-----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------
@@ -50,7 +85,7 @@ About permissions, read [AWS managed policies](AWS-Permissions) article.
  **Web browser** or **SSO** | Allows you to authorize your connection through your Google account without needing a service or user-based key file. | [GCP SSO](GCP-SSO)                                             
  **Access key file**        | Allows you to provide the path to your service or user credentials files.                                        | [GCP Access key](GCP-Credentials#access-key-file)              
 
-#### **Microsoft Azure**
+#### Microsoft Azure
 
  Name          | Description                                                                                                   | Additional article                           
 ---------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------

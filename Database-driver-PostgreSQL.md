@@ -127,6 +127,8 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration).
 
+- [**Kubernetes Configuration**](Kubernetes-configuration).
+
 ## Powering PostgreSQL with DBeaver
 
 DBeaver provides a host of features designed for PostgreSQL databases. This includes the ability to view schemas,

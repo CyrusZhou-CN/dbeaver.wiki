@@ -25,7 +25,6 @@ To manage the look of the Query Manager, filter the entries, and modify the stor
 ![](images/ug/Query-Manager-properties.png)
 
 * Select or clear the checkboxes in the **Object Types** section to filter entries by object type. To filter entries by query type, select clear the checkboxes in the **Query Types** section.
-* To change the number of entries displayed per page, enter the new number in the **Entries per page** field.
 * To set DBeaver to save the query log in a file, select the **Save log to file(s)** checkbox and then specify the file location in the **Log files folder** field.
 
 After you make all necessary changes to the settings, click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window. To discard all changes and return to the previous state, click **Restore Defaults**. 

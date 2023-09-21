@@ -103,6 +103,8 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration).
 
+- [**Kubernetes Configuration**](Kubernetes-configuration).
+
 ## Powering MySQL with DBeaver
 
 DBeaver provides a host of features designed for MySQL databases. This includes the ability to view and manage

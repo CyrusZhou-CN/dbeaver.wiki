@@ -10,8 +10,19 @@ viewing, and SQL queries execution. For a detailed guide, refer to the [MongoDB 
 
 ## Setting Up
 
-Setting up CosmosDB in DBeaver is also similar to setting up MongoDB. You can connect directly to a server or use [SSH](SSH-Configuration)
-tunneling or [SOCKS proxy](Proxy-configuration).
+Setting up CosmosDB in DBeaver is also similar to setting up MongoDB.
+
+### Secure Connection Configurations
+
+DBeaver supports secure connections to your CosmosDB database. Guidance on configuring such connections, specifically
+**SSH**, **Kubernetes** and **Proxy** connections, can be found in various referenced articles. For a comprehensive understanding, please
+refer to these articles:
+
+- [**SSH Configuration**](SSH-Configuration).
+
+- [**Proxy Configuration**](Proxy-configuration).
+
+- [**Kubernetes Configuration**](Kubernetes-configuration).
 
 ![](images/database/cosmosdb/cosmosdb-connection-details.png)  
 

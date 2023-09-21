@@ -109,6 +109,7 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration).
 
+- [**Kubernetes Configuration**](Kubernetes-configuration).
 
 ## Powering Oracle with DBeaver
 
