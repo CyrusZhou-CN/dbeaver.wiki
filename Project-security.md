@@ -5,10 +5,10 @@ DBeaver supports local storage for connection secure data. It includes:
 - SSH tunnel user credentials
 - Proxy user credentials
 
-By default, user names and passwords are stored in file `credentials-config.json`. 
-This file is encrypted using the AES key. However the key is insecure because it is found in the DB open-sources and thus this file can be un-encrypted by 3rd party people using some 3rd party software.
-
-In the DBeaver Enterprise, the security support is much safer because of its strong encryption.
+By default, user names and passwords are stored in the `credentials-config.json` file, encrypted with a DES key. However,
+this key is not secure as it is publicly available in DBeaver source files, making it possible for unauthorized
+third parties to decrypt the file using external software. For more secure options, you can read about [security options
+in DBeaver PRO](Security-in-DBeaver-PRO).
 
 ## Master password for local configuration
 

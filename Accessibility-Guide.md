@@ -31,7 +31,7 @@ A [**Toolbar**](Application-Window-Overview#toolbar) with many buttons inside ea
 **How to switch tabs**
  - You can switch horizontal tabs by using <kbd>Ctrl</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>.
  - Sub-tabs can be switched by using <kbd>Alt</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>.
- - If there are vertical tabs inside the view, you can switch them by using <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>PageUP</kbd>/<kbd>PageDown</kbd>.
+ - If there are vertical tabs inside the view, you can switch them by using <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>.
 
 When you focus on any interface object, such as a table, column, tab, or cell, you can open the **Context menu** to see all the actions available for that object.
 

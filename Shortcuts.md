@@ -3,21 +3,24 @@ Here is a complete list of default hotkeys in DBeaver UI for Windows, Linux, and
 If you mostly use keyboard, to get more shortcuts you can switch default key scheme to _DBeaver Keyboard Only_ key scheme in _Window - Preferences - User Interface - Keys_ settings.
 
 ### Connection
-|Shortcut for Windows/Linux|Shortcut for macOS|Action|
-|--------------------------|------------------|------|
-|F4|F4|Open object editor|
-|Ctrl+Shift+D|⌃⇧D|Open database meta-object|
-|Ctrl+Alt+Enter|⌃⌥↩|Open a new SQL console. No script file will be created.|
-|Ctrl+]|⌃]|Create a new SQL script([***](#cur_connection))|
-|F3|F3|Open existing SQL script ([***](#cur_connection))|
-|Ctrl+Enter|⌃↩|Open most recent SQL script([***](#cur_connection)) for an active connection|
-|Ctrl+Alt+Shift+K|⌃4|Commit changes in current session|
-|Alt+`|⌃V|Shows context menu with database tools|
-|Ctrl+Alt+Shift+U|⌃⌥⇧U|Generates UUID/GUID and inserts into an active text editor or data editor|
-|Ctrl+Alt+Shift+B|⌃⌥⇧B|Open database dashboard|
-|Ctrl+Alt+Shift+R|⌃8|Rollback changes in current session|
-|Ctrl+0|⌃0|Select active schema for current database|
-|Ctrl+9|⌃9|Select connection for current editor|
+
+| Shortcut for Windows/Linux      | Shortcut for macOS | Action                                                                       |
+|---------------------------------|--------------------|------------------------------------------------------------------------------|
+| F4                              | F4                 | Open object editor                                                           |
+| Ctrl+Shift+N                    | Ctrl+Shift+N       | Open **Connect to a database** window                                        |
+| Ctrl+Shift+D                    | ⌃⇧D                | Open database meta-object                                                    |
+| Ctrl+Alt+Enter                  | ⌃⌥↩                | Open a new SQL console. No script file will be created.                      |
+| Ctrl+]                          | ⌃]                 | Create a new SQL script([***](#cur_connection))                              |
+| F3                              | F3                 | Open existing SQL script ([***](#cur_connection))                            |
+| Ctrl+Enter                      | ⌃↩                 | Open most recent SQL script([***](#cur_connection)) for an active connection |
+| Ctrl+Alt+Shift+K                | ⌃4                 | Commit changes in current session                                            |
+| Alt+`                           | ⌃V                 | Shows context menu with database tools                                       |
+| Ctrl+Alt+Shift+U                | ⌃⌥⇧U               | Generates UUID/GUID and inserts into an active text editor or data editor    |
+| Ctrl+Alt+Shift+B                | ⌃⌥⇧B               | Open database dashboard                                                      |
+| Ctrl+Alt+Shift+R                | ⌃8                 | Rollback changes in current session                                          |
+| Ctrl+0                          | ⌃0                 | Select active schema for current database                                    |
+| Ctrl+9                          | ⌃9                 | Select connection for current editor                                         |
+| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs                                                         |
 
 ### Result Set
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
@@ -177,10 +180,12 @@ If you mostly use keyboard, to get more shortcuts you can switch default key sch
 See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
 ### Visual Query Builder
-|Shortcut for Windows/Linux|Shortcut for macOS|Action|
-|-------|-------|-------|
-|Ctrl+B|⌃B|Open Visual Query Builder|
-|Ctrl+Shift+B|⌃⇧B|Show/hide generated SQL query text|
+
+| Shortcut for Windows/Linux      | Shortcut for macOS | Action                             |
+|---------------------------------|--------------------|------------------------------------|
+| Ctrl+B                          | ⌃B                 | Open Visual Query Builder          |
+| Ctrl+Shift+B                    | ⌃⇧B                | Show/hide generated SQL query text |
+| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs               |
 
 ### Search
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
@@ -244,6 +249,7 @@ See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |-------|-------|-------|
 |Alt+Shift+Up|Alt+Shift+Up|Switch to the next entity property left-side tab|
 |Alt+Shift+Down|Alt+Shift+Down|Switch to the previous entity property left-side tab|
+| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs|
 
 ### Navigation tree
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

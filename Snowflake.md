@@ -72,6 +72,7 @@ DBeaver provides an opportunity to view and manipulate such types of metadata:
 - Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ![](images/database/snowflake/metadata-types.png)
 

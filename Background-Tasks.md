@@ -1,11 +1,47 @@
-You can open the Background view from the main menu - click **Window -> Show View -> Other**, then in the Show View window, expand the **General** folder, click **Background Tasks** and then click **Open**:
+#### Table of Contents
+
+- [Overview](#overview)
+- [Opening the Background Tasks View](#opening-the-background-tasks-view)
+- [Utilizing the Background Tasks View](#utilizing-the-background-tasks-view)
+- [Task management](#task-management)
+  - [Canceling a Task](#canceling-a-task)
+  - [Removing all finished operations](#removing-all-finished-operations)
+
+### Overview
+
+Background tasks in DBeaver are operations that run behind the scenes, allowing you to continue working without
+disruption. These tasks can involve a range of operations, such as [data transfer](Data-transfer)
+and [SQL script execution](SQL-Execution), amongst others.
+
+### Opening the Background Tasks View
+
+You can open the **Background Tasks** view from the main menu by clicking **Window** -> **Show View** -> **Other**. In the **Show View**
+window, click **Background Tasks**, and then click **Open**:
 
 ![](images/ug/Background-tasks-open.png)
 
-You can also open the Background Tasks view from some other views or editors by using a special button, for example from the [Search](Search) view.
+**Tip**: You can also open the Background Tasks view from other views or editors. For example, in the [Search](Search) view,
+when a search takes time, a button ![](images/ug/Show-progress-button.png) appears in the bottom-right corner. Click it
+to open the Background Tasks view.
 
-The Background Tasks view shows the progress of such background tasks as search, SQL query execution, etc. The view shows data when background tasks take some noticeable time and is useful when you want to track the progress of lengthy operations. If you open this view at a short task, the view will be empty.
+### Utilizing the Background Tasks View
+
+The **Background Tasks** view comprehensively displays the progress of background tasks like **Search** and **SQL query
+execution**. It becomes beneficial when you want to monitor the progress of time-consuming operations. The view displays
+detailed data when background tasks consume a noticeable amount of time.
 
 ![](images/ug/Background-tasks-view.png)
 
-You can cancel the task in progress - click the **Cancel Operation** button (![](images/ug/Cancel-Search-active.png)).
+### Task management
+#### Canceling a Task
+
+If you need to cancel a task in progress, it is possible to do so directly from the Background Tasks view. Click the 
+**Cancel Operation** button ![](images/ug/Cancel-Search-active.png) to stop the ongoing task immediately, freeing up
+resources for other operations.
+
+#### Removing all finished operations
+
+In the Background Tasks view, DBeaver also provides an option to remove all finished operations from the list to
+declutter the view and focus on ongoing tasks. To use this feature, click the **Remove all finished operations** button
+![](images/ug/remove-all-finished-operations-button.png). It helps in maintaining a neat and organized task view,
+enabling you to manage your current tasks without distractions from completed operations.
