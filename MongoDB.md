@@ -1,33 +1,170 @@
-## Overview
-DBeaver EE supports MongoDB schema browser, data viewer, SQL and JavaScript queries execution. 
-It also supports various administrative tools (like server sessions manager).  
-DBeaver uses MongoDB Java driver 3.8.0 to operate with a server. It supports MongoDB servers from 2.x to 4.x.  
+**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-## Connecting to MongoDB Server
-You can connect directly to a server or use SSH tunneling or SOCKS proxy.  
-You can specify server address as a host/port/database configuration or you can enter the target database URL with all necessary parameters:
+## Overview
+
+This guide provides instructions on how to set up and use MongoDB with DBeaver. 
+
+One of the standout features of DBeaver's MongoDB support is its flexibility in presentation. You can view MongoDB
+collections as standard relational tables, JSON documents, or even in chart presentations. 
+
+DBeaver interacts with MongoDB servers using a specific driver, supporting versions from 2.x to the current version. DBeaver also
+supports MongoDB extension such as CosmosDB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
+
+Before you start, you must create a connection in DBeaver and select MongoDB. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+![](images/database/mongodb/mongodb-drivers.png)
+
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [MongoDB connection settings](#mongodb-connection-settings)
+    - [Connection details](#connection-details)
+  - [MongoDB driver properties](#mongodb-driver-properties)
+  - [Secure Connection Configurations](#secure-connection-configurations)
+- [Powering MongoDB with DBeaver](#powering-mongodb-with-dbeaver)
+  - [MongoDB database objects](#mongodb-database-objects)
+  - [MongoDB Features in DBeaver](#mongodb-features-in-dbeaver)
+    - [Browsing Mongo collections](#browsing-mongodb-collections)
+  - [Database Operations](#database-operations)
+    - [Executing JavaScript](#executing-javascript)<br>
+    - [Executing SQL](#executing-sql)
+      - [SELECT queries](#select-queries)
+        - [Conditions](#conditions)
+        - [Nested fields](#nested-fields)
+        - [Working with object IDs](#working-with-object-ids)
+        - [Working with JOINs](#working-with-joins)
+        - [Aggregate functions](#aggregate-functions)
+      - [INSERT statement](#insert-statement)
+      - [UPDATE statement](#update-statement)
+      - [DELETE statement](#delete-statement)
+      - [CREATE TABLE statement](#create-table-statement)
+      - [DROP TABLE statement](#drop-table-statement)
+      - [Working with dates](#working-with-dates)
+
+## Setting Up
+
+This section provides an overview of DBeaver's settings for establishing a direct connection and the
+configuration of secure connections using SSH, proxies and SSL.
+
+
+### MongoDB connection settings
+
+In this subsection, we will outline the settings for establishing a direct connection to a MongoDB database using DBeaver.
+Correctly configuring your connection ensures seamless interaction between DBeaver and your MongoDB database.
+
+The page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
 ![](images/database/mongodb/mongodb-connection-init.png)
-![](images/database/mongodb/mongodb-connection-url.png)
-![](images/database/mongodb/mongodb-connection-props.png)
-![](images/database/mongodb/mongodb-connection-ssh.png)
 
-## Browsing Mongo collections
+| Field                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connect by (Host/URL)** | Choose whether you want to connect using a host or a URL.                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **URL**                   | If you are connecting via URL, enter the URL of your MongoDB database here. This field is disabled if you're connecting via the host.                                                                                                                                                                                                                                                                                                                                   |
+| **Host**                  | If you are connecting via host, enter the host address of your MongoDB database here.                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Database**              | Enter the name of the MongoDB database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Replica Set**           | Specify the name of the replica set if your MongoDB instance is a part of a replica set configuration.                                                                                                                                                                                                                                                                                                                                                                  |
+| **Port**                  | Enter the port number for your MongoDB database. The default MongoDB port is `27017`.                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>    - MongoDB Authentication <br>     - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
+| **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                              |
+| **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Driver Settings**       | If there are any [specific driver settings](#mongodb-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                           |
 
-You can view/edit MongoDB collections content as standard relational tables (grid/plain text presentations) or as JSON documents.  
-The presentation can be switched in the Results Viewer toolbar.  
-In a grid, DBeaver will try to unify all documents in some particular collection (as they have the same structure/the same set of properties).  
+#### Connection details
+
+The **Connection Details** section in DBeaver allows you to customize your experience while working with MongoDB database. This includes
+options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
+operations and workflow. For detailed guides on these settings, please refer to the following articles:
+
+- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Database Navigator](Database-Navigator)
+- Security Settings Guide (coming soon)
+- [Filters Settings Guide](Configure-Filters)
+- Connection Initialization Settings Guide (coming soon)
+- [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
+
+### MongoDB driver properties
+
+The settings for MongoDB **Driver properties** enable you to adjust the performance of the MongoDB JDBC driver.
+These adjustments can influence the efficiency, compatibility, and features of your MongoDB database.
+
+For a complete walkthrough on setting up MongoDB JDBC driver properties, you can refer to the official
+[MongoDB JDBC documentation](https://www.mongodb.com/docs/drivers/java/sync/current/).
+This guide detail driver's properties and how they can be used to optimize MongoDB database connections. 
+
+You can customize the MongoDB driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
+Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
+MongoDB database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
+
+### Secure Connection Configurations
+
+DBeaver supports secure connections to your MongoDB database. Guidance on configuring such connections, specifically
+**SSH**, **Proxy**, and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
+refer to these articles:
+
+- [**SSH Configuration**](SSH-Configuration).
+
+- [**Proxy Configuration**](Proxy-configuration).
+
+- [**SSL Configuration**](SSL-Configuration).
+
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+## Powering MongoDB with DBeaver
+
+DBeaver provides a host of features designed for MongoDB databases. This includes the ability to view and manage
+collections, along with numerous unique capabilities aimed at optimizing database operations.
+
+### MongoDB database objects
+
+DBeaver lets you view and manipulate a wide range of MongoDB database objects. DBeaver has extensive support for
+various MongoDB metadata types, allowing you to interact with a wide variety of database objects, such as:
+
+- Databases
+  - Collections
+  - Java Script
+  - Users
+- Administration
+  - Active Operations
+
+### MongoDB Features in DBeaver
+
+DBeaver is not confined to handling typical SQL tasks. It also embraces the NoSQL database spectrum, offering numerous
+unique features specifically designed for MongoDB. Beyond standard SQL operations, DBeaver facilitates a plethora of
+MongoDB-specific capabilities, such as:
+
+| Category            | Feature                                          |
+|---------------------|--------------------------------------------------|
+| Data Types          | BSON Data Types (e.g., Object ID, ISODate)       |
+| Security            | User-Based Access Control                        |
+| Database Management | MongoDB Stored Procedures (JavaScript Functions) |
+
+Additional features compatible with MongoDB, but not exclusive to it:
+
+| Category           | Feature                                  |
+|--------------------|------------------------------------------|
+| Data Transfer      | [Data Import](Data-transfer#import-data) |
+|                    | [Data Export](Data-transfer#export-data) |
+| Session Management | [Session Manager](Session-Manager-Guide) |
+| Schema Management  | [Schema Compare](Schema-compare)         |
+
+#### Browsing MongoDB collections
+
+You can view or edit MongoDB collection content as standard relational tables (in grid/plain text presentations/chart) or as
+[JSON documents](Working-with-XML-and-JSON). You can switch between these presentations using the [toolbar](Data-Editor#left-side-bar) of the Data Editor.
 
 ![](images/database/mongodb/mongodb-data-json.png)
 
-![](images/database/mongodb/mongodb-data-grid.png)
+### Database operations
 
-![](images/database/mongodb/mongodb-data-edit.png)
+#### Executing JavaScript
 
-## Executing JavaScript
-JS statements can be executed in the SQL editor as usual. DBeaver supports all JS queries for MongoDB 2 and 3 as well as a subset of the `mongo` shell queries.
+Execute JavaScript statements in the [SQL editor](SQL-Editor) as usual. DBeaver supports all JavaScript queries for
+MongoDB versions 2 and 3, as well as a subset of the `mongo` shell queries.
 
-The following example creates a user in the current database.
+Here is an example that creates a user in the current database:
+
 ```js
 db.createUser({
     user: 'testuser',
@@ -41,17 +178,15 @@ This example returns all documents in the collection 'test_col':
 db.test_col.find().toArray()
 ```
 
-Note: the script will be executed in the current database.  
-You can not set an explicit database name in your query.  
-The current database can be changed on the SQL Editor toolbar or on the Database Navigator.  
+**Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
+The current database can be changed on the SQL Editor toolbar or on the [Database Navigator](Database-Navigator).  
+#### Executing SQL
 
-## Executing SQL
-You can use standard SQL statements (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) to manipulate Mongo data.
+You can use standard SQL statements (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) to manipulate data in MongoDB.
 
-### SELECT queries
+##### SELECT queries
 
-SELECT queries support `WHERE`, `ORDER BY`, `GROUP BY`, `JOIN` and `HAVING` clauses.  
-MongoDB dialect doesn't support SQL sub-queries.  
+SELECT queries can include `WHERE`, `ORDER BY`, `GROUP BY`, `JOIN` and `HAVING` clauses.
 
 ```sql
 SELECT * FROM test_col 
@@ -62,25 +197,30 @@ SET propsName.val1=123
 WHERE propName.subProp='value'
 ```
 
-#### Conditions
-SELECT queries with `WHERE` support `AND`, `OR`, `<`, `<=`, `>`, `>=`, `=` and `!=` operators:
+**Note**: The MongoDB dialect does not support SQL sub-queries.
+
+###### Conditions
+SELECT queries with `WHERE` clauses support `AND`, `OR`, `<`, `<=`, `>`, `>=`, `=` and `!=` operators:
 
 ```sql
 SELECT * FROM Employees
 WHERE (Country = 'CA' OR Country = 'RU') AND Age > 20;
 ```
-Please note that `AND` has higher precedence than `OR` and will evaluate first, so you need to surround it with parentheses.
+**TIP**: Be aware that `AND` has a higher precedence than `OR` and will be evaluated first; enclose it with parentheses
+to maintain the correct order.
 
-#### Nested fields
-Nested JSON fields can be divided by dot.
-If your field contains any special characters (e.g. spaces, dashes, etc.), you must enclose it with double quotes. For example:
+###### Nested fields
+
+You can differentiate nested JSON fields using a dot. Enclose fields containing special characters (like spaces or
+dashes) with double quotes, as demonstrated below:
+
 ```sql
 SELECT title FROM movies WHERE info."imdb-details".rating > 6
 ```
 
-#### Working with object IDs
+###### Working with object IDs
 
-When you need to find a document by ID, you must use the function `ObjectId`:
+To find a document by ID, use the `ObjectId` function:
 
 ```sql
 SELECT * FROM documents
@@ -88,9 +228,9 @@ WHERE _id = ObjectId('5f9c458018e3c69d0adc0fbd')
 ORDER BY value DESC
 ```
 
-#### Working with JOINs
+###### Working with JOINs
 
-Currently, SQL dialect for MongoDB supports `LEFT JOIN` and `INNER JOIN`:
+The SQL dialect for MongoDB supports `LEFT JOIN` and `INNER JOIN` currently:
 
 ```sql
 SELECT
@@ -104,63 +244,64 @@ GROUP BY Artist, Album
 ORDER BY Duration DESC
 ```
 
-The only limitation is that you have to specify aliases for both source and target tables in a particular order:
+Remember to specify aliases for both the source and target tables in a defined order, as shown:
 ```sql
 SELECT *
 FROM <source> <source-alias>
 INNER JOIN <target> <target-alias> ON <source-alias>.column = <target-alias>.column
 ```
 
-Note that executing the following script will not result in a merged document, but it will result in separate documents for `Track` and `Album`:
+Executing the script below does not yield a merged document but produces separate documents for `Track` and `Album`:
 ```sql
 SELECT *
 FROM Track tr
 INNER JOIN Album al ON tr.AlbumId = al.AlbumId
 ```
 
-#### Aggregate functions
+###### Aggregate functions
 
-In version 22.x only COUNT function is supported.  
+In version 22.x only `COUNT` function is supported.  
 
-### INSERT statement
+##### INSERT statement
 
-You cannot use condition in INSERTS so just basic form is supported:
+You cannot use conditions in `INSERT` statements, only the basic form is supported:
 ```sql
     INSERT INTO <collection-name> (field1, field2) VALUES (val1, val2);
 ```
 
-### UPDATE statement
+##### UPDATE statement
 
-You can use any expressions in WHERE clause but you cannot use sub-selects or joins.
+While you can use various expressions in the `WHERE` clause, sub-selects or joins are not permissible.
 
 ```sql
     UPDATE <collection-name> SET field2=val3 WHERE field1=val1;
 ```
 
-### DELETE statement
+##### DELETE statement
 
-You can use any expressions in WHERE clause, but you cannot use sub-selects or joins.
+You may use any expression in the `WHERE` clause, but sub-selects or joins are not allowed.
 ```sql
     DELETE FROM <collection-name> WHERE field1=val1;
 ```
 
-### CREATE TABLE statement
+##### CREATE TABLE statement
 
-You cannot specify column list in CREATE TABLE. Only collection name can be specified. 
+In the `CREATE TABLE` statement, only the collection name can be specified, column lists are not allowed.
 
 ```sql
     CREATE TABLE  <collection-name>;
 ```
 
-### DROP TABLE statement
+##### DROP TABLE statement
 
 ```sql
     DROP TABLE  <collection-name>;
 ```
 
-### Working with dates
+##### Working with dates
 
-If you need to operate with dates then you must specify them in an ISO format. It is possible in both the JavaScript and SQL dialect:
+When working with dates, ensure to specify them in ISO format. This is applicable in both JavaScript and SQL dialects:
+
 ```js
 db.dates.insert([
     { value: new Date('2016-05-18T16:00:00Z') },
@@ -171,14 +312,16 @@ db.dates.insert([
 ])
 ```
 
-Querying data in JavaScript:
+To query data in JavaScript, follow this example:
+
 ```js
 db.dates.find({
     value: { $gte: new Date('2018-05-18T16:00:00Z') }
 }).toArray()
 ```
 
-Querying data in the SQL dialect (ISO and UNIX timestamp, in milliseconds):
+When querying data in the SQL dialect, you can use either the ISO format or UNIX timestamp (in milliseconds):
+
 ```sql
 SELECT value FROM dates
 WHERE value > ISODate('2018-05-18T16:00:00.000Z')

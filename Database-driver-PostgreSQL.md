@@ -152,17 +152,18 @@ various PostgreSQL metadata types, allowing you to interact with a wide variety 
             - Triggers
             - Rules
             - Policies
-        - Procedures and functions
+        - Foreign Tables
         - Views
         - Materialized Views
+        - Functions
         - Sequences
-        - Aggregate functions
         - Data types
-    - Roles
-    - Storage
-      - Tablespaces
+        - Aggregate functions
     - Event Triggers
     - Extensions
+    - Storage
+      - Tablespaces
+    - Roles
 - Administer
   - Jobs
   - Session Manager
@@ -176,8 +177,8 @@ For a practical guide on creating new tables and working with various database o
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
 Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific capabilities, such as:
 
- Category            | Feature                                                          
----------------------|------------------------------------------------------------------
+| Category            | Feature                                                          |
+|---------------------|------------------------------------------------------------------|
 | Data Types          | [PostgreSQL Arrays](PostgreSQL-Arrays)                        |
 |                     | PostgreSQL Structures                                            |
 | Extensions          | [PostgreSQL Extensions](PostgreSQL-Extensions)                |
@@ -187,11 +188,12 @@ Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific c
 | Data Organization   | [PostgreSQL Partitions](How-to-work-with-database-Partitions) |
 | Database Management | PostgreSQL Dependencies                                          |
 |                     | PostgreSQL Tools                                                 |
+| External Data       | PostgreSQL Foreign Tables                                        |
 
 Additional features compatible with PostgreSQL, but not exclusive to it:
 
- Category           | Feature                                         
---------------------|-------------------------------------------------
+| Category           | Feature                                         |
+|--------------------|-------------------------------------------------|
 | Data Transfer      | [Data Import](Data-transfer#import-data)     |
 |                    | [Data Export](Data-transfer#export-data)     |
 | Session Management | [Session Manager](Session-Manager-Guide)     |
@@ -200,4 +202,3 @@ Additional features compatible with PostgreSQL, but not exclusive to it:
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
-
