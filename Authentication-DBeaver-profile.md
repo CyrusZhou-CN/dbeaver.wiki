@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 ## Overview
 
 DBeaver offers a feature for setting up authentication profiles. This DBeaver Profile authentication type streamlines
