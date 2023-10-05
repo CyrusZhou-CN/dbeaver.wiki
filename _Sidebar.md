@@ -63,6 +63,7 @@
   - [[Project security]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Team work (Git) | Project-team-work]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [[Security in PRO products | Security-in-DBeaver-PRO]]
+- [[Certificate Management|Managing Truststore Settings]]
 - [[Bookmarks]]
 - [[Shortcuts]]
 - [[Accessibility | Accessibility-Guide]]
