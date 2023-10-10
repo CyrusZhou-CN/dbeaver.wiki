@@ -43,6 +43,7 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 |                           | MySQL                        |
 |                           | Spanner                      |
 |                           | BigQuery                     |
+|                           | BigTable                     |
 | **Microsoft Azure**       | Microsoft SQL Server         | 
 |                           | PostgreSQL                   |
 |                           | MySQL                        |
