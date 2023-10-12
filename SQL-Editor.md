@@ -1,61 +1,132 @@
-You can create multiple SQL scripts for a single connection. Every script opens in its own SQL editor. 
-To open an SQL editor for some connection:
-* Click this connection in the [Database Navigator](Database-Navigator) view and press <kbd>F3</kbd> or click **SQL Editor -> SQL Editor** on the main menu. Alternatively, click **SQL Editor** on the context menu of this connection. DBeaver opens the Choose SQL script editor with saved SQL scripts linked to this connection. Click the SQL script to open it in a separate tab.
-* Click **Recent SQL Editor** on the context menu for this connection or on the main menu (**SQL Editor -> Recent SQL Editor**). This opens the latest used SQL editor. You can also open the most recent SQL editor using <kbd>Ctrl+Enter</kbd> shortcut in the Database Navigator view.
-* If you need to create a new SQL script, on the main menu, click **SQL Editor -> New SQL Editor** or press <kbd>F3</kbd> and then click **New Script** in the Choose SQL Script window.
+#### Table of contents
+- [Getting started](#getting-started)
+- [SQL Editor overview](#sql-editor-overview)
+  - [Script panel](#script-panel)
+    - [Spelling](#spelling)
+    - [Hyperlinks](#hyperlinks)
+    - [Highlighting](#highlighting)
+  - [Toolbar](#toolbar)
+  - [Results Panel](#results-panel)
+    - [Multiple results in one tab](#multiple-results-in-one-tab)
+- [Additional features](#additional-features)
+  - [Active Database](#active-database)
+  - [Layout Adjustment](#layout-adjustment)
+  - [Features summary](#features-summary)
 
-DBeaver uses SQL syntax highlighting which depends on the database associated with the script. Different databases have different sets of reserved keywords and system functions.
+With the SQL Editor in DBeaver, you can write and execute multiple SQL scripts within a single database connection, save
+them as files, and reuse them later.
 
-NOTE: SQL Editor for a connection is different from SQL console for a table or view (right-click the table and click **Read data in SQL console**). Unlike the console, it can save scripts and changes made to them.
+### Getting started
+
+To start working with the SQL Editor, you have several options:
+
+1. **Via Database Navigator**:
+    - Navigate to your desired database connection in the [Database Navigator](Database-Navigator) view.
+    - Press <kbd>F4</kbd> or go to **SQL Editor** -> **Open SQL script** from the main menu, or right-click on the
+      connection and choose **Open SQL script** from the context menu.
+    - A **Choose SQL Script** window appears. Click any script to open it in a new tab.
+
+2. **Open Recent SQL script**:
+    - Right-click on your database connection and select **SQL Editor** -> **Recent SQL script** from the context menu or go to **SQL
+      Editor** -> **Recent SQL script** from the main menu. Alternatively use the <kbd>Ctrl+Enter</kbd> shortcut in the **Database Navigator** view.
+    - A **Choose SQL Script** window appears. Click any script to open it in a new tab.
+
+3. **Create a New SQL Script**:
+    - Navigate to **SQL Editor -> New SQL Editor** on the main menu.
+    - Press <kbd>F3</kbd> and click **New Script** in the **Choose SQL Script** window.
+
+**Note**: SQL Editor for a connection is different from SQL console for a table or view. Unlike the console, it can save
+scripts and changes made to them.
 
 You can see all your saved SQL scripts in the [Project Explorer](Project-Explorer) view in the **Scripts** folder.
 
-The SQL editor includes the script panel at the top and the results panel at the bottom:
+### SQL Editor overview
+
+The SQL Editor contains the Script panel, the Toolbar, and the Result panel.
 
 ![](images/ug/SQL-Editor.png)
 
-You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd>.
+**Tip**: You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd> or right-click and navigate to **Preferences**.
 
-Also SQL Editor has toolbar which is customizable. See [Toolbar Customization](Toolbar-Customization).
+#### Script panel
 
-![](images/ui-customization.png)
+The Script Panel is the primary area where you can write, edit, and manage your SQL scripts. It provides basic text
+editing features with the added benefits of specialized functionalities tailored for SQL development:
 
-## Results Panel
-The results panel displays tabs with results in various formats. The tabs resulting from script execution represent instances of the [Data Editor](Data-Editor). You can create, edit and execute SQL scripts in the script panel and then see the results in the result tabs.
+##### Spelling
 
-The results panel provides **Output** and **Log** views of results. 
+The panel includes a spelling checker to identify and highlight misspelled words, assisting you in
+maintaining the quality of your scripts. For more information check out our [article](Spelling).
 
-The execution **Log** tab contains all queries executed in the current SQL editor:
+##### Hyperlinks
 
-![](images/ug/SEL-Editor-Exec-Log.png)
+You can press and hold <kbd>Ctrl</kbd> and at the same time move the mouse over the SQL text. If DBeaver recognizes some
+identifier as a table/view name, it presents it as a hyperlink. You can click the hyperlink to open this object`s
+editor:
 
-The **Output** tab contains all server-side database messages/warnings generated by a database when you execute queries. This feature is supported only by a few database engines (Oracle, SQL Server and some other ones). 
+![](images/ug/SQL-Editor-hyperlink.png)
 
-## Layout Adjustment
-You can modify the layout of the SQL Editor by showing/hiding the results panel and changing the horizontal/vertical position of the panes.
-* To toggle (hide/show) the results panel, press <kbd>CTRL+6</kbd> or right-click anywhere in the script pane and, on the context menu, click **Layout -> Toggle results panel**.
-* To maximize the results panel, press <kbd>CTRL+Shift+6</kbd>, or double-click the results tab name, or right-click anywhere in the script panel and, on the context menu, click **Layout -> Maximize results panel**.
-* To switch between the script panel and the results pane, press <kbd>Alt+6</kbd> or right-click anywhere in the script panel and, on the context menu, click **Layout -> Switch active panel**.
+##### Highlighting
 
-To position both panels horizontally, right-click anywhere in the script panel and, on the context menu, click **Layout -> Horizontal**.  
-To position both panels vertically, right-click anywhere in the script panel and, on the context menu, click **Layout -> Vertical**.
+DBeaver uses SQL syntax highlighting which depends on the database associated with the script. Different databases have
+different sets of reserved keywords and system functions.
 
-## Hyperlinks
-You can press and hold <kbd>Ctrl</kbd> and at the same time move the mouse over the SQL text. If DBeaver recognizes some identifier as a table/view name, it presents it as a hyperlink. You can click the hyperlink to open this object`s editor:
+#### Toolbar
 
-![](images/ug/SQL-Editor-hyperlink.png)  
+The toolbar contains buttons for the most basic and frequently used commands:
 
-## Active Database/Schema Selection
-You can change the connection associated with the current SQL editor or change the active database/schema, at the same time retaining the SQL text.  
+![](images/ug/sql-editor-toolbar-customization.png)
+
+To access the settings for the SQL Editor toolbar, you need to navigate to **Window** -> **Preferences** -> **User
+Interface** -> **Toolbar Customization**, or press <kbd>Alt+Enter</kbd> and choose **Toolbar Customization**. For more
+information see [our article](Toolbar-Customization).
+
+#### Results Panel
+
+The results panel displays tabs with results in various formats. The tabs resulting from script execution represent
+instances of the [Data Editor](Data-Editor). You can create, edit and execute SQL scripts in the script panel and
+then see the results in the result tabs.
+
+##### Multiple results in one tab
+
+You can view and manage multiple query results within a single tab.
+
+![](images/ug/sql-editor-multuple-tabs.png)
+
+To use the Multiple results feature in the SQL Editor, follow these steps:
+
+1. **Add Toolbar Item**: Add the **Toggle execution result orientation** ![](images/ug/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar.
+
+    **Alternatively**:
+    - Right-click in the SQL Editor window and navigate to **Execute** -> **Toggle execution result orientation**.
+    - Navigate to **SQL Editor** -> **Toggle execution result orientation**.
+
+2. **Toggle**: Click the toolbar item to activate multiple query results view.
+
+3. **View results**:
+    - To view multiple results in a single tab, execute queries using the **Execute SQL Script** button ![](images/ug/execute-button.png).
+    - You can collapse some result sets according to your preference by clicking the arrow button ![](images/ug/toggle-button.png).
+
+**Important**: When using two or more queries in parallel, exercise caution as this may lead to client UI freeze, high
+database server load, or transaction deadlock.
+
+### Additional features
+
+#### Active Database
+
+You can change the connection associated with the current SQL editor or change the active database/schema, at the same
+time retaining the SQL text.  
 To change the connection, press <kbd>Ctrl+9</kbd> or click the **Active datasource** box on DBeaver`s main toolbar:
 
 ![](images/ug/Active-Connection-change.png)
 
-The Select Data Source dialog box opens. In the tree of connections, click the required connection and then click **Select**. To disassociate the SQL Editor with any connection, click **None**:
+The Select Data Source dialog box opens. In the tree of connections, click the required connection and then click
+**Select**. To disassociate the SQL Editor with any connection, click **None**:
 
 ![](images/ug/Connection-change-dialog.png)
 
-To change the active schema, press <kbd>Ctrl+0</kbd> or click the **Active Catalog/Schema** box in DBeaver`s main toolbar:
+To change the active schema, press <kbd>Ctrl+0</kbd> or click the **Active Catalog/Schema** box in DBeaver`s main
+toolbar:
 
 ![](images/ug/Active-Schema-Change.png)
 
@@ -63,14 +134,46 @@ The Choose catalog/schema dialog box opens. In the list of schemas, double-click
 
 ![](images/ug/Schema-change-dialog.png)
 
-If there are many schemas and they do not fit in the dialog box use the search field to find the schema you need: ![](images/ug/Search-field.png)
+If there are many schemas, and they do not fit in the dialog box use the search field ![](images/ug/Search-field.png) to find the schema.
 
-To configure the set of columns to be visible for each schema in the dialog box, click the **Configure columns** button (![](images/ug/Configure-columns-visibility-icon.png)).
+To configure the set of columns to be visible for each schema in the dialog box, click the **Configure columns**
+button ![](images/ug/Configure-columns-visibility-icon.png).
 
-You can easily associate the SQL Editor with the connection that is currently in focus in the Database Navigator (the focus can be on any object of the connection - a table, a folder, etc.) - click the **Set connection from navigator** button on DBeaver`s main toolbar:
+**Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Database Navigator (the
+focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
+or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
 
-![](images/ug/Set-connection-to-DBNavigator.png)
+#### Layout Adjustment
 
-The reverse action is also possible: you can set the focus of the Database Navigator to the active connection of the SQL Editor - press <kbd>Ctrl+Shift+,</kbd> or click the arrow next to the **Set connection from navigator** button in DBeaver`s main toolbar and then click **Link with editor**:
+You can modify the layout of the SQL Editor by showing/hiding the results panel and changing the horizontal/vertical
+position of the panes.
 
-![](images/ug/Link-with-Editor-from-SQLEditor.png)
+* To toggle (hide/show) the results panel, press <kbd>CTRL+6</kbd> or right-click anywhere in the script pane and, on
+  the context menu, click **Layout** -> **Toggle results panel**.
+* To maximize the results panel, press <kbd>CTRL+Shift+6</kbd>, or double-click the results tab name, or right-click
+  anywhere in the script panel and, on the context menu, click **Layout** -> **Maximize results panel**.
+* To switch between the script panel and the results pane, press <kbd>Alt+6</kbd> or right-click anywhere in the script
+  panel and, on the context menu, click **Layout** -> **Switch active panel**.
+
+To position both panels horizontally, right-click anywhere in the script panel and, on the context menu, click
+**Layout** -> **Horizontal**.  
+To position both panels vertically, right-click anywhere in the script panel and, on the context menu, click **Layout** ->
+**Vertical**.
+
+#### Features summary
+
+The SQL Editor offers a variety of advanced features to enhance your scripting experience. 
+
+| Feature                          | Description                                               | More Info                                                       |
+|----------------------------------|-----------------------------------------------------------|-----------------------------------------------------------------|
+| **SQL Templates**                | Pre-defined SQL code snippets for quick insertion.        | [SQL Templates](SQL-Templates)                               |
+| **SQL Assist and Auto-Complete** | Helps complete SQL queries by suggesting options.         | [SQL Assist and Auto-Complete](SQL-Assist-and-Auto-Complete) |
+| **AI SQL Assistance**            | Uses AI to suggest optimizations and best practices.      | [AI SQL Assistance (ChatGPT)](AI-Smart-Assistance)           |
+| **SQL Formatting**               | Automatically formats SQL queries to improve readability. | [SQL Formatting](SQL-Formatting)                             |
+| **SQL Execution**                | Provides various options to execute SQL queries.          | [SQL Execution](SQL-Execution)                               |
+| **SQL Terminal**                 | A terminal interface for executing SQL commands.          | [SQL Terminal](SQL-Terminal)                                 |
+| **Variables Panel**              | Manage variables within your SQL queries.                 | [Variables Panel](Variables-panel)                           |
+| **Query Execution Plan**         | Visualize the execution plan of your SQL queries.         | [Query Execution Plan](Query-Execution-Plan)                 |
+| **Visual Query Builder**         | A graphical interface for building SQL queries.           | [Visual Query Builder](Visual-Query-Builder)                 |
+| **Script Management**            | Manage multiple SQL scripts within a single editor.       | [Script Management](Script-Management)                       |
+| **Client-Side Commands**         | Execute client-side commands within the editor.           | [Client-Side Commands](Client-Side-Scripting)                |

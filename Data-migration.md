@@ -1,168 +1,291 @@
-DBeaver supports data migration of tables from one database to tables of another one. 
+#### Table of contents
+  - [Overview](#overview)
+- [Data migration process](#data-migration-process)
+  - [Step 1 - Define the data source](#step-1-define-the-data-source)
+  - [Step 2 - Define data transfer target type](#step-2-define-data-transfer-target-type)
+  - [Step 3 - Tables mapping](#step-3-tables-mapping)
+    - [Available options](#available-options)
+      - [Target container and target table](#target-container-and-target-table)
+        - [Specify target container](#specify-target-container)
+        - [Define a target table](#define-a-target-table)
+      - [Mapping](#mapping)
+      - [Transform column values](#transform-column-values)
+      - [Configure](#configure)
+        - [Column mapping](#column-mapping)
+        - [Table properties](#table-properties)
+        - [Target DDL](#target-ddl)
+      - [Mapping Rules](#mapping-rules)
+    - [Keyboard Shortcuts](#keyboard-shortcuts)
+  - [Step 4 - Extraction settings](#step-4-extraction-settings)
+  - [Step 5 - Data load settings](#step-5-data-load-settings)
+  - [Step 6 - Confirm](#step-6-confirm)
+  - [Step 7 - Export completion notification](#step-7-export-completion-notification)
 
-To perform a data transfer, please, follow the steps below.
- 
-## Step 1: Define the data source
+### Overview
 
-In the **Database Navigator** select one or more tables you want to export. In the context menu choose **Export Data**.
-(Note: you also can export data from the custom SQL query results. For that, choose **Export data** in the results context menu).
+**Data Migration** in DBeaver provides the functionality to transfer data between different databases or between tables
+within the same database. This guide walks you through the steps to execute a data migration using DBeaver.
 
+## Data migration process
 
-![](images/dt/dt-export_menu.png)
+### Step 1 Define the data source
 
+To initiate the data migration, you need to select your data source. Follow the steps below:
 
-## Step 2: Define data transfer target type 
+1. Navigate to the [Database Navigator](Database-Navigator).
+2. Select one or multiple tables that you want to export.
+3. Right-click to open the context menu.
+4. Choose **Export Data** from the options.
 
-In the opened dialog box choose **Database** type as the data transfer target and press **Next**. 
+![](images/dt/dt_migration/database-navigator-export_menu.png)
 
+**Tip**: You can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
+context menu.
 
-![](images/dt/dbt_step1.png)
+### Step 2 Define data transfer target type
 
+After selecting the data source, the next step is to specify the type of destination for the data transfer. Choose 
+**Database** type as the data transfer target and press **Next**. 
 
-## Step 3: Define data mapping
+![](images/dt/dt_migration/data-transfer-export-target.png)
 
-For proper table mapping, the following options are available:
+### Step 3 Tables mapping
 
+Once you have chosen **Database** as the transfer target type, the next step involves mapping data. This process
+includes specifying options, selecting the target container, and setting other configurations. 
+Configure your data mapping settings and press **Next** to proceed to the next step.
 
-![](images/dt/dbt_step3.png)
+![](images/dt/dt_migration/data-transfer-tables-mapping.png)
 
+#### Available options
 
-* **Target container** - defines a database or a scheme where the data will be transferred to. Press ![](images/dt/dbt_step3_Browse_btn1.png) button and choose the container.
+Buttons:
 
+| Icon                                                 | Option            | Description                                                                                                                              |
+|------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/dt/dt_migration/browse-button.png)        | **Browse**        | Allows selection of target container.                                                                                                    |
+| ![](images/dt/dt_migration/configure-button.png)     | **Configure**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                         |
+| ![](images/dt/dt_migration/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                           |
+| ![](images/dt/dt_migration/up-button.png)            | **Up**            | Moves the selected mapping closer to the head of the queue.                                                                              |
+| ![](images/dt/dt_migration/down-button.png)          | **Down**          | Moves the selected mapping closer to the tail of the queue.                                                                              |
+| ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section. |
+| ![](images/dt/dt_migration/auto-assign-button.png)   | **Auto assign**   | Automatically populates the **Target** column based on the source.                                                                       |
+| ![](images/dt/dt_migration/choose-button.png)        | **Choose...**     | Specify the target container where the data will be transferred in.                                                                      |
 
-![](images/dt/dbt_step3_Browse_4_target_container.png)
+Fields:
 
+| Option               | Description                                                                                                                                   |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| **Target container** | Defines the database or schema for the data transfer. For more details, see the [Target Container](#target-container) section.                |
+| **Source**           | Displays the names of selected tables and their columns.                                                                                      |
+| **Target**           | Shows the names of destination tables.                                                                                                        |
+| **Mapping**          | Lists the available actions for data transfer. For more details, see the [Mapping](#mapping) section.                                         |
+| **Transform**        | Allows for the transformation of column values during the data transfer. For more details, see the [Transform](#transform-column-values) section. |
 
-* **Source** - contains names of all the tables selected at step 1. You can also see the list of columns existing in the source table by pressing ![](images/dt/dbt_step3_release_icon.png)
+##### Target container and target table
 
-* **Target** - contains names of the tables where the data will be transferred to.  
+###### Specify target container
 
-* **Mapping** - contains the list of actions to be applied to the source data on data transfer. The following options are available: 
+Press the **Choose...** button to select the container where the data will be transferred.
 
-   **_Create_**- the source data will be populated into a newly created table or column of the target container.  
-   **_Skip_** - the source data will not be transferred to the target container.  
-   **_Existing_** - the source data will be transferred to the table that already exists in the target container.  
-   **_Unassigned_** - this value is set by default when there is no target defined.  
+###### Define a target table
 
-If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table there are no columns with matching names, otherwise the names will be filled in automatically. 
+![](images/dt/dt_migration/data-transfer-tables-mapping-target.png)
 
-You may also want to transform the values of some columns during the transfer. To do that, define column transformers by clicking on corresponding cells in the _Transform_ column. You can choose one of three options:
-![](images/dt/dbt_step3_transformers.png)
+You can specify the target table where the data will be transferred in multiple ways:
 
-* _Set to NULL_. All values in the corresponding column will be set to null.
-* _Constant._ All values in the corresponding column will be set to the specified constant.
-* _Expression_. This transformer uses expressions (namely, JEXL expressions) to calculate the cell's value. You can use basic arithmetic operations and column names to construct an expression. 
+- **Manual Entry**: Click on a cell in the **Target** column and manually enter the name of the table where you wish to
+  transfer the data.
 
-You can define a target table by clicking on a cell in the **Target** column and entering its name, or press the **New** button ![](images/dt/dbt_step3_New_button.png) and enter a new name in the opened dialog box. 
+-  **Drop-down list**: Use the drop-down list next to the **Target** column to choose among the following options:
+    - Pre-existing table names.
+    - **Skip**: Skips the data transfer for this table.
+    - **Browse**: Opens the **Choose Target Table** window
 
+- **Browse** button: Alternatively, press the **Browse** button to select a table from the existing tables in the target
+  container.
 
-![](images/dt/dbt_step3_New_button_rename_dialog.png)
+  ![](images/dt/dt_migration/choose-target-table.png)
 
-
-You can also choose a name for a target table from the drop-down list.
-
-
-![](images/dt/dbt_step3_Target_list.png)
-
-Or select a table from the existing tables in the target container by pressing the **Browse** button ![](images/dt/dbt_step3_Browse_btn2.png)
-
-
-![](images/dt/dbt_step3_Choose_target_table.png)
-
-
-To define the mapping setting for a column in a target table, release the list of source table columns by pressing ![](images/dt/dbt_step3_release_icon.png) next to the table's name in the **Source** column, then click the name of the target column and enter a new one or select one from the dropdown list. To collapse the list, press ![](images/dt/dbt_step3_collaps_icon.png)
-
-If you want tables of the target container to be named like those of source, press the **Auto assign** button ![](images/dt/dbt_step3_AutoAssign_button.png) and the **Target** column will be automatically populated.
-
-You can also define the names of target columns, as well as their data types, by clicking a row with a table name and pressing the **Columns** button ![](images/dt/dbt_step3_Columns_btn.png) 
-
-
-![](images/dt/dbt_step3_Columns_editor.png)
-
-
-The following elements are available here:
-
-* **Source column** -this column contains names of  columns existing in the selected source table;
-* **Source type** - this column contains the list of data types assigned to the columns in the selected source table;
-* **Target column** - this column contains names of target table columns where the data from the source column will be transferred to. To change the name, click the cell and enter a new name.
-* **Target type** - this column contains the list of data types that will be assigned to the columns in the target table.   
-
-   **IMPORTANT**: Sometimes data types that are supported on the source database are not supported on the target or vice versa.   
-   To set a data type for a column in a target table, click the cell in the **Target Type** column and select one from the dropdown list of data types supported on the target. 
-
-* **Mapping** - this column contains the list of actions to be applied to the data on data transfer. 
+##### Mapping
 
 To change the mapping type, click a cell in the **Mapping** column of **Table mapping dialog box** and select the required mapping type. 
 
-![](images/dt/dbt_step3_Mapping_options.png)
+![](images/dt/dt_migration/data-transfer-tables-mapping-mapping-column.png)
 
-You can also view the SQL script that will be run on data transfer by pressing the **Target DDL** button  ![](images/dt/dbt_step3_DDL_button.png).
+| Action          | Description                                                                                                                        |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Create**      | Transfers source data into a newly created table or column in the target container.                                                |
+| **Skip**        | Does not transfer the source data.                                                                                                 |
+| **Existing**    | Transfers source data to an existing table in the target container.                                                                |
+| **Recreate**    | Recreate the table, which means that the available data, keys, indexes, and other possible entities of the existing table will be lost. |
 
-![](images/dt/dbt_step3_DDL_pressed.png)
+**Tip**: If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table, there are no
+columns with matching names, otherwise the names will be filled in automatically.
 
-If you want to see a preview of the imported data, you can select the **Preview data** button
+##### Transform column values
 
-![](images/dt/dbt_step3_Preview_data.png)
+You may also want to transform the values of some columns during the transfer. To do that, define column transformers by
+clicking on corresponding cells in the **Transform** column. You can choose one of three options:
 
-The following keyboard shortcuts for easy navigation within the mapping table area of **Table mapping** screen are supported:
+![](images/dt/dt_migration/data-transfer-tables-mapping-transform.png)
 
-Shortcut|Action
-----|-----
-<b>Up</b>|Moves one row up.
-<b>Down</b>|Moves one row down.
-<b>Right</b>|Releases the list of source table columns. 
-<b>Left</b>|Swaps the list of source table columns.
-<b>Space</b>|Auto-assigns the target.  
-<b>Del</b>|Sets mapping type to skip.
+| Option          | Description                                               |
+|-----------------|-----------------------------------------------------------|
+| **Set to NULL** | All values in the corresponding column are set to `null`. |
+| **Constant**    | Sets column value to a constant value.                    |
+| **Expression**  | Uses `JEXL` expressions to calculate the column's value.  |
 
-Configure data mapping and press **Next**.
+##### Configure
 
-## Step 4: Define export settings
+Click the **Configure** button to open the **Configure metadata structure** window. This window allows you to delve into
+additional settings are distributed across the following tabs:
 
-Data export settings are grouped into **Extraction settings** and **Data load settings**.
- 
+###### Column mapping
 
-![](images/dt/dbt_step4.png)
+By navigating to the **Column mapping**, you can explore detailed mapping between the source and target columns.
 
-### Extraction Settings
+![](images/dt/dt_migration/configure-metadata-structure.png)
 
-Extraction settings define how the data will be pulled from the source. The following options are available:
+| Element           | Description                                                                                              |
+|-------------------|----------------------------------------------------------------------------------------------------------|
+| **Source Column** | Contains names of columns existing in the selected source table.                                         |
+| **Source Type**   | Lists the data types assigned to the columns in the selected source table.                               |
+| **Target Column** | Contains names of columns in the target table where the data from the source column will be transferred. |
+| **Target Type**   | Lists the data types that will be assigned to the columns in the target table.                           |
+| **Mapping**       | Contains the list of actions to be applied to the data on data transfer.                                 |
+| **Transform**     | Displays transformations for the data in a column during the transfer.                                   |
 
-Option|Description
-----|-----
-**Maximum threads**|Defines the number of threads to be used for data transfer. 
-**Extract type**|Select **Single query** option if your data load is not too big. Select **By segments** option if you need to migrate a solid amount of data. When this option is selected you can set the **Segment size** value, that is to define the number of rows to be transferred in each segment.
-**Open new connection(s)**|If selected, a new connection will be opened and the data transfer will not interfere with other calls to the database whose data is being transferred.
-**Select row count**|If selected, a progress bar displaying data migration process will be shown.
-**Fetch size**| Specifies the number of rows to fetch per server round trip. This setting has a significant impact on the extraction performance during data retrieval.
+**Important**: Data types that are supported in the source database may not be supported in the target, and vice versa.
+To set a data type for a target column, click the cell in the **Target Type** column and choose from the dropdown list.
 
-### Data load settings
+###### Table properties
 
-Data load settings define how the extracted data will be pushed to the target. The following options are available.
+By selecting the **Table properties** tab, you can modify properties of the target table, such as:
 
- Option                                                       | Description                                                                                                                                                                                                                                                          
---------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
- **Transfer auto-generated columns**                          | Fill in or skip columns marked with the "autogenerated" status. Some databases accept values in such columns, while others will throw a syntax error.                                                                                                                
- **Truncate target table(s) before load**                     | Select this checkbox only if you want all the data to be cleared from the target table. Be very careful with this option!                                                                                                                                            
- **Disable referential integrity checks during the transfer** | Disabling constraints in the target table. This setting prevents database errors by temporarily disabling the constraints. However, please note that not all databases support this functionality.                                                                   
- **Replace method**                                           | Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn more about the replacing method option.                                                                                                                                             
- **Open new connection(s)**                                   | Use this option to speed up data transfer. If selected, a new connection will be opened and the data transfer will not interfere with other calls to the database where data is being transferred to.                                                                
- **Use transactions**                                         | This option allows you to speed up the data transfer and to define the number of rows for each transaction by setting the **Commit after insert of** parameter.                                                                                                      
- **Do Commit after row insert**                               | Performing a commit after a certain number of inserted rows. This setting specifies that a commit operation should be executed after a specified number of rows have been inserted into the table.                                                                   
- **Use multi-row value insert**                               | Use multi-row insert with extended values number for higher performance. Database-specific setting.                                                                                                                                                                  
- **Skip bind values during insert**                           | This option can drastically increase performance for some drivers like Redshift by skipping a process of binding values and setting them directly, but it opens up a vulnerability to SQL injections. Not recommended if you are not sure of imported file contents. 
- **Disable batches**                                          | Select this checkbox if you want to disable the use of batch imports. The import will be made row by row. Enabling this function will show all import errors, but make the import process slower.                                                                    
- **Ignore duplicate rows errors**                             | In the import process, if a database encounters a duplicate key from the import row in the target table, such errors are ignored, and the import operation continues without failure.                                                                                
- **Use bulk load**                                            | Bypasses transaction settings and loads the entire dataset using the native tool provided by the database.                                                                                                                                                           
- **Open table editor on finish**                              | If selected, the table editor is to be opened when data transfer is finished.                                                                                                                                                                                        
- **Show finish message**                                      | If selected, a notification message will be shown when the transfer is finished.                                                                                                                                                                                     
- **Save task**                                                | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the data transfer process. This window provides options and settings for creating and configuring a task related to the data transfer operation.                            
- **Send results by E-Mail**                                   | Sends data transfer results by E-Mail on finish. Read our guide to [using email to transfer data](Data-transfer-email) to learn more.                                                                                                                             
+| Property         | Description                                     |
+|------------------|-------------------------------------------------|
+| **Tablespace**   | Specifies the tablespace for the target table.  |
+| **Partition By** | Sets the partitioning for the target table.     |
+| **Comment**      | Allows you to add comments to the target table. |
 
-## Step 5: Confirm
+**Note**: The availability of these settings may vary depending on the database you are using.
 
+###### Target DDL
 
-![](images/dt/dbt_step5_Confirm.png)
+By selecting the **Target DDL** tab, you can view the SQL script that will be executed during the data transfer.
 
- 
-Check out the data transfer settings and press **Start** or save as [task](Task-Management).
+If you're exporting data to a new table or recreating an existing one, the tab will display the necessary SQL
+statements. If not, the DDL tab will remain empty.
+
+##### Mapping Rules
+
+Clicking the **Mapping Rules** button opens a window that provides options for customizing how new tables and column
+names are transformed during the data transfer.
+
+![](images/dt/dt_migration/data-transfer-tables-mapping-mapping-rules.png)
+
+In the window, the following settings are available:
+
+| Option                                      | Description                                                                                                                                                                       |
+|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Name case**                               | Sets the letter casing for table and column names. Choices include **Default**, **Upper case**, and **Lower case**.                                                               |
+| **Replace spaces**                          | Determines how spaces in table and column names are handled. Options are: **Do not replace**, **Replace with underscore**, and **Remove, convert to CamelCase**.                  |
+| **Max data type length**                    | Sets the maximum length for data types.                                                                                                                                           |
+| **Save current changes to global settings** | If checked, saves the current mapping rules to global settings. Otherwise, they will be saved at the data source settings level.                                                  |
+| **Global settings**                         | Opens the global settings window for **Names Mapping Rules**. Alternatively, to open global settings, go to **Window** -> **Preferences** -> **Connections** -> **Data Transfer** |
+
+In addition to using the Global settings button, you can also access these settings by navigating to **Window** -> **Preferences** -> **Connections** -> **Data Transfer**.
+
+**Important**: After modifying the **Mapping Rules** settings, you will be prompted to confirm your changes. Modifying the
+**Mapping Rules** may result in the loss of names that were already changed.
+
+#### Keyboard Shortcuts
+
+The following keyboard shortcuts for easy navigation within the mapping table area of the **Tables mapping** tab are
+supported:
+
+| Shortcut         | Action                                 |
+|------------------|----------------------------------------|
+| <kbd>Up</kbd>    | Move one row up.                       |
+| <kbd>Down</kbd>  | Move one row down.                     |
+| <kbd>Right</kbd> | Expand list of source table columns.   |
+| <kbd>Left</kbd>  | Collapse list of source table columns. |
+| <kbd>Space</kbd> | Auto-assigns the target.               |
+| <kbd>Del</kbd>   | Sets mapping type to skip.             |
+
+### Step 4 Extraction settings
+
+After setting up your table mappings, the next step is to define how the data will be extracted from the source. The 
+**Extraction settings** tab offers various options to optimize this process. Configure these settings to suit your
+specific data transfer requirements and press **Next**.
+
+![](images/dt/dt_migration/data-transfer-extraction-settings.png)
+
+| Option                     | Description                                                                                                                                                               |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Maximum threads**        | Defines the number of threads to be used for data transfer.                                                                                                               |
+| **Extract type**           | Choose **Single Query** for smaller data loads. Use **By Segments** for larger data migrations. You can also set the **Segment Size** value when this option is selected. |
+| **Open new connection(s)** | If checked, a new connection is established, ensuring data transfer does not affect other database operations.                                                            |
+| **Select row count**       | Enables a progress bar to display data migration status.                                                                                                                  |
+| **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                                             |
+
+### Step 5 Data load settings
+
+![](images/dt/dt_migration/data-transfer-data-load-settings.png)
+
+After configuring the extraction settings, you'll need to specify how the data will be loaded into the target database.
+The **Data load settings** tab provides a range of options to control this part of the process. Adjust the settings
+according to your needs and then press **Next**.
+
+**Data load settings** tab defines how the extracted data will be pushed to the target. The following options are available.
+
+| Option                                                       | Description                                                                                                                                                                                                                                                          |
+|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Transfer auto-generated columns**                          | Fill in or skip columns marked with the "autogenerated" status. Some databases accept values in such columns, while others will throw a syntax error.                                                                                                                |
+| **Truncate target table(s) before load**                     | Select this checkbox only if you want all the data to be cleared from the target table. Be very careful with this option!                                                                                                                                            |
+| **Disable referential integrity checks during the transfer** | Disabling constraints in the target table. This setting prevents database errors by temporarily disabling the constraints. However, please note that not all databases support this functionality.                                                                   |
+| **Replace method**                                           | Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn more about the replacing method option.                                                                                                                                             |
+| **Open new connection(s)**                                   | Use this option to speed up data transfer. If selected, a new connection will be opened and the data transfer will not interfere with other calls to the database where data is being transferred to.                                                                |
+| **Use transactions**                                         | This option allows you to speed up the data transfer and to define the number of rows for each transaction by setting the **Commit after insert of** parameter.                                                                                                      |
+| **Do Commit after row insert**                               | Performing a commit after a certain number of inserted rows. This setting specifies that a commit operation should be executed after a specified number of rows have been inserted into the table.                                                                   |
+| **Use multi-row value insert**                               | Use multi-row insert with extended values number for higher performance. Database-specific setting.                                                                                                                                                                  |
+| **Skip bind values during insert**                           | This option can drastically increase performance for some drivers like Redshift by skipping a process of binding values and setting them directly, but it opens up a vulnerability to SQL injections. Not recommended if you are not sure of imported file contents. |
+| **Disable batches**                                          | Select this checkbox if you want to disable the use of batch imports. The import will be made row by row. Enabling this function will show all import errors, but make the import process slower.                                                                    |
+| **Ignore duplicate rows errors**                             | In the import process, if a database encounters a duplicate key from the import row in the target table, such errors are ignored, and the import operation continues without failure.                                                                                |
+| **Use bulk load**                                            | Bypasses transaction settings and loads the entire dataset using the native tool provided by the database.                                                                                                                                                           |
+| **Open table editor on finish**                              | If selected, the table editor is to be opened when data transfer is finished.                                                                                                                                                                                        |
+| **Show finish message**                                      | If selected, a notification message will be shown when the transfer is finished.                                                                                                                                                                                     |
+| **Send results by E-Mail**                                   | Sends data transfer results by E-Mail on finish. Read our guide to [using email to transfer data](Data-transfer-email) to learn more.                                                                                                                             |
+
+### Step 6 Confirm
+
+![](images/dt/dt_migration/data-transfer-confirm.png)
+
+The final step before initiating the data transfer is the **Confirm** tab. This tab provides a summary of all
+configurations set up in the previous steps. It serves as a last review to ensure all settings are correct.
+
+Here is a table summarizing the configurations:
+
+| Option               | Description                                                     |
+|----------------------|-----------------------------------------------------------------|
+| **Source Container** | Displays the source container from which data will be pulled.   |
+| **Source**           | Shows the specific source within the container.                 |
+| **Target Container** | Displays the target container to which data will be pushed.     |
+| **Target**           | Shows the specific target within the container.                 |
+| **Source Settings**  | Summarizes settings related to data extraction from the source. |
+| **Target Settings**  | Summarizes settings related to data loading into the target.    |
+
+These settings are final and cannot be changed at this stage. If all configurations are correct, click **Finish** to
+start the data transfer. 
+
+**Tip**: You can save these configurations for future use and create a task related to the data transfer operation by
+selecting  **Save [task](Task-Management)**. This option consolidates your settings into a reusable task.
+
+Upon clicking **Proceed**, the data transfer process will initiate.
+
+### Step 7 Export completion notification
+
+If there are no errors, you will see a notification window indicating the successful completion of
+the export task. You can continue working with your database during the export process, as it will be performed in the
+background.
