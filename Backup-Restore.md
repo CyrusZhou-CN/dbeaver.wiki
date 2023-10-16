@@ -1,10 +1,19 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 ## Database Backup/restore
 
 DBeaver supports native database backup/restore functions for the following databases:
-  - PostgreSQL
-  - MySQL
+- PostgreSQL
+- MySQL
+- MariaDB
+- CockroachDB
+- TiDB
+- SingleStore
+- EnterpriseDB
+- Greenplum
+- YugabyteDB
+- CrateDB
+- Materialize
+- TimescaleDB
+- Yellowbrick
 
 The native backup restore differs from the standard DBeaver [data transfer](Data-Transfer) feature. It uses database native dump formats and it may work much faster as it uses special utilities for the direct high-performance database access.
 
