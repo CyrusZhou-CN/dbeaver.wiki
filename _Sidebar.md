@@ -137,6 +137,7 @@
   - [[PostgreSQL|Database driver PostgreSQL]]
   - [[Redis]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Salesforce|Database driver Salesforce]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[SQLite|Database driver SQLite]]
 - Cloud
   - [[Athena|AWS Athena]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

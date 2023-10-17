@@ -56,6 +56,8 @@ If you mostly use keyboard, to get more shortcuts you can switch default key sch
 |Ctrl+Alt+C||Select column(s)|
 |Ctrl+Alt+R||Select row(s)|
 |Shift+F11||Show context menu for column|
+|Ctrl+G||Go to row|
+|Ctrl+Shift+G||Go to column|
 
 ### Result Set (Additional shortcuts for _DBeaver Keyboard Only_ key scheme)
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
@@ -156,15 +158,15 @@ If you mostly use keyboard, to get more shortcuts you can switch default key sch
 | Ctrl+Alt+Shift+X           | ⌃⌥⇧X               |Execute script's statements in separate results tabs|
 | Ctrl+/                     | ⌃/                 |Add or remove single line comment|
 | Ctrl+Shift+/               | ⌃⇧/                |Add or remove multi line comment|
-| CTRL+Alt+6                 | ⌃⌥6                |Switch active SQL editor panel|
-| Ctrl+6                     | ⌃6                 |Show/hide results panel|
+| Ctrl+Alt+T                 | ⌃⌥T                |Switch active SQL editor panel|
+| Ctrl+T                     | ⌃T                 |Show/hide results panel|
 | Ctrl+Shift+\               | ⌃⇧\                |Close results tab|
 | Ctrl+Shift+F               | ⌃⇧F                |Format text|
 | Ctrl+Alt+'                 | ⌃⌥'                |Select value of the selected SQL expression|
 | Ctrl+Shift+E               | ⌃⇧E                |Explain execution plan|
 | Ctrl+Shift+[               | ⌃⇧[                |Position cursor on the matching bracket|
 | Ctrl+Alt+Shift+O           | ⌃⌥⇧O               |Load SQL script from file system|
-| Ctrl+Shift+6               | ⌃⇧6                |Maximize/normalize results panel|
+| Ctrl+Shift+T               | ⌃⇧T                |Maximize/normalize results panel|
 | Alt+Down                   | ⌥↓                 |Switch to the next query|
 | Alt+Up                     | ⌥↑                 |Switch to the previous query|
 | Ctrl+F2                    | ⌃F2                |Rename current SQL script|

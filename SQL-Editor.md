@@ -150,9 +150,9 @@ position of the panes.
 
 * To toggle (hide/show) the results panel, press <kbd>CTRL+6</kbd> or right-click anywhere in the script pane and, on
   the context menu, click **Layout** -> **Toggle results panel**.
-* To maximize the results panel, press <kbd>CTRL+Shift+6</kbd>, or double-click the results tab name, or right-click
+* To maximize the results panel, press <kbd>CTRL+Shift+T</kbd>, or double-click the results tab name, or right-click
   anywhere in the script panel and, on the context menu, click **Layout** -> **Maximize results panel**.
-* To switch between the script panel and the results pane, press <kbd>Alt+6</kbd> or right-click anywhere in the script
+* To switch between the script panel and the results pane, press <kbd>Ctrl+Alt+T</kbd> or right-click anywhere in the script
   panel and, on the context menu, click **Layout** -> **Switch active panel**.
 
 To position both panels horizontally, right-click anywhere in the script panel and, on the context menu, click
