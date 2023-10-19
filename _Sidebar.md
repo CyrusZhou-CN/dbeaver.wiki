@@ -129,6 +129,7 @@
   - [[IBM Db2|Database driver IBM Db2]]
   - [[Informix]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[InfluxDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[MariaDB|Database driver MariaDB]]
   - [[Microsoft SQL Server|Database driver Microsoft SQL Server]]
   - [[MongoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[MySQL|Database driver MySQL]]
@@ -138,6 +139,7 @@
   - [[Redis]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Salesforce|Database driver Salesforce]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[SQLite|Database driver SQLite]]
+  - [[Teradata|Database driver Teradata]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Cloud
   - [[Athena|AWS Athena]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
   - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
