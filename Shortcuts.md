@@ -1,6 +1,36 @@
-Here is a complete list of default hotkeys in DBeaver UI for Windows, Linux, and macOS users. It will help you work in DBeaver faster and more efficiently. Remember that you can always change the keyboard shortcut in the DBeaver settings. Go through: _Window - Preferences - User Interface - Keys_. Select command and add a keyboard shortcut to the _Binding row._
+<!-- START doctoc -->
+#### Table of contents
+- [Connection](#connection)
+- [Result Set](#result-set)
+- [Result Set (Additional shortcuts for _DBeaver Keyboard Only_ key scheme)](#result-set-(additional-shortcuts-for-_dbeaver-keyboard-only_-key-scheme))
+- [Data Editor](#data-editor)
+- [Text Editor](#text-editor)
+- [SQL Editor](#sql-editor)
+- [ER Diagrams](#er-diagrams)
+- [Visual Query Builder](#visual-query-builder)
+- [Search](#search)
+- [Data viewer](#data-viewer)
+- [Window](#window)
+- [Database Navigator](#database-navigator)
+- [Properties Entity Editor](#properties-entity-editor)
+- [Navigation tree](#navigation-tree)
+- [File](#file)
+- [Run/Debug](#run/debug)
+- [Git](#git)
+- [Project](#project)
+- [Oracle](#oracle)
+- [Utility](#utility)
+- [Help](#help)
+  - [References](#references)
+<!-- END doctoc -->
 
-If you mostly use keyboard, to get more shortcuts you can switch default key scheme to _DBeaver Keyboard Only_ key scheme in _Window - Preferences - User Interface - Keys_ settings.
+Here is a complete list of default hotkeys in DBeaver UI for Windows, Linux, and macOS users. It will help you work in
+DBeaver faster and more efficiently. Remember that you can always change the keyboard shortcut in the DBeaver settings.
+Go through: **Window -> Preferences -> User Interface -> Keys**. Select command and add a keyboard shortcut to the **Binding
+row**.
+
+If you mostly use keyboard, to get more shortcuts you can switch default key scheme to **DBeaver Keyboard Only** key
+scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 
 ### Connection
 

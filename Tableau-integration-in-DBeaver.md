@@ -1,4 +1,4 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -9,14 +9,18 @@ interactive and shareable dashboards, providing insights into complex data sets.
 Having a registered Tableau account is a prerequisite for those looking to leverage Tableau's capabilities. This article
 explores how DBeaver integrates with Tableau, enhancing the data manipulation process.
 
-* [Powering Tableau with DBeaver](#powering-tableau-with-dbeaver)
-  * [Easy connection to existing databases](#easy-connection-to-existing-databases)
-  * [Working with custom SQL queries](#working-with-custom-sql-queries)
-* [Filling profile for Tableau connection](#filling-profile-for-tableau-connection)
-  * [Adding a Tableau Profile in DBeaver](#adding-a-tableau-profile-in-dbeaver)
-* [Creating a database connection](#creating-a-database-connection)
-  * [Associate DBeaver and Tableau connection](#associate-dbeaver-and-tableau-connection)
-* [Editing Custom SQL Queries](#editing-custom-sql-queries)
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Powering Tableau with DBeaver](#powering-tableau-with-dbeaver)
+  - [Easy connection to existing databases](#easy-connection-to-existing-databases)
+  - [Working with custom SQL queries](#working-with-custom-sql-queries)
+- [Filling profile for Tableau connection](#filling-profile-for-tableau-connection)
+  - [Adding a Tableau Profile in DBeaver](#adding-a-tableau-profile-in-dbeaver)
+- [Creating a database connection](#creating-a-database-connection)
+  - [Associate DBeaver and Tableau connection](#associate-dbeaver-and-tableau-connection)
+- [Editing Custom SQL Queries](#editing-custom-sql-queries)
+<!-- END doctoc -->
 
 ## Powering Tableau with DBeaver
 

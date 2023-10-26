@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Configuring SSH](#configuring-ssh)
+- [Configuring Gateway Host](#configuring-gateway-host)
+  - [Practical use](#practical-use)
+  - [Availability note](#availability-note)
+- [Advanced options](#advanced-options)
+  - [Port Forwarding](#port-forwarding)
+  - [SSH and URL based connections](#ssh-and-url-based-connections)
+<!-- END doctoc -->
+
 Sometimes the database cannot be accessed directly, in such cases you can use the SSH tunnel. The SSH or Secure Shell is a network communication protocol that allows two computers to communicate and encrypts the shared data. 
 
 DBeaver supports the following SSH authentication methods:
@@ -57,7 +68,7 @@ By default, it randomly chooses the local port and forwards it to the destinatio
 
 It is not usually required to change this configuration, but it can be useful e.g. when you want to use a particular local port.
 
-### SSH + URL-based connections
+### SSH and URL based connections
 
 By defaul DBeaver opens random local port and forwards it to a target database port. It then implicitly replaces port configured in the connection with this random port.  
 So technically DBeaver will connect to something like `localhost:45678` (radnom port on localhost) instead of `database.server.domain:5432` (default PostgreSQL server port).  

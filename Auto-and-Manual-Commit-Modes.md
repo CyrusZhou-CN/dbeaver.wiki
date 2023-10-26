@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Auto-Commit Mode](#auto-commit-mode)
+- [Manual Commit Mode](#manual-commit-mode)
+- [Smart Commit Mode](#smart-commit-mode)
+- [Transaction Isolation Level](#transaction-isolation-level)
+<!-- END doctoc -->
+
 DBeaver supports two modes for committing changes to the database:
 * **Auto-commit** transfers all changes that you make immediately to the database.
 * **Manual commit** requires your confirmation before committing a change to the database or rolling it back.

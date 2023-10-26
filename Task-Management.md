@@ -1,4 +1,14 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Creating tasks](#creating-tasks)
+  - [Create a task from tool configuration](#create-a-task-from-tool-configuration)
+  - [Editing and running tasks](#editing-and-running-tasks)
+  - [Create a task from task management view](#create-a-task-from-task-management-view)
+  - [Tasks folders](#tasks-folders)
+  - [Scheduling tasks](#scheduling-tasks)
+<!-- END doctoc -->
 
 ## Creating tasks
 The task is a saved configuration of a database tool. It can be started from the task management view or from the menu by a single click.
@@ -31,7 +41,7 @@ Also, you can create a new task from the main menu `Database -> Tasks -> Create 
 
 ![](images/ug/tools/task-main-menu-create.png)
 
-### Editing/running tasks
+### Editing and running tasks
 
 From the task view you can add, edit, remove and execute saved tasks.
 You can use the context menu or view tools for that:

@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Error Log view](#error-log-view)
+- [Log files](#log-files)
+- [Java fatal logs](#java-fatal-logs)
+- [Log files for Team Edition](#log-files-for-team-edition)
+<!-- END doctoc -->
+
 ### Error Log view
 
 There is an Error Log view (main menu Window->Show View->Error Log) which contains all errors which occur during the DBeaver runtime.  

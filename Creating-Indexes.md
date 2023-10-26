@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Create](#create)
+  - [Saving changes](#saving-changes)
+- [Modify](#modify)
+- [Delete](#delete)
+- [Restrictions](#restrictions)
+<!-- END doctoc -->
+
 In the process of creating [tables](New-Table-Creation) in a database, an integral part is the creation of indexes. Indexes are tools that can
 significantly enhance the performance of your database. They are designed to speed up the retrieval of data from the
 tables, making them particularly useful in large databases where without them, searches could be time-consuming.

@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Generate SQL Scripts](#generate-sql-scripts)
+  - [From Data Editor](#from-data-editor)
+  - [From Database Navigator](#from-database-navigator)
+  - [Additional Settings](#additional-settings)
+- [Read Data in SQL Console](#read-data-in-sql-console)
+  - [Save Your Scripts](#save-your-scripts)
+<!-- END doctoc -->
+
 ### Overview
 
 DBeaver provides the functionality to automatically generate SQL scripts, streamlining your SQL scripting process. This

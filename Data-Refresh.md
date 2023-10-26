@@ -1,21 +1,27 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Auto refresh](#auto-refresh)
+  - [1 - Use a predetermined duration](#1---use-a-predetermined-duration)
+  - [2 - Set your duration](#2---set-your-duration)
+<!-- END doctoc -->
 
 In the bottom left part of the Data editor, you can find the toolbar with actions: 
 ![image](https://user-images.githubusercontent.com/20579256/203996035-f967687c-95bb-4ebf-bcc4-11ba6976bb1f.png)
 
 Refreshing is necessary if the database contains changes made by other users working on it simultaneously with you, and you want to see them in your DBeaver window. To refresh data manually, right-click anywhere in the data table and click ![image](https://user-images.githubusercontent.com/20579256/203995457-b755081f-18d4-46e8-b998-56a7ebd1eba2.png) on the context menu or press <kbd>F5</kbd>.
 
-## Autorefresh
+## Auto refresh
 You can also schedule auto-refresh to happen regularly. To auto-refresh the database on schedule:
 
 Click on the arrow in the auto-refresh button 
 ![image](https://user-images.githubusercontent.com/20579256/203995457-b755081f-18d4-46e8-b998-56a7ebd1eba2.png). 
 Now you can configure auto refresh in the two following ways:
-### 1. Use a predetermined duration
+### 1 - Use a predetermined duration
 You can select via choosing an available predetermined period in the context menu.
 
 > ![image](https://user-images.githubusercontent.com/20579256/203997905-7662c487-743c-45ef-8704-ad6dc88e1b5a.png)
 
-### 2. Set your duration
+### 2 - Set your duration
 You can set your time duration between refreshes. To do that, select 
 ![image](https://user-images.githubusercontent.com/20579256/204000833-1c185296-5fde-4425-93ed-c1e26bc1f86f.png).The Auto-refresh configuration dialog box will open:
 

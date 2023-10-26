@@ -1,9 +1,10 @@
+<!-- START doctoc -->
 #### Table of contents
   - [Overview](#overview)
 - [Data migration process](#data-migration-process)
-  - [Step 1 - Define the data source](#step-1-define-the-data-source)
-  - [Step 2 - Define data transfer target type](#step-2-define-data-transfer-target-type)
-  - [Step 3 - Tables mapping](#step-3-tables-mapping)
+  - [Step 1 Define the data source](#step-1-define-the-data-source)
+  - [Step 2 Define data transfer target type](#step-2-define-data-transfer-target-type)
+  - [Step 3 Tables mapping](#step-3-tables-mapping)
     - [Available options](#available-options)
       - [Target container and target table](#target-container-and-target-table)
         - [Specify target container](#specify-target-container)
@@ -16,10 +17,11 @@
         - [Target DDL](#target-ddl)
       - [Mapping Rules](#mapping-rules)
     - [Keyboard Shortcuts](#keyboard-shortcuts)
-  - [Step 4 - Extraction settings](#step-4-extraction-settings)
-  - [Step 5 - Data load settings](#step-5-data-load-settings)
-  - [Step 6 - Confirm](#step-6-confirm)
-  - [Step 7 - Export completion notification](#step-7-export-completion-notification)
+  - [Step 4 Extraction settings](#step-4-extraction-settings)
+  - [Step 5 Data load settings](#step-5-data-load-settings)
+  - [Step 6 Confirm](#step-6-confirm)
+  - [Step 7 Export completion notification](#step-7-export-completion-notification)
+<!-- END doctoc -->
 
 ### Overview
 

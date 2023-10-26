@@ -1,8 +1,16 @@
+<!-- START doctoc -->
+#### Table of contents
+- [config path](#config-path)
+  - [For Linux](#for-linux)
+  - [For Windows](#for-windows)
+- [config example](#config-example)
+<!-- END doctoc -->
+
 If you need to set some variable and `dbeaver.ini` have read-only permissions (this can happen, for example, in Flatpak or Snap), you can use the `config.ini`.
 
-## config.ini path: 
+## config path
 
-### For Linux:
+### For Linux
 
 You can find correct path to your configuration directory with **config.ini** when open DBeaver `Help -> Installation Information -> Configuration` then _**type filter text**_ `org.osgi.framework.storage`
 
@@ -14,7 +22,7 @@ If **config.ini** does not exist, you can create it in the configuration directo
 
 ***
 
-### For Windows:
+### For Windows
 
 You can find correct path to your configuration directory with **config.ini** when open DBeaver `Help -> Installation Information -> Configuration` then _**type filter text**_ `org.osgi.framework.storage`
 
@@ -30,7 +38,7 @@ If **config.ini** does not exist, you can create it in the configuration directo
 
 ***
 
-## config.ini example
+## config example
 
 For example, you can set system property with your custom path to point to the keystore you created.
 

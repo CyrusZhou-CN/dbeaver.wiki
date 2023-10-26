@@ -1,7 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+  - [DBeaver specific extensions](#dbeaver-specific-extensions)
+  - [Popular 3rd party extensions for Eclipse and DBeaver](#popular-3rd-party-extensions-for-eclipse-and-dbeaver)
+- [Install Process](#install-process)
+  - [Extension installation in CE version](#extension-installation-in-ce-version)
+<!-- END doctoc -->
+
 You can install a lot of optional extensions (plugins) in DBeaver.
 Most of the extensions can be found on the [Eclipse Marketplace](https://marketplace.eclipse.org/) website.
 
-## DBeaver-specific extensions
+## DBeaver specific extensions
 - [Office formats support (XLSX)](https://marketplace.eclipse.org/content/dbeaver-office-integration)
 - [Vector graphics support (SVG)](https://marketplace.eclipse.org/content/dbeaver-svg-format-support)
 - SSHJ and advanced cryptography (since version 21 it is included in the base distribution)
@@ -23,7 +31,7 @@ Most of the extensions can be found on the [Eclipse Marketplace](https://marketp
 In DBeaver EE you can use drag-n-drop from the Marketplace web site (see button `Install`) in the DBeaver main window. This will launch the Marketplace installation wizard automatically.
 In the DBeaver Community or other DBeaver-based products which do not include marketplace clients, you can use the following instructions:
 
-## Extension installation in CE version:
+## Extension installation in CE version
 
 1. Copy URL of extension update site:
 ![](images/marketplace/copy-p2-url.png)

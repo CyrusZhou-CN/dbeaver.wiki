@@ -1,3 +1,4 @@
+<!-- DOCTOC SKIP -->
 ##### User Table of Contents
 - [[Installation|Installation]]
 - [[Application Window Overview]]

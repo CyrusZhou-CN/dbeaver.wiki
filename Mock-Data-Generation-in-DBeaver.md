@@ -1,4 +1,7 @@
-**Note: since version 6.2 MockData generator extension is available only in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition), and [Team](https://dbeaver.com/dbeaver-team-edition/) editions.**
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+<!-- END doctoc -->
 
 Sometimes in software development we need to generate mock, but valid, data for testing. Populating a database manually is a time-consuming and exhausting process. It can be very complicated when you need to generate not just 5–10 users, but thousands of entities of different types. DBeaver Mock Data generator helps you generate test data much easier.
 

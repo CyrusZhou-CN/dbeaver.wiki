@@ -13,19 +13,23 @@ more information.
 
 ![](images/database/sqlite/sqlite-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
   - [SQLite connection configuration](#sqlite-connection-configuration)
     - [General SQLite connection settings](#general-sqlite-connection-settings)
     - [SQLite Crypt connection settings](#sqlite-crypt-connection-settings)
     - [SQLite extensions](#sqlite-extensions)
+    - [Remote database connection](#remote-database-connection)
+      - [Synchronization](#synchronization)
   - [Connection details](#connection-details)
   - [SQLite driver properties](#sqlite-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering SQLite with DBeaver](#powering-sqlite-with-dbeaver).
+- [Powering SQLite with DBeaver](#powering-sqlite-with-dbeaver)
   - [SQLite database objects](#sqlite-database-objects)
+<!-- END doctoc -->
 
 ## Setting Up
 

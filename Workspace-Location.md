@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Default location of DBeaver workspace](#default-location-of-dbeaver-workspace)
+  - [Folders](#folders)
+- [Custom location](#custom-location)
+- [Old default workspace location](#old-default-workspace-location)
+- [Ancient default workspace location](#ancient-default-workspace-location)
+<!-- END doctoc -->
+
 ### Default location of DBeaver workspace 
 By default DBeaver stores all its files (configurations, scripts, diagrams, etc) in the following folder:
 
@@ -18,7 +27,9 @@ Folder | Location
 
 You can specify a custom workspace location by passing parameter `-data <path>` in the command line. `<path>` can be an absolute or relative directory path.
 
-### Old (before DBeaver 6.1.3) default workspace location
+### Old default workspace location
+
+Old - means before DBeaver 6.1.3
 
 OS | Location
 ---|---
@@ -26,7 +37,8 @@ Windows | `C:\Users\YourName\.dbeaver4`.
 Linux | `~/.dbeaver4/`
 MacOS | `~/.dbeaver4/`
 
-### Ancient (before DBeaver 4) default workspace location
+### Ancient default workspace location
+Ancient - means before DBeaver 4.
 
 OS | Location
 ---|---

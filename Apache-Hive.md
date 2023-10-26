@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Apache Hive](#apache-hive)
+- [Connection setup](#connection-setup)
+- [Schema and data browser](#schema-and-data-browser)
+- [Limitations](#limitations)
+<!-- END doctoc -->
+
 ### Apache Hive
 
 Hive is a Hadoop-based storage system.
@@ -13,7 +21,7 @@ DBeaver uses a so-called Hive JDBC Uber Jar driver (https://github.com/timveil/h
 ![](images/database/hive/hive-setup-connection.png)
 ![](images/database/hive/hive-test-connection.png)
 
-### Schema/data browser
+### Schema and data browser
 
 ![](images/database/hive/hive-tables.png)
 ![](images/database/hive/hive-ddl.png)

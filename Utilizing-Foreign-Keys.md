@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Create](#create)
+  - [Saving changes](#saving-changes)
+- [Modify](#modify)
+- [Delete](#delete)
+- [Restrictions](#restrictions)
+<!-- END doctoc -->
+
 This article provides a comprehensive guide on the creation and management of Foreign Keys within DBeaver. While not
 always necessary, foreign keys can be used to establish relationships between [tables](New-Table-Creation), which can help maintain data
 consistency and integrity.

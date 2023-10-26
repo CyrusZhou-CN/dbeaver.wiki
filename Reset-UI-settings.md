@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Reset settings](#reset-settings)
+  - [Manual reset](#manual-reset)
+- [Clear History](#clear-history)
+<!-- END doctoc -->
+
 ## Reset settings
 
 You might want to reset settings in the following cases:

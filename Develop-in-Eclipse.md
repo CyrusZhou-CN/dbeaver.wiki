@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Opening workspace in Eclipse](#opening-workspace-in-eclipse)
+- [Running and Debugging in Eclipse](#running-and-debugging-in-eclipse)
+- [Sources structure](#sources-structure)
+- [Notes](#notes)
+  - [Include plugins in the debug info](#include-plugins-in-the-debug-info)
+  - [Troubleshooting](#troubleshooting)
+<!-- END doctoc -->
+
 DBeaver is an [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) application.  
 It consists of a set of Eclipse plugins, features, and products.
 
@@ -74,7 +84,7 @@ If the product will not start with the `No application id has been found` error,
 
 That is it.
 
-## Sources structure:
+## Sources structure
 - `docs` - some documentations (mostly outdated)
 - `features` - feature descriptors. Does not contain any source code. Used to structurize the product plugins/dependencies.
 - `bundles` - very base plugins (like utils)
@@ -86,10 +96,10 @@ That is it.
   - `org.jkiss.dbeaver.ext.*` - DBeaver extensions
 - `product` - the final products (standalone and Eclipse plugin) configuration.
 
-## Notes:
+## Notes
 Everything above covers the Community Edition version.  
 
-### Include plugins in the debug info.
+### Include plugins in the debug info
 
 Sometimes your plugins may depend on other plug-ins that are not included in the DBeaver.product.launch file.
 You can check it Debug Configurations->Plug-ins tab with the button "Validate Plug-ins".

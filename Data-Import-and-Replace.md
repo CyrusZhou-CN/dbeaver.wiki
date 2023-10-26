@@ -1,5 +1,17 @@
-## Data Import and Replace.
-Sometimes there are situations when you want to ignore the current primary key value when importing into a table.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Which databases support replace and insert methods?](#which-databases-support-replace-and-insert-methods?)
+  - [MySQL](#mysql)
+  - [SQLite](#sqlite)
+  - [PostgreSQL](#postgresql)
+  - [FireBird](#firebird)
+  - [Oracle](#oracle)
+<!-- END doctoc -->
+
+## Overview
+Sometimes there are situations when you want to ignore the current primary key/unique value when importing into a table.
+
 Some databases have syntax constructs in addition to the INSERT INTO that may help.
 
 The choice of the replacement method is in the import settings - in "Data load settings". 
@@ -59,7 +71,7 @@ If we set the "REPLACE INTO" method in the settings, the result of the insert wi
 
 There will be no insertion errors, the first three lines will be replaced and the fourth to sixth lines will be added to the table.
 
-## Which databases support replace/insert methods?
+## Which databases support replace and insert methods?
 
 ### MySQL
 <a href="https://dev.mysql.com/doc/refman/8.0/en/insert.html">INSERT IGNORE</a> and <a href="https://dev.mysql.com/doc/refman/8.0/en/replace.html">REPLACE INTO</a>

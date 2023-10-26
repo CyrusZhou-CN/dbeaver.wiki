@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Inline Editing](#inline-editing)
+- [Cell Editor](#cell-editor)
+- [Adding, Copying and Deleting Rows](#adding-copying-and-deleting-rows)
+- [Copying and Pasting Cells](#copying-and-pasting-cells)
+- [Defining Virtual Keys](#defining-virtual-keys)
+<!-- END doctoc -->
+
 You can do inline editing (see the _Inline Editing_ section below) as well as open the content of a cell in a separate editor (see the _Cell Editor_ section below). 
 
 When you make any changes to the data and save them using the steps described in this section, the changes will apply to the database itself. Prior to saving the changes, you can preview the SQL script that the system sends to the database to apply the changes there. To see the SQL script, after making changes and before saving or discarding them, click the **Script** button (![](images/ug/Script-button.png)) in the bottom toolbar. The Preview Changes window opens, in which you can only view the SQL script and copy it, if necessary:
@@ -46,7 +55,7 @@ To save any such changes, click the **Save** button (![](images/ug/Save-button-D
 
 NOTE: Some of these buttons may be disabled and may not work if you are using a read-only connection, connecting to a read-only database or if you see the result of a complex query, such as joining two or more tables.
 
-## Copying/Pasting Cells
+## Copying and Pasting Cells
 
 To copy the content of one or several cells to the clipboard in the TAB-delimited format, press <kbd>Ctrl+C</kbd> or right-click the cell or cell selection and click **Copy** on the context menu.  Then you can paste the copied selection into a spreadsheet editor (similar to Excel).
 

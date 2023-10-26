@@ -1,4 +1,14 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Possible settings](#possible-settings)
+- [Using the keytab file](#using-the-keytab-file)
+- [Using kinit](#using-kinit)
+- [Using a password](#using-a-password)
+- [Extra options](#extra-options)
+- [Oracle](#oracle)
+<!-- END doctoc -->
 
 Databases that support this feature:
 - Cockroach

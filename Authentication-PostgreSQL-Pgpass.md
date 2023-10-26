@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Settings](#settings)
+  - [Override host](#override-host)
+<!-- END doctoc -->
+
 ## Overview
 
 DBeaver is fully compatible with the PgPass authentication method, offering you a secure way to access your

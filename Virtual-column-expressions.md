@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Expression language](#expression-language)
+- [Column values](#column-values)
+- [Standard functions](#standard-functions)
+  - [math](#math)
+  - [geo](#geo)
+  - [content](#content)
+<!-- END doctoc -->
+
 ## Expression language
 
 ![](images/ug/grid_virtual_column_create.png)

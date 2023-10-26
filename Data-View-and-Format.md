@@ -1,4 +1,20 @@
-## Grid vs. Plain Text Views
+<!-- START doctoc -->
+#### Table of contents
+- [Grid vs Plain Text Views](#grid-vs-plain-text-views)
+- [Table vs Record Views](#table-vs-record-views)
+- [Rows Coloring](#rows-coloring)
+  - [Value range and gradient](#value-range-and-gradient)
+  - [Using regex](#using-regex)
+- [Coloring by Data Types](#coloring-by-data-types)
+- [Transforming Data Presentation](#transforming-data-presentation)
+- [Structuring Complex Data Types](#structuring-complex-data-types)
+- [Configuring Numeric and Time Data Formats](#configuring-numeric-and-time-data-formats)
+- [Configuring Boolean presentation](#configuring-boolean-presentation)
+  - [Text-based presentation](#text-based-presentation)
+  - [Icon-based presentation](#icon-based-presentation)
+<!-- END doctoc -->
+
+## Grid vs Plain Text Views
 
 You can switch between two data presentations in SE version and four presentations in EE version. Pressing <kbd>CTRL+~</kbd> switches available presentations in turn.
 * To see the data in a grid view, similar to an Excel spreadsheet, click the **Grid** button (![](images/ug/Grid-button.png)) on the bottom toolbar of the editor.
@@ -6,7 +22,7 @@ You can switch between two data presentations in SE version and four presentatio
 * To switch to JSON view (available in EE version only for MongoDB documents and JSON tables), click **JSON** on the toolbar.
 * To switch to XML view (available in EE version only for XML tables), click **XML** on the toolbar.
 
-## Table vs. Record Views
+## Table vs Record Views
 
 The table view is a standard table (Excel-like) in which columns are vertical and rows are horizontal. This view is the default one. If you click the **Record** button in the bottom toolbar of the editor (![](images/ug/Record-button.png)), or press <kbd>Tab</kbd>, or right-click a cell and then click **Layout -> Record** on the context menu, the rows and columns switch positions. The columns will appear as rows, and the rows will be hidden in one **Value** column which will show only one row of data. The column headers will shift from the top of the table to its left side:    
 ![](images/ug/Record-view.png)  
@@ -33,7 +49,7 @@ Here, you can define multiple conditions for single column using rich set of pre
 
 Operators work as you may expect. Note that they're executed on the client-side, that means no extra queries are made in order to apply colors.
 
-### Value range / Gradient
+### Value range and gradient
 
 Value range allows you to paint your rows with gradient that fades from first value to second value:
 
@@ -74,7 +90,7 @@ NOTE: For URL format, the resulting cell provides a link to the URL in a browser
 
 To roll back the changes to the default format, right-click any cell in the column, and on the context menu, click **View/Format -> View as -> Default**.
 
-## Structurizing Complex Data Types
+## Structuring Complex Data Types
 For complex data types (that themselves represent a structure), such as objects, structures and arrays, DBeaver provides a tool for breaking them into columns:
 
 ![](images/ug/Structurize.png)

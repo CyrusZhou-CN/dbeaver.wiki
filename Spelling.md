@@ -1,4 +1,14 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Usage](#usage)
+- [Settings](#settings)
+  - [Activation](#activation)
+  - [Options](#options)
+  - [Custom Dictionaries](#custom-dictionaries)
+  - [Advanced Settings](#advanced-settings)
+<!-- END doctoc -->
 
 DBeaver's spelling function is a feature designed to detect spelling errors. It allows you to change the incorrect words, upload custom dictionaries in any language and it provides you with advanced options for a more refined text management experience.
 

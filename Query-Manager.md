@@ -1,3 +1,8 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Query Manager Properties](#query-manager-properties)
+<!-- END doctoc -->
+
 Query Manager is a view that shows the history of all SQL queries that DBeaver has executed during the current session.
 
 **Note DBeaver saves query history after restarting only in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions.**

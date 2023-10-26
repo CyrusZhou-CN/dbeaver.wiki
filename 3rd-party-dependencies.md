@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+
+
+
+
+<!-- END doctoc -->
+
 Besides the base [Eclipse](https://www.eclipse.org/) platform DBeaver uses the following components:
 
 - [JSch](http://www.jcraft.com/jsch/) – Java Secure Channel library (SSH tunnels support)

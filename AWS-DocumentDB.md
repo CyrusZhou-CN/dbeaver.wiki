@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Connections](#connections)
+- [Queries](#queries)
+<!-- END doctoc -->
+
 
 AWS DocumentDB is based on the [[MongoDB]] engine.  
 It has several minor differences in the query processing and network configuration.  

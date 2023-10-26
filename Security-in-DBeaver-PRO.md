@@ -2,14 +2,24 @@ The level of security is one of the key questions for enterprises, and the DBeav
 
 This article briefly describes the most important security options available in DBeaver PRO.
 
+<!-- START doctoc -->
+#### Table of contents
 - [Changing database password](#changing-database-password)
 - [Password protection for Projects](#password-protection-for-projects)
+  - [Master password for all your Projects](#master-password-for-all-your-projects)
+  - [Password for one project](#password-for-one-project)
 - [Secure authentication](#secure-authentication)
+  - [Kerberos support](#kerberos-support)
+  - [SSO authentication](#sso-authentication)
 - [Predefined connections](#predefined-connections)
-- [User roles and permissions](#users-roles-and-permissions)
-- [Centralized updates](#centralized-automatic-updates)
+  - [Connections import](#connections-import)
+  - [Read-only connections](#read-only-connections)
+- [Users roles and permissions](#users-roles-and-permissions)
+  - [Configuring preferences](#configuring-preferences)
+  - [Roles in Team Edition](#roles-in-team-edition)
+- [Centralized automatic updates](#centralized-automatic-updates)
 - [License management](#license-management)
-
+<!-- END doctoc -->
 
 ## Changing database password
 

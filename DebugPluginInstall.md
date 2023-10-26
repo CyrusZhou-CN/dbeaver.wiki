@@ -1,4 +1,9 @@
-## !!! This is an outdated article. Debug plugin has been included in the DBeaver CE distribution since version 5.1 !!!
+<!-- START doctoc -->
+#### Table of contents
+- [Installing Debug plugin in DBeaver CE](#installing-debug-plugin-in-dbeaver-ce)
+<!-- END doctoc -->
+
+**Note**: This is an outdated article. Debug plugin has been included in the DBeaver CE distribution since version 5.1.
 
 
 # Installing Debug plugin in DBeaver CE

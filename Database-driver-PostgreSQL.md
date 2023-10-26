@@ -17,17 +17,19 @@ DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL 
 
 ![](images/database/postgresql/postgre-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
-  - [PostgreSQL's connection settings](#postgresql-connection-settings)
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [PostgreSQL connection settings](#postgresql-connection-settings)
     - [Connection details](#connection-details)
   - [PostgreSQL driver properties](#postgresql-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering PostgreSQL with DBeaver](#powering-postgresql-with-dbeaver).
+- [Powering PostgreSQL with DBeaver](#powering-postgresql-with-dbeaver)
   - [PostgreSQL database objects](#postgresql-database-objects)
   - [PostgreSQL Features in DBeaver](#postgresql-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 
@@ -86,7 +88,7 @@ options for adjusting the **Navigator View**, setting up **Security measures**, 
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide
 - [Filters Settings Guide](Configure-Filters)

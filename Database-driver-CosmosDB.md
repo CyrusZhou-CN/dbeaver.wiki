@@ -8,6 +8,16 @@ our [Database Connection](Connect-to-Database) article.
 CosmosDB is similar to MongoDB in many ways, and DBeaver's support for CosmosDB includes collections browsing, data
 viewing, and SQL queries execution. For a detailed guide, refer to the [MongoDB article](MongoDB).
 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [Secure Connection Configurations](#secure-connection-configurations)
+- [Differences between CosmosDB and MongoDB in DBeaver](#differences-between-cosmosdb-and-mongodb-in-dbeaver)
+  - [Session Manager](#session-manager)
+  - [Azure Connection](#azure-connection)
+<!-- END doctoc -->
+
 ## Setting Up
 
 Setting up CosmosDB in DBeaver is also similar to setting up MongoDB.

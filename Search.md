@@ -1,7 +1,9 @@
-DBeaver provides:
-* [File search](File-Search) (search among file contents)
-* [Database full-text search](DB-Full-Text-Search)
-* [Database metadata search](DB-Metadata-Search)
+<!-- START doctoc -->
+#### Table of contents
+- [Search View](#search-view)
+- [Search History](#search-history)
+<!-- END doctoc -->
+
 
 To use search, click the Search button on the main toolbar:
 

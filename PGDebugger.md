@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Prerequisites for Debugging](#prerequisites-for-debugging)
+- [Installation](#installation)
+  - [PostgreSQL 12 on Ubuntu based distros](#postgresql-12-on-ubuntu-based-distros)
+  - [Installation from source code](#installation-from-source-code)
+- [Running debugger in the DBeaver interface](#running-debugger-in-the-dbeaver-interface)
+<!-- END doctoc -->
+
 ## Prerequisites for Debugging
 To enable interactive debugging of PL/pgSQL procedures on a Postgres server, you need to use the _plugin_debugger_. 
 The _plugin_debugger_ is a typical interactive debugger delivered as an extension. 
@@ -12,7 +21,7 @@ The debugger provides the required server API for debugging PL/SQL procedures wi
 
 ## Installation
 
-### PostgreSQL 12 on Ubuntu-based distros
+### PostgreSQL 12 on Ubuntu based distros
 If you happen to have a PostgreSQL 12 installed via _apt_, then the procedure is quite straightforward:
 ```
 sudo apt install postgresql-12-pldebugger

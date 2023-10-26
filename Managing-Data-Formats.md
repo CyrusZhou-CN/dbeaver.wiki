@@ -1,3 +1,18 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Data Format Profiles](#data-format-profiles)
+- [Changing Data Formats](#changing-data-formats)
+  - [Locale](#locale)
+  - [Native Date and Time Mode](#native-date-and-time-mode)
+  - [Data Type Format](#data-type-format)
+    - [Date](#date)
+    - [Time](#time)
+    - [Timestamp](#timestamp)
+    - [Numbers](#numbers)
+- [Restoring Default Data Formats](#restoring-default-data-formats)
+- [Datasource Settings](#datasource-settings)
+<!-- END doctoc -->
+
 The DBeaver formatting functions allow you to set up database locale and change datasource format settings. This feature can be very useful, for example, for database migration. 
 
 To change the data format settings use the option Window -> Preferences in main menu.
@@ -32,14 +47,14 @@ To delete a data format profile press the **Manage Profiles** button, then in th
 
 The following groups of data format settings can be adjusted:
 
-### **Locale**
+### Locale
 
 ![](images/ug/DataFormatting_LocaleSettings.png)
 
 To define this setting select a language, country and variant if available.
 
 
-### Native Date/Time Mode
+### Native Date and Time Mode
 
 ![](images/ug/DataFormatting_NativeSettings.png)
 

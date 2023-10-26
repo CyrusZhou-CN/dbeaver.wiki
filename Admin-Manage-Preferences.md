@@ -2,6 +2,26 @@
 
 This guide describes how to set up an application preferences through configuration files without even booting it up.
 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Locating preference files](#locating-preference-files)
+  - [Importing and Exporting workspace configuration](#importing-and-exporting-workspace-configuration)
+  - [Reading and modifying preference files](#reading-and-modifying-preference-files)
+- [Preferences](#preferences)
+  - [Default navigator view for new connections](#default-navigator-view-for-new-connections)
+  - [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
+  - [Default transaction settings](#default-transaction-settings)
+  - [Metadata settings](#metadata-settings)
+  - [Query manager settings](#query-manager-settings)
+  - [Database Navigator settings](#database-navigator-settings)
+  - [Error Logs settings](#error-logs-settings)
+  - [User Interface settings](#user-interface-settings)
+  - [SQL Editor settings](#sql-editor-settings)
+  - [Data Editor settings](#data-editor-settings)
+- [Drivers settings](#drivers-settings)
+<!-- END doctoc -->
+
 ### Locating preference files
 
 Preference files have the extension `.prefs` and can be found in the [workspace](Workspace-Location) directory under the
@@ -32,20 +52,7 @@ Preference files consist of key-value pairs glued together with `=` and separate
 # file org.jkiss.dbeaver.test.prefs
 some.key=value1
 some.other.key=value2
-```  
-
-### Table of contents:
-* [Default navigator view for new connections](#default-navigator-view-for-new-connections)
-* [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
-* [Default transaction settings](#default-transaction-settings)
-* [Metadata settings](#metadata-settings)
-* [Query manager settings](#query-manager-settings)
-* [Database Navigator settings](#database-navigator-settings)
-* [Error Logs settings](#error-logs-settings)
-* [User Interface settings](#user-interface-settings)
-* [SQL Editor settings](#sql-editor-settings)
-* [Data Editor settings](#data-editor-settings)
-* [Drivers settings](#drivers-settings)
+```
 
 ## Preferences
 

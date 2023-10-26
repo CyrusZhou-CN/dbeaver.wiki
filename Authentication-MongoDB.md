@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Settings](#settings)
+<!-- END doctoc -->
+
 ## Overview
 
 DBeaver is fully compatible with the MongoDB authentication method, offering you a secure way to access

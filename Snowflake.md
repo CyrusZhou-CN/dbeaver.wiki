@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Connecting to the Snowflake database.](#connecting-to-the-snowflake-database.)
+- [Authentication](#authentication)
+  - [Database](#database)
+  - [Private key](#private-key)
+  - [SSO Browser](#sso-browser)
+  - [DBeaver Profile](#dbeaver-profile)
+- [Metadata](#metadata)
+<!-- END doctoc -->
+
 You can read more about the Snowflake database in the Snowflake [documentation](https://docs.snowflake.com/).
 
 ## Connecting to the Snowflake database.
@@ -30,9 +41,9 @@ Save password | Saves the user/password information in the local DBeaver configu
 Role | Role for connection | SYS
 Authenticator | Authenticator parameter/option | https://<okta_account_name>.okta.com
 
-### Private key <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+### Private key
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Parameter | Description | Example
 ----|-----|----
@@ -42,9 +53,8 @@ Key Password | Private key password | *****
 Save password | Saves the user/password information in the local DBeaver configuration |
 Role | Role for connection | SYS
 
-### SSO (Browser) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+### SSO Browser
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Connection with the help of an external browser will be used.
 
@@ -53,7 +63,7 @@ Parameter | Description | Example
 Username| Database user name | ADMIN
 Role | Role for connection | SYS
 
-### DBeaver Profile <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+### DBeaver Profile
 
 You can use preconfigured connection profile here.
 

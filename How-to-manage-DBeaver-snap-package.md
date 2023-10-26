@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Install and Update](#install-and-update)
+- [Managing snap interfaces](#managing-snap-interfaces)
+<!-- END doctoc -->
+
 ## Install and Update
 
 To download the dbeaver-ce snap package, run the following command:

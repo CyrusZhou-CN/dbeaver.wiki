@@ -1,4 +1,21 @@
-## Localization (i18n + l10n)
+<!-- START doctoc -->
+#### Table of contents
+- [Localization](#localization)
+  - [Environment setup](#environment-setup)
+  - [Localizing tools](#localizing-tools)
+    - [Eclipse IDE](#eclipse-ide)
+    - [Intellij IDEA Community](#intellij-idea-community)
+  - [Contribution](#contribution)
+  - [Push your changes](#push-your-changes)
+  - [Properties](#properties)
+  - [Important notice](#important-notice)
+  - [Testing your changes](#testing-your-changes)
+  - [Pull request guidelines](#pull-request-guidelines)
+  - [Localization proposals](#localization-proposals)
+  - [Changing user interface language](#changing-user-interface-language)
+<!-- END doctoc -->
+
+## Localization
 
 DBeaver uses the standard properties-based i18n model.
 All translatable resources reside in the *.properties file. Each plugin (bundle) has its own set of resources.

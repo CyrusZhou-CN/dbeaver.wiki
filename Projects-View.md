@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Project Structure](#project-structure)
+- [Toolbar and View Menu](#toolbar-and-view-menu)
+  - [View Menu items](#view-menu-items)
+  - [Context Menu](#context-menu)
+    - [Special Actions](#special-actions)
+<!-- END doctoc -->
+
 ### Overview
 
 You might need to classify and group database connections into projects. Projects store objects related not to a

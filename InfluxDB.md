@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Connecting to Influx Server](#connecting-to-influx-server)
+- [Browsing InfluxDB schema](#browsing-influxdb-schema)
+- [Executing InfluxQL](#executing-influxql)
+- [Executing Flux](#executing-flux)
+  - [Query example](#query-example)
+<!-- END doctoc -->
+
 ### Overview
 
 DBeaver EE supports InfluxDB schema browser, data viewer and InfluxQL queries execution.  
@@ -21,12 +31,14 @@ Instead of tables InfluxDB has <a href="https://docs.influxdata.com/influxdb/v1.
 
 ![](images/database/influxdb/inflixdb-schema.png)
 
-### Executing InfluxQL (versions < 2)
+### Executing InfluxQL 
+**versions lower than 2**
 <a href="https://docs.influxdata.com/influxdb/v1.6/query_language/">InfluxQL</a> is a query language similar to SQL.  
 DBeaver fully supports all InfluxQL statements. Query results are presented as grid or as graphs:  
 ![](images/database/influxdb/inflixdb-ql.png)
 ![](images/database/influxdb/inflixdb-ql2.png)
-### Executing Flux (versions > 2)
+### Executing Flux 
+**versions higher than 2**
 <a href="https://docs.influxdata.com/flux/v0.x/get-started/">Flux</a> is a query language that is used in the new versions of Influx. It is not similar to InfluxQL and doesn't use SQL syntax.
 #### Query example 
 ```

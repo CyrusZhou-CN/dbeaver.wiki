@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Scrolling Results Page](#scrolling-results-page)
+- [Data Rows](#data-rows)
+- [History](#history)
+- [Navigate Foreign Keys and Referencing Tables](#navigate-foreign-keys-and-referencing-tables)
+- [Navigation Links](#navigation-links)
+<!-- END doctoc -->
+
 ## Scrolling Results Page
 
 If the result set has many rows, you can scroll the results page. To learn how many rows the data table contains, click the **Calculate total row count** button in the bottom toolbar. The number of rows appears in a status field next to the button: ![](images/ug/Calculate-rows-button.png). Alternatively, you can right-click a cell in the table and then click **Navigate -> Row Count** on the context menu.
@@ -31,7 +40,7 @@ DBeaver remembers the history of actions such as applying filters to data, openi
 
 Hovering over these buttons displays the names of the tables or filtered views saved in the history. 
 
-## Navigate Foreign Keys / Referencing Tables
+## Navigate Foreign Keys and Referencing Tables
 
 You can navigate with foreign keys or reference tables – those that reference the current table.
 To open a referencing table, press <kbd>Ctrl+1</kbd> or right-click the cell and click **Navigate->Referencing tables->[table name]**:

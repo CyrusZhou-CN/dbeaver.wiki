@@ -10,16 +10,18 @@ as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through
 
 ![](images/database/oracle/oracle-driver.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
   - [Oracle connection settings](#oracle-connection-settings)
     - [Connection details](#connection-details)
   - [Oracle driver properties](#oracle-driver-properties)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering Oracle with DBeaver](#powering-oracle-with-dbeaver).
+- [Powering Oracle with DBeaver](#powering-oracle-with-dbeaver)
   - [Oracle database objects](#oracle-database-objects)
   - [Oracle Features in DBeaver](#oracle-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 
@@ -79,7 +81,7 @@ options for adjusting the **Navigator View**, setting up **Security** measures, 
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide
 - [Filters Settings Guide](Configure-Filters)

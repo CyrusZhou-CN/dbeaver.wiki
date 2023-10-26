@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Settings](#settings)
+<!-- END doctoc -->
+
 ### Overview
 
 DBeaver includes support for LDAP Mechanism authentication, an additional secure method to connect to your [Teradata](Database-driver-Teradata) databases.

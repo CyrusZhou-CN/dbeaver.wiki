@@ -1,3 +1,4 @@
+<!-- DOCTOC SKIP -->
 #### DBeaver Desktop Documentation
 
 #### General User Guide

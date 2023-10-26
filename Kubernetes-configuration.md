@@ -1,4 +1,11 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Setting up Kubernetes](#setting-up-kubernetes)
+  - [Kubectl settings](#kubectl-settings)
+  - [Testing port forwarding](#testing-port-forwarding)
+<!-- END doctoc -->
 
 In some scenarios, you may need to interact with databases that are part of a Kubernetes cluster. DBeaver offers a way
 to configure Kubernetes settings to facilitate this. Before proceeding, ensure that you meet the following
@@ -7,12 +14,6 @@ prerequisites:
 - You must have the [kubectl](https://kubernetes.io/docs/tasks/tools/) tool installed on your local machine.
 - You need a Kubernetes [configuration file](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/).
   Use the local one or consult your administrator for access.
-
-## Table of contents
-
-* [Setting up Kubernetes](#setting-up-kubernetes)
-  * [Kubectl settings](#kubectl-settings)
-  * [Testing port forwarding](#testing-port-forwarding)
   
 
 ## Setting up Kubernetes

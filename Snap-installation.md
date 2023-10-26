@@ -1,3 +1,8 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Installation](#installation)
+<!-- END doctoc -->
+
 ## Installation 
 
 For install _dbeaver-ce_ snap package with stable release (stable by default):

@@ -1,11 +1,12 @@
-#### Table of Contents
-
+<!-- START doctoc -->
+#### Table of contents
 - [Overview](#overview)
 - [Opening the Background Tasks View](#opening-the-background-tasks-view)
 - [Utilizing the Background Tasks View](#utilizing-the-background-tasks-view)
 - [Task management](#task-management)
   - [Canceling a Task](#canceling-a-task)
   - [Removing all finished operations](#removing-all-finished-operations)
+<!-- END doctoc -->
 
 ### Overview
 

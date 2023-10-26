@@ -1,3 +1,24 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Value Viewer](#value-viewer)
+  - [Dictionary handling in Value Viewer](#dictionary-handling-in-value-viewer)
+    - [Working with dictionaries](#working-with-dictionaries)
+    - [Preferences Settings for dictionaries](#preferences-settings-for-dictionaries)
+- [Metadata Panel](#metadata-panel)
+- [Calc Panel](#calc-panel)
+- [Grouping Panel](#grouping-panel)
+  - [Function management in the Grouping panel](#function-management-in-the-grouping-panel)
+    - [Adding a function](#adding-a-function)
+    - [Removing a function](#removing-a-function)
+  - [Column management in the Grouping panel](#column-management-in-the-grouping-panel)
+    - [Adding a column](#adding-a-column)
+    - [Removing a column](#removing-a-column)
+  - [Additional settings](#additional-settings)
+    - [Default sorting](#default-sorting)
+    - [Show duplicates only](#show-duplicates-only)
+- [References panel](#references-panel)
+<!-- END doctoc -->
+
 Panels provide additional space in the [Data editor](Data-Editor) in which you can manipulate data. The panels are handy if you work with complex types (structures, arrays), long text data, or BLOBs. Panels appear as tabs in an additional pane in the right hand side of the Data tab:
 
 ![](images/ug/Panels.png)

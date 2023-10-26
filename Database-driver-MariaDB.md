@@ -8,17 +8,19 @@ DBeaver interacts with the MariaDB server using a specific driver, it supports a
 
 ![](images/database/mariadb/mariadb-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
-  - [MariaDB's connection settings](#mariadb-connection-settings)
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [MariaDB connection settings](#mariadb-connection-settings)
     - [Connection details](#connection-details)
   - [MariaDB driver properties](#mariadb-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering MariaDB with DBeaver](#powering-mariadb-with-dbeaver).
+- [Powering MariaDB with DBeaver](#powering-mariadb-with-dbeaver)
   - [MariaDB database objects](#mariadb-database-objects)
   - [MariaDB Features in DBeaver](#mariadb-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 

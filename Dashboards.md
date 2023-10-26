@@ -1,3 +1,29 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Managing Dashboards Panel](#managing-dashboards-panel)
+  - [Opening Dashboard Panel](#opening-dashboard-panel)
+  - [Adding Dashboards](#adding-dashboards)
+  - [Removing Dashboards](#removing-dashboards)
+  - [Resetting Dashboards](#resetting-dashboards)
+  - [Changing Dashboard Representation](#changing-dashboard-representation)
+  - [Adjusting Dashboard Configuration](#adjusting-dashboard-configuration)
+  - [Setting Connection Preferences](#setting-connection-preferences)
+  - [Detaching Dashboards](#detaching-dashboards)
+  - [Changing Dashboard View](#changing-dashboard-view)
+  - [Copying Dashboards to Clipboard](#copying-dashboards-to-clipboard)
+  - [Saving Dashboards](#saving-dashboards)
+  - [Printing Dashboards](#printing-dashboards)
+  - [Zooming](#zooming)
+- [Managing Dashboards](#managing-dashboards)
+  - [Creating Dashboards](#creating-dashboards)
+    - [To create a dashboard from scratch](#to-create-a-dashboard-from-scratch)
+    - [To create a dashboard from a template](#to-create-a-dashboard-from-a-template)
+  - [Editing Dashboards](#editing-dashboards)
+    - [To edit dashboard's configuration](#to-edit-dashboard's-configuration)
+  - [Deleting Dashboards](#deleting-dashboards)
+    - [To delete a dashboard](#to-delete-a-dashboard)
+<!-- END doctoc -->
+
 **Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of connections and other important KPIs associated with a single database connection. To learn more about database connections, see [Database Connections](Database-Connections).
 
 By default, DBeaver is delivered with a number of predefined sets of dashboards for such data bases as PostgreSQL, MySQL, Oracle and Exasol. Custom dashboards are also supported. To learn more about custom dashboards, see the Managing Dashboards section below.
@@ -98,7 +124,7 @@ Parameter|Description
 
 **Note:** Predefined dashboards are read-only and cannot be re-configured, but you can copy them and use them templates to create new dashboards with any query and other settings. To learn about creating new dashboards, see the Managing Dashboards section. 
 
-## Setting Connection Prefereces
+## Setting Connection Preferences
 
 By default, if there is no active connection to the database and you open its dashboards panel, all the dashboards on the panel will be empty.
 
@@ -159,7 +185,7 @@ You can extend the list of predefined default dashboards by creating your own cu
 
 You can create a new custom dashboard either from scratch or from any existing dashboards. 
 
-### To create a dashboard from scratch:
+### To create a dashboard from scratch
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel toolbar.
 2. In the opened dialog box click the **Manage...** button.
@@ -168,7 +194,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 ![](images/ug/dashboards/New_dashboard_from_scratch.png)
 
-### To create a dashboard from a template:
+### To create a dashboard from a template
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel toolbar.
 2. In the opened dialog box click the **Manage...** button.
@@ -183,7 +209,7 @@ If you need to change the dashboard's name , ID or any other configurational set
 
 **Note:** Only custom dashboards can be edited, predefined dashboards are read-only, but you can use them as templates and create a custom dashboard whose parameters will be editable. To learn how to create dashboards from templates, see [Creating Dashboards](Dashboards#creating-dashboards).
 
-### To edit dashboard's configuration:
+### To edit dashboard's configuration
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel toolbar.
 2. In the opened dialog box click the **Manage...** button.
@@ -198,7 +224,7 @@ If you need to change the dashboard's name , ID or any other configurational set
 
 If you want to delete a dashboard, follow the steps described below.
 
-### To delete a dashboard:
+### To delete a dashboard
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel toolbar.
 2. In the opened dialog box click **Manage...** dashboards.

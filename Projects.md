@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Creating Project](#creating-project)
+- [Deleting Project](#deleting-project)
+<!-- END doctoc -->
+
 The [Projects view](Projects-View) allows the creation of new projects as well as renaming and deleting projects that are not active.
 NOTE: You cannot rename or delete a project that is set as active. 
 

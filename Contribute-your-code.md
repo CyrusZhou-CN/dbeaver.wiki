@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Create pull requests](#create-pull-requests)
+  - [Pull request guidelines](#pull-request-guidelines)
+- [Can I fix a bug by myself?](#can-i-fix-a-bug-by-myself?)
+- [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
+- [Code guidelines](#code-guidelines)
+- [Code style](#code-style)
+<!-- END doctoc -->
+
 ## Create pull requests
 
 Before creating a pull request, you should create a ticket on our issue tracker. You can leave a 

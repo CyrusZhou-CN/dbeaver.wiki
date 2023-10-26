@@ -1,3 +1,8 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Using UNIX shell](#using-unix-shell)
+<!-- END doctoc -->
+
 DBeaver uses tycho-surefire to run JUnit tests in the OSGi environment. This fact may slightly complicate the process of writing and running unit tests for DBeaver. Let's take a look at possible ways to do that.
 
 ### Using UNIX shell

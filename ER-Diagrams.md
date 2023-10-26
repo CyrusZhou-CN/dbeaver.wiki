@@ -1,3 +1,21 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Selection of Elements in Diagrams](#selection-of-elements-in-diagrams)
+- [Structure Adjustment](#structure-adjustment)
+- [View Adjustment](#view-adjustment)
+- [Refresh](#refresh)
+- [Notes](#notes)
+- [Search in Diagram Entities](#search-in-diagram-entities)
+- [Bindings](#bindings)
+  - [Navigation and selection](#navigation-and-selection)
+  - [Table Manipulation](#table-manipulation)
+  - [Focus](#focus)
+  - [Other Functions](#other-functions)
+- [Diagram Export](#diagram-export)
+- [Diagram Printing](#diagram-printing)
+- [Settings](#settings)
+<!-- END doctoc -->
+
 ER diagrams appear on the rightmost tab of the [Database Object Editor](Database-Object-Editor):
 
 ![](images/ug/ER-Diagrams-Editor.png)
@@ -60,19 +78,19 @@ To remove the filter, click the cross icon next to the search field.
 
 ## Bindings
 
-### Navigation and selection:
+### Navigation and selection
 
 * Use `ARROWS` to navigate between tables.
 * Press `SHIFT`|`⇧` + `ARROWS` to select multiple tables.
 * Press `CTRL`|`⌃` + `ARROWS` to select additional tables using `SPACEBAR`.
 * Press `SPACEBAR` to select the current table.
 
-### Table Manipulation:
+### Table Manipulation
 * Press `.` (period) to change the mode to move/resize tables, then use `ARROWS` and `ENTER`|`↩` to move/resize tables.
 
 Note: To use this feature on macOS, you may need to enable accessibilitу permissions for DBeaver. This can be done in `System Preferences —> Security & Privacy —> Accessibility`.
 
-### Focus:
+### Focus
 
 * Press `ENTER`|`↩` to focus on attributes in the table.
 * Press `BACKSPACE`|`⌫` to leave the focus.
@@ -82,7 +100,7 @@ Note: To use this feature on macOS, you may need to enable accessibilitу permis
 * Press `ALT/FN + 3`|`⌥/FN + 3` to focus/open the outline.
 * Press `ALT/FN + 4`|`⌥/FN + 4` to focus on the parameter view.
 
-### Other Functions:
+### Other Functions
 
 * Press `CTRL + SHIFT + ENTER` |`⌃ + SHIFT + ↩` to open the selected table diagram.
 

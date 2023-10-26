@@ -1,11 +1,15 @@
-Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data between tables in the same or to different databases.
-
-- [Export data](#export-data) 
+<!-- START doctoc -->
+#### Table of contents
+- [Export data](#export-data)
 - [Import data](#import-data)
-  - [Importing from CSV](#importing-data-from-csv-file) 
-  - [Importing from Excel](#importing-data-from-excel-file) 
-  - [Importing from XML](#importing-data-from-xml-file) 
-  - [Importing from database table](#importing-data-from-the-database-table) 
+  - [Importing data from CSV file](#importing-data-from-csv-file)
+  - [Importing data from Excel file](#importing-data-from-excel-file)
+    - [Additional features](#additional-features)
+  - [Importing data from XML file](#importing-data-from-xml-file)
+  - [Importing data from the database table](#importing-data-from-the-database-table)
+<!-- END doctoc -->
+
+Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data between tables in the same or to different databases.
 
 **Note:** The data transfer operation runs in the background, allowing you to continue working with your database during the export or import process. However, try to avoid changing data in the tables that have been selected for export or import until the process is complete.
 
@@ -99,7 +103,7 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
 
 ### Importing data from Excel file
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1) Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.

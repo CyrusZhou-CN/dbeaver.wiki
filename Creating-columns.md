@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Create](#create)
+  - [Saving changes](#saving-changes)
+- [Modify](#modify)
+- [Delete](#delete)
+- [Restrictions](#restrictions)
+<!-- END doctoc -->
+
 As you delve deeper into the intricacies of table structures, understanding columns and their functionalities becomes
 crucial. In DBeaver, columns are fundamental components of tables, which in turn are housed within databases. Before you
 can create columns, you must first establish a [database](Connect-to-Database) and a [table](New-Table-Creation).

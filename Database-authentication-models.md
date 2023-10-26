@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [PgPass](#pgpass)
+- [Kerberos](#kerberos)
+- [Oracle Wallet](#oracle-wallet)
+- [Oracle OS auth](#oracle-os-auth)
+- [Oracle native database auth](#oracle-native-database-auth)
+- [AWS IAM auth](#aws-iam-auth)
+<!-- END doctoc -->
+
 DBeaver supports many different authentication models for different databases.
 The default authentification model is `native` - it needs a user name and password which are used to authenticate at the remote database server.
 
@@ -12,7 +22,7 @@ Parameter | Description
 ---|---
 Model ID | postgres_pgpass
 
-### Kerberos <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+### Kerberos
 
 Parameter | Description
 ---|---
@@ -25,7 +35,7 @@ krb5.keytab_path | Keytab file path
 krb5.use_kinit | Force kinit utulity usage
 krb5.kdc_over_tcp | Force TCP/IP protocol usage (UDP is used by default)
 
-### Oracle Wallet <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+### Oracle Wallet
 
 Oracle Wallet authentication
 
@@ -51,7 +61,7 @@ Parameter | Description
 Model ID | oracle_native
 
 
-### AWS IAM auth <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+### AWS IAM auth
 
 AWS IAM authentication
 

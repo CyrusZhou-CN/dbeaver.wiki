@@ -1,4 +1,11 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Supported Databases](#supported-databases)
+- [Using Liquibase in DBeaver](#using-liquibase-in-dbeaver)
+- [Additional Resources](#additional-resources)
+<!-- END doctoc -->
 
 DBeaver integrates with Liquibase, an open-source tool that helps you track, manage, and apply database changes.
 

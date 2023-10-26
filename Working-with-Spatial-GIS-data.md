@@ -1,3 +1,18 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Spatial data viewer](#spatial-data-viewer)
+  - [Differentiating data on the map](#differentiating-data-on-the-map)
+  - [Tile layer management](#tile-layer-management)
+  - [Defining custom tile layer](#defining-custom-tile-layer)
+- [Viewing string or binary data from any Database on a map](#viewing-string-or-binary-data-from-any-database-on-a-map)
+- [Labels on a map](#labels-on-a-map)
+- [Copying the viewport area](#copying-the-viewport-area)
+- [Additional features](#additional-features)
+  - [Copying coordinates](#copying-coordinates)
+  - [Miscellaneous buttons](#miscellaneous-buttons)
+  - [Viewing Curve Geometries](#viewing-curve-geometries)
+<!-- END doctoc -->
+
 Spatial data, often represented as either geometric or geographical values, can be visualized on a map or graph. A
 geometric object is typically composed of a sequence of points that define its shape. For a more comprehensive
 understanding of spatial data, you can refer to this  [detailed explanation](https://en.wikipedia.org/wiki/Spatial_database).
@@ -81,7 +96,7 @@ between the data.
 **Tip**: Once the labels are enabled, the button's name changes to **Hide labels**, allowing you to easily toggle the display of
 labels on the map.
 
-## Copying the viewport/selection bounds
+## Copying the viewport area
 
 DBeaver's spatial data viewer also includes a feature that allows you to copy the extent of the current viewport area.
 

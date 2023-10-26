@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Parameters](#parameters)
+- [Installer return codes](#installer-return-codes)
+<!-- END doctoc -->
+
 It is possible to install DBeaver in silent mode using the Windows Installer command line parameters.  
 This might be very useful for mass install automation (SSCM and other similar systems).  
 Installer was improved in DBeaver 5.3.3, special thanks to the [https://github.com/Drizin/NsisMultiUser](https://github.com/Drizin/NsisMultiUser) team.  
@@ -16,7 +22,7 @@ Parameter|Description
 
 In order to install with the `/allusers` parameter the current user must have the administrator's permission.
 
-### Installer return codes (decimal):
+### Installer return codes
 
 Code|Meaning
 ---|---

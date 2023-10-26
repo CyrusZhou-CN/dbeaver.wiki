@@ -1,4 +1,4 @@
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -11,16 +11,19 @@ DBeaver interacts with the Teradata server using a specific driver, supporting a
 
 ![](images/database/teradata/teradata-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
   - [Teradata connection settings](#teradata-connection-settings)
     - [Connection details](#connection-details)
   - [Teradata driver properties](#teradata-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering Teradata with DBeaver](#powering-teradata-with-dbeaver).
+- [Powering Teradata with DBeaver](#powering-teradata-with-dbeaver)
   - [Teradata database objects](#teradata-database-objects)
+  - [Teradata Features in DBeaver](#teradata-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 

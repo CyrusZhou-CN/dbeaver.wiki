@@ -1,3 +1,19 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Configuration types](#configuration-types)
+  - [Basic connections](#basic-connections)
+  - [TNS](#tns)
+  - [Custom URL](#custom-url)
+- [Authentication](#authentication)
+  - [Database](#database)
+  - [OS authentication](#os-authentication)
+  - [Oracle Wallet](#oracle-wallet)
+  - [Kerberos](#kerberos)
+- [Oracle Cloud connections](#oracle-cloud-connections)
+  - [Plain URL connection](#plain-url-connection)
+  - [Oracle Wallet connection](#oracle-wallet-connection)
+<!-- END doctoc -->
+
 There are several ways to configure a database connection and several ways to perform an authentication.
 
 ![](images/database/oracle/oracle-connection-main.png)
@@ -52,7 +68,7 @@ You do not need to explicitly specify any credentials.
 
 ### Oracle Wallet
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 A more secure way to connect is to use the Oracle Wallet. Wallet is a directory with security keys and some other
 optional connection information.
@@ -73,7 +89,7 @@ the `TNS path` to the same value as the `Wallet location`.
 
 ### Kerberos
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Kerberos is the most complicated authentication in Oracle.
 

@@ -1,3 +1,7 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Command line parameters](#command-line-parameters)
+<!-- END doctoc -->
 
 ### Command line parameters
 

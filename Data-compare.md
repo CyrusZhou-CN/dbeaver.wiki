@@ -1,4 +1,13 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Preparing the tool](#preparing-the-tool)
+- [Changing columns mapping](#changing-columns-mapping)
+- [Viewing the results](#viewing-the-results)
+- [Exporting the results](#exporting-the-results)
+- [Under the hood](#under-the-hood)
+<!-- END doctoc -->
 
 Sometimes you need to compare data from two sources (tables) which have almost identical data with just a few differences. 
 There may be plenty reasons to do so: quickly visualize and navigate through all the differences; copy different rows or individual values; export them using [Data Transfer](Data-transfer).

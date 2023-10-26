@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Exporting files to Google Drive](#exporting-files-to-google-drive)
+- [Exporting automatically](#exporting-automatically)
+<!-- END doctoc -->
+
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 Using [Data Transfer](Data-transfer), you can export files to external storage, such as Google Drive.
 
 ### Exporting files to Google Drive
@@ -10,5 +18,3 @@ After that, in the data transfer wizard, change the output directory to the Driv
 ### Exporting automatically
 
 It can be achieved by using [Task Scheduler](Task-Scheduler).
-
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.

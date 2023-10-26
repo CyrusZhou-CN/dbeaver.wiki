@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Variables](#variables)
+  - [What are variables](#what-are-variables)
+  - [Using variables](#using-variables)
+  - [The Variable resolution](#the-variable-resolution)
+  - [Declare external variables in a file](#declare-external-variables-in-a-file)
+<!-- END doctoc -->
+
 ## Variables
 
 **Disclaimer: this article does **NOT** cover variables used in SQL editor.**

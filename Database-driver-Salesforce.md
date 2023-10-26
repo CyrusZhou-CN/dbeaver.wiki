@@ -1,4 +1,4 @@
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -11,21 +11,23 @@ DBeaver interacts with the Salesforce server using a specific driver. To use it,
 
 ![](images/database/salesforce/salesforce-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
-  - [Salesforce's connection settings](#salesforce-connection-settings)
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [Salesforce connection settings](#salesforce-connection-settings)
     - [Connection details](#connection-details)
   - [Salesforce driver properties](#salesforce-driver-properties)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering Salesforce with DBeaver](#powering-salesforce-with-dbeaver).
+- [Powering Salesforce with DBeaver](#powering-salesforce-with-dbeaver)
   - [Salesforce database objects](#salesforce-database-objects)
 - [Salesforce Object Query Language](#salesforce-object-query-language)
-  - [SOQL vs SQL: Key Differences](#soql-vs-sql)
+  - [SOQL vs SQL](#soql-vs-sql)
   - [Examples](#examples)
     - [Simple Select](#simple-select)
     - [Select with Filtering](#select-with-filtering)
     - [Select with Grouping](#select-with-grouping)
+<!-- END doctoc -->
 
 ## Setting Up
 
@@ -60,7 +62,7 @@ options for adjusting the **Navigator View**, setting up **Security measures**, 
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide
 - [Filters Settings Guide](Configure-Filters)

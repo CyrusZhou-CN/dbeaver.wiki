@@ -1,3 +1,8 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Changing interface language in Preferences](#changing-interface-language-in-preferences)
+- [Changing interface language in configuration file](#changing-interface-language-in-configuration-file)
+<!-- END doctoc -->
 
 ### Changing interface language in Preferences
 

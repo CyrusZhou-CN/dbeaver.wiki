@@ -1,15 +1,22 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-- [Supported databases](#databases-supporting-schema-comparison)
+<!-- START doctoc -->
+#### Table of contents
+  - [Databases supporting schema comparison](#databases-supporting-schema-comparison)
 - [How it works](#how-it-works)
-- [What is possible to compare](#what-is-possible-to-compare)
+  - [What is possible to compare](#what-is-possible-to-compare)
 - [How to use schema compare](#how-to-use-schema-compare)
+  - [Step1. Select two entities to compare](#step1.-select-two-entities-to-compare)
+  - [Step 2. Check the selected entities](#step-2.-check-the-selected-entities)
+  - [Step 3. Specify compare settings](#step-3.-specify-compare-settings)
+  - [Step 4. Look at the comparison results and save the report](#step-4.-look-at-the-comparison-results-and-save-the-report)
+  - [Quote objects names in the report](#quote-objects-names-in-the-report)
 - [Compare logs](#compare-logs)
-- [Using Liquibase in Dbeaver](Using-Liquibase-in-DBeaver)
-- [Liquibase changelog generation](#liquibase-changelog-generation)
-- [Save comparison as a task](#save-operation-as-a-task)
+- [Liquibase Changelog generation](#liquibase-changelog-generation)
+- [Save operation as a task](#save-operation-as-a-task)
 - [Using schema compare with Liquibase PRO key](#using-schema-compare-with-liquibase-pro-key)
-- [Additional object types in Liquibase PRO](#object-types-being-compared-by-liquibasepro)
+  - [Object types being compared by LiquibasePRO](#object-types-being-compared-by-liquibasepro)
+<!-- END doctoc -->
 
 ### Databases supporting schema comparison
 |-----------------------|-----------------------|

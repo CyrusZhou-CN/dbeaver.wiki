@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Install Extensions](#install-extensions)
+  - [Database Navigator](#database-navigator)
+  - [SQL Editor](#sql-editor)
+- [Using Extensions](#using-extensions)
+- [Deleting Extensions](#deleting-extensions)
+<!-- END doctoc -->
+
 DBeaver offers support for [PostgreSQL](Database-driver-PostgreSQL) extensions. These tools allow you to customize
 and extend your database's functionality beyond its default capabilities. From adding new data types and functions to
 enhancing performance and database operations, PostgreSQL extensions offer a range of possibilities.

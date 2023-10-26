@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Metadata](#metadata)
+- [SQL Editor](#sql-editor)
+- [Options](#options)
+<!-- END doctoc -->
+
 ### Metadata
 
 Opening separate metadata connection may increase performance because there will be no UI locks during query execution.

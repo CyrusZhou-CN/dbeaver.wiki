@@ -1,3 +1,4 @@
+<!-- DOCTOC SKIP -->
 # About DBeaver
 
 DBeaver is a universal database management tool for everyone who needs to work with data in a professional way. 

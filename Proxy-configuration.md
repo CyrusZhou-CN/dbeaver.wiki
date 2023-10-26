@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [External resources access](#external-resources-access)
+- [How to configure a proxy for drivers download](#how-to-configure-a-proxy-for-drivers-download)
+- [How to configure network for license activation](#how-to-configure-network-for-license-activation)
+- [How to configure a proxy for external databases access](#how-to-configure-a-proxy-for-external-databases-access)
+<!-- END doctoc -->
+
 ## External resources access
 
 Sometimes DBeaver needs to access external internet resources for tasks such as:

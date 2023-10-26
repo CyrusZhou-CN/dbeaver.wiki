@@ -1,4 +1,11 @@
-**Note: The following feature is only available in [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions.**
+**Note**: This feature is available in [Lite](Lite-Edition.md),[Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [SMTP profile configuration](#smtp-profile-configuration)
+- [Setting up data transfer](#setting-up-data-transfer)
+- [Authorization troubleshooting](#authorization-troubleshooting)
+<!-- END doctoc -->
 
 DBeaver offers a way to send data exported via [Data Transfer](Data-transfer) by email.
 

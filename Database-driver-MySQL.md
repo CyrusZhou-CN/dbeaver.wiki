@@ -13,17 +13,19 @@ appropriate driver in the **Connect to a database** window for these extensions.
 
 ![](images/database/mysql/mysql-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
-  - [MySQL's connection settings](#mysql-connection-settings)
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [MySQL connection settings](#mysql-connection-settings)
     - [Connection details](#connection-details)
   - [MySQL driver properties](#mysql-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering MySQL with DBeaver](#powering-mysql-with-dbeaver).
+- [Powering MySQL with DBeaver](#powering-mysql-with-dbeaver)
   - [MySQL database objects](#mysql-database-objects)
   - [MySQL Features in DBeaver](#mysql-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 
@@ -61,7 +63,7 @@ options for adjusting the **Navigator View**, setting up **Security measures**, 
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide
 - [Filters Settings Guide](Configure-Filters)

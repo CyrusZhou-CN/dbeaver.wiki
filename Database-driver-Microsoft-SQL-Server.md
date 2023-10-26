@@ -12,16 +12,19 @@ You must select the appropriate driver in the **Connect to a database** window f
 
 ![](images/database/sqlserver/sql-server-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
   - [SQL Server connection settings](#sql-server-connection-settings)
     - [Connection details](#connection-details)
   - [SQL Server driver properties](#sql-server-driver-properties)
+  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering SQL Server with DBeaver](#powering-sql-server-with-dbeaver)
   - [SQL Server database objects](#sql-server-database-objects)
   - [SQL Server Features in DBeaver](#sql-server-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 

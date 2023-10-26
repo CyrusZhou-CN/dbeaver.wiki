@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Create table](#create-table)
+  - [Saving changes](#saving-changes)
+- [Modify table](#modify-table)
+- [Delete table](#delete-table)
+- [Restrictions on table creation](#restrictions-on-table-creation)
+<!-- END doctoc -->
+
 ### Overview
 
 This guide provides detailed instructions on creating a new table in DBeaver. This is a beginner-friendly guide,
@@ -13,15 +23,6 @@ several enhancements you can add, such as columns, constraints, indexes, and tri
 of a table is a fundamental operation in database management, and while there are many aspects to consider, not all of
 them are mandatory. The only mandatory step is the creation of the table itself and the definition of [columns](Creating-columns).
 The rest are optional and can be used to enhance the functionality and integrity of your database.
-
-#### Table of contents:
-
-* [Table](#Create-table) creation
-* Creating [columns](Creating-columns)
-* Implementing [constraints](Implementing-Constraints)
-* Utilizing [foreign keys](Utilizing-Foreign-Keys)
-* Creating [indexes](Creating-Indexes) 
-* Incorporating [triggers](Incorporating-Triggers)
 
 
 While this guide is designed around PostgreSQL within DBeaver, the processes can vary slightly with other database systems. 

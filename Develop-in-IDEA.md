@@ -1,3 +1,19 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Develop and debug DBeaver in IntelliJ IDEA](#develop-and-debug-dbeaver-in-intellij-idea)
+  - [Intro](#intro)
+    - [Why](#why)
+    - [How](#how)
+  - [Instructions](#instructions)
+    - [Opening DBeaver in IDEA](#opening-dbeaver-in-idea)
+    - [Prepare Eclipse IDE and workspace](#prepare-eclipse-ide-and-workspace)
+    - [Configuring dependencies and compiling the application](#configuring-dependencies-and-compiling-the-application)
+    - [Running and debugging](#running-and-debugging)
+- [Additional information](#additional-information)
+  - [Can not launch DBeaver debug on macOS or Linux](#can-not-launch-dbeaver-debug-on-macos-or-linux)
+- [Problems](#problems)
+<!-- END doctoc -->
+
 ## Develop and debug DBeaver in IntelliJ IDEA
 
 Well, this is a tricky part.  
@@ -66,7 +82,7 @@ Replace the path before `.metadata` with a path to your Eclipse workspace. Event
 ![](images/development/idea/debug-config.png)
 1. Click ok and run the debugger. DBeaver must start. Now you can enjoy debugging in IDEA :)
 ## Additional information
-### Can't launch DBeaver debug on macOS/Linux
+### Can not launch DBeaver debug on macOS or Linux
 Initial launch arguments are used for Windows launch. You need to change them manually. Open debug configuration "Debug DBeaver Community" and find these parameters.
 `-os
 win32

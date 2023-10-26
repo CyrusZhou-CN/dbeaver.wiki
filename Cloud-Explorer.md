@@ -1,5 +1,6 @@
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://stage.dbeaver.com/docs/dbeaver/AWS-Cloud-Explorer">CloudBeaver Enterprise</a>.
+**Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://stage.dbeaver.com/docs/dbeaver/AWS-Cloud-Explorer">CloudBeaver Enterprise</a>.
 
+<!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [Supported Databases](#supported-databases)
@@ -9,6 +10,7 @@
   - [Microsoft Azure](#microsoft-azure)
 - [Explorer](#explorer)
 - [Database cloud information](#database-cloud-information)
+<!-- END doctoc -->
 
 ### Overview 
 

@@ -1,3 +1,20 @@
+<!-- START doctoc -->
+#### Table of contents
+  - [Use the New Connection Wizard](#use-the-new-connection-wizard)
+  - [Use the Menu Bar](#use-the-menu-bar)
+  - [Use the Database Navigator](#use-the-database-navigator)
+- [Using the Create New Connection Wizard](#using-the-create-new-connection-wizard)
+  - [Tips](#tips)
+- [Configuring Connection Settings](#configuring-connection-settings)
+  - [Additional Settings](#additional-settings)
+  - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
+- [Advanced Settings](#advanced-settings)
+  - [Network Settings](#network-settings)
+  - [Connection Details](#connection-details)
+    - [Other Options](#other-options)
+  - [Driver Properties](#driver-properties)
+<!-- END doctoc -->
+
 DBeaver provides a wizard that guides you through the steps to create a connection. To create a connection, do
 one of the following:
 
@@ -84,7 +101,7 @@ connection. Here's what you can configure:
 | **Kubernetes**        | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster.|
 
 
-### Connection Details (name, type, etc.)
+### Connection Details
 
 ![](images/ug/Connection-details.png)
 

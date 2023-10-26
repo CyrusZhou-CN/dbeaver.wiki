@@ -1,4 +1,4 @@
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -15,6 +15,7 @@ our [Database Connection](Connect-to-Database) article.
 
 ![](images/database/mongodb/mongodb-drivers.png)
 
+<!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [Setting Up](#setting-up)
@@ -25,9 +26,9 @@ our [Database Connection](Connect-to-Database) article.
 - [Powering MongoDB with DBeaver](#powering-mongodb-with-dbeaver)
   - [MongoDB database objects](#mongodb-database-objects)
   - [MongoDB Features in DBeaver](#mongodb-features-in-dbeaver)
-    - [Browsing Mongo collections](#browsing-mongodb-collections)
-  - [Database Operations](#database-operations)
-    - [Executing JavaScript](#executing-javascript)<br>
+    - [Browsing MongoDB collections](#browsing-mongodb-collections)
+  - [Database operations](#database-operations)
+    - [Executing JavaScript](#executing-javascript)
     - [Executing SQL](#executing-sql)
       - [SELECT queries](#select-queries)
         - [Conditions](#conditions)
@@ -41,6 +42,7 @@ our [Database Connection](Connect-to-Database) article.
       - [CREATE TABLE statement](#create-table-statement)
       - [DROP TABLE statement](#drop-table-statement)
       - [Working with dates](#working-with-dates)
+<!-- END doctoc -->
 
 ## Setting Up
 

@@ -1,9 +1,21 @@
+<!-- START doctoc -->
+#### Table of contents
+  - [Windows](#windows)
+  - [Mac](#mac)
+- [Command line parameters](#command-line-parameters)
+  - [DBeaver control](#dbeaver-control)
+  - [System parameters](#system-parameters)
+    - [VM arguments](#vm-arguments)
+    - [Connection parameters](#connection-parameters)
+  - [Declare external variables in a file](#declare-external-variables-in-a-file)
+<!-- END doctoc -->
+
 Command line parameters can be passed directly to the DBeaver executable. The way to do this depends on your operating system:
 
-### Windows:
+### Windows
 You can use the `dbeaver-cli.exe [parameters]` executable. This executable does not spawn a new window, so you can see the output messages.
 
-### Mac:
+### Mac
 Parameters can be passed to DBeaver in one of two ways:
 
 - Use the open command followed by the `-a` flag and the name of the application, along with any necessary arguments. Depending on the version of DBeaver, you might need to specify `DBeaver.app`, `DBeaverLite.app`, `DBeaverEE.app`, `DBeaverUltimate.app`, or `DBeaverTeam.app`. For example: `open -a "DBeaver.app" --args [parameters]`. <br>**Note**: This method does not redirect logging messages, stdout, and stderr to the terminal.
@@ -12,9 +24,9 @@ Parameters can be passed to DBeaver in one of two ways:
 <br><br>
 For both Windows and Mac, parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the file, with each parameter on its own line.
 
-# Command line parameters
+## Command line parameters
 
-## DBeaver control
+### DBeaver control
 Name|Value|Example
 ----|-----|-------
 -help|Prints help message|
@@ -33,7 +45,7 @@ Name|Value|Example
 -license <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Path to the license file|`-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.
 
 
-## System parameters
+### System parameters
 
 Name|Value|Example
 ----|-----|-------
@@ -43,7 +55,7 @@ Name|Value|Example
 -clean|Clears all Eclipse caches. Use it if DBeaver fails to start after it upgrades.
 -vmargs|VM parameters|See [VM arguments table](#vm-arguments)
 
-### VM arguments
+#### VM arguments
 
 You can pass any advanced Java parameters supported by your local JVM.
 Parameters supported by HotSpot JVM (17): `https://docs.oracle.com/en/java/javase/17/docs/specs/man/java.html`
@@ -55,7 +67,7 @@ Name|Value|Example
 -Xms|Sets initial memory available for DBeaver|`-Xmx1000m`
 -Xmx|Sets maximum memory available for DBeaver|`-Xmx4000m`
 
-### Connection parameters
+#### Connection parameters
 All connection parameters must be supplied as a single command line argument. The parameters are divided by pipe (`|`). The parameter name and value is divided by `=`.  
 Example: `-con "driver=sqlite|database=C:\db\SQLite\Chinook.db|name=SQLiteChin|openConsole=true|folder=SQLite"`
 
@@ -84,5 +96,5 @@ openConsole|Opens the SQL console for this database (sets `connect` to true)|`op
 create|Creates new connection|`create=false` (true by default). If it is set as false, then an existing connection configuration will be used. The name or id parameter must be specified.
 save|Saves new connection|When `create=true`, then `save=false` (default) makes new connection temporary, `save=true` means that new connection will be saved and accessible between DBeaver launches.
 
-## Declare external variables in a file
+### Declare external variables in a file
 See the [main article](Admin-Variables#declare-external-variables-in-a-file)

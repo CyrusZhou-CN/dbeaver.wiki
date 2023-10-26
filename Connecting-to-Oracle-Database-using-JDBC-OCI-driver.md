@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Prerequisites](#prerequisites)
+- [Configuration](#configuration)
+<!-- END doctoc -->
+
 This article discusses how to establish connections to an Oracle database using JDBC OCI (Type II). 
 Please take into consideration that the proposed way uses DBeaver's Generic driver. 
 It means that you cannot get Oracle-specific functionality this way.

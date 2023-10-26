@@ -1,3 +1,19 @@
+<!-- START doctoc -->
+#### Table of contents
+- [How it works](#how-it-works)
+  - [Additional settings](#additional-settings)
+    - [Scope](#scope)
+    - [History](#history)
+- [Getting started](#getting-started)
+- [How to write questions](#how-to-write-questions)
+- [Configure](#configure)
+  - [Settings in PRO versions](#settings-in-pro-versions)
+- [Receive API key](#receive-api-key)
+- [Install GPT Extension](#install-gpt-extension)
+- [Disable](#disable)
+- [Data privacy](#data-privacy)
+<!-- END doctoc -->
+
 In DBeaver, you can build working SQL queries using human language thanks to integration with OpenAI (ChatGPT, to be more precise - the [GPT-3 language model](https://platform.openai.com/docs/models/gpt-3)).
 
 **Note:**
@@ -5,15 +21,6 @@ In DBeaver, you can build working SQL queries using human language thanks to int
 - **To use this feature, you need to register on the OpenAI platform and [receive a secret key](#receive-api-key).**
 - **To use this feature in the DBeaver Community version, you need to [install the GPT extension](#install-gpt-extension).**
 - **This feature isn't available in the [Lite](Lite-Edition) version.**
-
-[How it works](#how-it-works) |
-[Get started](#get-started) |
-[Write questions](#how-to-write-questions) |
-[Configure](#configure) |
-[Disable](#disable) |
-[Receive API key](#receive-api-key) |
-[Install GPT extension](#install-gpt-extension) |
-[Data privacy](#data-privacy)
 
 ## How it works
 

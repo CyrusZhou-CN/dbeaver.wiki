@@ -11,18 +11,20 @@ DBeaver also supports various IBM DB2 databases such as **Db2 for IBM i**, and *
 
 ![](images/database/db2/db2-drivers.png)
 
-### Table of contents:
-
-- [Setting Up](#setting-up) 
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
   - [Db2 connection settings](#db2-connection-settings)
     - [Connection details](#connection-details)
-    - [Trace settings](#trace-settings)
-  - [Db2 driver properties](#db2-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering Db2 with DBeaver](#powering-db2-with-dbeaver).
+    - [Trace Settings](#trace-settings)
+- [Db2 driver properties](#db2-driver-properties)
+- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Powering Db2 with DBeaver](#powering-db2-with-dbeaver)
   - [Db2 database objects](#db2-database-objects)
   - [Db2 Features in DBeaver](#db2-features-in-dbeaver)
+<!-- END doctoc -->
 
 ## Setting Up
 

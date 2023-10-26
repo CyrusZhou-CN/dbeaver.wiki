@@ -1,8 +1,18 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Menu Bar](#menu-bar)
+- [Toolbar](#toolbar)
+- [Shortcut Bar](#shortcut-bar)
+- [Workspace](#workspace)
+  - [Changing Workspace Layout](#changing-workspace-layout)
+  - [Managing View and Editors](#managing-view-and-editors)
+<!-- END doctoc -->
+
 The DBeaver window contains a menu bar, a toolbar, a workspace with one or more editors and views, and a status bar:
 
 ![](images/ug/appwindow-with-markup.png)
 
-# Menu Bar
+## Menu Bar
 
 By default, the menu bar contains the following menus:
 
@@ -20,7 +30,7 @@ By default, the menu bar contains the following menus:
 You can customize the menu bar and the list of menu items to display; for this, go to **Window** -> **Customize
 Perspective** -> **Menu Visibility** tab.
 
-# Toolbar
+## Toolbar
 
 The toolbar contains buttons for the most basic and frequently used commands:
 
@@ -35,12 +45,12 @@ You can customize the toolbar; go to **Window -> Customize Perspective -> Tool B
 You can hide or show the toolbar in the application window. To do it, go to the Window menu, click **Appearance -> Hide
 Toolbar / Show Toolbar**.
 
-# Shortcut Bar
+## Shortcut Bar
 
 There are two shortcut bars - one on the left and one on the right side of the workspace zone. Shortcut bars host
 shortcuts of views and editors and appear if at least one view or editor is minimized, otherwise, they are hidden.
 
-# Workspace: Views and Editors
+## Workspace
 
 Views are windows within the workspace that provide presentations and ways to navigate the information. For more
 information about particular views, see the [Views](Views) article.
@@ -60,7 +70,7 @@ You can change the layout of the workspace by opening and closing views, docking
 workspace, collapsing them to the shortcut bar, or expanding them to occupy the whole workspace and restoring them to
 the latest docked position.
 
-## Changing Workspace Layout
+### Changing Workspace Layout
 
 You can move views and editors around the workspace and dock them in different positions:
 
@@ -85,7 +95,7 @@ the options on the context menu (they change depending on the configuration of w
   located to the right / left of the active tab.
 * **Close All** - to close all tabs of a tabbed window (close the window).
 
-## Maximizing, Minimizing and Restoring View and Editors
+### Managing View and Editors
 
 All views and editors have the **Close**, **Minimize** and **Maximize** buttons:
 

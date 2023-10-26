@@ -1,4 +1,10 @@
-#### Prerequisites:
+<!-- START doctoc -->
+#### Table of contents
+- [Prerequisites](#prerequisites)
+- [Build](#build)
+<!-- END doctoc -->
+
+#### Prerequisites
 
  1. JDK 17+. <a href="https://adoptium.net/" target="_blank">OpenJDK 17</a> is our default Java at the moment.
  2. <a href="https://maven.apache.org/" target="_blank">Apache Maven 3.8.6+</a>

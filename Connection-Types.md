@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Change Connection Type](#change-connection-type)
+- [Create Connection Type](#create-connection-type)
+- [Edit Connection Type](#edit-connection-type)
+- [Delete Connection Type](#delete-connection-type)
+<!-- END doctoc -->
+
 Connection types define how DBeaver behaves regarding:
 * Default transactions commit mode - with or without automatic commit of changes to the database.
 

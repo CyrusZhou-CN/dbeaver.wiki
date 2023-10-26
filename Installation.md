@@ -1,6 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+  - [Windows and MacOS Installer](#windows-and-macos-installer)
+  - [ZIP Archive](#zip-archive)
+  - [Debian Package](#debian-package)
+  - [RPM Package](#rpm-package)
+- [Automatic updates](#automatic-updates)
+<!-- END doctoc -->
+
 The installation process depends on the distribution type and your Operational System.
 
-### Windows / MacOS Installer
+### Windows and MacOS Installer
 The installer distribution is the recommended way to install DBeaver in Windows and MacOS X. It contains all required dependencies. In addition, the installer automatically upgrades DBeaver to the new version if a previous version has already been installed.
 To install DBeaver, run the installer executable and follow the instructions on its screens.
 

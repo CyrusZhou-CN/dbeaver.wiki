@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [SQL Queries](#sql-queries)
+- [Test databases](#test-databases)
+<!-- END doctoc -->
+
 ### SQL Queries
 
 PostgreSQL queries reading GIS data types: (can be executed in SQL editor)

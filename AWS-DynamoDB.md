@@ -1,6 +1,17 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-### Supported features:
+<!-- START doctoc -->
+#### Table of contents
+  - [Supported features](#supported-features)
+- [DynamoDB connection](#dynamodb-connection)
+  - [Database navigation](#database-navigation)
+  - [Viewing table data](#viewing-table-data)
+  - [Viewing data in JSON document format](#viewing-data-in-json-document-format)
+  - [Executing queries](#executing-queries)
+  - [Exporting and importing data](#exporting-and-importing-data)
+<!-- END doctoc -->
+
+### Supported features
 - Table data view
 - Table data edit in document (json) mode
 - Data filters

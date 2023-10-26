@@ -1,3 +1,8 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Bigtable connection](#bigtable-connection)
+<!-- END doctoc -->
+
 Supported features:
   - Table data view
   - Table data edit in document (json) mode

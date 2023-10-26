@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Tabs](#tabs)
+- [Database object path](#database-object-path)
+- [Content area and Toolbar](#content-area-and-toolbar)
+<!-- END doctoc -->
+
 The Database object, or metadata editor is available for multiple database objects such as tables, views and schemas. To
 open the metadata editor for an object, in the [Database Navigator](Database-Navigator) or in the [Projects](Projects)
 view:

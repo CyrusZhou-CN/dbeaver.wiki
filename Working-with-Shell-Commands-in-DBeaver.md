@@ -1,3 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [How to Work with Shell Commands](#how-to-work-with-shell-commands)
+  - [Events](#events)
+  - [Command Window](#command-window)
+  - [Settings](#settings)
+- [Examples](#examples)
+  - [Example 1 - Backup PostgreSQL Database Before Disconnect](#example-1---backup-postgresql-database-before-disconnect)
+  - [Example 2 - Run a Script After Connect](#example-2---run-a-script-after-connect)
+<!-- END doctoc -->
+
 ## Overview
 
 DBeaver offers the ability to execute shell commands. This feature allows you to automate various database tasks, such
@@ -54,7 +66,7 @@ For more information on the variables that can be used in commands, click on the
 
 Here are some examples of how you can utilize **Shell commands** in DBeaver:
 
-### Example 1: Backup PostgreSQL Database Before Disconnect
+### Example 1 - Backup PostgreSQL Database Before Disconnect
 
 1) **Event**: Select **Before Disconnect**.
 
@@ -71,7 +83,7 @@ This command will create a custom-format dump of the specified PostgreSQL databa
 before disconnecting, you can ensure that your database is backed up automatically each time you disconnect, providing
 an extra layer of security for your data.
 
-### Example 2: Run a Script After Connect
+### Example 2 - Run a Script After Connect
 
 You can execute a specific script right after connecting to the database to automate routine tasks. Here's an example:
 

@@ -3,18 +3,20 @@ DBeaver offers you the ability to use most of its features with a keyboard and s
 
 **Note: DBeaver is tested mainly for use with NVDA screen reader and Windows keyboard shortcuts.**
 
-### Table of contents:
+<!-- START doctoc -->
+#### Table of contents
 - [General](#general)
   - [Structure and navigation](#structure-and-navigation)
   - [Shortcuts](#shortcuts)
   - [Colors and fonts](#colors-and-fonts)
-- [Views and Wizards](#views-and-wizards)
+- [DBeaver Views and Wizards](#dbeaver-views-and-wizards)
   - [Database Navigator](#database-navigator)
   - [New Connection](#new-connection)
   - [Object Properties](#object-properties)
   - [SQL Editor](#sql-editor)
   - [Result Set](#result-set)
   - [ER Diagrams](#er-diagrams)
+<!-- END doctoc -->
 
 ## General
 

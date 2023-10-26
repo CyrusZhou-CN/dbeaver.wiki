@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Saving Scripts](#saving-scripts)
+- [Loading Scripts](#loading-scripts)
+- [Renaming Scripts](#renaming-scripts)
+- [Reverting Changes](#reverting-changes)
+- [Changing default scripts directory](#changing-default-scripts-directory)
+- [Adding external directory](#adding-external-directory)
+- [SQL Console](#sql-console)
+<!-- END doctoc -->
+
 ## Saving Scripts
 You can save scripts to a predefined space in the currently active project or somewhere in the file system.
 

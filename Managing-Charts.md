@@ -1,4 +1,19 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Creating Charts In SQL Editor](#creating-charts-in-sql-editor)
+- [Creating Charts In Data Editor](#creating-charts-in-data-editor)
+- [Creating Charts In Grouping Panel](#creating-charts-in-grouping-panel)
+- [Editing Chart Settings](#editing-chart-settings)
+  - [Setting Axis X](#setting-axis-x)
+  - [Setting Axis Y](#setting-axis-y)
+  - [Setting Other Options](#setting-other-options)
+    - [Copying to clipboard](#copying-to-clipboard)
+    - [Exporting Charts](#exporting-charts)
+    - [Printing Charts](#printing-charts)
+    - [Zooming and Viewing Options](#zooming-and-viewing-options)
+<!-- END doctoc -->
 
 The default grid view of query results may look unremarkable. Use DBeaver's Charts feature to transform your `SELECT`
 queries into colorized charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.

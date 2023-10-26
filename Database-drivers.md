@@ -1,3 +1,22 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Obtaining JDBC driver](#obtaining-jdbc-driver)
+- [Adding driver configuration in DBeaver](#adding-driver-configuration-in-dbeaver)
+  - [Open driver manager dialog](#open-driver-manager-dialog)
+  - [Add a new driver](#add-a-new-driver)
+- [Main parameters](#main-parameters)
+  - [Libraries](#libraries)
+  - [Maven artifacts](#maven-artifacts)
+- [Saving driver, adding connection](#saving-driver-adding-connection)
+- [URL Templates](#url-templates)
+- [Advanced settings](#advanced-settings)
+  - [Main parameters](#main-parameters)
+  - [Queries -Custom driver queries](#queries--custom-driver-queries)
+  - [DDL - generation options](#ddl---generation-options)
+  - [Formatting - SQL values formats](#formatting---sql-values-formats)
+- [Summary](#summary)
+<!-- END doctoc -->
+
 You can use a pre-configured database driver or create a new driver.
 
 DBeaver has a lot of pre-configured drivers including SQL, NoSQL, key-value databases, graph databases, search engines, etc.
@@ -125,7 +144,7 @@ Driver supports structure cache | Driver supports structure cache reading. Enabl
 Driver supports TRUNCATE operation | Driver supports TRUNCATE command. It is much faster than DELETE without criteria
 
 
-#### Queries (Custom driver queries)
+#### Queries -Custom driver queries
 
 Parameter|Description
 ----|-----
@@ -139,7 +158,7 @@ Driver supports results scrolling | Driver supports resultset scrolling
 Quote reserved words | Quote columns/table names if they conflicts with reserved SQL keywords
 Escape LIKE masks in search queries | Use to access JDBC metadata API. Enabled by default but should be disabled for some (broken) drivers
 
-#### DDL (DDL generation options)
+#### DDL - generation options
 
 Parameter|Description
 ----|-----
@@ -148,7 +167,7 @@ Drop column - use brackets | Use 'ALTER TABLE DROP (column-name)' instead of sta
 Use legacy SQL dialect for DDL | Use legacy SQL dialect for DDL
 Add COLUMN keyword in alter table query | Add COLUMN keyword after keyword ADD and before column name in alter table query
 
-#### Formatting (SQL values formats)
+#### Formatting - SQL values formats
 
 Parameter|Description
 ----|-----

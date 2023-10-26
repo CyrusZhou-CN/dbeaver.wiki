@@ -1,3 +1,4 @@
+<!-- START doctoc -->
 #### Table of contents
 - [Getting started](#getting-started)
 - [SQL Editor overview](#sql-editor-overview)
@@ -12,6 +13,7 @@
   - [Active Database](#active-database)
   - [Layout Adjustment](#layout-adjustment)
   - [Features summary](#features-summary)
+<!-- END doctoc -->
 
 With the SQL Editor in DBeaver, you can write and execute multiple SQL scripts within a single database connection, save
 them as files, and reuse them later.

@@ -1,3 +1,12 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Connecting to Cassandra cluster](#connecting-to-cassandra-cluster)
+- [Browsing Cassandra tables](#browsing-cassandra-tables)
+- [Executing CQL](#executing-cql)
+- [ERD](#erd)
+<!-- END doctoc -->
+
 ### Overview 
 
 DBeaver EE supports Cassandra schema browser, data viewer and CQL queries execution.

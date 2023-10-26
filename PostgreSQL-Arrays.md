@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Creating Array column](#creating-array-column)
+- [Creating Array Data](#creating-array-data)
+- [Modifying and Querying Array Data](#modifying-and-querying-array-data)
+<!-- END doctoc -->
+
 DBeaver offers support for array data types in managing [PostgreSQL](Database-driver-PostgreSQL) databases. This feature enables the storage of
 multiple values in a single variable, allowing for more efficient and organized data management. A complete list of types is
 available in the **Edit Attribute** window in the data type selection dropdown when [creating a column](Creating-columns#create). 

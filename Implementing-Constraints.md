@@ -1,3 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Primary key](#primary-key)
+  - [Create](#create)
+    - [Saving changes](#saving-changes)
+  - [Modify](#modify)
+  - [Delete](#delete)
+- [Unique key](#unique-key)
+- [Check expression](#check-expression)
+  - [Restrictions](#restrictions)
+<!-- END doctoc -->
+
 As you continue to explore the intricacies of [table](New-Table-Creation) structures, understanding the role and
 functionality of constraints becomes essential. Constraints are rules that we apply to data [columns](Creating-columns)
 in a table when we want to limit the type of data that can go into a table. This can help ensure the accuracy and

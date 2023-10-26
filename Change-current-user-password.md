@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Changing expired user password](#changing-expired-user-password)
+- [How to change the user password](#how-to-change-the-user-password)
+<!-- END doctoc -->
+
 DBeaver can change credentials for the current database user. 
 
 Databases that support this feature:

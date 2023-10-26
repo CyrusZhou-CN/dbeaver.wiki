@@ -1,3 +1,10 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Advanced filters configuration](#advanced-filters-configuration)
+  - [Ordering Data in Columns](#ordering-data-in-columns)
+  - [Managing Display of Columns in Data Table](#managing-display-of-columns-in-data-table)
+  - [Sorting Columns in Data Table](#sorting-columns-in-data-table)
+<!-- END doctoc -->
 
 You can apply custom filters to table contents or query results. There are several ways in which you can filter data in the table.
 

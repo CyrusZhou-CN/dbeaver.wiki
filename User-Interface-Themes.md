@@ -1,13 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Change the DBeaver theme](#change-the-dbeaver-theme)
+- [Managing the High Contrast theme in Windows](#managing-the-high-contrast-theme-in-windows)
+  - [Activation of High Contrast theme](#activation-of-high-contrast-theme)
+  - [Deactivation of High Contrast theme](#deactivation-of-high-contrast-theme)
+  - [High Contrast theme switching limitations](#high-contrast-theme-switching-limitations)
+<!-- END doctoc -->
+
 The interface themes governs the look and feel of the user interface's windows, dialogs, buttons, and all other visual
 components. By default, DBeaver is configured to use the **Light** theme.
-
-## Table of contents
-
-* [Change the DBeaver theme](#change-the-dbeaver-theme)
-* [Managing the High Contrast Theme in Windows](#managing-the-high-contrast-theme-in-windows)
-  * [Activation of High Contrast theme](#activation-of-high-contrast-theme)
-  * [Deactivation of High Contrast theme](#deactivation-of-high-contrast-theme)
-  * [High Contrast theme switching limitations](#high-contrast-theme-switching-limitations)
 
 ## Change the DBeaver theme
 

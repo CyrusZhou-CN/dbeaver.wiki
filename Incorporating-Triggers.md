@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Create](#create)
+  - [Function](#function)
+  - [Trigger](#trigger)
+  - [Saving changes](#saving-changes)
+- [Modify](#modify)
+- [Delete](#delete)
+- [Restrictions](#restrictions)
+<!-- END doctoc -->
+
 This article focuses on triggers, essential components in database management. Triggers are procedures that are
 automatically executed in response to certain events in a database. They are integral to the creation and manipulation 
 of [tables](New-Table-Creation), enforcing [constraints](Implementing-Constraints), and automating [tasks](Task-Management).

@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Yandex Clickhouse](#yandex-clickhouse)
+- [Connection setup](#connection-setup)
+- [Schema and data browser](#schema-and-data-browser)
+  - [Limitations](#limitations)
+<!-- END doctoc -->
+
 ### Yandex Clickhouse
 
 <a href="https://clickhouse.yandex/docs/en/">ClickHouse</a> is an open source column-oriented database management system capable of real time generation of analytical data reports using SQL queries.
@@ -24,7 +32,7 @@ Connection initiation is very easy.
 
 ![](images/database/clickhouse/clickhouse-test-connection.png)
 
-### Schema/data browser
+### Schema and data browser
 
 You can browse/edit, analyse data in Clickhouse tables:
 

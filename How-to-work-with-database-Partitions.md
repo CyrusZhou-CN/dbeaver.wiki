@@ -1,3 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Creating Partitions](#creating-partitions)
+- [Creating Partitions using SQL Editor](#creating-partitions-using-sql-editor)
+  - [Saving changes](#saving-changes)
+- [Working with partitioned tables](#working-with-partitioned-tables)
+- [Deleting Partitions](#deleting-partitions)
+  - [Database Navigator](#database-navigator)
+  - [Properties Editor](#properties-editor)
+  - [SQL Editor](#sql-editor)
+<!-- END doctoc -->
+
 Partitioning is a database design technique when data is split across multiple tables or databases but is logically
 still one table. This technique is proper when dealing with large tables, as it can improve query performance,
 manageability, and availability.

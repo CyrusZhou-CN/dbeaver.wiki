@@ -1,8 +1,21 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Install Process](#install-process)
+  - [Extension installation in CE version](#extension-installation-in-ce-version)
+  - [Extension installation in EE](#extension-installation-in-ee)
+- [Extensions](#extensions)
+  - [Office integration](#office-integration)
+  - [Debugger support](#debugger-support)
+  - [SVG format support](#svg-format-support)
+  - [Git integration](#git-integration)
+  - [AI integration](#ai-integration)
+<!-- END doctoc -->
+
 You can install optional extensions (plugins) in DBeaver.
 
 ## Install Process
 
-### Extension installation in CE version:
+### Extension installation in CE version
 
 1. Main menu `Help -> Install New Software`
 2. Paste extension P2 repository URL into `Work with` field and press <kbd>Enter</kbd>
@@ -49,7 +62,7 @@ P2 repository URL: [https://dbeaver.io/update/svg/latest/](https://dbeaver.io/up
 Choose Oxygen (or other Eclipse version item) in available items:
   ![](images/p2-install-git.png)
 
-### AI (GPT) integration
+### AI integration
 
 With this extension, you can create working SQL queries using human language in the SQL editor. 
 

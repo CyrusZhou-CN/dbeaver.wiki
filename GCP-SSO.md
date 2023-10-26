@@ -1,4 +1,12 @@
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [GCP CLI](#gcp-cli)
+- [GCP web browser-based authentication configuration](#gcp-web-browser-based-authentication-configuration)
+- [Connection configuration](#connection-configuration)
+<!-- END doctoc -->
+
 
 GCP web browser-based authentication allows you not to use a service or user-based key file, or other default authorization methods. You can provide access to your connection by authorization through the Google account.
 

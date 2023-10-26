@@ -1,3 +1,16 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Result tabs](#result-tabs)
+  - [Naming](#naming)
+  - [Pinning](#pinning)
+  - [Detaching](#detaching)
+- [SQL Expression Evaluation](#sql-expression-evaluation)
+- [Row Count](#row-count)
+- [Query Export](#query-export)
+- [Dynamic Parameter Bindings](#dynamic-parameter-bindings)
+- [Miscellaneous](#miscellaneous)
+<!-- END doctoc -->
+
 You can execute one query, a highlighted portion of a script, or a whole script. You can execute them using the following:
 * Shortcut key combinations (see details further in this article)
 * Tools in the main toolbar: 

@@ -1,4 +1,11 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Master password for local configuration](#master-password-for-local-configuration)
+  - [Use Windows Integration password provider](#use-windows-integration-password-provider)
+- [Project password](#project-password)
+<!-- END doctoc -->
 
 DBeaver supports local storage for connection secure data. It includes:
 - Database server user credentials

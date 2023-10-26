@@ -1,3 +1,13 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Top toolbar](#top-toolbar)
+- [Left side bar](#left-side-bar)
+- [Right side bar](#right-side-bar)
+- [Bottom toolbar](#bottom-toolbar)
+- [Column context menu](#column-context-menu)
+- [Cell context menu](#cell-context-menu)
+<!-- END doctoc -->
+
 The Data editor appears:
 * as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;
 * as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).

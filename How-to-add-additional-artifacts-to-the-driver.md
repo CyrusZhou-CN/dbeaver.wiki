@@ -1,3 +1,15 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Introduction](#introduction)
+- [How to open](#how-to-open)
+  - [How to edit](#how-to-edit)
+  - [How to add](#how-to-add)
+- [How to use](#how-to-use)
+  - [Dependency Declaration](#dependency-declaration)
+    - [Supported formats](#supported-formats)
+  - [Declare Artifacts Manually](#declare-artifacts-manually)
+<!-- END doctoc -->
+
 ## Introduction
 
  DBeaver has the functionality to add and edit artifacts in existing drivers.

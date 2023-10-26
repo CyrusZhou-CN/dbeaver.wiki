@@ -1,3 +1,11 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Connecting to Redis Server](#connecting-to-redis-server)
+- [Browsing Redis keys](#browsing-redis-keys)
+- [Executing Redis commands](#executing-redis-commands)
+<!-- END doctoc -->
+
 ### Overview
 DBeaver EE supports Redis key browser, key value viewer and Redis commands shell.  
 DBeaver uses <a href="https://github.com/xetorthio/jedis" target="_new">Jedis</a> driver 2.9.0 to operate with <a href="https://redis.io" target="_new">Redis</a> server. It supports Redis servers of any version.  

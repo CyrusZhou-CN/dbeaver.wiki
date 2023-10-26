@@ -1,3 +1,14 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Provide predefined connections](#provide-predefined-connections)
+- [Importing connections from CSV or XML](#importing-connections-from-csv-or-xml)
+  - [Supported names](#supported-names)
+  - [Sample CSV](#sample-csv)
+  - [Sample XML](#sample-xml)
+- [Secure connections from editing](#secure-connections-from-editing)
+- [Using environment variables](#using-environment-variables)
+<!-- END doctoc -->
+
 This guide describes how to manage/secure the DBeaver database connections.
 It is designed for System administrators. Regular users should check [this](Connect-to-database) guide.
 
@@ -5,24 +16,24 @@ It is designed for System administrators. Regular users should check [this](Conn
 DBeaver keeps connections information in the project folder. By default, all projects reside in the [workspace](Workspace-Location).  
 The default project folder is [workspace](Workspace-Location)\workspace6\General.  
 
-#### DBeaver 6.1.3+
+**DBeaver up to 6.1.3** <br>
 DBeaver keeps information about project connections in the `.dbeaver/data-sources.json`. file.  
 All secured information (user name, password, secret keys, etc) is stored in the encrypted file, `.dbeaver/credentials-config.json`.  
 
 DBeaver can load multiple connection files. Any files in the project folder matching the `.dbeaver/data-sources*.json` pattern will be loaded on the startup. So you can create a file, for example, `.dbeaver/data-sources-2.json` in the project folder and DBeaver will see it.
 
-#### DBeaver < 6.1.3 (Legacy)
+**DBeaver < 6.1.3 (Legacy)** <br>
 DBeaver keeps information about project connections in the `.dbeaver-data-sources.xml`. file.  
 
 DBeaver can load multiple connection files. Any files in the project folder matching the `.dbeaver-data-sources*.xml` pattern will be loaded on the startup. So you can create a file, for example, `.dbeaver-data-sources-2.xml` in the project folder and DBeaver will see it.
 
-### Importing connections from CSV/XML
+### Importing connections from CSV or XML
 You can import a connection from CSV or XML files.
 
 The CSV file must have a header row (first line of file) with column names (see list of supported columns below).
 The XML file should contain a top-level element and a set of nested elements. The connections config must be specified in the attributes of the nested elements. Attribute names are the same as the CSV column names.
 
-#### Supported names:
+#### Supported names
 | Name | Meaning |
 -----------|-------------|
 |name|Connection name|

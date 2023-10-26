@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Mac and Linux](#mac-and-linux)
+- [Windows](#windows)
+<!-- END doctoc -->
+
 Sometimes (due to some bug) DBeaver UI hangs, freezes, or works incorrectly. It is usually impossible to find the reason for such an issue without a thread dump. A thread dump is information about the internal execution state of the Java program. To get thread dump:
 
 ### Mac and Linux

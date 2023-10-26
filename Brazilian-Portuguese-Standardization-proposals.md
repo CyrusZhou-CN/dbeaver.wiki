@@ -1,4 +1,9 @@
-# dbeaver_l10n_pt-BR_guidelines
+<!-- START doctoc -->
+#### Table of contents
+- [dbeaver Portuguese and Brazilian guidelines](#dbeaver-portuguese-and-brazilian-guidelines)
+<!-- END doctoc -->
+
+# dbeaver Portuguese and Brazilian guidelines
 **Sugestões de padronização para tradução do DBeaver para o português brasileiro.**
 
 O intuito deste explicativo de é manter consistência na tradução do DBeaver para o português brasileiro.

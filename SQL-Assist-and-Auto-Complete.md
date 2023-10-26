@@ -1,3 +1,9 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Hippie Engine](#hippie-engine)
+- [Customize](#customize)
+<!-- END doctoc -->
+
 The SQL Assist feature provides auto-completion of database object names and SQL commands, and other keywords in queries.
 
 To perform some object name auto-complete, press <kbd>Ctrl+Space</kbd> or right-click the desired location in the query and click **SQL Assist** on the context menu. DBeaver searches for objects in a database by their names and/or descriptions. 

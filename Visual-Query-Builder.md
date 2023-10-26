@@ -1,4 +1,17 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Opening Visual Query Builder](#opening-visual-query-builder)
+- [Creating Visual Query](#creating-visual-query)
+- [Adjusting Query Settings](#adjusting-query-settings)
+  - [Columns](#columns)
+  - [Conditions](#conditions)
+  - [Joins](#joins)
+  - [Sorting](#sorting)
+  - [Miscellaneous](#miscellaneous)
+- [Executing Visual Query](#executing-visual-query)
+<!-- END doctoc -->
 
 **Query Builder** is a user-friendly visualization tool that will help you make sense of your complex database designs. It can be useful when you need to understand the various relationships between different tables. Also, it can be helpful for those who are not very familiar with SQL scripting or if you do not want to insert script commands manually. The tool creates SQL scripts automatically based on the visual schema you have created. 
 

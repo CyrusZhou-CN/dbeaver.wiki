@@ -1,3 +1,4 @@
+<!-- DOCTOC SKIP -->
 Editors:
 - [Property Editor](Properties-Editor)
 - [Data Editor](Data-Editor)

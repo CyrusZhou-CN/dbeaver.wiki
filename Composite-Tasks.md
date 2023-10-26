@@ -1,10 +1,16 @@
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+<!-- START doctoc -->
+#### Table of contents
+- [Creating a composite task](#creating-a-composite-task)
+- [Setting up a composite task](#setting-up-a-composite-task)
+<!-- END doctoc -->
 
 As the name suggests, the _composite task_ is a type of task that consists of other tasks. 
 Just like the other type of tasks, the composite tasks can be scheduled via [[Task Scheduler]].
 Let's take a look at what they can offer.
 
-### Creating a _composite task_
+### Creating a composite task
 
 The first thing we need to open is the _Create a task_ dialog. You can do it in multiple ways:
 
@@ -20,7 +26,7 @@ You will be presented with the following dialog:
 
 ![](images/comp-task-settings-dialog.png)
 
-### Setting up a _composite task_
+### Setting up a composite task
 
 When creating a composite task, you need to specify which tasks the composite task consists of.
 
