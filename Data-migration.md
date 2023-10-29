@@ -224,13 +224,13 @@ specific data transfer requirements and press **Next**.
 
 ![](images/dt/dt_migration/data-transfer-extraction-settings.png)
 
-| Option                     | Description                                                                                                                                                               |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Maximum threads**        | Defines the number of threads to be used for data transfer.                                                                                                               |
-| **Extract type**           | Choose **Single Query** for smaller data loads. Use **By Segments** for larger data migrations. You can also set the **Segment Size** value when this option is selected. |
-| **Open new connection(s)** | If checked, a new connection is established, ensuring data transfer does not affect other database operations.                                                            |
-| **Select row count**       | Enables a progress bar to display data migration status.                                                                                                                  |
-| **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                                             |
+| Option                     | Description                                                                                                                                         |
+|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Maximum threads**        | Defines the number of threads to be used for data transfer.                                                                                         |
+| **Extract type**           | Use **Multiple queries** if database doesn't support resultset scrolling. You can also set the **Segment Size** value when this option is selected. |
+| **Open new connection(s)** | If checked, a new connection is established, ensuring data transfer does not affect other database operations.                                      |
+| **Select row count**       | Enables a progress bar to display data migration status.                                                                                            |
+| **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                       |
 
 ### Step 5 Data load settings
 
