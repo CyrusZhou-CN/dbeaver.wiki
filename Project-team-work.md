@@ -1,4 +1,4 @@
-**Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only. For Git functionality specific to the Team Edition, please refer to
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only. For Git functionality specific to the Team Edition, please refer to
 [Team Edition Git documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/).
 
 <!-- START doctoc -->

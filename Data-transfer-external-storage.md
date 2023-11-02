@@ -4,7 +4,7 @@
 - [Exporting automatically](#exporting-automatically)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Using [Data Transfer](Data-transfer), you can export files to external storage, such as Google Drive.
 
