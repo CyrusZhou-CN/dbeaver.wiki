@@ -1,3 +1,17 @@
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Setting Up](#setting-up)
+  - [MySQL connection settings](#mysql-connection-settings)
+    - [Connection details](#connection-details)
+  - [MySQL driver properties](#mysql-driver-properties)
+  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+  - [Secure Connection Configurations](#secure-connection-configurations)
+- [Powering MySQL with DBeaver](#powering-mysql-with-dbeaver)
+  - [MySQL database objects](#mysql-database-objects)
+  - [MySQL Features in DBeaver](#mysql-features-in-dbeaver)
+<!-- END doctoc -->
+
 ## Overview
 
 This guide provides instructions on how to set up and use MySQL with DBeaver.
@@ -12,20 +26,6 @@ there is a dedicated Google Cloud SQL (MySQL) driver that supports MySQL version
 appropriate driver in the **Connect to a database** window for these extensions.
 
 ![](images/database/mysql/mysql-drivers.png)
-
-<!-- START doctoc -->
-#### Table of contents
-- [Overview](#overview)
-- [Setting Up](#setting-up)
-  - [MySQL connection settings](#mysql-connection-settings)
-    - [Connection details](#connection-details)
-  - [MySQL driver properties](#mysql-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-- [Powering MySQL with DBeaver](#powering-mysql-with-dbeaver)
-  - [MySQL database objects](#mysql-database-objects)
-  - [MySQL Features in DBeaver](#mysql-features-in-dbeaver)
-<!-- END doctoc -->
 
 ## Setting Up
 

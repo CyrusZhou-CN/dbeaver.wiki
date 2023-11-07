@@ -1,10 +1,3 @@
-<!-- START doctoc -->
-#### Table of contents
-- [AWS managed policies you need to assign to user for make CloudExplorer works](#aws-managed-policies-you-need-to-assign-to-user-for-make-cloudexplorer-works)
-<!-- END doctoc -->
-
-### AWS managed policies you need to assign to user for make CloudExplorer works
-
 Service | Read Policy | Write Policy
 ---|---|---
 Login | - | 

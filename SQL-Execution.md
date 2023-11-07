@@ -13,9 +13,9 @@
 
 You can execute one query, a highlighted portion of a script, or a whole script. You can execute them using the following:
 * Shortcut key combinations (see details further in this article)
-* Tools in the main toolbar: 
+* Tools in the main toolbar:
 
-   ![](images/ug/Execute-buttons.png) 
+   ![](images/ug/Execute-buttons.png)
 
 **Note**: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization)
 
@@ -24,7 +24,7 @@ You can execute one query, a highlighted portion of a script, or a whole script.
   ![](images/ug/execute-context-menu.png)
 
 * DBeaver main menu:
- 
+
   ![](images/ug/Execute-main-menu.png)
 
 To execute a query under the cursor or selected text, press <kbd>Ctrl+Enter</kbd> or right-click the query and click
@@ -44,7 +44,7 @@ and executes them consecutively. You can configure the script execution behavior
 Right-click the script and click **Preferences** on the context menu).
 
 To execute the script natively, press <kbd>Alt+N</kbd> or click **Execute** -> **Execute SQL Script natively** on the
-context menu or **SQL Editor** -> **Execute SQL Script natively** on the main menu or in the main toolbar. 
+context menu or **SQL Editor** -> **Execute SQL Script natively** on the main menu or in the main toolbar.
 Upon activation, a setup wizard is launched, which allows you to configure the parameters for script execution before the script is launched in the native client like PLSQL, MySQL, or SQLPlus. The results are displayed in a text field in the format of console output. It is handy when functions are not supported by DBeaver drivers and require more specialized clients or when the function is weighty, and a faster client is needed.
 <br>**Note**: This function is available for MySQL/Maria, Oracle, and PostgreSQL and may require additional software
 installation for each database.
@@ -59,7 +59,7 @@ Each script query is executed in a separate thread (that is, all queries are exe
 
 A single query may generate several result sets represented by tabs. These tabs are linked to the query they are executed from.
 
-* To close an individual tab, press <kbd>CTRL+Shift+&bsol;</kbd> or middle-click on a tab header. 
+* To close an individual tab, press <kbd>CTRL+Shift+&bsol;</kbd> or middle-click on a tab header.
 * To close all tabs expect current, click **Close all result tabs except this** on the context menu of this tab.
 * To close all tabs of the desired query, click **Close all result tabs of same query** on the context menu of this tab.
 
@@ -127,7 +127,7 @@ You can use dynamic parameters and variables in your SQL queries. The parameter 
 
 This dialog appears every time you execute the query with parameters.
 
-If you want to set the value once, you can use [@set command](https://github.com/dbeaver/dbeaver/wiki/Client-Side-Scripting) or add the variable and its value in the [Variables panel](https://github.com/dbeaver/dbeaver/wiki/Variables-panel). Then Bind parameter(s) dialog will not appear.
+If you want to set the value once, you can use [@set command](Client-Side-Scripting) or add the variable and its value in the [Variables panel](Variables-panel). Then Bind parameter(s) dialog will not appear.
 
 You can also use anonymous parameters (?), but you will need to enable them in the SQL editor preferences:
 

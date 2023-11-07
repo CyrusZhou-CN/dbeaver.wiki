@@ -22,7 +22,7 @@ Well, this is a tricky part.
 
 #### Why
 
-DBeaver is based on [Eclipse Platform](https://projects.eclipse.org/projects/eclipse.platform) and it seems logical to develop it in [Eclipse IDE](https://www.eclipse.org/downloads). 
+DBeaver is based on [Eclipse Platform](https://projects.eclipse.org/projects/eclipse.platform) and it seems logical to develop it in [Eclipse IDE](https://www.eclipse.org/downloads).
 However, many people find that even the latest Eclipse Java IDE is not as good and convenient as [IntelliJ IDEA](https://www.jetbrains.com/idea/download/).  
 I personally also prefer to develop in IDEA - mostly because of past experience but also because of many really helpful features in it.  
 Anyhow, here we will try to open the DBeaver project in IDEA, write code, compile code, run and eventually debug (as Java debugger really rocks in IDEA).
@@ -60,14 +60,14 @@ Let's start!
 1. Open `File->Project structure...`.
 1. Make sure you have the proper project Java SDK configured (Java 11+)
 1. Go to `Global libraries`.
-1. Click the "Add" button. Select Java. Select the folder eclipse-ide-path/plugins. Click the OK button, then the dialog to add the library to modules will appear. In the dialog, press "Cancel" 
+1. Click the "Add" button. Select Java. Select the folder eclipse-ide-path/plugins. Click the OK button, then the dialog to add the library to modules will appear. In the dialog, press "Cancel"
 1. Change the library name to ECLIPSE (name and case are important)
 1. Recent IDEA should add all Eclipse jars as dependencies. But in some IDEA versions you will also need to add some other folders manually:  
-   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.batik*/lib`. 
-   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.poi*/lib`. 
-   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.poi*/ooxml-lib`. 
-   - `eclipse-ide-path/plugins/org.jkiss.bundle.jfreechart*/lib`. 
-   - `eclipse-ide-path/plugins/org.jkiss.bundle.sshj*/lib`. 
+   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.batik*/lib`.
+   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.poi*/lib`.
+   - `eclipse-ide-path/plugins/org.jkiss.bundle.apache.poi*/ooxml-lib`.
+   - `eclipse-ide-path/plugins/org.jkiss.bundle.jfreechart*/lib`.
+   - `eclipse-ide-path/plugins/org.jkiss.bundle.sshj*/lib`.
 1. If that is not enough, add all folders in `eclipse-ide-path/plugins/org.jkiss*`. Then manually download and add Mockito and JUnit.
 1. Eventually you will see something like this: ![](images/development/idea/global-libraries.png)
 1. Now, you should be able to compile the project. Just hit <kbd>CTRL+F9</kbd> and wait.
@@ -89,7 +89,7 @@ win32
 -ws
 win32
 -arch
-x86_64` You may need to replace them. Fortunately, Eclipse debug configuration uses correct arguments automatically. Open Eclipse debug configuration which you created while completing [Develop in Eclipse](https://github.com/dbeaver/dbeaver/wiki/Develop-in-IDEA/Develop-in-Eclipse), press `Show Command Line`. Pressing this button will open a dialog window. The dialog will contain required arguments, copy them and paste them to the IDEA debug configuration.
+x86_64` You may need to replace them. Fortunately, Eclipse debug configuration uses correct arguments automatically. Open Eclipse debug configuration which you created while completing [Develop in Eclipse](Develop-in-IDEA/Develop-in-Eclipse), press `Show Command Line`. Pressing this button will open a dialog window. The dialog will contain required arguments, copy them and paste them to the IDEA debug configuration.
 ## Problems
 Most likely, something will go wrong as these instructions are quite long. Do not be afraid to recheck the configuration and try again.
 If nothing helps - do not hesitate to ask at <a href="/dbeaver/dbeaver/issues/">tickets</a>.

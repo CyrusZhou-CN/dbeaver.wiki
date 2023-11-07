@@ -1,18 +1,3 @@
-## Overview
-
-This guide provides instructions on how to set up and use SQLite with DBeaver.
-
-Before you start, you must create a connection in DBeaver and select SQLite. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the SQLite server using a specific driver, supporting all versions of SQLite. DBeaver also supports
-SQLite extensions such as SQLite Crypt (Cipher).
-
-You can also create a sample database in DBeaver. See our [Creating a Sample Database article](Sample-Database) for
-more information.
-
-![](images/database/sqlite/sqlite-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -30,6 +15,21 @@ more information.
 - [Powering SQLite with DBeaver](#powering-sqlite-with-dbeaver)
   - [SQLite database objects](#sqlite-database-objects)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use SQLite with DBeaver.
+
+Before you start, you must create a connection in DBeaver and select SQLite. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the SQLite server using a specific driver, supporting all versions of SQLite. DBeaver also supports
+SQLite extensions such as SQLite Crypt (Cipher).
+
+You can also create a sample database in DBeaver. See our [Creating a Sample Database article](Sample-Database) for
+more information.
+
+![](images/database/sqlite/sqlite-drivers.png)
 
 ## Setting Up
 

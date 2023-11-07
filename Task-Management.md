@@ -3,14 +3,14 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Creating tasks](#creating-tasks)
-  - [Create a task from tool configuration](#create-a-task-from-tool-configuration)
-  - [Editing and running tasks](#editing-and-running-tasks)
-  - [Create a task from task management view](#create-a-task-from-task-management-view)
-  - [Tasks folders](#tasks-folders)
-  - [Scheduling tasks](#scheduling-tasks)
+- [Create a task from tool configuration](#create-a-task-from-tool-configuration)
+- [Editing and running tasks](#editing-and-running-tasks)
+- [Create a task from task management view](#create-a-task-from-task-management-view)
+- [Tasks folders](#tasks-folders)
+- [Scheduling tasks](#scheduling-tasks)
 <!-- END doctoc -->
 
-## Creating tasks
+### Creating tasks
 The task is a saved configuration of a database tool. It can be started from the task management view or from the menu by a single click.
 You can create tasks for frequently used tools.
 Also, tasks can be [[scheduled|Task Scheduler]] for regular execution.

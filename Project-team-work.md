@@ -7,7 +7,7 @@
   - [Share Existing Project](#share-existing-project)
   - [Cloning existing repositories](#cloning-existing-repositories)
   - [Work with Project](#work-with-project)
-  - [Pulling New Changes from Upstream Branch](#pulling-new-changes-from-upstream-branch)
+- [Pulling New Changes from Upstream Branch](#pulling-new-changes-from-upstream-branch)
 <!-- END doctoc -->
 
 DBeaver is fully integrated with the Git team work/version control system.
@@ -18,8 +18,8 @@ This extension is included in the EE version. It can also be installed manually 
 Marketplace URL:https://marketplace.eclipse.org/content/dbeaver-git-support
 
 P2 repository URL:https://dbeaver.io/update/git/latest/
-## Create Repository
-### Share Existing Project
+### Create Repository
+#### Share Existing Project
 This includes three main steps:
 1) creating a local git repository
 2) creating a remote git repository
@@ -62,7 +62,7 @@ Here is how to do these steps in detail:
 
 You can learn more [here](https://wiki.eclipse.org/EGit/User_Guide#GitHub_Tutorial)
 
-### Cloning existing repositories
+#### Cloning existing repositories
 
 
 You need to have a GitHub account.
@@ -98,7 +98,7 @@ You need to have a GitHub account.
 
 More information can be found [here](https://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories)
 
-### Work with Project
+#### Work with Project
 
 If some changes were made, e.g., Connection, Script or ERD was created, deleted or changed and you want to update your remote repository, you should:
 

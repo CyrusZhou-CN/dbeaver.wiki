@@ -1,16 +1,5 @@
 **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-## Overview
-
-This guide provides instructions on how to set up and use Teradata with DBeaver. DBeaver enhances your experience with specialized support for Teradata features, including unique data types like Vargraphic and Long Vargraphic, as well as advanced security options through Roles and Profiles.
-
-Before you start, you must create a connection in DBeaver and select Teradata. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the Teradata server using a specific driver, supporting all versions of Teradata.
-
-![](images/database/teradata/teradata-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -24,6 +13,17 @@ DBeaver interacts with the Teradata server using a specific driver, supporting a
   - [Teradata database objects](#teradata-database-objects)
   - [Teradata Features in DBeaver](#teradata-features-in-dbeaver)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use Teradata with DBeaver. DBeaver enhances your experience with specialized support for Teradata features, including unique data types like Vargraphic and Long Vargraphic, as well as advanced security options through Roles and Profiles.
+
+Before you start, you must create a connection in DBeaver and select Teradata. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the Teradata server using a specific driver, supporting all versions of Teradata.
+
+![](images/database/teradata/teradata-drivers.png)
 
 ## Setting Up
 

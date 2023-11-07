@@ -1,22 +1,3 @@
-## Overview
-
-This guide provides instructions on how to set up and use PostgreSQL with DBeaver.
-
-DBeaver offers extensive support for PostgreSQL, but it might not cover all possible functionalities. If DBeaver is
-missing a feature you need, please submit a request through our [GitHub page](https://github.com/dbeaver/dbeaver/issues/new/choose).
-If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. For 
-guidelines on how to do this, check out our [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
-
-Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
-correct driver must be selected: use **PostgreSQL (old)** for versions below 8.x and **PostgreSQL** for newer versions.
-DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL for PostgreSQL** and 
-**Fujitsu Enterprise Postgres**. You must select the appropriate driver in the **Connect to a database** window for these extensions. 
-
-![](images/database/postgresql/postgre-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -30,6 +11,25 @@ DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL 
   - [PostgreSQL database objects](#postgresql-database-objects)
   - [PostgreSQL Features in DBeaver](#postgresql-features-in-dbeaver)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use PostgreSQL with DBeaver.
+
+DBeaver offers extensive support for PostgreSQL, but it might not cover all possible functionalities. If DBeaver is
+missing a feature you need, please submit a request through our [GitHub page](https://github.com/dbeaver/dbeaver/issues/new/choose).
+If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. For
+guidelines on how to do this, check out our [Contribution Guide](Contribute-your-code).
+
+Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
+correct driver must be selected: use **PostgreSQL (old)** for versions below 8.x and **PostgreSQL** for newer versions.
+DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL for PostgreSQL** and
+**Fujitsu Enterprise Postgres**. You must select the appropriate driver in the **Connect to a database** window for these extensions.
+
+![](images/database/postgresql/postgre-drivers.png)
 
 ## Setting Up
 
@@ -54,7 +54,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
  **Host**                  | If you are connecting via host, enter the host address of your PostgreSQL database here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
  **Database**              | Enter the name of the PostgreSQL database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
  **Port**                  | Enter the port number for your PostgreSQL database. The default PostgreSQL port is `5432`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
- **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br>    - [AWS RDS IAM Authentication](AWS-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br> - [Azure AD Authentication for PostgreSQL](Authentication-Azure-AD) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [PostgreSQL Kerberos Authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>- [PostgreSQL PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI Authentication](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). 
+ **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br>    - [AWS RDS IAM Authentication](AWS-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br> - [Azure AD Authentication for PostgreSQL](Authentication-Azure-AD) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [PostgreSQL Kerberos Authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>- [PostgreSQL PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI Authentication](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).
  **Local Client**          | Specify the local client, see our article about Local client.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
  **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
  **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
@@ -73,7 +73,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 -----------------------------------------------|--------------------------------------------------------------------------------------------------
  **Show all databases**                        | Displays all databases in the [database navigator](Database-Navigator).                          
  **Show template databases**                   | Displays template databases. This option is available when **Show all databases** is checked.    
- **Show databases unavailable for connection** | Displays databases unavailable. This option is available when **Show all databases** is checked. 
+ **Show databases unavailable for connection** | Displays databases unavailable. This option is available when **Show all databases** is checked.
  **Show databases statistics**                 | Displays statistics for databases.                                                               
  **Read all data types**                       | Reads all data types from the server.                                                            
  **Read table keys with columns**              | Reads table keys with columns.                                                                   
@@ -102,7 +102,7 @@ These adjustments can influence the efficiency, compatibility, and features of y
 
 For a complete walkthrough on setting up PostgreSQL JDBC and ODBC drivers properties, you can refer to the official
 [PostgreSQL JDBC documentation](https://jdbc.postgresql.org/documentation/use/) and [PostgreSQL ODBC documentation](https://odbc.postgresql.org/).
-These guides detail each driver's properties and how they can be used to optimize PostgreSQL database connections. 
+These guides detail each driver's properties and how they can be used to optimize PostgreSQL database connections.
 
 You can customize the PostgreSQL driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your

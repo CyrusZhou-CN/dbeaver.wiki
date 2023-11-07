@@ -27,24 +27,23 @@ Users can change the current database password directly in DBeaver in the follow
 
 Oracle, PostgreSQL, and Netezza allow changing an expired password in DBeaver as well.
 
-- [How to change the user password](https://dbeaver.com/docs/wiki/Change-current-user-password/)
+- [How to change the user password](Change-current-user-password)
 
 ## Password protection for Projects
 
 ### Master password for all your Projects
 
-You can protect all [Projects](https://dbeaver.com/docs/wiki/Projects-View/) in your local workspace with a master password. This feature is only available in DBeaver PRO versions.
+You can protect all [Projects](Projects-View) in your local workspace with a master password. This feature is only available in DBeaver PRO versions.
 
 You can set this password and store it in DBeaver password provider or use a generated password from your local password provider (for instance, OS X Keystore Integration or Windows integration provider).
 
-[Learn more about master pasword](
-https://github.com/dbeaver/dbeaver/wiki/Project-security#master-password-for-local-configuration)
+[Learn more about master pasword](Project-security#master-password-for-local-configuration)
 
 ### Password for one project
 
 You can specify a password for any project to protect all the project's configurations. This feature is only available in DBeaver PRO versions.
 
-[Learn more about project pasword](https://github.com/dbeaver/dbeaver/wiki/Project-security#project-password)
+[Learn more about project password](Project-security#project-password)
 
 ## Secure authentication
 
@@ -65,27 +64,27 @@ Users can connect to all company services using only one login and password. Thi
 You do not need to manage, store, and transfer user credentials. When a user connects to the database, DBeaver opens a web browser with SSO authentication.
 
 DBeaver supports the following SSO authentication services:
-- [AWS SSO](https://dbeaver.com/docs/wiki/AWS-SSO/)
-- [GCP SSO](https://dbeaver.com/docs/wiki/GCP-SSO/)
-- [Azure](https://github.com/dbeaver/dbeaver/wiki/Azure-Cloud-Explorer)
+- [AWS SSO](AWS-SSO)
+- [GCP SSO](GCP-SSO)
+- [Azure](Azure-Cloud-Explorer)
 
 ## Predefined connections
 
 ### Connections import
 
-You can describe all available database connections in [configuration files](https://dbeaver.com/docs/wiki/Admin-Manage-Connections/#provide-predefined-connections) (in JSON format) or [import from CSV or XML](https://dbeaver.com/docs/wiki/Admin-Manage-Connections/#importing-connections-from-csv-xml) DBeaver.
+You can describe all available database connections in [configuration files](Admin-Manage-Connections#provide-predefined-connections) (in JSON format) or [import from CSV or XML](Admin-Manage-Connections#importing-connections-from-csv-xml) DBeaver.
 
 ### Read-only connections
 
-If you want to restrict users from editing connection parameters, you can [protect them with passwords](https://dbeaver.com/docs/wiki/Admin-Manage-Connections/#secure-connections-from-editing).
+If you want to restrict users from editing connection parameters, you can [protect them with passwords](Admin-Manage-Connections#secure-connections-from-editing).
 
 ## Users roles and permissions
 
 ### Configuring preferences
 
-You can customize users preferences before they run DBeaver. For example, you can set the default [simple mode](https://dbeaver.com/docs/wiki/Simple-and-Advanced-View/) for all connections (to show only schemas and tables and hide all system and service objects).
+You can customize users preferences before they run DBeaver. For example, you can set the default [simple mode](Simple-and-Advanced-View) for all connections (to show only schemas and tables and hide all system and service objects).
 
-[How to manage preferences](https://dbeaver.com/docs/wiki/Admin-Manage-Preferences/#configuring-default-navigator-view-for-new-connections)
+[How to manage preferences](Admin-Manage-Preferences#configuring-default-navigator-view-for-new-connections)
 
 ### Roles in Team Edition
 
@@ -102,11 +101,11 @@ You can add Viewers and Editors to work with prepared data, Managers to prepare 
 
 If your team works on Microsoft Windows, you can organize DBevaer mass updates in silent mode, without user input, using the Windows Installer command line options.
 
-[Learn more about silent install](https://github.com/dbeaver/dbeaver/wiki/Windows-Silent-Install)
+[Learn more about silent install](Windows-Silent-Install)
 
 ## License management
 
 You can place the license file in the user's workspace or store it elsewhere, and specify the license path on the command line or in the DBeaver configuration file.
 
-- [Learn more about lisense management automation](https://dbeaver.com/docs/wiki/License-Administration/#license-management-automation)
-- [How to specify license path in config](https://dbeaver.com/docs/wiki/License-Administration/#passing-license-file-through-command-line)
+- [Learn more about lisense management automation](License-Administration#license-management-automation)
+- [How to specify license path in config](License-Administration#passing-license-file-through-command-line)

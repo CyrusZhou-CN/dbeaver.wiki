@@ -1,16 +1,3 @@
-## Overview
-
-This guide provides instructions on how to set up and use IBM DB2 with DBeaver.
-
-Before you start, you must create a connection in DBeaver and select IBM DB2. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the IBM DB2 server using a specific driver, it supports all versions of IBM DB2, but the
-correct driver must be selected: use **Db2 for LUW (Old 8.x)** for versions below 8.x and **Db2 for LUW** for newer versions.
-DBeaver also supports various IBM DB2 databases such as **Db2 for IBM i**, and **Db2 for z/OS**. You must select the appropriate driver in the **Connect to a database** window for these databases. 
-
-![](images/database/db2/db2-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -25,6 +12,19 @@ DBeaver also supports various IBM DB2 databases such as **Db2 for IBM i**, and *
   - [Db2 database objects](#db2-database-objects)
   - [Db2 Features in DBeaver](#db2-features-in-dbeaver)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use IBM DB2 with DBeaver.
+
+Before you start, you must create a connection in DBeaver and select IBM DB2. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the IBM DB2 server using a specific driver, it supports all versions of IBM DB2, but the
+correct driver must be selected: use **Db2 for LUW (Old 8.x)** for versions below 8.x and **Db2 for LUW** for newer versions.
+DBeaver also supports various IBM DB2 databases such as **Db2 for IBM i**, and **Db2 for z/OS**. You must select the appropriate driver in the **Connect to a database** window for these databases. 
+
+![](images/database/db2/db2-drivers.png)
 
 ## Setting Up
 

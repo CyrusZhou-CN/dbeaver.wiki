@@ -2,13 +2,10 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Database Backup/restore](#database-backup/restore)
-  - [Native client configuration](#native-client-configuration)
-  - [Database dump object selector](#database-dump-object-selector)
-  - [Database native tool configuration](#database-native-tool-configuration)
+- [Native client configuration](#native-client-configuration)
+- [Database dump object selector](#database-dump-object-selector)
+- [Database native tool configuration](#database-native-tool-configuration)
 <!-- END doctoc -->
-
-## Database Backup/restore
 
 DBeaver supports native database backup/restore functions for the following databases:
 - PostgreSQL

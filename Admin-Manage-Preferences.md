@@ -1,7 +1,3 @@
-## Overview
-
-This guide describes how to set up an application preferences through configuration files without even booting it up.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -21,6 +17,10 @@ This guide describes how to set up an application preferences through configurat
   - [Data Editor settings](#data-editor-settings)
 - [Drivers settings](#drivers-settings)
 <!-- END doctoc -->
+
+## Overview
+
+This guide describes how to set up an application preferences through configuration files without even booting it up.
 
 ### Locating preference files
 

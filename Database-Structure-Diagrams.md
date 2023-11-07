@@ -1,7 +1,10 @@
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Relationship Notation](#relationship-notation)
 <!-- END doctoc -->
+
+### Overview
 
 You can view a database structure in the standard ERD (Entity Relation Diagram) form. ER diagrams are available for all tables and schemas (databases).  
 
@@ -17,7 +20,7 @@ To view the ER diagram for a full database schema, double-click the schema name 
 
 NOTE: Table and schema diagrams are read-only. You can rearrange the layout, drag-n-drop elements inside a diagram but you cannot save the changes state or delete/add anything. This is because the diagrams represent the actual state of databases.
 
-## Relationship Notation
+### Relationship Notation
 
 Lines representing the relationship between tables can look different depending on the nature of the relationship. Please note that any line can have only one beginning and one end. We may have links between two tables not only for one pair of attributes, which means that several associations will be displayed:
 

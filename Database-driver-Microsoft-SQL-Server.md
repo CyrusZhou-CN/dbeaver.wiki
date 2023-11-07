@@ -1,17 +1,3 @@
-## Overview
-
-This guide provides instructions on how to set up and use SQL Server with DBeaver.
-
-Before you start, you must create a connection in DBeaver and select SQL Server. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the SQL Server using a specific driver, it supports all versions of SQL Server, but the
-correct driver must be selected: use **SQL Server (Old driver, jTDS)** for versions below 2012 and **SQL Server** for newer versions.
-DBeaver also supports SQL Server extensions such as **Azure SQL Server**, **Babelfish via TDS** and **Google Cloud Platform SQL Server**.
-You must select the appropriate driver in the **Connect to a database** window for these extensions. 
-
-![](images/database/sqlserver/sql-server-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -25,6 +11,20 @@ You must select the appropriate driver in the **Connect to a database** window f
   - [SQL Server database objects](#sql-server-database-objects)
   - [SQL Server Features in DBeaver](#sql-server-features-in-dbeaver)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use SQL Server with DBeaver.
+
+Before you start, you must create a connection in DBeaver and select SQL Server. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the SQL Server using a specific driver, it supports all versions of SQL Server, but the
+correct driver must be selected: use **SQL Server (Old driver, jTDS)** for versions below 2012 and **SQL Server** for newer versions.
+DBeaver also supports SQL Server extensions such as **Azure SQL Server**, **Babelfish via TDS** and **Google Cloud Platform SQL Server**.
+You must select the appropriate driver in the **Connect to a database** window for these extensions. 
+
+![](images/database/sqlserver/sql-server-drivers.png)
 
 ## Setting Up
 

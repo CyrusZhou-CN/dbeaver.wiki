@@ -1,12 +1,8 @@
 <!-- START doctoc -->
 #### Table of contents
-- [Execution Plan](#execution-plan)
-  - [Simple plan view](#simple-plan-view)
-  - [Advanced plan view](#advanced-plan-view)
+- [Simple plan view](#simple-plan-view)
+- [Advanced plan view](#advanced-plan-view)
 <!-- END doctoc -->
-
-## Execution Plan
-
 
 This feature is supported for the following data sources:
 

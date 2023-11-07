@@ -1,21 +1,24 @@
 <!-- START doctoc -->
 #### Table of contents
-  - [Usage](#usage)
+- [Overview](#overview)
+- [Usage](#usage)
 - [Settings](#settings)
-  - [Producer Settings](#producer-settings)
-  - [Consumer Settings](#consumer-settings)
-  - [Processor Settings](#processor-settings)
-    - [CSV](#csv)
-    - [DbUnit](#dbunit)
-    - [HTML](#html)
-    - [JSON](#json)
-    - [Markdown.table](#markdown.table)
-    - [SQL](#sql)
-    - [Source.code](#source.code)
-    - [TXT](#txt)
-    - [XML](#xml)
-    - [XLSX](#xlsx)
+- [Producer Settings](#producer-settings)
+- [Consumer Settings](#consumer-settings)
+- [Processor Settings](#processor-settings)
+  - [CSV](#csv)
+  - [DbUnit](#dbunit)
+  - [HTML](#html)
+  - [JSON](#json)
+  - [Markdown.table](#markdown.table)
+  - [SQL](#sql)
+  - [Source.code](#source.code)
+  - [TXT](#txt)
+  - [XML](#xml)
+  - [XLSX](#xlsx)
 <!-- END doctoc -->
+
+### Overview
 
 The `@export` command allows you to open the data transfer wizard with prefilled settings.
 
@@ -61,7 +64,7 @@ SELECT * FROM Album;
 ```
 You can either execute each line separately, or execute the entire script at once.
 
-## Settings
+### Settings
 Here's the description of each attribute:
 
 |Attribute|Description|

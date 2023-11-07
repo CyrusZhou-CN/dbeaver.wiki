@@ -1,16 +1,5 @@
 **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-## Overview
-
-This guide provides instructions on how to set up and use Salesforce with DBeaver.
-
-Before you start, you must create a connection in DBeaver and select Salesforce. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
-
-DBeaver interacts with the Salesforce server using a specific driver. To use it, choose the right Salesforce driver in the Connect to a database window.
-
-![](images/database/salesforce/salesforce-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -28,6 +17,17 @@ DBeaver interacts with the Salesforce server using a specific driver. To use it,
     - [Select with Filtering](#select-with-filtering)
     - [Select with Grouping](#select-with-grouping)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use Salesforce with DBeaver.
+
+Before you start, you must create a connection in DBeaver and select Salesforce. If you have not done this, please refer to
+our [Database Connection](Connect-to-Database) article.
+
+DBeaver interacts with the Salesforce server using a specific driver. To use it, choose the right Salesforce driver in the Connect to a database window.
+
+![](images/database/salesforce/salesforce-drivers.png)
 
 ## Setting Up
 

@@ -1,8 +1,3 @@
-<!-- START doctoc -->
-#### Table of contents
-- [Driver settings](#driver-settings)
-<!-- END doctoc -->
-
 To edit the configuration settings of a database connection, in the [Database Navigator](Database-Navigator) or in the [Projects](Projects) view, right-click the connection and click **Edit Connection** on the context menu. The Connection configuration window will open:
 
 
@@ -13,7 +8,7 @@ The navigation pane on the left displays the configuration sections, most of whi
 
 You can test if your connection works with modified settings - click **Test Connection**. When you finish editing your connection, click **OK** to save the changes or **Cancel** to discard them.
 
-## Driver settings
+Driver settings:
 
 * In development
 

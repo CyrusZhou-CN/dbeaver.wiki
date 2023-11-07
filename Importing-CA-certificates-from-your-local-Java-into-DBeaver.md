@@ -1,4 +1,4 @@
-**Note:** This article is relevant for you if you work behind the corporate firewall with a different root certificates set. In other cases, your issues can be caused by the incorrect [SSL Configuration](https://github.com/dbeaver/dbeaver/wiki/SSL-Configuration).
+**Note:** This article is relevant for you if you work behind the corporate firewall with a different root certificates set. In other cases, your issues can be caused by the incorrect [SSL Configuration](SSL-Configuration).
 
 <!-- START doctoc -->
 #### Table of contents
@@ -16,14 +16,14 @@ It's possible that your system administrator has installed a local Java and impo
 
 #### Windows
 
-Press Windows + R to open the Run window. Type `cmd` in the prompt and press OK. It will open the command prompt. In the command prompt, type the 
+Press Windows + R to open the Run window. Type `cmd` in the prompt and press OK. It will open the command prompt. In the command prompt, type the
 following and press Enter:
 
 ```cmd
 where java
 ```
 
-#### macOS 
+#### macOS
 
 Open the Terminal and execute the following command:
 

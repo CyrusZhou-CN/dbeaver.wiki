@@ -1,18 +1,18 @@
 <!-- START doctoc -->
 #### Table of contents
-  - [Use the New Connection Wizard](#use-the-new-connection-wizard)
-  - [Use the Menu Bar](#use-the-menu-bar)
-  - [Use the Database Navigator](#use-the-database-navigator)
+- [Use the New Connection Wizard](#use-the-new-connection-wizard)
+- [Use the Menu Bar](#use-the-menu-bar)
+- [Use the Database Navigator](#use-the-database-navigator)
 - [Using the Create New Connection Wizard](#using-the-create-new-connection-wizard)
-  - [Tips](#tips)
+- [Tips](#tips)
 - [Configuring Connection Settings](#configuring-connection-settings)
   - [Additional Settings](#additional-settings)
   - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
 - [Advanced Settings](#advanced-settings)
   - [Network Settings](#network-settings)
   - [Connection Details](#connection-details)
-    - [Other Options](#other-options)
-  - [Driver Properties](#driver-properties)
+  - [Other Options](#other-options)
+- [Driver Properties](#driver-properties)
 <!-- END doctoc -->
 
 DBeaver provides a wizard that guides you through the steps to create a connection. To create a connection, do
@@ -35,7 +35,7 @@ one of the following:
 
 - Right-click in the **Database Navigator** window area and select **Create** -> **Connection**.
 
-## Using the Create New Connection Wizard
+### Using the Create New Connection Wizard
 
 ![](images/ug/Wizard-select-connection.png)  
 
@@ -56,7 +56,7 @@ Please see the [Database Drivers](Database-drivers) article.
 * Within the **New Connection Wizard**, you can select the [project](Projects-View) where the database
 will be saved.
 
-## Configuring Connection Settings
+### Configuring Connection Settings
 
 In the Connection Settings screen, on the **Main** tab, you need to set all primary connection settings. Here's what you
 typically need to configure:
@@ -75,23 +75,23 @@ However, the number and type of connection properties are very dependent on the 
 more detailed information about the settings specific to each driver, you can refer to the driver documentation articles
 available in the DBeaver documentation.
 
-### Additional Settings
+#### Additional Settings
 
 If necessary, you can specify advanced settings. See the [Advanced Settings](#advanced-settings) section below for more details.
 
-### Testing and Finalizing the Connection
+#### Testing and Finalizing the Connection
 
 - **Test the Connection**: Click **Test Connection** to verify if the connection works.
 - **Finish**: Click **Finish**. The connection appears in the connections tree in the **Database Navigator**.
 
 By following these instructions, you can configure and establish a connection to your desired database within DBeaver.
 
-## Advanced Settings
+### Advanced Settings
 
 The Advanced Settings tab in the connection configuration process provides additional options to fine-tune your
 connection. Here's what you can configure:
 
-### Network Settings
+#### Network Settings
 
 | Setting               | Description                                                                                                         |
 |-----------------------|---------------------------------------------------------------------------------------------------------------------|
@@ -101,7 +101,7 @@ connection. Here's what you can configure:
 | **Kubernetes**        | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster.|
 
 
-### Connection Details
+#### Connection Details
 
 ![](images/ug/Connection-details.png)
 
