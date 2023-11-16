@@ -85,6 +85,7 @@
     - [[Kerberos authentication]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [[Network Profiles]]
     - [[Separate Connections]] <!--CMD:SKIP-->
+- [[Local Client Configuration]]
 - [[Connection Types]]
 - [[Configure Connection Initialization Settings]]
 - [[Tableau integration|Tableau integration in DBeaver]]

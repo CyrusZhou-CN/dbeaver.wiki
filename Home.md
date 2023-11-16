@@ -29,6 +29,7 @@ Having usability as its main goal, DBeaver offers:
   * [Disconnecting from database](Disconnect-from-Database)
   * [Editing database connection](Edit-Connection)
   * [Invalidating and reconnecting to database](Invalidate-and-Reconnect-to-Database)
+  * [Local client configuration](Local-Client-Configuration)
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
