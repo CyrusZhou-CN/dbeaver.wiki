@@ -122,7 +122,7 @@ connection. Here's what you can configure:
 | **Security**                           | Enable the Read-only connection checkbox and select **Permissions** by clicking the **Edit Permissions** button.                                          |
 | **Filters**                            | Configure filters for your connection. See the [Filters article](Configure-Filters) for more details.                                                  |
 | **Virtual Model Editor**               | Reset virtual model settings, including:<br/> - All virtual constraints and foreign keys.<br/> - All column transformers.<br/> - All table row colorings. |
-| **Connection Initialization Settings** | Customize the initialization settings for your connection.                                                                                                |
+| **Connection Initialization Settings** | Customize the initialization settings for your connection. See our [article](Configure-Connection-Initialization-Settings) for more details.           |
 | **Shell Commands**                     | Configure shell commands for your connection. See the [Shell Commands article](Working-with-Shell-Commands-in-DBeaver) for more details.               |
 
 These advanced settings allow you to tailor the connection to fit specific requirements and preferences. Be sure to

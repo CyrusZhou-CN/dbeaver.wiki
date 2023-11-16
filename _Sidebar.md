@@ -86,6 +86,7 @@
     - [[Network Profiles]]
     - [[Separate Connections]] <!--CMD:SKIP-->
 - [[Connection Types]]
+- [[Configure Connection Initialization Settings]]
 - [[Tableau integration|Tableau integration in DBeaver]]
 - Transactions
   - [[Auto and Manual Commit Modes]]
@@ -119,6 +120,7 @@
 - [[Lite Edition]] <!--CMD:SKIP-->
 - [[Ultimate Edition]] <!--CMD:SKIP-->
 - [[Team Edition|https://dbeaver.com/dbeaver-team-edition/]] <!--CMD:SKIP-->
+   - [[Migrating to Team Edition from single-user products|Team-Edition-Migrate]] <!--CMD:SKIP-->
 
 #### Databases support
 
@@ -170,6 +172,7 @@
 - [[Managing variables|Admin-Variables]]
 - [[Managing drivers|Admin-Manage-Drivers]]
 - [[Managing preferences|Admin-Manage-Preferences]]
+- [[Managing restrictions|Admin-Preference-Restrictions]]
 - [[Windows Silent Install]]
 - [[Workspace]] <!--CMD:SKIP-->
 - [[Snap installation|Snap-installation]] <!--CMD:SKIP-->

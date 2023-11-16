@@ -92,7 +92,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide
 - [Filters Settings Guide](Configure-Filters)
-- Connection Initialization Settings Guide
+- [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
 ### PostgreSQL driver properties

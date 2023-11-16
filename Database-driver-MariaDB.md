@@ -62,7 +62,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Database Navigator](Database-Navigator)
 - Security Settings Guide (coming soon)
 - [Filters Settings Guide](Configure-Filters)
-- Connection Initialization Settings Guide (coming soon)
+- [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
 ### MariaDB driver properties
