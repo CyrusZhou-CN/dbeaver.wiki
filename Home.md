@@ -85,6 +85,7 @@ Having usability as its main goal, DBeaver offers:
     * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [MongoDB authentication](Authentication-MongoDB)
     * [MySQL](Database-driver-MySQL)
+
       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Oracle](Oracle)
       * [Oracle authentication models](Connecting-to-Oracle-databases)

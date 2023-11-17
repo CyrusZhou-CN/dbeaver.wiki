@@ -10,7 +10,7 @@
 <!-- END doctoc -->
 
 This guide describes how to manage/secure the DBeaver database connections.
-It is designed for System administrators. Regular users should check [this](Connect-to-database) guide.
+It is designed for System administrators. Regular users should check [this](Create-Connection) guide.
 
 ### Provide predefined connections
 DBeaver keeps connections information in the project folder. By default, all projects reside in the [workspace](Workspace-Location).  

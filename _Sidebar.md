@@ -71,10 +71,8 @@
 
 #### Database Management
 - [[Sample Database]]
-- [[Database Connections]]
-  - [[Create Connection]]
+- [[Database Connections|Create Connection]]
   - [[Edit Connection]]
-  - [[Connect to Database]]
   - [[Invalidate/Reconnect to Database|Invalidate-and-Reconnect-to-Database]]
   - [[Disconnect from Database]]
   - [[Change current user password]]
@@ -85,6 +83,12 @@
     - [[Kerberos authentication]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [[Network Profiles]]
     - [[Separate Connections]] <!--CMD:SKIP-->
+  - Cloud configuration settings
+    - [[AWS Credentials]]
+    - [[AWS SSO]]
+    - [[AWS Permissions]]
+    - [[GCP Credentials]]
+    - [[GCP SSO]]
 - [[Local Client Configuration]]
 - [[Connection Types]]
 - [[Configure Connection Initialization Settings]]
@@ -109,11 +113,6 @@
   - [[Uploading result to external storage|Data transfer external storage]]
 - [[Cloud Explorer]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[AWS|AWS Cloud Explorer]]
-  - [[AWS Credentials]]
-  - [[AWS SSO]]
-  - [[AWS Permissions]]
-  - [[GCP Credentials]]
-  - [[GCP SSO]]
   - [[Azure|Azure Cloud Explorer]]
 
 #### DBeaver PRO

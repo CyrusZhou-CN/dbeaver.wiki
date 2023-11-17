@@ -11,7 +11,7 @@ DBeaver interacts with MongoDB servers using a specific driver, supporting versi
 supports MongoDB extension such as CosmosDB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
 
 Before you start, you must create a connection in DBeaver and select MongoDB. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
+our [Database Connection](Create-Connection) article.
 
 ![](images/database/mongodb/mongodb-drivers.png)
 

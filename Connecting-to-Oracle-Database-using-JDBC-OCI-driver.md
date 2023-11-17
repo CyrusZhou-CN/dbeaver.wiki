@@ -16,45 +16,73 @@ on the local machine. Please pay attention to the Instant Client and the JDBC dr
 as they must be identical. DBeaver uses the 12.2.0.1 version by default at the moment, 
 so we recommend using the 12.2.0.1 version of the Instant Client.
 
-Install the Instant Client into some folder. We will refer to this folder as ORA_HOME for the rest of the article.
-Append ORA_HOME to the PATH variable and restart DBeaver before proceeding.
+Extract or mount the Instant Client package as per your operating system and place the files in a selected folder. We will refer to this folder as ORA_HOME for the rest of the article.
+Append `ORA_HOME` to the PATH variable and restart DBeaver before proceeding.
 
 ## Configuration
-1. Place your _tnsnames.ora_ file into ORA_HOME/network/admin directory.
-2. In DBeaver, click Window -> Driver Manager -> New. This opens Create new driver dialog.
-3. In the Settings tab, add a _Driver name_ of your liking. Set _Class Name_ to 'oracle.jdbc.OracleDriver'.
-Set URL Template to 'jdbc:oracle:oci:@tnsAlias', where 'tnsAlias' is an alias from your _tnsnames.ora_ file.
-Make sure that the Driver Type is set to Generic.
-4. In the Libraries tab, you need to add Maven artifacts. To do that, click Add Artifact. Paste the following XML into
-the text field:
+1. **Creating `tnsnames.ora` file**
+   - If you do not have a `tnsnames.ora` file, create one by following these steps:
+     - Open a text editor.
+     - Add your Oracle database connection details, which typically include the network alias, a description of the
+       connection, and address parameters such as hostname and port number. For example:
+       ```
+       MYDB =
+         (DESCRIPTION =
+           (ADDRESS = (PROTOCOL = TCP)(HOST = myhost.example.com)(PORT = 1521))
+           (CONNECT_DATA =
+             (SERVER = DEDICATED)
+             (SERVICE_NAME = mydbservice.example.com)
+           )
+         )
+       ```
+     - Save the file as `tnsnames.ora`.
 
-```XML
-<dependencies>
-    <dependency>
-        <groupId>com.oracle.database.jdbc</groupId>
-        <artifactId>ojdbc8</artifactId>
-        <version>12.2.0.1</version>
-    </dependency>
-    <dependency>
-        <groupId>com.oracle.database.nls</groupId>
-        <artifactId>orai18n</artifactId>
-        <version>12.2.0.1</version>
-    </dependency>
-    <dependency>
-        <groupId>com.oracle.database.xml</groupId>
-        <artifactId>xdb6</artifactId>
-        <version>12.2.0.1</version>
-    </dependency>
-    <dependency>
-        <groupId>com.oracle.database.xml</groupId>
-        <artifactId>xmlparserv2</artifactId>
-        <version>12.2.0.1</version>
-    </dependency>
-</dependencies>
-```
-**NB:** Replace the versions of the artifacts if you use a different version of the Instant Client.
+2. Place the newly created or existing `tnsnames.ora` file in the `ORA_HOME/network/admin` directory.
 
-5. In the Driver properties tab, make right-click -> Add new property. 
-6. Set the property name to 'protocol' (without quotes). Set the Value to 'oci' (without quotes).
-7. Close the Driver manager.
-8. Create a new connection using your newly configured driver.
+3. **Configuring driver in DBeaver**
+   - In DBeaver, go to **Window -> Driver Manager -> New** to open the **Create new driver** dialog.
+   - In the Settings tab:
+     - Assign a **Driver name** as preferred.
+     - Set **Class Name** to `oracle.jdbc.OracleDriver`.
+     - Use `jdbc:oracle:oci:@tnsAlias` as the URL Template, where **tnsAlias** is an alias from your `tnsnames.ora` file.
+     - Ensure the Driver Type is Generic.
+
+4. **Adding maven artifacts in DBeaver**
+   - Under the Libraries tab, click **Add Artifact**.
+   - Insert the below XML in the text field.
+
+    ```XML
+    <dependencies>
+        <dependency>
+            <groupId>com.oracle.database.jdbc</groupId>
+            <artifactId>ojdbc8</artifactId>
+            <version>12.2.0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.nls</groupId>
+            <artifactId>orai18n</artifactId>
+            <version>12.2.0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.xml</groupId>
+            <artifactId>xdb6</artifactId>
+            <version>12.2.0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.xml</groupId>
+            <artifactId>xmlparserv2</artifactId>
+            <version>12.2.0.1</version>
+        </dependency>
+    </dependencies>
+    ```
+> **Note**: Replace the versions of the artifacts if you use a different version of the Instant Client.
+
+5. **Configuring driver properties**
+   - Go to the Driver properties tab.
+   - Right-click and choose **Add new property**.
+   - Set the property name to `protocol` (without quotes).
+   - Set the Value to `oci` (without quotes).
+
+6. Once you have configured the properties, close the Driver Manager.
+
+7. Create a new connection in DBeaver using the driver you have just configured.

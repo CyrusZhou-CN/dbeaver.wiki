@@ -3,7 +3,7 @@
 This guide provides instructions for setting up and using Oracle with DBeaver.
 
 Before you start, you must create a connection in DBeaver and select Oracle. If you haven't done this, please refer to
-our [Database Connection](Connect-to-Database) article.
+our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the Oracle server using a specific driver. It also supports Oracle cloud database extensions such
 as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through [Cloud Explorer](Cloud-Explorer).

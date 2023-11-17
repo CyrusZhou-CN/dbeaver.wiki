@@ -17,7 +17,7 @@
 This guide provides instructions on how to set up and use MySQL with DBeaver.
 
 Before you start, you must create a connection in DBeaver and select MySQL. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
+our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the MySQL server using a specific driver. It supports all versions of MySQL, but the correct
 driver must be selected: use MySQL (old) for versions 4.x and earlier, MySQL 5 for 5.x versions, and MySQL for version 8

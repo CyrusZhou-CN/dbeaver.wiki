@@ -1,10 +1,12 @@
 <!-- START doctoc -->
 #### Table of contents
-- [Use the New Connection Wizard](#use-the-new-connection-wizard)
-- [Use the Menu Bar](#use-the-menu-bar)
-- [Use the Database Navigator](#use-the-database-navigator)
-- [Using the Create New Connection Wizard](#using-the-create-new-connection-wizard)
-- [Tips](#tips)
+- [Creating a new database connection](#creating-a-new-database-connection)
+  - [Use the New Connection Wizard](#use-the-new-connection-wizard)
+  - [Use the Menu Bar](#use-the-menu-bar)
+  - [Use the Database Navigator](#use-the-database-navigator)
+  - [Connection states overview](#connection-states-overview)
+  - [Tips](#tips)
+- [Connection management](#connection-management)
 - [Configuring Connection Settings](#configuring-connection-settings)
   - [Additional Settings](#additional-settings)
   - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
@@ -15,27 +17,15 @@
 - [Driver Properties](#driver-properties)
 <!-- END doctoc -->
 
+### Creating a new database connection
+
 DBeaver provides a wizard that guides you through the steps to create a connection. To create a connection, do
 one of the following:
 
-### Use the New Connection Wizard
+#### Use the New Connection Wizard
 
 - Click the **New Connection Wizard** button ![](images/ug/new-connection-wizard-button.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
   the [**Database Navigator**](Database-Navigator) view toolbar.
-
-### Use the Menu Bar
-
-- Click **Database** -> **New Database Connection** in the menu bar.
-- Press <kbd>Ctrl+N</kbd> -> **DBeaver**. Then, in the wizard, click **Database connection** and then
-  click **Next**.
-- click **File** -> **New** -> **DBeaver**and then, in the wizard, click **Database connection** and then
-  click **Next**.
-
-### Use the Database Navigator
-
-- Right-click in the **Database Navigator** window area and select **Create** -> **Connection**.
-
-### Using the Create New Connection Wizard
 
 ![](images/ug/Wizard-select-connection.png)  
 
@@ -48,13 +38,45 @@ To quickly find the needed driver for your database connection, you can:
 
 After selecting the required driver, click **Next**.
 
-### Tips
+#### Use the Menu Bar
+
+- Click **Database** -> **New Database Connection** in the menu bar.
+- Press <kbd>Ctrl+N</kbd> -> **DBeaver**. Then, in the wizard, click **Database connection** and then
+  click **Next**.
+- Click **File** -> **New** -> **DBeaver**and then, in the wizard, click **Database connection** and then
+  click **Next**.
+
+#### Use the Database Navigator
+
+- Right-click in the **Database Navigator** window area and select **Create** -> **Connection**.
+
+#### Connection states overview
+
+Database connections in DBeaver might have the following states, each represented by a unique icon:
+
+| Icon                                     | Description                                                                    |
+|------------------------------------------|--------------------------------------------------------------------------------|
+| ![](images/ug/PostgreSQL-icon.png)       | Indicates a non-active connection.                                             |
+| ![](images/ug/DB-icon-not-connected.png) | Shows that network settings (like SSH tunnel) are specified but not connected. |
+| ![](images/ug/DB-icon-connected.png)     | Marks a successfully established connection.                                   |
+| ![](images/ug/Connection-error-icon.png) | Reflects a connection error.                                                   |
+
+#### Tips
 
 * If you cannot find a driver for your database, then probably there is no suitable driver, and you need to create one.
 Please see the [Database Drivers](Database-drivers) article.
-
 * Within the **New Connection Wizard**, you can select the [project](Projects-View) where the database
 will be saved.
+* For additional details on handling multiple connections with MFA authentication,
+see [Disable multiple connections opening for MFA authentication](Separate-Connections).
+
+### Connection management
+
+In DBeaver, connections are managed within the **Database Navigator** and **Projects** views. Here, you can:
+
+- **Edit Connections**: Refine connection details ([Editing Connections](Edit-Connection)).
+- **Rename/Delete**: Manage connections via context menu ([Database Navigator](Database-Navigator)).
+- **Connect/Disconnect**: Engage or disengage database connections ([Connect to Database](#creating-a-new-database-connection) | [Disconnect from Database](Disconnect-from-Database)).
 
 ### Configuring Connection Settings
 

@@ -23,7 +23,7 @@
 This guide provides instructions on how to set up and use Salesforce with DBeaver.
 
 Before you start, you must create a connection in DBeaver and select Salesforce. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
+our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the Salesforce server using a specific driver. To use it, choose the right Salesforce driver in the Connect to a database window.
 

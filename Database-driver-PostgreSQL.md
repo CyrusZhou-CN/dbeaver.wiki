@@ -22,7 +22,7 @@ If you are a developer, you have the option to  enhance DBeaver's capabilities b
 guidelines on how to do this, check out our [Contribution Guide](Contribute-your-code).
 
 Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
-our [Database Connection](Connect-to-Database) article.
+our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
 correct driver must be selected: use **PostgreSQL (old)** for versions below 8.x and **PostgreSQL** for newer versions.

@@ -24,7 +24,7 @@
     - [To delete a dashboard](#to-delete-a-dashboard)
 <!-- END doctoc -->
 
-**Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of connections and other important KPIs associated with a single database connection. To learn more about database connections, see [Database Connections](Database-Connections).
+**Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of connections and other important KPIs associated with a single database connection. To learn more about database connections, see [Database Connections](Create-Connection).
 
 By default, DBeaver is delivered with a number of predefined sets of dashboards for such data bases as PostgreSQL, MySQL, Oracle and Exasol. Custom dashboards are also supported. To learn more about custom dashboards, see the Managing Dashboards section below.
 
@@ -35,7 +35,7 @@ Dashboards displayed on the dashboards panel are actually a combination of conti
 
 ## Opening Dashboard Panel
 
-To open the dashboards panel press the **Open Dashboard** button ![](images/ug/dashboards/Open_Dashboard_icon.png) on the main toolbar. The default configuration of the dashboards panel for the current database connection will appear. To learn more about database connections, see [Database Connections](Database-Connections).
+To open the dashboards panel press the **Open Dashboard** button ![](images/ug/dashboards/Open_Dashboard_icon.png) on the main toolbar. The default configuration of the dashboards panel for the current database connection will appear. To learn more about database connections, see [Database Connections](Create-Connection) article.
 
 You can also right-click a connection name in the **Database Navigator** editor and select the **Open Dashboard** menu option or use the keyboard shortcut <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> and the dashboards panel will be opened. 
 

@@ -4,6 +4,7 @@
 - [Structure Adjustment](#structure-adjustment)
 - [View Adjustment](#view-adjustment)
 - [Refresh](#refresh)
+- [Notations](#notations)
 - [Notes](#notes)
 - [Search in Diagram Entities](#search-in-diagram-entities)
 - [Bindings](#bindings)
@@ -21,18 +22,17 @@ ER diagrams appear on the rightmost tab of the [Database Object Editor](Database
 ![](images/ug/ER-Diagrams-Editor.png)
 
 Entity Relation Diagrams (ERD) are graphic presentations of database entities and the relations between them. DBeaver allows you to view the diagrams of existing tables and whole database schemas, see [Database Structure Diagrams](Database-Structure-Diagrams). DB also allows the creation of custom diagrams, see
-[Custom Diagrams](Custom-Diagrams).  
-By default DBeaver uses [IDEF1X](https://en.wikipedia.org/wiki/IDEF1X) notation.
+[Custom Diagrams](Custom-Diagrams).
 
 Both types of diagrams provide the same tools to adjust their view and structure. They can be printed and exported to image file formats.
 
-## Selection of Elements in Diagrams
+### Selection of Elements in Diagrams
 You can use one of the two tools to select elements in diagrams:
 * Select – supports both, single and multi-select modes. To select a single element (table, connection, entity inside a table) in a diagram, just click that element. To select multiple elements, similar to using the Marquee tool, click outside the first element and draw until all elements you need are in focus:  
 
   ![](images/ug/ERD-Select-tool.png)
   
-## Structure Adjustment
+### Structure Adjustment
 NOTE: All changes to existing database schemas cannot be saved and are intended for exploration purposes only.  
 You can do the following structural changes in the diagrams.
 *  Add new tables to a diagram by drag-n-dropping them onto the diagram field from the [Database Navigator](Database-Navigator).
@@ -44,7 +44,7 @@ You can do the following structural changes in the diagrams.
    Now click the tables that you want to connect with each other in turn, one by one. To stop the connection line, double-click the last table
 *  (Available for [Custom Diagrams](Custom-Diagrams) only) - removes tables and connections: right-click the table or conection and click **Delete** on the context menu or just click the table or connection and press <kbd>Delete</kbd>.
 
-## View Adjustment
+### View Adjustment
 You can adjust the view of any diagram in the following ways:
 * Enable/disable the diagram grid: Click **Toggle Grid** (![](images/ug/Toggle-grid.png)) in the toolbar.
 * Modify attributes visibility: Right-click the diagram and, on the context menu, click **Show Attributes** and then select one of the options:
@@ -62,35 +62,63 @@ You can adjust the view of any diagram in the following ways:
 * For elements located in front of/behind others, bring an element to the front or send it to the back: Right-click the element and then click **Bring to front** / **Send to back** on the context menu.
 * Zoom the diagram in/out: Click the **Zoom In**/**Zoom Out** buttons or choose the scaling value in the dropdown list in the toolbar: ![](images/ug/ERD-zoom.png)
 
-## Refresh
+### Refresh
 To see changes made by others to the database schema, you might need to refresh the diagram: click **Refresh Diagram** (![](images/ug/Refresh-projects-icon.png)) in the toolbar.
 
+### Notations
 
+DBeaver supports multiple notations for ER Diagrams, providing flexibility in how database structures are represented.
+The supported notations are:
 
-## Notes
+- **Bachman**: A notation that is particularly useful for data processing diagrams and reflects the data structure of
+  the designed system from the data management perspective. For a more detailed understanding, refer
+  to [Bachman Notation](https://www.conceptdraw.com/examples/bachman-notation).
+
+> **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
+  <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+- **IDEF1X**: This is the default notation, highly recommended for designing relational databases. It places a strong emphasis on detailing entity relationships and constraints. For more information, see [IDEF1X Notation](https://www.softwaregems.com.au/Documents/Documentary%20Examples/IDEF1X%20Notation.pdf).
+
+- **Crows Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
+  relationships between entities. More information is available
+  on [Crow's Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
+
+To select a notation for your ER Diagram:
+
+1. Right-click anywhere on the ER Diagram display.
+2. From the context menu, hover over the "Notation" option.
+3. Choose your preferred notation from the submenu.
+
+Alternatively, you can adjust the notation through the settings:
+
+1. Click on the **Settings** button ![](images/ug/Configure-columns-visibility-icon.png) in the ER Diagram toolbar.
+2. Navigate to the **Advanced** section.
+3. From there, you can select the **Notation type** dropdown and choose your preferred notation.
+
+### Notes
 You can create notes only in [Custom Diagrams](Custom-Diagrams). To create a note, click the **Show Palette** button (![](images/ug/Show-pallette-icon.png)) in the upper-left corner of the diagram tab. Then, in the Palette panel, click **Note** and click anywhere in the diagram tab. Now you can double-click the **Note** box to enter the note text:
 
 ![](images/ug/ERD-Notes.png)
 
-## Search in Diagram Entities
+### Search in Diagram Entities
 To search among entities of a diagram, click the **Search items** button (![](images/ug/Search-icon.png)) in the toolbar, then type in the search combination. The entities that contain the search combination are highlighted in the diagram.
 To remove the filter, click the cross icon next to the search field.
 
-## Bindings
+### Bindings
 
-### Navigation and selection
+#### Navigation and selection
 
 * Use `ARROWS` to navigate between tables.
 * Press `SHIFT`|`⇧` + `ARROWS` to select multiple tables.
 * Press `CTRL`|`⌃` + `ARROWS` to select additional tables using `SPACEBAR`.
 * Press `SPACEBAR` to select the current table.
 
-### Table Manipulation
+#### Table Manipulation
 * Press `.` (period) to change the mode to move/resize tables, then use `ARROWS` and `ENTER`|`↩` to move/resize tables.
 
 Note: To use this feature on macOS, you may need to enable accessibilitу permissions for DBeaver. This can be done in `System Preferences —> Security & Privacy —> Accessibility`.
 
-### Focus
+#### Focus
 
 * Press `ENTER`|`↩` to focus on attributes in the table.
 * Press `BACKSPACE`|`⌫` to leave the focus.
@@ -100,16 +128,16 @@ Note: To use this feature on macOS, you may need to enable accessibilitу permis
 * Press `ALT/FN + 3`|`⌥/FN + 3` to focus/open the outline.
 * Press `ALT/FN + 4`|`⌥/FN + 4` to focus on the parameter view.
 
-### Other Functions
+#### Other Functions
 
 * Press `CTRL + SHIFT + ENTER` |`⌃ + SHIFT + ↩` to open the selected table diagram.
 
 
-## Diagram Export
+### Diagram Export
 You can export (save) a diagram as an image (PNG, GIF, BMP formats) or as a file in GraphML format. To export a diagram, click **Save diagram in external format** (![](images/ug/ERD-Export.png)) in the toolbar.
 
-## Diagram Printing
+### Diagram Printing
 To print a diagram, press <kbd>CTRL+P</kbd> or click **Print Diagram** (![](images/ug/Print-icon.png)) on the toolbar.
 
-## Settings
+### Settings
 To modify the diagram settings, click **Configuration** (![](images/ug/Configure-columns-visibility-icon.png)) on the toolbar.

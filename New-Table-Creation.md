@@ -29,7 +29,7 @@ While this guide is designed around PostgreSQL within DBeaver, the processes can
 
 ### Create table
 
-In DBeaver, creating a table is a straightforward process. Once you've [connected to your database](Connect-to-Database), you can
+In DBeaver, creating a table is a straightforward process. Once you've [connected to your database](Create-Connection), you can
 initiate the table creation process by right-clicking on the Tables folder in the **[Database Navigator](Database-Navigator)** 
 and selecting **Create New Table**.  
 

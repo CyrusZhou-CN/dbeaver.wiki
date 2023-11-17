@@ -9,7 +9,7 @@
 
 As you delve deeper into the intricacies of table structures, understanding columns and their functionalities becomes
 crucial. In DBeaver, columns are fundamental components of tables, which in turn are housed within databases. Before you
-can create columns, you must first establish a [database](Connect-to-Database) and a [table](New-Table-Creation).
+can create columns, you must first establish a [database](Create-Connection) and a [table](New-Table-Creation).
 
 Columns in DBeaver are versatile and customizable. You can create new columns, modify their settings, and even delete
 them when necessary. Each column in a table has a specific data type, dictating the kind of data it can store. You can also enforce rules on columns such as nullability, unique constraints, check constraints, and default values. These rules are essential to maintain data integrity, accuracy, and reliability in your database.

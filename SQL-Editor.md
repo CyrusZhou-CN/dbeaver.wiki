@@ -75,13 +75,8 @@ different sets of reserved keywords and system functions.
 
 #### Toolbar
 
-The toolbar contains buttons for the most basic and frequently used commands:
-
-![](images/ug/sql-editor-toolbar-customization.png)
-
-To access the settings for the SQL Editor toolbar, you need to navigate to **Window** -> **Preferences** -> **User
-Interface** -> **Toolbar Customization**, or press <kbd>Alt+Enter</kbd> and choose **Toolbar Customization**. For more
-information see [our article](Toolbar-Customization).
+The toolbar is customizable and contains buttons for commonly used commands. For more information on customization,
+see [our article on toolbar customization](Toolbar-Customization#sql-editor-toolbar-customization).
 
 #### Results Panel
 

@@ -17,7 +17,7 @@ You can execute one query, a highlighted portion of a script, or a whole script.
 
    ![](images/ug/Execute-buttons.png)
 
-**Note**: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization)
+**Note**: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization#sql-editor-toolbar-customization)
 
 * Context menu (right-click the query):
 

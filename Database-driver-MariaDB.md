@@ -16,7 +16,7 @@
 
 This guide provides instructions on how to set up and use MariaDB with DBeaver. DBeaver provides specialized features like support for unique data types including MariaDB Enumerations and Sets, as well as a variety of storage engines such as InnoDB and MyISAM.
 
-Before you start, you must create a connection in DBeaver and select MariaDB. If you have not done this, please refer to our [Database Connection](Connect-to-Database) article.
+Before you start, you must create a connection in DBeaver and select MariaDB. If you have not done this, please refer to our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the MariaDB server using a specific driver, it supports all versions of MariaDB.
 
