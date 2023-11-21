@@ -148,6 +148,9 @@
   - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[DocumentDB|AWS DocumentDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[DynamoDB|AWS DynamoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[Google Cloud SQL for SQL Server|Database driver Microsoft SQL Server on Google Cloud]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[Google Cloud SQL for PostgreSQL|Database driver PostgreSQL on Google Cloud]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [[Google Cloud SQL for MySQL|Database driver MySQL on Google Cloud]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Keyspaces|AWS Keyspaces]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Snowflake]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 

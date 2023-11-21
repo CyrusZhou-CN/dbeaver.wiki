@@ -75,36 +75,38 @@ Having usability as its main goal, DBeaver offers:
     * [JDBC tracing](JDBC-Tracing)
 
 * ## Databases support
-  * ### Classic
-    * [Apache Hive](Apache-Hive) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Database driver IBM Db2](Database-driver-IBM-Db2)
-    * [InfluxDB](InfluxDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
-    * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [MongoDB authentication](Authentication-MongoDB)
-    * [MySQL](Database-driver-MySQL)
-
-      * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Oracle](Oracle)
-      * [Oracle authentication models](Connecting-to-Oracle-databases)
-    * [PostgreSQL](Database-driver-PostgreSQL)
-      * [Arrays](PostgreSQL-Arrays)
-      * [Extensions](PostgreSQL-Extensions)
-      * [PostgreSQL Pgpass authentication](Authentication-PostgreSQL-Pgpass)
-      * [PostgreSQL SSPI authentication](Authentication-PostgreSQL-SSPI)
-    * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Salesforce authentication](Authentication-Salesforce)
-    * [SQLite](Database-driver-SQLite)
-    * [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * ### Cloud
-    * [Google Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [AWS DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [AWS DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [AWS Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   * ### Classic
+     * [Apache Hive](Apache-Hive) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Database driver IBM Db2](Database-driver-IBM-Db2)
+     * [InfluxDB](InfluxDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
+     * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+       * [MongoDB authentication](Authentication-MongoDB)
+     * [MySQL](Database-driver-MySQL)
+       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Oracle](Oracle)
+       * [Oracle authentication models](Connecting-to-Oracle-databases)
+     * [PostgreSQL](Database-driver-PostgreSQL)
+       * [Arrays](PostgreSQL-Arrays)
+       * [Extensions](PostgreSQL-Extensions)
+       * [PostgreSQL Pgpass authentication](Authentication-PostgreSQL-Pgpass)
+       * [PostgreSQL SSPI authentication](Authentication-PostgreSQL-SSPI)
+     * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+       * [Salesforce authentication](Authentication-Salesforce)
+     * [SQLite](Database-driver-SQLite)
+     * [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   * ### Cloud
+     * [Google Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 * ## Database Navigator panel
   * [Database Navigator overview](Database-Navigator)
@@ -249,7 +251,7 @@ Having usability as its main goal, DBeaver offers:
       * [How to import license](How-to-Import-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [How to reassign license](How-to-Reassign-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Windows Silent Install](Windows-Silent-Install)
-  * [Snap Installation](Snap-Installation)
+  * [Snap Installation](Snap-installation)
   * ### Developer tools
     * [Debug options](Debug-options)
     * [Build from sources](Build-from-sources)
