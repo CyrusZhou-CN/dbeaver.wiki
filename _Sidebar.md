@@ -145,6 +145,7 @@
   - [[Teradata|Database driver Teradata]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Cloud
   - [[Athena|AWS Athena]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <!--CMD:SKIP-->
+  - [[AlloyDB for PostgreSQL|Database driver AlloyDB for PostgreSQL]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[Bigtable|Google Bigtable]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[DocumentDB|AWS DocumentDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [[DynamoDB|AWS DynamoDB]] <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
