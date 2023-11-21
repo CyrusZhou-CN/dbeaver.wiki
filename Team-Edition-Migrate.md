@@ -12,18 +12,6 @@
 - [Automatic migration of single-user projects to DBeaver Team Edition](#automatic-migration-of-single-user-projects-to-dbeaver-team-edition)
 <!-- END doctoc -->
 
-#### Table of contents
-- [Problem overview](#problem-overview)
-- [DBeaver Team Edition](#dbeaver-team-edition)
-- [Authentication](#authentication)
-- [Working in Desktop client](#working-in-desktop-client)
-- [Working in the Web client](#working-in-the-web-client)
-- [Projects, Teams, and Roles in DBeaver Team Edition](#projects-teams-and-roles-in-dbeaver-team-edition)
-- [Working with database credentials](#working-with-database-credentials)
-- [Database Tasks and Scheduling](#database-tasks-and-scheduling)
-- [Version Control](#version-control)
-- [Automatic migration of single-user projects to DBeaver Team Edition](#automatic-migration-of-single-user-projects-to-dbeaver-team-edition)
-
 This article explains the key differences between single-user DBeaver products and DBeaver Team Edition, providing
 vital information for users considering or undergoing migration.
 
