@@ -101,6 +101,7 @@ Having usability as its main goal, DBeaver offers:
    * ### Cloud
      * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
      * [Google Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
      * [Google Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
      * [Google Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
      * [Google Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

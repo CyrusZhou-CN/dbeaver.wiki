@@ -1,4 +1,5 @@
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only. For users of the Community edition to access **AI smart completion** feature,
+first [install the required extension](#installing-the-gpt-extension).
 
 <!-- START doctoc -->
 #### Table of contents
@@ -11,74 +12,64 @@
     - [Credentials for Azure AI](#credentials-for-azure-ai)
   - [Preferences](#preferences)
   - [PRO version exclusive settings](#pro-version-exclusive-settings)
+- [Utilizing AI capabilities in DBeaver](#utilizing-ai-capabilities-in-dbeaver)
+  - [AI Chat usage](#ai-chat-usage)
+    - [Resetting query context](#resetting-query-context)
+    - [Defining the scope in AI Chat](#defining-the-scope-in-ai-chat)
+  - [AI smart completion usage](#ai-smart-completion-usage)
+    - [Defining the scope](#defining-the-scope)
+    - [Accessing query history](#accessing-query-history)
   - [Disabling AI features](#disabling-ai-features)
-- [Writing queries for optimal AI Assistance](#writing-queries-for-optimal-ai-assistance)
-  - [Setting the scope](#setting-the-scope)
-  - [Query history](#query-history)
-  - [Best practices for question formulation](#best-practices-for-question-formulation)
+- [Best practices for question formulation](#best-practices-for-question-formulation)
 - [Installing the GPT extension](#installing-the-gpt-extension)
 <!-- END doctoc -->
 
-DBeaver offers the ability to construct SQL queries using natural language. This capability is achieved through our
-integrations with both OpenAI's [GPT-3 language model](https://platform.openai.com/docs/models/gpt-3)
+DBeaver offers the ability to construct SQL queries using natural language through our **AI smart completion** and **AI
+Chat** features. This capability is achieved through integrations with both
+OpenAI's [GPT-3 language model](https://platform.openai.com/docs/models/gpt-3)
 and [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service).
 
 > **Note**: DBeaver is not affiliated with OpenAI. Integration is achieved through the public API.
 > - To utilize this feature, register with OpenAI and [obtain a secret key](#basic-configuration).
-> - Users of the DBeaver Community version need to [install the GPT extension](#installing-the-gpt-extension) to enable
-    this functionality.
+> - Users of the DBeaver Community version need to [install the GPT extension](#installing-the-gpt-extension) to enable this functionality.
 
 ### Understanding the AI integration in DBeaver
 
-DBeaver's **AI smart assistant** feature harnesses the power of advanced AI platforms to enable users to interact with
-databases using natural language. By inputting a phrase or request, the system translates this into an SQL query, 
-streamlining the database querying process.
+With the **AI smart completion** feature, you can type queries in natural language and DBeaver will convert them into SQL
+statements. This tool simplifies writing complex queries by interpreting your input and automatically generating the
+correct SQL code.
 
-When a request is made in the **AI smart assistant** window, DBeaver collaborates with AI platforms to interpret and
-translate the user's natural language into the corresponding SQL format.
+![](images/ai/ai-smart-completion-demo.png)
+
+The **AI Chat** feature provides a conversational interface, allowing you to communicate with the database in plain language.
+Type your queries conversationally, and **AI Chat** translates them into executable SQL, streamlining your database
+interactions.
+
+![](images/ai/ai-chat-demo.png)
 
 #### Initial setup
 
-To use the DBeaver's AI smart assistant feature, follow the steps below:
+To activate the AI features in DBeaver, configure the API token:
 
-1. **Extension Installation**: For users of the Community edition, begin
-   by [installing the necessary extension](#installing-the-gpt-extension).
+1. Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
 
-2. **(Optional) Access AI Preferences**:
-    - Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
-    - Ensure the **Enable smart assistant** option is activated. Please note that this is typically enabled by default
-      in the PRO versions.
+2. Ensure the **Enable smart completion** option is activated. This option is typically enabled by default
+in the PRO versions.
 
-3. **API Token Configuration**:
-    - Input your AI secret key into the **API token** field.
-   - Save the changes. For information on obtaining the secret key, refer to the section
-     on [Basic configuration](#basic-configuration).
+3. In the **API token** field, input your AI secret key.
 
+4. Save the changes. See the [Basic configuration](#basic-configuration) for secret key details.
    ![](images/ai/ai_smart_assistance_5.png)
 
-4. **Accessing the AI Tool in SQL Editor**:
-    - Launch the **SQL Editor** (Shortcut: <kbd>F3</kbd>).
-    - Click on the **GPT Chat** icon located in the bottom toolbar of the **SQL Editor**. Please note that the toolbar
-      is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization).
-
-   ![](images/ai/ai_smart_assistance_6.png)
-
-5. **Metadata Transfer**: Upon first use, you'll be prompted to confirm the transfer of certain database metadata to
-   OpenAI.
-
-6. **Using the Feature**:
-    - Input your natural language request in the **AI smart assistant** window.
-    - Click **Translate** to obtain the SQL query.
-
-   For enhanced precision, especially in databases with extensive schemas, you can specify database objects in the
-   **Scope** field to narrow down the context.
+For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage)
+and [AI Chat usage](#ai-chat-usage) sections.
 
 #### Data privacy
 
 We prioritize data safety and user privacy. In this section, we outline how data is managed and the measures taken to
-protect user privacy when using the AI smart assistant feature.
+protect user privacy when using the AI features.
 
-To enable the AI smart assistant's capabilities, table and column names from the current database schema are transmitted
+To enable the AI features capabilities, table and column names from the current database schema are transmitted
 to OpenAI. This step is crucial for accurately translating user requests into SQL queries. Key considerations regarding
 data privacy are as follows:
 
@@ -92,7 +83,7 @@ data privacy are as follows:
 - **Log Transparency**: The entire request can be logged for your review. To enable this, navigate to **Preferences**
   and check the **Write GPT queries to debug log** option.
 - **Selective Metadata Sharing**: If you prefer not to share information about certain tables, adjust the tables in
-  scope using the **Scope** field. [Learn how to set the scope](#setting-the-scope).
+  scope using the **Scope** field.
 - **Disabling AI**: PRO version users can [turn off the AI feature](#disabling-ai-features), while Community Edition
   users can avoid it by not installing the AI plugin.
 - **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using.
@@ -105,7 +96,7 @@ to tailor the AI integration according to specific preferences.
 
 #### Basic configuration
 
-By default, AI smart assistant is ready to use. To start, you need to specify the service credentials based on the AI
+By default, AI features are ready to use. To start, you need to specify the service credentials based on the AI
 service you choose: OpenAI or Azure AI.
 
 ##### Credentials for OpenAI
@@ -137,7 +128,7 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 
 | Setting                             | Description                                                                                                                                        |
 |-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable smart assistant**          | Displays the **GPT Chat** icon in the SQL Editor.                                                                                                  |
+| **Enable smart completion**         | Displays the AI features in the SQL Editor.                                                                                                        |
 | **Include source in query comment** | Shows your original request above the AI-generated query in the SQL Editor.                                                                        |
 | **Execute SQL immediately**         | Runs the translated SQL query immediately after generation.                                                                                        |
 | **API token**                       | Input your secret key from the OpenAI platform.                                                                                                    |
@@ -171,12 +162,95 @@ settings:
 | **Deployment**   | Specify the deployment name chosen during model deployment.                                                                                                                                                |
 | **Context size** | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
 
+### Utilizing AI capabilities in DBeaver
+
+#### AI Chat usage
+
+To utilize the **AI Chat** feature in DBeaver:
+
+![](images/ai/ai-chat-window.png)
+
+1. Launch the **SQL Editor**.
+
+2. Click on the **AI Chat** icon ![](images/ai/ai-chat-button.png) on the right toolbar of the **SQL
+   Editor**.
+
+3. In the chat window that opens, input your request in natural language.
+
+4. Press the **Send** button to get the SQL translation.
+
+5. To execute the SQL query generated by AI, click the **Execute SQL query** button.
+
+> **Note**: The AI Chat logs your query history, enabling you to reference and expand on prior inputs. Each new or edited
+> entry prompts the AI to generate a revised SQL query.
+
+##### Resetting query context
+
+To initiate a new conversation or alter the query context in the **AI Chat** select the **Clear history** option in the
+context menu of the **Send** button.
+
+![](images/ai/ai-chat-clear-history-button.png)
+
+##### Defining the scope in AI Chat
+
+For enhanced precision, especially in databases with extensive schemas, you can specify database objects in the
+**Scope** field to narrow down the context.
+
+1. In the **AI Chat** interface, click on the arrow button near the **Send** button to open the context menu.
+
+2. Choose **Change scope** to specify the area of your database that the AI should concentrate on.
+
+3. You can choose from:
+   - **Current Schema**: Focuses the AI on the schema you are currently using.
+   - **Current Database**: Limits the AI to the database currently selected.
+   - **Connection**: Sets the AI to consider all schemas within the current database connection.
+   - **Custom**: Allows you to define a more specific scope, such as a particular table or schema.
+
+#### AI smart completion usage
+
+To interact with databases using the **AI Smart completion** feature:
+
+![](images/ai/ai_smart_assistance_2.png)
+
+1. Launch the **SQL Editor**.
+
+2.  Click on the **GPT Chat smart completion** icon ![](images/ai/ai_smart_assistance_10.png) located in the left toolbar of the **SQL Editor**. 
+  > **Note** The toolbar is customizable. For further information, refer
+  to [Toolbar Customization](Toolbar-Customization) article.
+  
+3.  Input your natural language request in the **AI smart completion** window.
+
+4.  Click **Translate** to obtain the SQL query.
+
+For enhanced precision, especially in databases with extensive schemas, you can specify database objects in the
+**Scope** field to narrow down the context.
+
+##### Defining the scope
+
+To enhance the precision of AI-assisted SQL queries, especially in extensive database schemas, setting the scope is key.
+This action narrows down the AI's focus, ensuring it generates more relevant queries.
+
+1. In the **AI Smart completion** interface, navigate to the **Scope** field.
+
+   ![](images/ai/ai_smart_assistance_3.png)
+
+2. You can choose from:
+   - **Current Schema**: Focuses the AI on the schema you are currently using.
+   - **Current Database**: Limits the AI to the database currently selected.
+   - **Connection**: Sets the AI to consider all schemas within the current database connection.
+   - **Custom**: Allows you to define a more specific scope, such as a particular table or schema.
+
+##### Accessing query history
+
+Query history allows you to review previous requests. In the PRO version, this includes history from past sessions,
+offering a track record of your SQL queries and AI interactions.
+
 #### Disabling AI features
 
-To hide the **GPT Chat** icon in the SQL Editor:
+To hide the **GPT smart completion** and **AI Chat** icons in the SQL Editor:
 
-- Navigate to **Window** -> **Preferences** -> **General** -> **AI (AI)**.
-- Deselect **Enable smart assistant**.
+- Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
+- Deselect **Enable smart completion**.
 
 For users with PRO versions wanting to permanently disable this feature:
 
@@ -185,32 +259,7 @@ For users with PRO versions wanting to permanently disable this feature:
 
 > **Note**: Once this feature is permanently disabled in PRO versions, it cannot be re-enabled via Preferences.
 
-### Writing queries for optimal AI Assistance
-
-#### Setting the scope
-
-In cases where you're working with an extensive database schema, defining the scope can enhance the accuracy of the
-AI-generated queries. The **Scope** field allows you to narrow down the context in which the AI operates, ensuring the
-generated SQL queries are more relevant.
-
-To specify a particular table:
-
-1. In the **Scope** field, select the **Custom** option.
-
-   ![](images/ai/ai_smart_assistance_3.png)
-
-2. Now, select a table.
-
-   ![](images/ai/ai_smart_assistance_4.png)
-
-This way, the AI focuses on the part of the database you're interested in.
-
-#### Query history
-
-You can see the request history in the **History** field. If you are using the PRO version, you can see the request
-history for previous sessions.
-
-#### Best practices for question formulation
+### Best practices for question formulation
 
 When using AI to generate SQL queries, it's essential to provide clear and specific input. Here's how to optimize
 your questions:
