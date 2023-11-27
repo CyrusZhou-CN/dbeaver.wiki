@@ -34,7 +34,7 @@ you will need to install a few additional Eclipse plugins which DBeaver depends 
 
     ![](images/development/eclipse/context-menu-import.png)
 
-8. Choose "General->Existing Maven Projects".
+8. Choose "Maven->Existing Maven Projects".
 
     ![](images/development/eclipse/import-maven-1.png)
 
