@@ -1,9 +1,10 @@
+**Note**: This driver is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 <!-- START doctoc -->
 #### Table of contents
 - [Connections](#connections)
 - [Queries](#queries)
 <!-- END doctoc -->
-
 
 AWS DocumentDB is based on the [[MongoDB]] engine.  
 It has several minor differences in the query processing and network configuration.  

@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 <!-- START doctoc -->
 #### Table of contents
   - [Overview](#overview)
@@ -8,9 +10,6 @@
   - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
-**Note: This functionality is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
 ### Overview
 
 ## Cloud configuration
