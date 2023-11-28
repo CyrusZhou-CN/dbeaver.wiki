@@ -9,7 +9,6 @@
 - [Working with database credentials](#working-with-database-credentials)
 - [Database Tasks and Scheduling](#database-tasks-and-scheduling)
 - [Version Control](#version-control)
-- [Automatic migration of single-user projects to DBeaver Team Edition](#automatic-migration-of-single-user-projects-to-dbeaver-team-edition)
 <!-- END doctoc -->
 
 This article explains the key differences between single-user DBeaver products and DBeaver Team Edition, providing
@@ -127,9 +126,3 @@ In Team Edition, Git integration is engineered for collaborative work:
 For further details on version control within DBeaver Team Edition, refer to
 the [Git TE integration documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/). For Desktop DBeaver, see
 the [Project team work documentation](Project-team-work).
-
-#### Automatic migration of single-user projects to DBeaver Team Edition
-
-To migrate single-user projects, you can simply take any Desktop DBeaver configuration, copy it to the `.dbeaver` file
-on the Team Edition server, and all connections will be recognized. If you have multiple configurations in DBeaver, they can be
-effortlessly transferred to Team Edition.
