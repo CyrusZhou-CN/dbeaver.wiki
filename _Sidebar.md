@@ -121,7 +121,6 @@
    - [Migrating to Team Edition from single-user products](Team-Edition-Migrate) <!--CMD:SKIP-->
 
 #### Databases support
-
 - Classic
   - [Apache Hive/Spark/Impala](Apache-Hive)
   - [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -139,15 +138,19 @@
   - [SQLite](Database-driver-SQLite)
   - [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Cloud
-  - [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Google Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Google Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Google Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - AWS
+    - [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - Azure
+    - [CosmosDB](Database-driver-CosmosDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - Google
+    - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### Customizing DBeaver

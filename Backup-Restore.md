@@ -21,19 +21,22 @@
 
 This article provides an in-depth guide to the Backup and Restore features available in DBeaver. DBeaver supports a wide range of databases for backup and restore operations:
 
-- PostgreSQL
 - MySQL
+- PostgreSQL
 - MariaDB
+- EnterpriseDB
+- Cloud SQL for MySQL
+- Cloud SQL for PostgreSQL
 - CockroachDB
+- Greenplum
 - TiDB
 - SingleStore
-- EnterpriseDB
-- Greenplum
 - YugabyteDB
-- CrateDB
-- Materialize
 - TimescaleDB
+- AlloyDB
+- Materialize
 - Yellowbrick
+- CrateDB
 
 The native backup and restore differs from the standard DBeaver [Data Transfer](Data-transfer) feature by focusing on creating and applying database backups using specialized utilities. These tools are tailored for high-performance interactions with databases, potentially accelerating the backup and restore processes compared to general data transfer methods.
 

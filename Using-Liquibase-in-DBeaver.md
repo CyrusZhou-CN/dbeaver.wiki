@@ -17,8 +17,8 @@ the [Schema Compare](Schema-Compare#databases-supporting-schema-comparison) arti
 ## Using Liquibase in DBeaver
 
 With DBeaver's Liquibase support, you can efficiently manage your database changes. You can create and manage Liquibase
-[changelogs](Schema-Compare#liquibase-changelog-generation) directly in DBeaver, making tracking and applying database changes easier. With the [Liquibase PRO key](Schema-Compare#using-schema-compare-with-liquibase-pro-key), you can also
-use DBeaver's [Schema Compare](Schema-Compare) feature for an enhanced comparison of database schemas.
+[changelogs](Schema-compare#liquibase-changelog-generation) directly in DBeaver, making tracking and applying database changes easier. With the [Liquibase PRO key](Schema-compare#using-schema-compare-with-liquibase-pro-key), you can also
+use DBeaver's [Schema Compare](Schema-compare) feature for an enhanced comparison of database schemas.
 
 ## Additional Resources
 

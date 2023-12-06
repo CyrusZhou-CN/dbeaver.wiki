@@ -23,7 +23,7 @@ benefits of cloud hosting. This guide is designed to assist in the setup and man
 databases using DBeaver.
 
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `GCP - MySQL` option to connect to the Google Cloud SQL service. If you have not yet created a connection
+selecting the `CloudSQL - MySQL` option to connect to the Google Cloud SQL service. If you have not yet created a connection
 in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
 
 ![](images/database/gcp_mysql/gcp-mysql-drivers.png)
