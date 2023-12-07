@@ -112,6 +112,8 @@
 - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [AWS](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Azure](Azure-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Google](Google-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Cloud File Explorer](Cloud-File-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### DBeaver PRO
 - [Enterprise Edition](Enterprise-Edition)

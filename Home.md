@@ -59,6 +59,7 @@ Having usability as its main goal, DBeaver offers:
       * [AWS Cloud Explorer](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Azure Cloud Explorer](Azure-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Google Cloud Explorer](Google-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Cloud File Explorer](Cloud-File-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * #### Cloud settings in DBeaver
       * [Managing AWS permissions](AWS-Permissions)
       * [Working with AWS SSO](AWS-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

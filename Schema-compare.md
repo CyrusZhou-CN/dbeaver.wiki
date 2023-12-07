@@ -9,6 +9,7 @@
   - [Step1. Select two entities to compare](#step1.-select-two-entities-to-compare)
   - [Step 2. Check the selected entities](#step-2.-check-the-selected-entities)
   - [Step 3. Specify compare settings](#step-3.-specify-compare-settings)
+  - [Step 4. Look at the comparison results and save the report](#step-4.-look-at-the-comparison-results-and-save-the-report)
   - [Step 4. Comparison results](#step-4.-comparison-results)
 - [Quote objects names in the report](#quote-objects-names-in-the-report)
 - [Compare logs](#compare-logs)
@@ -91,6 +92,13 @@ For example, it is possible not to show sequences, views, or external keys in th
 (Note: This settings section is unavailable for the generation changelog process.)
 
 ![](images/ug/tools/schema_compare_settings_types.png)
+
+> **Tip**: You can export the results of a schema compare operation to a remote file system
+> via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
+> button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
+> Ultimate Edition, Team Edition, and CloudBeaver versions.
+
+#### Step 4. Look at the comparison results and save the report
 
 Click **Proceed** to generate a diff report.  
 
