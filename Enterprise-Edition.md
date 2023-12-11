@@ -1,5 +1,5 @@
 <a href="https://dbeaver.com/dbeaver-enterprise/">DBeaver Enterprise Edition</a> (EE) is a commercial version of DBeaver CE. The
-EE license is perpetual and comes with one or two years of premium support.
+The Enterprise license (EE) is provided as an annual subscription with the possibility of renewal.
 
 DBeaver Enterprise is a comprehensive database management tool with advanced features for database management and
 administration, SQL editing and execution, and development tools. The EE version includes all features of the CE version
