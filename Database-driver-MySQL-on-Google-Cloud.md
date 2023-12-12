@@ -28,6 +28,9 @@ in DBeaver, please refer to our [Creating a Connection](Create-Connection) artic
 
 ![](images/database/gcp_mysql/gcp-mysql-drivers.png)
 
+> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for MySQL
+> databases using the [Cloud Explorer](Cloud-Explorer).
+
 ### Feature highlights
 
 DBeaver extends beyond standard SQL tasks, offering a suite of MySQL-specific features. These capabilities enhance the
@@ -173,3 +176,4 @@ DBeaver provides additional features compatible with Google Cloud MySQL, but not
 | Schema Management  | [Schema Compare ](Schema-compare)            |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
+|                    | [Query Execution plan](Query-Execution-Plan) |

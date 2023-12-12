@@ -203,3 +203,4 @@ DBeaver provides additional features compatible with AlloyDB, but not exclusive 
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
+|                    | [Query Execution plan](Query-Execution-Plan) |

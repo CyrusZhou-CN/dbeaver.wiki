@@ -28,6 +28,9 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/gcp_sqlserver/gcp-sql-server-drivers.png)
 
+> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for SQL Server
+> databases using the [Cloud Explorer](Cloud-Explorer).
+
 ### Feature Highlights
 
 DBeaver extends beyond standard SQL tasks, offering a suite of SQL Server-specific features. These capabilities enhance the
@@ -175,3 +178,4 @@ DBeaver provides additional features compatible with Google Cloud SQL Server, bu
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
+|                    | [Query Execution plan](Query-Execution-Plan) |
