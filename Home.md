@@ -151,7 +151,7 @@ Having usability as its main goal, DBeaver offers:
     * [SQL Editor overview](SQL-Editor)
     * #### Query execution and management tools
       * [SQL Execution](SQL-Execution)
-      * [Query execution plan](Query-Execution-Plan) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Query execution plan](Query-Execution-Plan)
       * [Script management](Script-Management)
     * #### Query development and assistance tools
       * [SQL Assist and Auto Complete](SQL-Assist-and-Auto-Complete)

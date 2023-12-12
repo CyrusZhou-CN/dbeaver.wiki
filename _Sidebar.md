@@ -43,7 +43,7 @@
   - [SQL Execution](SQL-Execution)
   - [SQL Terminal](SQL-Terminal)
   - [Variables panel](Variables-panel)
-  - [Query Execution Plan](Query-Execution-Plan) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Query Execution Plan](Query-Execution-Plan)
   - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Script Management](Script-Management)
   - Client Side Commands
