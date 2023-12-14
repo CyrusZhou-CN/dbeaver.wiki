@@ -6,6 +6,8 @@
 - [Notes](#notes)
   - [Include plugins in the debug info](#include-plugins-in-the-debug-info)
   - [Troubleshooting](#troubleshooting)
+    - [Conflicting lifecycle mapping metadata](#conflicting-lifecycle-mapping-metadata)
+    - [Resolving Tycho packaging plugin execution failure](#resolving-tycho-packaging-plugin-execution-failure)
 <!-- END doctoc -->
 
 DBeaver is an [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) application.  
@@ -113,7 +115,9 @@ Small tip: If you added a new plugin and you are confident that it should work, 
   ![](images/development/eclipse/debug-plugins-add.png)
   
 ### Troubleshooting
-## Conflicting lifecycle mapping metadata
+
+#### Conflicting lifecycle mapping metadata
+
 Sometimes you may encounter `Conflicting lifecycle mapping metadata` errors.
 
 ![](images/development/eclipse/conflicting-lifecycle-mapping-metadata.png)
@@ -136,7 +140,8 @@ To solve it, you need to create the file `lifecycle-mapping-metadata.xml` in the
   </lifecycleMappingFilters>
 </lifecycleMappingMetadata>
 ```
-## Failed to execute mojo org.eclipse.tycho:tycho-packaging-plugin
+#### Resolving Tycho packaging plugin execution failure
+
 Add the following to `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core`
 ```xml
 <pluginExecution>
