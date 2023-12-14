@@ -113,6 +113,7 @@ Small tip: If you added a new plugin and you are confident that it should work, 
   ![](images/development/eclipse/debug-plugins-add.png)
   
 ### Troubleshooting
+## Conflicting lifecycle mapping metadata
 Sometimes you may encounter `Conflicting lifecycle mapping metadata` errors.
 
 ![](images/development/eclipse/conflicting-lifecycle-mapping-metadata.png)
@@ -134,4 +135,39 @@ To solve it, you need to create the file `lifecycle-mapping-metadata.xml` in the
     </lifecycleMappingFilter>
   </lifecycleMappingFilters>
 </lifecycleMappingMetadata>
+```
+## Failed to execute mojo org.eclipse.tycho:tycho-packaging-plugin
+Add the following to `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core`
+```xml
+<pluginExecution>
+	<pluginExecutionFilter>
+		<groupId>org.eclipse.tycho</groupId>
+		<artifactId>tycho-packaging-plugin</artifactId>
+		<versionRange>[1.0.0,)</versionRange>
+		<goals>
+			<goal>package-plugin</goal>
+			<goal>package-feature</goal>
+		</goals>
+	</pluginExecutionFilter>
+	<action>
+		<configurator>
+			<id>org.apache.m2e.pde.connector.configurator.tycho</id>
+		</configurator>
+	</action>
+	uginExecution>
+	ginExecution>
+	<pluginExecutionFilter>
+		<groupId>org.eclipse.tycho</groupId>
+		<artifactId>tycho-surefire-plugin</artifactId>
+		<versionRange>[1.0.0,)</versionRange>
+		<goals>
+			<goal>test</goal>
+		</goals>
+	</pluginExecutionFilter>
+	<action>
+		<configurator>
+			<id>org.apache.m2e.pde.connector.configurator.tycho</id>
+		</configurator>
+	</action>
+</pluginExecution>
 ```
