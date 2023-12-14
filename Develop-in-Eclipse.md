@@ -154,8 +154,8 @@ Add the following to `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.
 			<id>org.apache.m2e.pde.connector.configurator.tycho</id>
 		</configurator>
 	</action>
-	uginExecution>
-	ginExecution>
+</pluginExecution>
+<pluginExecution>
 	<pluginExecutionFilter>
 		<groupId>org.eclipse.tycho</groupId>
 		<artifactId>tycho-surefire-plugin</artifactId>
