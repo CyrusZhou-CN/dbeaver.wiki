@@ -32,7 +32,8 @@ Having usability as its main goal, DBeaver offers:
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
-  * [Security in DBeaver PRO](Security-in-DBeaver-PRO)
+  * [Managing Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * ### Network configuration settings
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
@@ -78,8 +79,10 @@ Having usability as its main goal, DBeaver offers:
   * ### Classic
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [ClickHouse](Clickhouse) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Database driver IBM Db2](Database-driver-IBM-Db2)
+    * [Greenplum](Database-driver-Greenplum)
     * [InfluxDB](InfluxDB)
     * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
     * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

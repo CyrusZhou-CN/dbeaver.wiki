@@ -19,12 +19,12 @@ in DBeaver PRO](Security-in-DBeaver-PRO).
 
 ## Master password for local configuration
 
-It is possible to set a master password for all projects in a local workspace.
-Go to Preferences->Database->Security and enable the option `Use secure passwords storage`.
-There are several password storage providers (you can see them on page General->Security->Secure Storage), `DBeaver Enterprise Password Provider` is the default one (in standalone DBeaver). It will ask you to specify master password.
-DBeaver doesn't store this password anywhere, it only encrypts user credentials in a special local storage. It is not possible to decrypt this password without a password (at least easily).
+It is possible to set a Master password for all projects in a local workspace.
 
-The side effect of this configuration is that you cannot share your connections (with password) between different users because user credentials are stored in a completely separate location and they are protected by a local user password.
+The side effect of this configuration is that you cannot share your connections (with password) between different users
+because user credentials are stored in a completely separate location, and they are protected by a local user password.
+
+For more information about Master password, refer to the dedicated article [Managing Master Password](Managing-Master-Password).
 
 ![](images/ug/workspace-security-preferences.png)
 

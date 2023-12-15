@@ -63,7 +63,8 @@
 - Projects
   - [Project security](Project-security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Team work (Git)](Project-team-work) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Security in PRO products](Security-in-DBeaver-PRO)
+- [Managing Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Security in PRO products](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Certificate Management](Managing-Truststore-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Bookmarks](Bookmarks)
 - [Shortcuts](Shortcuts)
@@ -126,7 +127,9 @@
 - Classic
   - [Apache Hive/Spark/Impala](Apache-Hive)
   - [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [ClickHouse](Clickhouse) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Greenplum](Database-driver-Greenplum)
   - [IBM Db2](Database-driver-IBM-Db2)
   - [InfluxDB](InfluxDB)
   - [MariaDB](Database-driver-MariaDB)
