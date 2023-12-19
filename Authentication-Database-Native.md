@@ -8,7 +8,7 @@
 
 DBeaver includes support for Database Native authentication, enabling secure connections to your databases.
 
-![](images/auth_methods/Database_Native/database-native-authentification-configuration.png)
+![](images/auth_methods/Database_Native/database-native-authentication-configuration.png)
 
 ## Settings
 

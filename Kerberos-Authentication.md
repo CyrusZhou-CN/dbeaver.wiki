@@ -68,7 +68,7 @@ kinit is a command-line/terminal tool that obtains and caches an initial ticket-
 
 This method is almost the same as using a keytab file, but instead of providing an encrypted file, you must manually enter a password.
 
-![](images/kerberos_pasword.png)
+![](images/kerberos_password.png)
 
 ### Extra options
 

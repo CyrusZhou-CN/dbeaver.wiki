@@ -88,7 +88,7 @@ then see the results in the result tabs.
 
 You can view and manage multiple query results within a single tab.
 
-![](images/ug/sql-editor-multuple-tabs.png)
+![](images/ug/sql-editor-multiple-tabs.png)
 
 To use the Multiple results feature in the SQL Editor, follow these steps:
 

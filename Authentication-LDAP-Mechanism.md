@@ -8,7 +8,7 @@
 
 DBeaver includes support for LDAP Mechanism authentication, an additional secure method to connect to your [Teradata](Database-driver-Teradata) databases.
 
-![](images/auth_methods/LDAP_Mechanism/database-ldap-mechanism-authentification-configuration.png)
+![](images/auth_methods/LDAP_Mechanism/database-ldap-mechanism-authentication-configuration.png)
 
 ### Settings
 

@@ -45,7 +45,7 @@ You can do the following structural changes in the diagrams.
 
    ![](images/ug/ERD-Connections.png)
    Now click the tables that you want to connect with each other in turn, one by one. To stop the connection line, double-click the last table
-*  (Available for [Custom Diagrams](Custom-Diagrams) only) - removes tables and connections: right-click the table or conection and click **Delete** on the context menu or just click the table or connection and press <kbd>Delete</kbd>.
+*  (Available for [Custom Diagrams](Custom-Diagrams) only) - removes tables and connections: right-click the table or connection and click **Delete** on the context menu or just click the table or connection and press <kbd>Delete</kbd>.
 
 ### View Adjustment
 You can adjust the view of any diagram in the following ways:
@@ -100,7 +100,7 @@ structure representations to suit your needs.
 - **Shortest paths** (default): Calculate and display the shortest possible lines connecting entities, ensuring a compact and
   efficient diagram representation.
 
-  ![](images/ug/Shortests-paths-router-sample.png)
+  ![](images/ug/Shortest-paths-router-sample.png)
 
   > **Tip**: Click on a connection to view detailed relationships.
 
@@ -150,7 +150,7 @@ To remove the filter, click the cross icon next to the search field.
 #### Table Manipulation
 * Press `.` (period) to change the mode to move/resize tables, then use `ARROWS` and `ENTER`|`↩` to move/resize tables.
 
-Note: To use this feature on macOS, you may need to enable accessibilitу permissions for DBeaver. This can be done in `System Preferences —> Security & Privacy —> Accessibility`.
+Note: To use this feature on macOS, you may need to enable accessibility permissions for DBeaver. This can be done in `System Preferences —> Security & Privacy —> Accessibility`.
 
 #### Focus
 

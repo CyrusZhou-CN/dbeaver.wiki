@@ -135,7 +135,7 @@ To get acquainted with the comparison logs, you first specify the logging level 
 
 ![](images/ug/tools/schema_compare_log_levels.png)
 
-After comparing operations, click the `Show log` button. A log will be open in the Editor, and the content of this log will depend on the logging level you choose in the settings. Log level сhanges from preferences will not be applied to the comparison wizard if it is already open in another window. Close and open the schema compare wizard in this case.
+After comparing operations, click the `Show log` button. A log will be open in the Editor, and the content of this log will depend on the logging level you choose in the settings. Log level changes from preferences will not be applied to the comparison wizard if it is already open in another window. Close and open the schema compare wizard in this case.
 
 ![](images/ug/tools/schema_compare_show_logs.png)
 
@@ -179,11 +179,11 @@ Use the `Import Liquibase Pro Key` button to open the Import key dialog.
 You can manually add your key in the Liquibase Key text field, throw the `Paste` button, or use the `Load` button to download a file.
 You can check the license state with the `Check Key State` button. After pressing the button, you can see the result of the checking in the `Messages` field.
 
-![](images/ug/tools/schema_compare_import_LB_dialog_ivalid_state.png)
+![](images/ug/tools/schema_compare_import_LB_dialog_invalid_state.png)
 
 ![](images/ug/tools/schema_compare_import_LB_dialog_valid_state.png)
 
-We suggest you restart the program after adding a key for the correct program work. Settings сhanges will not be applied to the comparison wizard if it is already open in another window. The key will be saved in the DBeaver settings. If you specify the key in the .ini file and install another key through the Import Key dialog, the key from the .ini file will be in priority.
+We suggest you restart the program after adding a key for the correct program work. Settings changes will not be applied to the comparison wizard if it is already open in another window. The key will be saved in the DBeaver settings. If you specify the key in the .ini file and install another key through the Import Key dialog, the key from the .ini file will be in priority.
 
 If the license key is valid, the `Object types` dialog will be extended to PRO objects.
 (If PRO objects didn't appear in the schema compare changelog - check your logs. Maybe the license expired, or the key is invalid)

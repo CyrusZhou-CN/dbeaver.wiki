@@ -59,7 +59,7 @@ customization options, follow one of these methods:
 * Navigate to **Window -> Preferences -> User Interface -> Toolbar Customization**.
 * Right-click within the SQL Editor window and choose **Preferences -> Toolbar Customization**.
 
-![](images/ug/toolbar/SQL-Editor-toolbar-customisation.png)
+![](images/ug/toolbar/SQL-Editor-toolbar-customization.png)
 
 In the customization window, you can add or remove various sections and buttons. Below is a table summarizing the
 available sections:

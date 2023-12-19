@@ -120,7 +120,7 @@ You can add Viewers and Editors to work with prepared data, Managers to prepare 
 
 ### Centralized automatic updates
 
-If your team works on Microsoft Windows, you can organize DBevaer mass updates in silent mode, without user input, using the Windows Installer command line options.
+If your team works on Microsoft Windows, you can organize DBeaver mass updates in silent mode, without user input, using the Windows Installer command line options.
 
 [Learn more about silent install](Windows-Silent-Install)
 

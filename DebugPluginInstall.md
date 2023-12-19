@@ -43,6 +43,6 @@ _(Optional)_ After DBeaver restarted you can check installation of Debug plugin 
 
 [[/images/install_debug/Installation_details.png|Check install]]
 
-If you can see "Dbeaver Debug" in "Installed software tab" - debug plugin installed successfuly !
+If you can see "Dbeaver Debug" in "Installed software tab" - debug plugin installed successfully !
 
 [[/images/install_debug/Installation_details_check.png|Check install]]

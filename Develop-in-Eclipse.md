@@ -6,7 +6,6 @@
 - [Notes](#notes)
   - [Include plugins in the debug info](#include-plugins-in-the-debug-info)
   - [Troubleshooting](#troubleshooting)
-    - [Conflicting lifecycle mapping metadata](#conflicting-lifecycle-mapping-metadata)
     - [Resolving Tycho packaging plugin execution failure](#resolving-tycho-packaging-plugin-execution-failure)
 <!-- END doctoc -->
 
@@ -105,7 +104,7 @@ Everything above covers the Community Edition version.
 
 Sometimes your plugins may depend on other plug-ins that are not included in the DBeaver.product.launch file.
 You can check it Debug Configurations->Plug-ins tab with the button "Validate Plug-ins".
-In the dialogue of the problems of the dependences appears, you can use the magic button "Add Required Plug-ins". Sometimes it solves all dependencies problems.
+In the dialogue of the problems of the dependencies appears, you can use the magic button "Add Required Plug-ins". Sometimes it solves all dependencies problems.
 
   ![](images/development/eclipse/debug-plugins-resolve.png)
 
@@ -115,64 +114,45 @@ Small tip: If you added a new plugin and you are confident that it should work, 
   ![](images/development/eclipse/debug-plugins-add.png)
   
 ### Troubleshooting
+#### Resolving Tycho packaging plugin execution failure
 
-#### Conflicting lifecycle mapping metadata
-
-Sometimes you may encounter `Conflicting lifecycle mapping metadata` errors.
-
-![](images/development/eclipse/conflicting-lifecycle-mapping-metadata.png)
-
-To solve it, you need to create the file `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core` with following data:
+Add the following to `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <lifecycleMappingMetadata>
-  <lifecycleMappingFilters>
-    <lifecycleMappingFilter>
-      <symbolicName>org.eclipse.m2e.pde.connector</symbolicName>
-      <versionRange>[2.1.2,)</versionRange>
-      <packagingTypes>
-        <packagingType>eclipse-test-plugin</packagingType>
-        <packagingType>eclipse-plugin</packagingType>
-        <packagingType>eclipse-feature</packagingType>
-      </packagingTypes>
-    </lifecycleMappingFilter>
-  </lifecycleMappingFilters>
+    <pluginExecutions>
+        <pluginExecution>
+            <pluginExecutionFilter>
+                <groupId>org.eclipse.tycho</groupId>
+                <artifactId>tycho-packaging-plugin</artifactId>
+                <versionRange>[1.0.0,)</versionRange>
+                <goals>
+                    <goal>package-plugin</goal>
+                    <goal>package-feature</goal>
+                </goals>
+            </pluginExecutionFilter>
+            <action>
+                <configurator>
+                    <id>org.apache.m2e.pde.connector.configurator.tycho</id>
+                </configurator>
+            </action>
+        </pluginExecution>
+        <pluginExecution>
+            <pluginExecutionFilter>
+                <groupId>org.eclipse.tycho</groupId>
+                <artifactId>tycho-surefire-plugin</artifactId>
+                <versionRange>[1.0.0,)</versionRange>
+                <goals>
+                    <goal>test</goal>
+                </goals>
+            </pluginExecutionFilter>
+            <action>
+                <configurator>
+                    <id>org.apache.m2e.pde.connector.configurator.tycho</id>
+                </configurator>
+            </action>
+        </pluginExecution>
+    </pluginExecutions>
 </lifecycleMappingMetadata>
-```
-#### Resolving Tycho packaging plugin execution failure
-
-Add the following to `lifecycle-mapping-metadata.xml` in the `eclipse-workspace.metadata.plugins\org.eclipse.m2e.core`
-```xml
-<pluginExecution>
-	<pluginExecutionFilter>
-		<groupId>org.eclipse.tycho</groupId>
-		<artifactId>tycho-packaging-plugin</artifactId>
-		<versionRange>[1.0.0,)</versionRange>
-		<goals>
-			<goal>package-plugin</goal>
-			<goal>package-feature</goal>
-		</goals>
-	</pluginExecutionFilter>
-	<action>
-		<configurator>
-			<id>org.apache.m2e.pde.connector.configurator.tycho</id>
-		</configurator>
-	</action>
-</pluginExecution>
-<pluginExecution>
-	<pluginExecutionFilter>
-		<groupId>org.eclipse.tycho</groupId>
-		<artifactId>tycho-surefire-plugin</artifactId>
-		<versionRange>[1.0.0,)</versionRange>
-		<goals>
-			<goal>test</goal>
-		</goals>
-	</pluginExecutionFilter>
-	<action>
-		<configurator>
-			<id>org.apache.m2e.pde.connector.configurator.tycho</id>
-		</configurator>
-	</action>
-</pluginExecution>
 ```

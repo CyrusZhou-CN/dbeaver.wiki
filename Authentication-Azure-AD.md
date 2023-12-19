@@ -14,7 +14,7 @@ your databases. This article assumes that you're already registered with Microso
 You can find detailed information about Azure's features and capabilities in the official
 [Azure documentation](https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/).
 
-![](images/auth_methods/Azure_AD/azure-ad-authentification-configuration.png)
+![](images/auth_methods/Azure_AD/azure-ad-authentication-configuration.png)
 
 ## Settings
 
