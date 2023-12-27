@@ -142,6 +142,7 @@ various Greenplum metadata types, allowing you to interact with a wide variety o
             - Partitions
             - Triggers
             - Rules
+            - Policies
         - External Tables
         - Views
         - Functions

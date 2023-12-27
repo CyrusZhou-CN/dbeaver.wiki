@@ -10,7 +10,7 @@ Out-of-the box DBeaver supports more than 80 databases.
 Having usability as its main goal, DBeaver offers:
 
 - Carefully designed and implemented User Interface
-- Support of Cloud datasources
+- Support of Cloud data sources
 - Support for Enterprise security standard
 - Capability to work with various extensions for integration with Excel, Git, and others.
 - Great number of features 

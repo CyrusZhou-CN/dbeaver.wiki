@@ -4,7 +4,8 @@
 #### Table of contents
 - [Creating tasks](#creating-tasks)
 - [Create a task from tool configuration](#create-a-task-from-tool-configuration)
-- [Editing and running tasks](#editing-and-running-tasks)
+- [Task editing and execution](#task-editing-and-execution)
+  - [Adjusting task configurations](#adjusting-task-configurations)
 - [Create a task from task management view](#create-a-task-from-task-management-view)
 - [Tasks folders](#tasks-folders)
 - [Scheduling tasks](#scheduling-tasks)
@@ -41,16 +42,26 @@ Also, you can create a new task from the main menu `Database -> Tasks -> Create 
 
 ![](images/ug/tools/task-main-menu-create.png)
 
-### Editing and running tasks
+### Task editing and execution
 
-From the task view you can add, edit, remove and execute saved tasks.
-You can use the context menu or view tools for that:
+From the task view, you can add, edit, remove, and execute saved tasks. You can use the context menu or view tools for
+these actions. 
 
 ![](images/ug/tools/task-view-menu.png)
 
-By clicking on `Edit` or by double-clicking on a task you can open the tasks edit wizard. In this wizard, you can change the task settings as well (use button `Back`) as the actual tool configuration. You can change the set of input objects for data transfer or any export configuration. After changing the task settings, click on the `Save task` button (it is on the last page of the task configuration wizard).
+#### Adjusting task configurations
 
-![](images/ug/tools/task-edit-wizard-objects-back.png)
+The process of editing a task is similar to the process of creating a task.
+
+By clicking on **Edit** or double-clicking on a task, the task edit wizard will be opened. In this wizard, you can:
+
+* Change the task properties.
+* Change the file format, either output for an export task or input for an import task.
+* Alter the set of objects for data transfer.
+* Adjust any export/import configuration.
+
+After modifying the task settings, click the **Save task** button. This button is located on the left side of the task
+configuration wizard.
 
 ![](images/ug/tools/task-edit-wizard-objects.png)
 

@@ -19,6 +19,7 @@ As of now, we aim to support any ODBC drivers. However, the following database d
 - DB2 for IBM i
 - MariaDB
 - MySQL
+- Microsoft Access
 - Oracle
 - PostgreSQL
 - SQL Server
