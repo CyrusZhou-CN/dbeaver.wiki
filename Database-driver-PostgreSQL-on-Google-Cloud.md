@@ -23,10 +23,13 @@ the added benefits of cloud hosting. This guide is designed to assist in the set
 PostgreSQL databases using DBeaver.
 
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `GCP - PostgreSQL` option to connect to the Google Cloud SQL service. If you have not yet created a
+selecting the `CloudSQL - PostgreSQL` option to connect to the Google Cloud SQL service. If you have not yet created a
 connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
 
 ![](images/database/gcp_postgresql/gcp-postgresql-drivers.png)
+
+> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for PostgreSQL
+> databases using the [Cloud Explorer](Cloud-Explorer).
 
 ### Feature Highlights
 
@@ -104,7 +107,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 - [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
-- Security Settings Guide
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
@@ -203,3 +206,4 @@ DBeaver provides additional features compatible with Google Cloud PostgreSQL, bu
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
+|                    | [Query Execution plan](Query-Execution-Plan) |

@@ -9,7 +9,7 @@
 DBeaver is fully compatible with the Salesforce authentication method, offering you a secure way to access your
 [Salesforce](Database-driver-Salesforce) databases.
 
-![](images/auth_methods/Salesforce/salesforce-authentification-configuration.png)
+![](images/auth_methods/Salesforce/salesforce-authentication-configuration.png)
 
 ## Settings
 

@@ -10,6 +10,7 @@
   - [Step 2. Check the selected entities](#step-2.-check-the-selected-entities)
   - [Step 3. Specify compare settings](#step-3.-specify-compare-settings)
   - [Step 4. Look at the comparison results and save the report](#step-4.-look-at-the-comparison-results-and-save-the-report)
+  - [Step 4. Comparison results](#step-4.-comparison-results)
 - [Quote objects names in the report](#quote-objects-names-in-the-report)
 - [Compare logs](#compare-logs)
 - [Liquibase Changelog generation](#liquibase-changelog-generation)
@@ -92,27 +93,35 @@ For example, it is possible not to show sequences, views, or external keys in th
 
 ![](images/ug/tools/schema_compare_settings_types.png)
 
+> **Tip**: You can export the results of a schema compare operation to a remote file system
+> via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
+> button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
+> Ultimate Edition, Team Edition, and CloudBeaver versions.
+
 #### Step 4. Look at the comparison results and save the report
 
 Click **Proceed** to generate a diff report.  
 
-By default, DDL diff is generated. It contains a series of creating, altering, and/or dropping statements that will modify the schema on the right side. Thus it will make it identical to the schema on the left side.  
+#### Step 4. Comparison results
 
-You can enable/disable certain changes in the tree on the left side of the diff page:
+By default, DDL diff is generated. It contains a series of creating, altering, and/or dropping statements that will
+modify the schema on the right side. Thus, it will make it identical to the schema on the left side.
 
 ![](images/ug/tools/schema_compare_result_ddl.png)
 
-Use the **Refresh Report** button after objects change in the left tree to refresh the report on the right side.
+This comparison interface provides a suite of options to manage your results effectively:
 
-You can view all changes in the SQL Editor with the help of the **Open in Editor** button.
-
-If you are sure that compared changes should be applied to a target container, click the **Migrate** button. And all generated SQL statements will be executed in a target container.
-
-You can select another diff report representation (diagram, JSON, YAML, plaintext) in the **Report type**.
-
-![](images/ug/tools/schema_compare_report_type.png)
-
-Click **Save**. That's it. Your report is saved.
+| Button/Option      | Description                                                                                  |
+|--------------------|----------------------------------------------------------------------------------------------|
+| **All**            | Enables all changes in the changes tree on the left side of the diff page.                   |
+| **None**           | Disables all changes in the changes tree on the left side of the diff page.                  |
+| **Refresh Report** | Updates the comparison report to reflect any changes made to the selection or schema.        |
+| **Show log**       | For detailed information about logs, refer to the section [Compare logs](#compare-logs).     |
+| **Export**         | Exports the current diff report to a `.txt` file.                                            |
+| **Save**           | Saves the current state of the report.                                                       |
+| **Copy**           | Copies the generated SQL or report text to the clipboard for easy pasting elsewhere.         |
+| **Open in Editor** | Opens the current diff report in the SQL Editor for further editing or review.               |
+| **Migrate**        | Executes the generated SQL statements on the target database, applying all selected changes. |
 
 ### Quote objects names in the report
 
@@ -132,11 +141,14 @@ After comparing operations, click the `Show log` button. A log will be open in t
 
 ### Liquibase Changelog generation
 
-Suppose you want to create a report about the objects in your table container (similar to the metadata dump operation). In that case, you can select in the navigator tree on your container `Compare/Migrate` -> `Liquibase changelog` command. 
+Suppose you want to create a report about the objects in your table container (similar to the metadata dump operation).
+In that case, you can select in the navigator tree on your container **Compare/Migrate** -> **Liquibase changelog** command.
 
 ![](images/ug/tools/schema_changelog_input.png)
 
-One or several table containers can be chosen. The report will contain creation statements of tables/views/keys/sequences - metadata from the table containers. But without data from tables/views. You can use this report in the future to restore the structure of your database.
+One or several table containers can be chosen. The report will contain creation statements of
+tables/views/keys/sequences - metadata from the table containers. But without data from tables/views. You can use this
+report in the future to restore the structure of your database.
 
 ![](images/ug/tools/schema_changelog_result.png)
 

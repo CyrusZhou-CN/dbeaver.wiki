@@ -47,6 +47,10 @@ Append `ORA_HOME` to the PATH variable and restart DBeaver before proceeding.
      - Use `jdbc:oracle:oci:@tnsAlias` as the URL Template, where **tnsAlias** is an alias from your `tnsnames.ora` file.
      - Ensure the Driver Type is Generic.
 
+> **Tip**: While selecting the Generic driver type is recommended for broader compatibility, it's not mandatory. You can
+> choose the Oracle driver type to access Oracle-specific features. However, be aware that using a non-generic driver
+> might lead to unexpected errors with some JDBC functionalities.
+
 4. **Adding maven artifacts in DBeaver**
    - Under the Libraries tab, click **Add Artifact**.
    - Insert the below XML in the text field.

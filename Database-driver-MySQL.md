@@ -65,7 +65,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 - [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
-- Security Settings Guide
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)

@@ -44,17 +44,21 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](images/dt/dt-options-extract.png)
 
-6. Set options for output files or clipboards.
-   **Note**: Timestamp pattern is used here to target the file name pattern:
+4. Set options for output files or clipboards.
 
    ![](images/dt/dt-options-output.png)
 
-7. Review what you want to format and which format you will export. You can also save all your settings as a
+> **Tip**: You can export files to a remote file system
+> via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
+> button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
+> Ultimate Edition, Team Edition, and CloudBeaver versions.
+
+5. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
 
    ![](images/dt/dt-export-final.png)
 
-8. Press finish. See extraction progress. You can keep working with your database during the export process as the
+6. Press finish. See extraction progress. You can keep working with your database during the export process as the
    extraction will be performed in the background.
 
    ![](images/dt/dt_message-success.png)
@@ -77,10 +81,11 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](images/dt/dt-import-files.png)
 
-4. Set CSV-to-table mappings.
-   You must set a column in the `CSV` file for each database table column.
-   You can skip columns (the value will be set to `NULL` in the target table column).
-   You can set constant values for the table column if there is no source column in the `CSV`.
+> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
+> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+
+4. Set mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
    ![](images/dt/dt-import-mappings.png)
 
@@ -116,6 +121,10 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
 
 3) In the following window, choose the file that contains the data you wish to import into the table. Select the appropriate settings described below, then click **Next**.
 
+> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
+> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+
    ![](images/dt/xlsx/dt-xlsx-input-files.png)
 
  Setting name              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -130,7 +139,7 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
  **Minimum column length** | This value is used when creating a new column and, if necessary, specifying its type. It indicates the minimum number of characters or digits expected in the column. This information helps determine the appropriate data type and size for the column during the creation process.                                                                                                                                                                               
  **Save task**             | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the data transfer process. This window provides options and settings for creating and configuring a task related to the data transfer operation.                                                                                                                                                                                                                               
 
-5) In the next window, set XLSX-to-table mappings. Please refer to our [mapping process](Data-migration#step-3-define-data-mapping) guide for more detailed information.
+5) In the next window, set XLSX-to-table mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
    ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
 
@@ -147,7 +156,7 @@ Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn mo
    completion of the task. You can keep working with your database during export, as the data
    loading will be performed in the background.
 
-   ![](images/dt/xlsx/dt-xlsx-completed.png)
+   ![](images/dt/xml/dt-xml-complete.png)
 
 #### Additional features
 
@@ -171,7 +180,11 @@ When importing from Excel files, DBeaver provides additional features to enhance
 
    ![](images/dt/xml/dt-xml-input-file.png)
 
-4) In the next window,w set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-define-data-mapping).
+> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
+> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+
+4) In the next window set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-define-data-mapping).
 
    ![](images/dt/xml/dt-xml-table-mapping.png)
 

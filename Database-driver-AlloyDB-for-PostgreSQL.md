@@ -105,7 +105,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 - [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
-- Security Settings Guide
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
@@ -203,3 +203,4 @@ DBeaver provides additional features compatible with AlloyDB, but not exclusive 
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |
+|                    | [Query Execution plan](Query-Execution-Plan) |

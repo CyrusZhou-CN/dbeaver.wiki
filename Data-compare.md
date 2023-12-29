@@ -55,9 +55,15 @@ the statistics will be written into the [Task Log](Task-Management#Execution-log
 You can export results as an SQL script containing statements that will turn the second table into the first one by
 `DELETE`-ing unrelated rows, `INSERT`-in new ones, and `UPDATE`-ing existing ones, so the data will look the same.
 
+![](images/ug/tools/data-compare-export.png)
+
 You can export results either by:
 1. Setting the **Export compare results to file** option found on the last page
 2. Pressing the **Preview SQL diff** button found in the compare viewer
+
+> **Tip**: You can export the results to a remote file system via [Cloud File Explorer](Cloud-File-Explorer) by using
+> the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
+> available exclusively to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 
 ### Under the hood
 This section is under construction. It will include information about the engine's implementation details and more.

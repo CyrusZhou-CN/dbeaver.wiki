@@ -5,9 +5,10 @@
 - [Overview](#overview)
 - [Supported Databases](#supported-databases)
 - [Cloud configuration](#cloud-configuration)
-  - [Amazon Cloud Services](#amazon-cloud-services)
+  - [Amazon Web Services](#amazon-web-services)
   - [Google Cloud Platform](#google-cloud-platform)
   - [Microsoft Azure](#microsoft-azure)
+  - [Configuring SSH Tunnels](#configuring-ssh-tunnels)
 - [Explorer](#explorer)
 - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
@@ -29,27 +30,29 @@ database search, and other cloud-specific settings.
 
 The **Cloud Explorer** allows you to easily connect with and manage various databases. Here is the list of databases it supports:
 
-| Providers                 | Databases                    |
-|---------------------------|------------------------------|
-| **Amazon Web Services**   | PostgreSQL                   | 
-|                           | MySQL                        | 
-|                           | Amazon Redshift              | 
-|                           | Amazon Athena                | 
-|                           | Amazon DocumentDB            | 
-|                           | Amazon Keyspaces             | 
-|                           | Amazon ElastiCache for Redis | 
-|                           | Amazon Timestream            |
-|                           | Amazon Neptune               |
-| **Google Cloud Platform** | Microsoft SQL Server         |
-|                           | PostgreSQL                   |
-|                           | MySQL                        |
-|                           | Spanner                      |
-|                           | BigQuery                     |
-|                           | BigTable                     |
-| **Microsoft Azure**       | Microsoft SQL Server         | 
-|                           | PostgreSQL                   |
-|                           | MySQL                        |
-|                           | CosmosDB                     |
+| Providers                 | Databases                  |
+|---------------------------|----------------------------|
+| **Amazon Web Services**   | PostgreSQL                 | 
+|                           | MySQL                      | 
+|                           | Amazon Redshift            | 
+|                           | Amazon Athena              | 
+|                           | Amazon DocumentDB          | 
+|                           | Amazon DynamoDB            | 
+|                           | Amazon Keyspaces           | 
+|                           | Amazon ElastiCache (Redis) | 
+|                           | Amazon Timestream          |
+|                           | Amazon Neptune             |
+| **Google Cloud Platform** | Microsoft SQL Server       |
+|                           | PostgreSQL                 |
+|                           | MySQL                      |
+|                           | Spanner                    |
+|                           | BigQuery                   |
+|                           | Bigtable                   |
+| **Microsoft Azure**       | Microsoft SQL Server       | 
+|                           | PostgreSQL                 |
+|                           | MySQL                      |
+|                           | CosmosDB (MongoDB)         |
+|                           | CosmosDB (Cassandra)       |
 
 ### Cloud configuration
 
@@ -69,7 +72,7 @@ setting up your new cloud provider access according to your needs.
 
 Cloud configuration is different for each cloud service provider.
 
-#### Amazon Cloud Services
+#### Amazon Web Services
 
  Name                     | Description                                                                                                                                                                                      | Additional article                                                   
 --------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------
@@ -93,6 +96,11 @@ About permissions, read [AWS managed policies](AWS-Permissions) article.
  Name          | Description                                                                                                   | Additional article                           
 ---------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------
  **Client ID** | Allows you to provide the ID of the application (client) used for authentication and database access. | [Azure Cloud Explorer](Azure-Cloud-Explorer) 
+
+#### Configuring SSH Tunnels
+
+DBeaver supports SSH tunnel connections for enhanced security when accessing cloud databases. Detailed instructions for
+setting up SSH tunnels in DBeaver are available in the [SSH Tunnel Configuration](SSH-Configuration#configuring-cloud-ssh-tunnels) article.
 
 ### Explorer
 

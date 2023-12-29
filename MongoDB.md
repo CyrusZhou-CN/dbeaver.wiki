@@ -1,20 +1,5 @@
 **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-## Overview
-
-This guide provides instructions on how to set up and use MongoDB with DBeaver. 
-
-One of the standout features of DBeaver's MongoDB support is its flexibility in presentation. You can view MongoDB
-collections as standard relational tables, JSON documents, or even in chart presentations. 
-
-DBeaver interacts with MongoDB servers using a specific driver, supporting versions from 2.x to the current version. DBeaver also
-supports MongoDB extension such as CosmosDB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
-
-Before you start, you must create a connection in DBeaver and select MongoDB. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-![](images/database/mongodb/mongodb-drivers.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -43,6 +28,21 @@ our [Database Connection](Create-Connection) article.
       - [DROP TABLE statement](#drop-table-statement)
       - [Working with dates](#working-with-dates)
 <!-- END doctoc -->
+
+## Overview
+
+This guide provides instructions on how to set up and use MongoDB with DBeaver. 
+
+One of the standout features of DBeaver's MongoDB support is its flexibility in presentation. You can view MongoDB
+collections as standard relational tables, JSON documents, or even in chart presentations. 
+
+DBeaver interacts with MongoDB servers using a specific driver, supporting versions from 2.x to the current version. DBeaver also
+supports MongoDB extension such as CosmosDB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
+
+Before you start, you must create a connection in DBeaver and select MongoDB. If you have not done this, please refer to
+our [Database Connection](Create-Connection) article.
+
+![](images/database/mongodb/mongodb-drivers.png)
 
 ## Setting Up
 
@@ -79,9 +79,9 @@ options for adjusting the **Navigator View**, setting up **Security measures**, 
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-- [Connection Details Configuration](Create-Connection#connection-details-name-type-etc)
+- [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
-- Security Settings Guide (coming soon)
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)

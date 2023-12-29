@@ -10,7 +10,7 @@
 DBeaver is fully compatible with the PgPass authentication method, offering you a secure way to access your
 [PostgreSQL](Database-driver-PostgreSQL) databases.
 
-![](images/auth_methods/PgPass/pgpass-authentification-configuration.png)
+![](images/auth_methods/PgPass/pgpass-authentication-configuration.png)
 
 ## Settings
 

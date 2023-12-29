@@ -8,21 +8,25 @@ This feature is supported for the following data sources:
 
 **The Execution plan for databases marked with a star is supported only in Lite, Enterprise and Ultimate editions**
 
-* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* DB2 LUW
-* Exasol
-* Firebird
-* HSQLDB 
-* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * MySQL
-* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* PostgreSQL
+* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Oracle
+* DB2 LUW
+* SAP HANA
+* Google Cloud SQL for PostgreSQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Google Cloud SQL for SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Google Cloud SQL for MySQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Firebird
+* Exasol
+* HSQLDB
 * Vertica <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * OceanBase
 * Ocient
-* Oracle
-* PostgreSQL
-* SAP HANA
 
 ### Simple plan view
 

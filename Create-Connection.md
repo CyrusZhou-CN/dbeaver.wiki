@@ -13,7 +13,7 @@
 - [Advanced Settings](#advanced-settings)
   - [Network Settings](#network-settings)
   - [Connection Details](#connection-details)
-  - [Other Options](#other-options)
+  - [Additional options](#additional-options)
 - [Driver Properties](#driver-properties)
 <!-- END doctoc -->
 
@@ -137,11 +137,11 @@ connection. Here's what you can configure:
 
 **Note**: `${password}` property is deprecated due to security concerns since 23.2.0.
 
-#### Other Options
+#### Additional options
 
 | Setting                                | Description                                                                                                                                               |
 |----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Security**                           | Enable the Read-only connection checkbox and select **Permissions** by clicking the **Edit Permissions** button.                                          |
+| **Security**                           | See the [Security restrictions article](Managing-security-restrictions-for-database-connection) for more details.                                      |
 | **Filters**                            | Configure filters for your connection. See the [Filters article](Configure-Filters) for more details.                                                  |
 | **Virtual Model Editor**               | Reset virtual model settings, including:<br/> - All virtual constraints and foreign keys.<br/> - All column transformers.<br/> - All table row colorings. |
 | **Connection Initialization Settings** | Customize the initialization settings for your connection. See our [article](Configure-Connection-Initialization-Settings) for more details.           |

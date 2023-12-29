@@ -5,7 +5,7 @@
 - [Import from email](#import-from-email)
 - [Import from the personal account](#import-from-the-personal-account)
 - [Insert the License key into the License Manager](#insert-the-license-key-into-the-license-manager)
-- [Import of Subscription license](#import-of-subscription-license)
+- [Import of Monthly Subscription license](#import-of-monthly-subscription-license)
 - [License extension](#license-extension)
 - [License Manager](#license-manager)
 <!-- END doctoc -->
@@ -14,7 +14,7 @@ To start using commercial versions of DBeaver you can
 
 * request a [Trial license](https://dbeaver.com/trial/) for 2 weeks;
 * request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher;
-* [buy](https://dbeaver.com/buy/) a Subscription license, Standard DBeaver license or DBeaver license extension.
+* [buy](https://dbeaver.com/buy/) a monthly or annual subscription.
 
 After purchasing the DBeaver license or getting the Trial/Academic license, you will receive a License text by email. 
 It will also be available in your personal account on our [site](https://dbeaver.com/).
@@ -90,41 +90,39 @@ Then press the Import button and your license will be added to the License Manag
 
 You have successfully imported your license. Now you can close the License Manager and start using DBeaver.  
 
-### Import of Subscription license
+### Import of Monthly Subscription license
 
-A subscription license requires internet access on the workstation for the first activation and each prolongation.
+A monthly subscription requires internet access on the workstation for the first activation and each prolongation.
 
-If you do not have an active internet connection or work behind a corporate firewall while importing the Subscription license, the following error can appear:
-
-*Invalid subscription*
-
-*Can`t find the subscription information for license ‘DB-841MRZHY-ZH54’.*
-
-*Check your internet connection and/or firewall settings and restart application.*
-
-In this case you need to check that DBeaver has internet access or you will need to configure your firewall.
+If you do not have an active internet connection or work behind a corporate firewall while importing the Subscription
+license, the following error can appear:
+```
+Invalid subscription
+Can`t find the subscription information for license ‘DB-841MRZHY-ZH54’.
+Check your internet connection and/or firewall settings and restart the application.
+```
+In this case, you need to check that DBeaver has internet access, or you will need to configure your firewall.
 
 ### License extension
 
-The standard DBeaver license is a perpetual license with a limited period of support (1 year or 2 years). 
+After the perpetual license expires, customers can purchase a license extension on the website.
 
-After the end of the selected support period you can continue to use commercial versions of DBeaver without support and updates or buy a license extension or a new license.
-
-If you buy the DBeaver license extension and DBeaver has internet access, the license in DBeaver will be updated automatically. Otherwise, you have to import the license key from your personal account once again.
+If the customer buys the DBeaver license extension and DBeaver has internet access, the license in DBeaver will be
+updated automatically. Otherwise, the customer must again import the license key from the personal account.
 
 ### License Manager
 
 License Manager provides you with the following information about your licenses:
 
-* License ID e. g. DB-841MRZHY-ZH54;
-* License type: Trial/Academic/Subscription/Standard;
-* Version;
-* License owner`s name and company name;
-* License owner`s email;
-* Start time is the date the license was received;
-* End time is the date the license expires (standard perpetual licenses do not have this)
-* Number of users: single user or multiuser for group licenses;
-* Support period is the period you have access to the internal support system on the site and the possibility to download new product versions;
-* State: valid or expired.
+- License ID e. g. `DB-841MRZHY-ZH54`;
+- License type: Trial/Academic/Subscription/Standard;
+- Version;
+- License owner's name and company name;
+- License owner's email;
+- Issue time is the date of the initial license purchase;
+- The end time is the date the license expires;
+- Number of users: single user or multiuser for group licenses;
+- The support period is the period you have access to the internal support system on the site and the possibility to download new product versions;
+- State: valid or expired.
 
 ![](images/license/manager.png)

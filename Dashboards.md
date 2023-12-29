@@ -26,7 +26,7 @@
 
 **Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of connections and other important KPIs associated with a single database connection. To learn more about database connections, see [Database Connections](Create-Connection).
 
-By default, DBeaver is delivered with a number of predefined sets of dashboards for such data bases as PostgreSQL, MySQL, Oracle and Exasol. Custom dashboards are also supported. To learn more about custom dashboards, see the Managing Dashboards section below.
+By default, DBeaver is delivered with a number of predefined sets of dashboards for such databases as PostgreSQL, MySQL, Oracle and Exasol. Custom dashboards are also supported. To learn more about custom dashboards, see the Managing Dashboards section below.
 
 # Managing Dashboards Panel
 
@@ -56,7 +56,7 @@ To add a dashboard to the dashboards panel, press **Add dashboard** button ![](i
 
 ![](images/ug/dashboards/Adding_dashboard_By_Toolbar_Btn.png)
 
-**Note:** Different databases have different sets of predefined dashboards. DBeaver is delivered with sets of predefined dashboards for such databases as PostgreSQL, MySQL, Oracle, and Exasol. It is also possible to create new custom dashboards, for more details see Managing Dashboards.
+**Note:** Different databases have different sets of predefined dashboards. DBeaver is delivered with sets of predefined dashboards for such databases as PostgreSQL SQL, MySQL, Oracle, and Exasol. It is also possible to create new custom dashboards, for more details see Managing Dashboards.
 
 You can also add a dashboard by right-click in any place of the dashboards panel and then select the **Add dashboard** menu option.
 
@@ -109,14 +109,14 @@ The following dashboard parameters can be configured:
 Parameter|Description
 ----|-----
 **ID**| Defines dashboard's ID. Make sure that ID has numeric values in it.
-**Name**|Defines dashboard's name.
+**Name**|Defines dashboard name.
 **Database**|Defines the database driver. To learn more about database drivers, see [Database Drivers](Database-drivers).
 **Data type**|Defines the data type. The following options are available: timerseries (the default option) and statistics. Select timeseries type if you want to track the actual value returned by the server. Select the statistics type if your dashboard will show historical data.
 **Calc type**|Defines how the data should be calculated. The following options are available: value (the default option) and delta. Select value if you are interested in the current value. Select delta if you want to track the difference between the current value and the previous one. This may be very useful when you work with statistics data, for example.
 **Value type**|Defines the value to be shown on the range domain. The following options are available: decimal (the default option), integer, percent, bytes. Choose the value type in accordance with your data, for example, memory usage is convenient to be tracked in KBytes.
 **Interval**|Defines time interval to be shown on the domain axis. The following time intervals are available: millisecond(the default option), second, minute, hour, day, week, month, year.
 **Fetch type**|Defines whether the query should fetch data from rows or columns.
-**Description**| Defines the description of a dashboard. Use this field to make it easy to understand what kind of information the dashboard represents.
+**Description**| Defines the description of a dashboard. Use this field to make it easy to understand what kind of information the dashboard represents. 
 **Queries**|Defines an SQL query whose fetched data will be used to build the chart displayed on the dashboard.
 **Default view**|Defines the default visual representation of a dashboard on the dashboard panel. The following options are available: Bar, Pie, Time series(the default option).
 **Update period(ms)**|Defines how often the dashboard's rendering should be updated.

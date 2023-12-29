@@ -7,7 +7,9 @@
 - [SQL Expression Evaluation](#sql-expression-evaluation)
 - [Row Count](#row-count)
 - [Query Export](#query-export)
-- [Dynamic Parameter Bindings](#dynamic-parameter-bindings)
+- [Parameters and variables](#parameters-and-variables)
+  - [Variables binding](#variables-binding)
+  - [Dynamic parameters binding](#dynamic-parameters-binding)
 - [Miscellaneous](#miscellaneous)
 <!-- END doctoc -->
 
@@ -119,21 +121,71 @@ The Data transfer wizard opens. Go through its steps to complete the export of t
 
 ![](images/ug/Data-transfer-window.png)
 
-## Dynamic Parameter Bindings
+## Parameters and variables
 
-You can use dynamic parameters and variables in your SQL queries. The parameter format is `:name`. Also, variables syntax could be used as `${varname}`. When you execute a query that contains dynamic parameters, DBeaver displays a dialog box in which you can fill the parameter values:
+In DBeaver, parameters are used within SQL queries as placeholders, prompting for user input at query execution.
+Variables, defined with the `@set` command or through the [Variables panel](Variables-panel), substitute placeholders
+with predefined values, enabling scripts to run without manual input each time.
 
-![](images/ug/Bind-parameters-dialog.png)
+To customize parameter and variable behavior in DBeaver, access the settings
+through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 
-This dialog appears every time you execute the query with parameters.
+![](images/ug/variables-preferences.png)
 
-If you want to set the value once, you can use [@set command](Client-Side-Scripting) or add the variable and its value in the [Variables panel](Variables-panel). Then Bind parameter(s) dialog will not appear.
+| Setting                                          | Description                                                                                                                                                              |
+|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable SQL parameters**                        | Allows the use of named parameters within SQL queries.                                                                                                                   |
+| **Anonymous SQL parameters**                     | Permits the usage of unnamed parameters, enabling the SQL editor to recognize placeholders denoted by the character specified in the **Anonymous parameter mark** field. |
+| **Anonymous parameter mark**                     | Sets the symbol for anonymous parameters (default `?`).                                                                                                                  |
+| **Named parameter prefix**                       | Defines the prefix for named parameters (default `:`).                                                                                                                   |
+| **Control command prefix**                       | Specifies the prefix for control commands like `@set` (default `@`).                                                                                                     |
+| **Enable parameters in DDL and `$$..$$` blocks** | Permits the use of parameters within DDL statements and `$$..$$` code blocks.                                                                                            |
+| **Enable variables**                             | Activates variable substitution within SQL scripts.                                                                                                                      |
 
-You can also use anonymous parameters (?), but you will need to enable them in the SQL editor preferences:
+For advanced SQL execution, DBeaver extends functionality with context variables that come from:
 
-![](images/ug/Anonymous-SQL-params-Preferences.png)
+- **CLI**: Command-line interface variables, which offer a hands-off approach for setting up environments. See
+  the [Command-line guide](Command-Line#dbeaver-control) for usage details.
+- **Auth properties**: Authentication-related variables that enhance security for credential handling, detailed in
+  the [Authentication properties documentation](Admin-Variables).
 
-You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd>.
+### Variables binding
+
+Define the custom variables with the predefined command or add in the [Variables panel](Variables-panel).
+
+You can create a variable by using the `@set` command followed by the variable name and its value. For instance:
+
+```SQL
+@set actor_name = 'Mark';
+```
+
+Once defined, you can include variables in your SQL queries. Use the `${varname}` or `:varname` syntax to insert the 
+value of a variable into the script. For example:
+
+```SQL
+SELECT * FROM public.actor WHERE first_name = '${actor_name}';
+```
+
+### Dynamic parameters binding
+
+You can define parameters using the `:parameter` syntax, turning parts of the query into placeholders for values input
+at execution. For instance:
+
+```SQL
+SELECT :first_parameter FROM public.actor WHERE first_name = :second_parameter;
+```
+
+Upon every execution of the parameterized query, DBeaver brings up the **Bind parameter(s)** window. 
+
+![](images/ug/bind-parameters-dialog.png)
+
+| Field                             | Description                                                                                         |
+|-----------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Value**                         | Fill in values for each parameter to ensure correct query execution.                                |
+| **Hide parameters set in script** | If checked, parameters that you have already given values with the `@set` command will not show up. |
+
+> **Tip**: To simplify the process, consider using [variables](#variables-binding) for predefined values before running
+> the script.
 
 ## Miscellaneous
 * To select the current query row count, press <kbd>Ctrl+Alt+Shift+C</kbd>.
