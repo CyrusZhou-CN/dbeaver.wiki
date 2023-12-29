@@ -1,5 +1,5 @@
 <a href="https://dbeaver.com/dbeaver-lite/">DBeaver Lite Edition</a> (LE) is a commercial version of DBeaver CE. The
-The Lite license (LE) is provided as an annual subscription with the possibility of renewal.
+Lite license is perpetual and comes with one or two years of premium support.
 
 DBeaver LE includes visualization tools such as ER diagrams, analytical charts, a data editor, and a visual query
 builder. The LE version includes most of the features of the CE version plus:

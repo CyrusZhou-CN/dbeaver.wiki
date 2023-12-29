@@ -7,7 +7,7 @@
 #### Prerequisites
 
  1. JDK 17+. <a href="https://adoptium.net/" target="_blank">OpenJDK 17</a> is our default Java at the moment.
- 2. <a href="https://maven.apache.org/" target="_blank">Apache Maven 2.9.5+</a>
+ 2. <a href="https://maven.apache.org/" target="_blank">Apache Maven 3.8.6+</a>
  3. git
  4. Internet access
 

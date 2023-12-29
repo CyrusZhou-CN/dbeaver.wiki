@@ -166,15 +166,14 @@ settings:
 
 #### AI Chat usage
 
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only. 
-
 To utilize the **AI Chat** feature in DBeaver:
 
 ![](images/ai/ai-chat-window.png)
 
 1. Launch the **SQL Editor**.
 
-2. Click on the **AI Chat** tab ![](images/ai/ai-chat-button.png), located on the right toolbar of the **SQL Editor**.
+2. Click on the **AI Chat** icon ![](images/ai/ai-chat-button.png) on the right toolbar of the **SQL
+   Editor**.
 
 3. In the chat window that opens, input your request in natural language.
 

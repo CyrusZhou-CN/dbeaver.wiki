@@ -29,5 +29,5 @@ You can read more about User and Service authentication [here](https://cloud.goo
 
 ### Web browser or Single Sign On
 
-Google Cloud Shell will be used for authentication.
+Google Cloud Shell will be used for authethication.
 If your GCP account has a configured SSO portal, you can use a web-based SSO authorization.

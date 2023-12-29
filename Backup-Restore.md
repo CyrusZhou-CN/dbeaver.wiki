@@ -21,24 +21,19 @@
 
 This article provides an in-depth guide to the Backup and Restore features available in DBeaver. DBeaver supports a wide range of databases for backup and restore operations:
 
-* **Classic databases**:
-  - PostgreSQL
-  - MySQL
-  - MariaDB
-  - CockroachDB
-  - TiDB
-  - SingleStore
-  - EnterpriseDB
-  - Greenplum
-  - YugabyteDB
-  - CrateDB
-  - Materialize
-  - TimescaleDB
-  - Yellowbrick
-* **Cloud databases**:
-   - AlloyDB
-   - Google Cloud SQL for PostgreSQL
-   - Google Cloud SQL for MySQL
+- PostgreSQL
+- MySQL
+- MariaDB
+- CockroachDB
+- TiDB
+- SingleStore
+- EnterpriseDB
+- Greenplum
+- YugabyteDB
+- CrateDB
+- Materialize
+- TimescaleDB
+- Yellowbrick
 
 The native backup and restore differs from the standard DBeaver [Data Transfer](Data-transfer) feature by focusing on creating and applying database backups using specialized utilities. These tools are tailored for high-performance interactions with databases, potentially accelerating the backup and restore processes compared to general data transfer methods.
 
@@ -80,7 +75,8 @@ To initiate a backup:
 | **Remove DEFINER**            | Remove `DEFINER` clause from the dump.                                                                                                                                                                                                                                                                                                    |
 | **Dump binaries in hex**      | Display binary data as `HEX` in the dump.                                                                                                                                                                                                                                                                                                 |
 | **Structure only**            | Only dump table structures, not data.                                                                                                                                                                                                                                                                                                     |
-| **Output folder**             | Specify the directory where the dump file will be saved. For Ultimate Edition, Team Edition, and CloudBeaver versions, users have the option to save to a remote file system using the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png).                                              |
+| **Output folder**             | Specify the directory where the dump file will be saved.                                                                                                                                                                                                                                                                                  |
+| **File name pattern**         | Define the naming pattern for the dump file, with variables like `${database}` and `${timestamp}` to customize the filename.                                                                                                                                                                                                              |
 | **Extra command args**        | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.                                                                                                                                                                                                                |
 | **Authenticate**              | Click to open the **Authentication** window where you can fill in the Username/Password for override.                                                                                                                                                                                                                                     |
 | **Reset to default**          | Reset credentials to their default values.                                                                                                                                                                                                                                                                                                |
@@ -124,11 +120,6 @@ To initiate a restore:
 | **Override host credentials**  | Use different host credentials, if necessary.                                                                                                                                                                                                                |
 | **Local Client**               | Specify the path to the Local client.                                                                                                                                                                                                                        |
 
-> **Tip**: In the input field for specifying the path to the SQL file, you can choose a file from a local directory or
-> use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a file
-> from a remote file system. This functionality is accessible > to users of the Ultimate Edition, Team Edition, and
-> CloudBeaver.
-
 5. After configuring the settings, click **Start**.
 
 6. Upon successful completion, a notification will appear with information about the process.
@@ -149,27 +140,27 @@ To initiate a backup:
 
 ![](images/ug/tools/backup-restore/postgresql-dump-window.png)
 
-| Setting                                     | Description                                                                                                                                                                                                                                                                        |
-|---------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Format**                                  | Choose the format for the dump. Options include Directory, Tar, Custom, and Plain.                                                                                                                                                                                                 |
-| **Format** options:                         | **Directory**: Splits the output into one file per table. Suitable for larger databases as it facilitates parallel restoration.                                                                                                                                                    |
-|                                             | **Tar**: Produces archive in tar format. Useful for backups since it can be read by standard tools.                                                                                                                                                                                |
-|                                             | **Custom**: A flexible format that allows selective restore and other operations.                                                                                                                                                                                                  |
-|                                             | **Plain**: Produces plain-text SQL script file. It can be used with psql for restoring.                                                                                                                                                                                            |
-| **Compression**                             | Set the compression level for the dump, ranging from 0 (no compression) to 9 (maximum compression).                                                                                                                                                                                |
-| **Encoding**                                | Select the character encoding for the dump. The available encodings depend on database configuration and locale.                                                                                                                                                                   |
-| **Use SQL INSERT instead of COPY for rows** | Use the `INSERT` command instead of the `COPY` command for row data.                                                                                                                                                                                                               |
-| **Do not backup privileges (GRANT/REVOKE)** | Exclude privilege commands (`GRANT`/`REVOKE`) from the dump.                                                                                                                                                                                                                       |
-| **Discard objects owner**                   | Exclude the ownership information from the dump.                                                                                                                                                                                                                                   |
-| **Add drop database statement**             | Include a statement in the dump to drop the database before restoring.                                                                                                                                                                                                             |
-| **Add create database statement**           | Include a statement in the dump to create the database when restoring.                                                                                                                                                                                                             |
-| **Output folder**                           | Specify the directory where the dump file will be saved. For Ultimate Edition, Team Edition, and CloudBeaver versions, users have the option to save to a remote file system using the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). |
-| **File name pattern**                       | Define the naming pattern for the dump file, with variables like `${database}` and `${timestamp}` to customize the filename.                                                                                                                                                       |
-| **Extra command args**                      | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.                                                                                                                                                         |
-| **Authentication**                          | Click to open the **Authentication** window where you can fill in the Username/Password for override.                                                                                                                                                                              |
-| **Reset to default**                        | Reset credentials to their default values.                                                                                                                                                                                                                                         |
-| **Override host credentials**               | Use different host credentials, if necessary.                                                                                                                                                                                                                                      |
-| **Local Client**                            | Specify the path to the Local client.                                                                                                                                                                                                                                              |
+| Setting                                     | Description                                                                                                                     |
+|---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| **Format**                                  | Choose the format for the dump. Options include Directory, Tar, Custom, and Plain.                                              |
+| **Format** options:                         | **Directory**: Splits the output into one file per table. Suitable for larger databases as it facilitates parallel restoration. |
+|                                             | **Tar**: Produces archive in tar format. Useful for backups since it can be read by standard tools.                             |
+|                                             | **Custom**: A flexible format that allows selective restore and other operations.                                               |
+|                                             | **Plain**: Produces plain-text SQL script file. It can be used with psql for restoring.                                         |
+| **Compression**                             | Set the compression level for the dump, ranging from 0 (no compression) to 9 (maximum compression).                             |
+| **Encoding**                                | Select the character encoding for the dump. The available encodings depend on database configuration and locale.                |
+| **Use SQL INSERT instead of COPY for rows** | Use the `INSERT` command instead of the `COPY` command for row data.                                                            |
+| **Do not backup privileges (GRANT/REVOKE)** | Exclude privilege commands (`GRANT`/`REVOKE`) from the dump.                                                                    |
+| **Discard objects owner**                   | Exclude the ownership information from the dump.                                                                                |
+| **Add drop database statement**             | Include a statement in the dump to drop the database before restoring.                                                          |
+| **Add create database statement**           | Include a statement in the dump to create the database when restoring.                                                          |
+| **Output folder**                           | Specify the directory where the dump file will be saved.                                                                        |
+| **File name pattern**                       | Define the naming pattern for the dump file, with variables like `${database}` and `${timestamp}` to customize the filename.    |
+| **Extra command args**                      | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.      |
+| **Authentication**                          | Click to open the **Authentication** window where you can fill in the Username/Password for override.                           |
+| **Reset to default**                        | Reset credentials to their default values.                                                                                      |
+| **Override host credentials**               | Use different host credentials, if necessary.                                                                                   |
+| **Local Client**                            | Specify the path to the Local client.                                                                                           |
 
 > **Note**: The particular set of configuration options depends on the database type.
 
@@ -197,22 +188,23 @@ To initiate a global backup:
 
 ![](images/ug/tools/backup-restore/postgresql-global-dump-window.png)
 
-| **Setting**                                    | **Description**                                                                                                                                                                                                                                                                    |
-|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Encoding**                                   | Set the character encoding for the backup.                                                                                                                                                                                                                                         |
-| **Dump only the object definitions, not data** | Includes only the structure of the database objects, excluding the data.                                                                                                                                                                                                           |
-| **Dump only global objects, no databases**     | Includes only global objects and excludes individual databases.                                                                                                                                                                                                                    |
-| **Dump only roles**                            | Includes only user roles.                                                                                                                                                                                                                                                          |
-| **Dump only tablespaces**                      | Captures only tablespaces without the databases.                                                                                                                                                                                                                                   |
-| **Do not backup privileges (GRANT/REVOKE)**    | Excludes privilege statements like `GRANT` and `REVOKE`.                                                                                                                                                                                                                           |
-| **Discard objects owner**                      | Excludes the ownership information of the database objects.                                                                                                                                                                                                                        |
-| **Dump passwords for roles**                   | Includes passwords associated with the user roles.                                                                                                                                                                                                                                 |
-| **Output folder**                              | Specify the directory where the dump file will be saved. For Ultimate Edition, Team Edition, and CloudBeaver versions, users have the option to save to a remote file system using the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). || **File name pattern**                          | Define the naming pattern for the dump file, with variables like `${database}` and `${timestamp}` to customize the filename. |
-| **Extra command args**                         | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.                                                                                                                                                         |
-| **Authenticate**                               | Click to open the **Authentication** window where you can fill in the Username/Password for override.                                                                                                                                                                              |
-| **Reset to default**                           | Reset credentials to their default values.                                                                                                                                                                                                                                         |
-| **Override host credentials**                  | Use different host credentials, if necessary.                                                                                                                                                                                                                                      |
-| **Local Client**                               | Specify the path to the Local client.                                                                                                                                                                                                                                              |
+| **Setting**                                    | **Description**                                                                                                              |
+|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| **Encoding**                                   | Set the character encoding for the backup.                                                                                   |
+| **Dump only the object definitions, not data** | Includes only the structure of the database objects, excluding the data.                                                     |
+| **Dump only global objects, no databases**     | Includes only global objects and excludes individual databases.                                                              |
+| **Dump only roles**                            | Includes only user roles.                                                                                                    |
+| **Dump only tablespaces**                      | Captures only tablespaces without the databases.                                                                             |
+| **Do not backup privileges (GRANT/REVOKE)**    | Excludes privilege statements like `GRANT` and `REVOKE`.                                                                     |
+| **Discard objects owner**                      | Excludes the ownership information of the database objects.                                                                  |
+| **Dump passwords for roles**                   | Includes passwords associated with the user roles.                                                                           |
+| **Output folder**                              | Specify the directory where the dump file will be saved.                                                                     |
+| **File name pattern**                          | Define the naming pattern for the dump file, with variables like `${database}` and `${timestamp}` to customize the filename. |
+| **Extra command args**                         | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.   |
+| **Authenticate**                               | Click to open the **Authentication** window where you can fill in the Username/Password for override.                        |
+| **Reset to default**                           | Reset credentials to their default values.                                                                                   |
+| **Override host credentials**                  | Use different host credentials, if necessary.                                                                                |
+| **Local Client**                               | Specify the path to the Local client.                                                                                        |
 
 5. After configuring the settings, click **Start**.
 
@@ -230,21 +222,21 @@ To initiate a restore:
 
 ![](images/ug/tools/backup-restore/postgresql-restore-window.png)
 
-| Setting                                                  | Description                                                                                                                                                                                                                                                                                                                         |
-|----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Format**                                               | Choose the format for the restore operation. Options include **Directory**, **Tar**, **Custom**, and **Plain**.                                                                                                                                                                                                                     |
-| **Format** options:                                      | **Directory**: Assumes the input consists of one file per table. Suitable for larger databases as it supports parallel restore.                                                                                                                                                                                                     |
-|                                                          | **Tar**: Assumes the input is an archive in tar format. This is useful when restoring backups made in tar format.                                                                                                                                                                                                                   |
-|                                                          | **Custom**: A flexible input format that allows selective restore and other operations.                                                                                                                                                                                                                                             |
-|                                                          | **Plain**: Assumes the input is a plain-text SQL script file. Suitable for scripts that can be executed with psql.                                                                                                                                                                                                                  |
-| **Clean (drop) database objects before recreating them** | Drop database objects before recreating them from the backup.                                                                                                                                                                                                                                                                       |
-| **Create database**                                      | Create a new database from the backup.                                                                                                                                                                                                                                                                                              |
-| **Discard objects owner**                                | Exclude ownership information during the restore.                                                                                                                                                                                                                                                                                   |
-| **Backup file**                                          | Specify the path to the backup file that you wish to restore. For Ultimate Edition, Team Edition, and CloudBeaver versions, use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a backup file from a remote file system via [Cloud File Explorer](Cloud-File-Explorer). |
-| **Extra command args**                                   | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.                                                                                                                                                                                                          |
-| **Authentication**                                       | Click to open the **Authentication** window where you can fill in the Username/Password for override.                                                                                                                                                                                                                               |
-| **Reset to default**                                     | Reset credentials to their default values.                                                                                                                                                                                                                                                                                          |
-| **Local Client**                                         | Specify the path to the Local client.                                                                                                                                                                                                                                                                                               |
+| Setting                                                  | Description                                                                                                                     |
+|----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| **Format**                                               | Choose the format for the restore operation. Options include **Directory**, **Tar**, **Custom**, and **Plain**.                 |
+| **Format** options:                                      | **Directory**: Assumes the input consists of one file per table. Suitable for larger databases as it supports parallel restore. |
+|                                                          | **Tar**: Assumes the input is an archive in tar format. This is useful when restoring backups made in tar format.               |
+|                                                          | **Custom**: A flexible input format that allows selective restore and other operations.                                         |
+|                                                          | **Plain**: Assumes the input is a plain-text SQL script file. Suitable for scripts that can be executed with psql.              |
+| **Clean (drop) database objects before recreating them** | Drop database objects before recreating them from the backup.                                                                   |
+| **Create database**                                      | Create a new database from the backup.                                                                                          |
+| **Discard objects owner**                                | Exclude ownership information during the restore.                                                                               |
+| **Backup file**                                          | Specify the path to the backup file that you wish to restore.                                                                   |
+| **Extra command args**                                   | Provide additional command-line arguments. See details in the [Extra command arguments](#extra-command-arguments) section.      |
+| **Authentication**                                       | Click to open the **Authentication** window where you can fill in the Username/Password for override.                           |
+| **Reset to default**                                     | Reset credentials to their default values.                                                                                      |
+| **Local Client**                                         | Specify the path to the Local client.                                                                                           |
 
 3. After configuring the settings, click **Start**.
 
@@ -264,11 +256,6 @@ Steps to use the **Execute script** command:
 1. Right-click on the desired database in the navigator tree.
 2. Navigate to **Tools** -> **Execute script**.
 3. A window will appear prompting you to provide the path to your script.
-
-> **Tip**: In the input field for specifying the path to the SQL file, you can choose a file from a local directory or
-> use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a file
-> from a remote file system. This functionality is accessible > to users of the Ultimate Edition, Team Edition, and
-> CloudBeaver.
 
 The **Execute script** command provides an alternative way to perform database operations that may not be covered by the traditional restore functionality. This includes running complex scripts or batch operations that require direct execution in the database's native environment.
 

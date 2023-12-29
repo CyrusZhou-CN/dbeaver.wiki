@@ -9,7 +9,7 @@
 <!-- END doctoc -->
 
 DBeaver supports many different authentication models for different databases.
-The default authentication model is `native` - it needs a user name and password which are used to authenticate at the remote database server.
+The default authentification model is `native` - it needs a user name and password which are used to authenticate at the remote database server.
 
 Some database drivers support other database-specific authentications.
 

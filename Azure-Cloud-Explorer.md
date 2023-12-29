@@ -1,16 +1,19 @@
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-- [Pre-requisites for Connecting to Azure](#pre-requisites-for-connecting-to-azure)
-  - [Obtaining Client ID](#obtaining-client-id)
-  - [Setting up permissions](#setting-up-permissions)
-- [Connection setup](#connection-setup)
+  - [Overview](#overview)
+- [Cloud configuration](#cloud-configuration)
+  - [Pre-requisites for Connecting to Azure](#pre-requisites-for-connecting-to-azure)
+    - [Obtaining Client ID](#obtaining-client-id)
+    - [Setting up permissions](#setting-up-permissions)
+  - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
+**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+**Note: This functionality is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.**
 ### Overview
 
+## Cloud configuration
 DBeaver offers enhanced capabilities for managing and connecting to Azure databases directly from the DBeaver
 interface. The processes for creating and modifying connections are comprehensively detailed in
 the [Cloud Explorer article](Cloud-Explorer). This guide explains the essential steps and requirements to connect
@@ -18,7 +21,6 @@ to an Azure database using DBeaver.
 
 You have to provide just the ID of the application (client) that is used for
 authentication and database access.
-
 ### Pre-requisites for Connecting to Azure
 
 #### Obtaining Client ID

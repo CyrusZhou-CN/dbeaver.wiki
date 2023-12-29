@@ -39,19 +39,19 @@ To configure the Initialization Settings for your database connections, follow t
 
 ### Settings
 
-| Setting                          | Description                                                                                                                             |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| **Auto-commit**                  | Determines if each SQL statement is committed automatically upon execution.                                                             |
-| **Isolation level**              | Sets the transaction isolation level which defines the degree of visibility of transactions to each other.                              |
-|                                  | **Read uncommitted**: Allows a transaction to read data that has not yet been committed by other transactions.                          |
-|                                  | **Read committed**: Ensures a transaction only reads data that has been committed at the time the transaction began.                    |
-|                                  | **Repeatable read**: Guarantees if a row is read twice in the same transaction, the result will be the same.                            |
-|                                  | **Serializable**: Ensures transactions occur in a completely isolated fashion, equivalent to serial transaction execution.              |
-| **Default database**             | Specifies the default database to be selected once the connection is established.                                                       |
-| **Default schema**               | Indicates the default schema to be used within the selected database.                                                                   |
-| **Keep-Alive**                   | Interval (seconds) for sending a signal to maintain the connection open during user inactivity.                                         |
+| Setting                          | Description                                                                                                                |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| **Auto-commit**                  | Determines if each SQL statement is committed automatically upon execution.                                                |
+| **Isolation level**              | Sets the transaction isolation level which defines the degree of visibility of transactions to each other.                 |
+|                                  | **Read uncommitted**: Allows a transaction to read data that has not yet been committed by other transactions.             |
+|                                  | **Read committed**: Ensures a transaction only reads data that has been committed at the time the transaction began.       |
+|                                  | **Repeatable read**: Guarantees if a row is read twice in the same transaction, the result will be the same.               |
+|                                  | **Serializable**: Ensures transactions occur in a completely isolated fashion, equivalent to serial transaction execution. |
+| **Default database**             | Specifies the default database to be selected once the connection is established.                                          |
+| **Default schema**               | Indicates the default schema to be used within the selected database.                                                      |
+| **Keep-Alive**                   | Interval (seconds) for sending a signal to maintain the connection open during user inactivity.                            |
 | **Close idle connections after** | The duration in seconds after which idle connections (those with no activity) will be closed. Setting this to zero disables auto-close. |
-| **Bootstrap queries**            | Allows configuration of specific SQL queries to run at the start of the session.                                                        |
+| **Bootstrap queries**            | Allows configuration of specific SQL queries to run at the start of the session.                                           |
 
 > **Note**: The transaction isolation levels and available schemas can only be viewed by clicking on **Test Connection**
 > after the connection has been established.

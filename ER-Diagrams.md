@@ -4,10 +4,7 @@
 - [Structure Adjustment](#structure-adjustment)
 - [View Adjustment](#view-adjustment)
 - [Refresh](#refresh)
-- [Diagram Notations and Routing types](#diagram-notations-and-routing-types)
-  - [Notations](#notations)
-  - [Routing types](#routing-types)
-  - [Setting Notation and Routing type](#setting-notation-and-routing-type)
+- [Notations](#notations)
 - [Notes](#notes)
 - [Search in Diagram Entities](#search-in-diagram-entities)
 - [Bindings](#bindings)
@@ -68,66 +65,35 @@ You can adjust the view of any diagram in the following ways:
 ### Refresh
 To see changes made by others to the database schema, you might need to refresh the diagram: click **Refresh Diagram** (![](images/ug/Refresh-projects-icon.png)) in the toolbar.
 
-### Diagram Notations and Routing types
+### Notations
 
-DBeaver offers a variety of notations and routing types for ER Diagrams, allowing you to customize database
-structure representations to suit your needs.
-
-#### Notations
-
-- **IDEF1X** (default): Highly recommended for designing relational databases. It places a strong emphasis on detailing
-  entity relationships and constraints. For more information, see [IDEF1X Notation](https://www.softwaregems.com.au/Documents/Documentary%20Examples/IDEF1X%20Notation.pdf).
-
-  ![](images/ug/1DEF1X-notation-sample.png)
+DBeaver supports multiple notations for ER Diagrams, providing flexibility in how database structures are represented.
+The supported notations are:
 
 - **Bachman**: A notation that is particularly useful for data processing diagrams and reflects the data structure of
   the designed system from the data management perspective. For a more detailed understanding, refer
   to [Bachman Notation](https://www.conceptdraw.com/examples/bachman-notation).
 
-  ![](images/ug/Bachman-notation-sample.png)
-
-  > **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
+> **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
+- **IDEF1X**: This is the default notation, highly recommended for designing relational databases. It places a strong emphasis on detailing entity relationships and constraints. For more information, see [IDEF1X Notation](https://www.softwaregems.com.au/Documents/Documentary%20Examples/IDEF1X%20Notation.pdf).
 
 - **Crows Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
   relationships between entities. More information is available
-  on [Crows Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
+  on [Crow's Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
 
-  ![](images/ug/Crows-foot-notation-sample.png)
+To select a notation for your ER Diagram:
 
-#### Routing types
+1. Right-click anywhere on the ER Diagram display.
+2. From the context menu, hover over the "Notation" option.
+3. Choose your preferred notation from the submenu.
 
-- **Shortest paths** (default): Calculate and display the shortest possible lines connecting entities, ensuring a compact and
-  efficient diagram representation.
+Alternatively, you can adjust the notation through the settings:
 
-  ![](images/ug/Shortest-paths-router-sample.png)
-
-  > **Tip**: Click on a connection to view detailed relationships.
-
-- **Orthogonal paths**: Uses right-angled lines for clear, structured layouts; Showing direct relationships between
-  tables and columns.
-
-  ![](images/ug/Orthogonal-paths-router-sample.png)
-
-  > **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
-  <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
-- **Mikami-Tabuchi (Experimental)**: An experimental routing type that applies an algorithm for pathfinding in the
-  diagram.
-
-#### Setting Notation and Routing type
-
-To set notation or routing type in an ER Diagram:
-
-1. Right-click on an empty space within the ER Diagram area.
-2. From the context menu, hover over **Notation** or **Routing** for the respective settings.
-3. Select your preferred option from the submenu.
-
-Alternatively, adjust these settings through the ER Diagram toolbar:
-
-1. Click the **Settings** button ![](images/ug/Configure-columns-visibility-icon.png).
-2. In the **Advanced** section, find the **Notation type** or **Routing type** dropdown menu.
-3. Choose your preferred setting.
+1. Click on the **Settings** button ![](images/ug/Configure-columns-visibility-icon.png) in the ER Diagram toolbar.
+2. Navigate to the **Advanced** section.
+3. From there, you can select the **Notation type** dropdown and choose your preferred notation.
 
 ### Notes
 You can create notes only in [Custom Diagrams](Custom-Diagrams). To create a note, click the **Show Palette** button (![](images/ug/Show-pallette-icon.png)) in the upper-left corner of the diagram tab. Then, in the Palette panel, click **Note** and click anywhere in the diagram tab. Now you can double-click the **Note** box to enter the note text:

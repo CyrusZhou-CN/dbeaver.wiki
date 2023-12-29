@@ -8,7 +8,6 @@
   - [Amazon Cloud Services](#amazon-cloud-services)
   - [Google Cloud Platform](#google-cloud-platform)
   - [Microsoft Azure](#microsoft-azure)
-  - [Configuring SSH Tunnels](#configuring-ssh-tunnels)
 - [Explorer](#explorer)
 - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
@@ -94,11 +93,6 @@ About permissions, read [AWS managed policies](AWS-Permissions) article.
  Name          | Description                                                                                                   | Additional article                           
 ---------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------
  **Client ID** | Allows you to provide the ID of the application (client) used for authentication and database access. | [Azure Cloud Explorer](Azure-Cloud-Explorer) 
-
-#### Configuring SSH Tunnels
-
-DBeaver supports SSH tunnel connections for enhanced security when accessing cloud databases. Detailed instructions for
-setting up SSH tunnels in DBeaver are available in the [SSH Tunnel Configuration](SSH-Configuration#configuring-cloud-ssh-tunnels) article.
 
 ### Explorer
 

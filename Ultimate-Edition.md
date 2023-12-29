@@ -1,5 +1,4 @@
-<a href="https://dbeaver.com/dbeaver-ultimate/">DBeaver Ultimate Edition</a> (UE) is a commercial version of DBeaver.
-The Ultimate license (UE) is provided as an annual subscription with the possibility of renewal.
+<a href="https://dbeaver.com/dbeaver-ultimate/">DBeaver Ultimate Edition</a> (UE) is a commercial version of DBeaver. The UE license is perpetual and comes with one or two years of premium support.  
 
 The UE version's special feature is AWS cloud integration in the form of Cloud databases explorer which is an interface
 for easy management of the cloud data sources. In addition to that Ultimate edition includes all features of the CE

@@ -10,7 +10,7 @@ Out-of-the box DBeaver supports more than 80 databases.
 Having usability as its main goal, DBeaver offers:
 
 - Carefully designed and implemented User Interface
-- Support of Cloud data sources
+- Support of Cloud datasources
 - Support for Enterprise security standard
 - Capability to work with various extensions for integration with Excel, Git, and others.
 - Great number of features 
@@ -22,8 +22,9 @@ Having usability as its main goal, DBeaver offers:
   * [Application window overview](Application-Window-Overview)
   * [How to import license](How-to-Import-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
-
 * ## Configure connection
+  * [Understanding database connections in DBeaver](Database-Connections)
+  * [How to establish a database connection](Connect-to-Database)
   * [Guide to creating database connections](Create-Connection)
   * [Disconnecting from database](Disconnect-from-Database)
   * [Editing database connection](Edit-Connection)
@@ -32,13 +33,12 @@ Having usability as its main goal, DBeaver offers:
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
-  * [Managing Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Security in DBeaver PRO](Security-in-DBeaver-PRO)
   * ### Network configuration settings
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
     * [Proxy configuration](Proxy-configuration)
-    * [Kubernetes configuration](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Kubernetes configuration](Kubernetes-configuration)
     * #### System operations and security
       * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
       * [Changing current user password](Change-current-user-password)
@@ -48,19 +48,18 @@ Having usability as its main goal, DBeaver offers:
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Azure AD](Authentication-Azure-AD) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Authentication MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Authentication MongoDB](Authentication-MongoDB)
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
-    * [PostgreSQL SSPI](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [PostgreSQL SSPI](Authentication-PostgreSQL-SSPI)
     * [Oracle authentication models](Connecting-to-Oracle-databases)
     * [Authentication Salesforce](Authentication-Salesforce)
     * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * ### Cloud databases configuration
     * #### Cloud Explorer tools
-      * [Cloud Explorer overview](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Cloud Explorer overview](Cloud-Explorer)
       * [AWS Cloud Explorer](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Azure Cloud Explorer](Azure-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Google Cloud Explorer](Google-Cloud-Explorer)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Cloud File Explorer](Cloud-File-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Azure Cloud Explorer](Azure-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * Google Cloud Explorer <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * #### Cloud settings in DBeaver
       * [Managing AWS permissions](AWS-Permissions)
       * [Working with AWS SSO](AWS-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -71,51 +70,45 @@ Having usability as its main goal, DBeaver offers:
     * [Database drivers](Database-drivers) 
     * [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver)
     * [ODBC JDBC driver](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver)
+    * [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [JDBC time zones](JDBC-Time-Zones)
     * [JDBC tracing](JDBC-Tracing)
 
 * ## Databases support
-  * ### Classic
-    * [Apache Hive](Apache-Hive)
-    * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [ClickHouse](Clickhouse) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Database driver IBM Db2](Database-driver-IBM-Db2)
-    * [Greenplum](Database-driver-Greenplum)
-    * [InfluxDB](InfluxDB)
-    * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
-    * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [MongoDB authentication](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [MySQL](Database-driver-MySQL)
-      * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Oracle](Oracle)
-      * [Oracle authentication models](Connecting-to-Oracle-databases)
-    * [PostgreSQL](Database-driver-PostgreSQL)
-      * [Arrays](PostgreSQL-Arrays)
-      * [Extensions](PostgreSQL-Extensions)
-      * [PostgreSQL Pgpass authentication](Authentication-PostgreSQL-Pgpass)
-      * [PostgreSQL SSPI authentication](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Salesforce authentication](Authentication-Salesforce)
-    * [SQLite](Database-driver-SQLite)
-    * [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * ### Cloud
-    * AWS
-      * [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * Azure
-      * [CosmosDB](Database-driver-CosmosDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * Google
-      * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   * ### Classic
+     * [Apache Hive](Apache-Hive) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Database driver IBM Db2](Database-driver-IBM-Db2)
+     * [InfluxDB](InfluxDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
+     * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+       * [MongoDB authentication](Authentication-MongoDB)
+     * [MySQL](Database-driver-MySQL)
+       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Oracle](Oracle)
+       * [Oracle authentication models](Connecting-to-Oracle-databases)
+     * [PostgreSQL](Database-driver-PostgreSQL)
+       * [Arrays](PostgreSQL-Arrays)
+       * [Extensions](PostgreSQL-Extensions)
+       * [PostgreSQL Pgpass authentication](Authentication-PostgreSQL-Pgpass)
+       * [PostgreSQL SSPI authentication](Authentication-PostgreSQL-SSPI)
+     * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+       * [Salesforce authentication](Authentication-Salesforce)
+     * [SQLite](Database-driver-SQLite)
+     * [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   * ### Cloud
+     * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Google Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [AWS Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     * [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 * ## Database Navigator panel
   * [Database Navigator overview](Database-Navigator)
@@ -164,7 +157,7 @@ Having usability as its main goal, DBeaver offers:
       * [Variables panel](Variables-panel)
       * [Spelling](Spelling) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [SQL Terminal](SQL-Terminal)
-    * [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [AI Smart Assistance](AI-Smart-Assistance)
     * [Client side scripting](Client-Side-Scripting)
       * [Export Command](Export-Command)
   * ### Entity Relation Diagrams (ER Diagrams)
@@ -181,16 +174,16 @@ Having usability as its main goal, DBeaver offers:
   * [Query Manager](Query-Manager)
 
 * ## Data import/export and operations
-  * [Data transfer](Data-transfer)
+  * [Data transfer](Data-transfer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Data import and replace](Data-Import-and-Replace)
   * [Data migration](Data-migration)
-  * [Data transfer via email](Data-transfer-email) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Data transfer via email](Data-transfer-email)
   * [Data transfer external storage](Data-transfer-external-storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * [Data compare](Data-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * [Backup and restore](Backup-Restore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Data compare](Data-compare)
+  * [Backup and restore](Backup-Restore)
 
 * ## Schema compare
-  * [Schema compare overview](Schema-compare)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Schema compare overview](Schema-compare) 
   * [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 * ## Search
@@ -221,14 +214,14 @@ Having usability as its main goal, DBeaver offers:
       * [Workspace location](Workspace-Location)
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
-  * [Certificate management](Managing-Truststore-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Certificate management](Managing-Truststore-Settings)
 
 * ## DBeaver editions
   * [Enterprise edition](Enterprise-Edition)
   * [Lite edition](Lite-Edition)
   * [Ultimate edition](Ultimate-Edition)
   * [Team edition](https://dbeaver.com/dbeaver-team-edition/)
-    * [How to migrate to Team edition](Team-Edition-Migrate)
+    * [How to migrate to Team edition](Team-Edition-Migration)
 
 * ## Tutorials
   * [New table creation](New-Table-Creation)
@@ -256,7 +249,7 @@ Having usability as its main goal, DBeaver offers:
     * [Posting issues](Posting-issues)
     * [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver.ini-is-read-only)
     * #### License administration
-      * [License administration overview](License-Administration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [License administration overview](License-Administration)
       * [How to import license](How-to-Import-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [How to reassign license](How-to-Reassign-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Windows Silent Install](Windows-Silent-Install)

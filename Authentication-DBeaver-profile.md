@@ -12,7 +12,7 @@ DBeaver offers a feature for setting up authentication profiles. This DBeaver Pr
 database management by allowing the creation of unique profiles for each authentication method. It effectively reduces
 the complexity and increases the efficiency of managing database connections.
 
-![](images/auth_methods/DBeaver_profile/dbeaver-profile-authentication-configuration.png)
+![](images/auth_methods/DBeaver_profile/dbeaver-profile-authentification-configuration.png)
 
 ## Settings
 

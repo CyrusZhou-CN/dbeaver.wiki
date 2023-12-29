@@ -21,7 +21,7 @@ supports all the basic ones.
 The instructions provided here are intended for the client machine where DBeaver is installed. It is assumed that the
 necessary configuration on the server side, including the setup of AWS RDS IAM, has already been completed.
 
-![](images/auth_methods/AWS_RDS_IAM/aws-rds-authentication-configuration.png)
+![](images/auth_methods/AWS_RDS_IAM/aws-rds-authentification-configuration.png)
 ## Settings
 
 To use IAM authentication in DBeaver, you need to select **AWS RDS IAM** as your authentication method in the connection
