@@ -156,7 +156,7 @@ Define the custom variables with the predefined command or add in the [Variables
 You can create a variable by using the `@set` command followed by the variable name and its value. For instance:
 
 ```SQL
-@set actor_name = 'Mark';
+@set actor_name = Mark
 ```
 
 Once defined, you can include variables in your SQL queries. Use the `${varname}` or `:varname` syntax to insert the 
