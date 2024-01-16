@@ -71,7 +71,8 @@ editor:
 ##### Highlighting
 
 DBeaver uses SQL syntax highlighting which depends on the database associated with the script. Different databases have
-different sets of reserved keywords and system functions.
+different sets of reserved keywords and system functions. For more information, see the relevant section on highlighting
+settings in our article on [SQL Code Editor](SQL-Code-Editor).
 
 #### Toolbar
 

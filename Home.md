@@ -100,7 +100,7 @@ Having usability as its main goal, DBeaver offers:
     * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Salesforce authentication](Authentication-Salesforce)
     * [SQLite](Database-driver-SQLite)
-    * [Teradata](Database-driver-Teradata) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Teradata](Database-driver-Teradata)
   * ### Cloud
     * AWS
       * [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -173,6 +173,7 @@ Having usability as its main goal, DBeaver offers:
     * [Custom ER diagrams](Custom-Diagrams)
     * [Edit mode for ER Diagrams](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Properties Editor](Properties-Editor)
+  * [SQL Code Editor](SQL-Code-Editor)
   * [Dashboards](Dashboards)
   * ### Work with transactions in DBeaver
     * [Transaction log](Transaction-Log)

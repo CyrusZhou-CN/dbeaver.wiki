@@ -1490,3 +1490,9 @@ testaccountcom
 timerseries
 pluginExecutions
 scalable
+SZ
+minLength
+minLetterCount
+minNumberCount
+minSymbolCount
+requireMixedCase

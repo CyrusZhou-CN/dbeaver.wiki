@@ -3,6 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Enabling secure password storage](#enabling-secure-password-storage)
+  - [Administrator configuration of Master password policy](#administrator-configuration-of-master-password-policy)
 - [Configuring Master password](#configuring-master-password)
   - [Setting a password hint](#setting-a-password-hint)
   - [Password recovery setup](#password-recovery-setup)
@@ -48,6 +49,16 @@ To enable the Master password functionality, follow these steps:
 
 For further configuration, proceed to the **Window** -> **Preferences** -> **General** -> **Security** -> **Secure
 Storage**.
+
+##### Administrator configuration of Master password policy
+
+Administrators can customize various aspects of the Master password policy. This includes setting the minimum length of
+the password, the minimum count of letters, digits, and symbols required, and the enforcement of mixed case (uppercase
+and lowercase letters) in the Master password. For detailed instructions on configuring these settings, please refer to
+the [Admin Preference Restrictions](Admin-Preference-Restrictions) article.
+
+> **Note**: Currently, this functionality is limited to Windows users and is only accessible through the Windows
+> Registry.
 
 #### Configuring Master password
 
