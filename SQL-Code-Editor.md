@@ -46,21 +46,21 @@ Further sections provide descriptions of the SQL Script panel settings.
 
    ![](images/ug/Query-analysis-example.png)
 
-  In instances where a selection list item is absent from the `FROM` clause, it is indicated with a red highlight.
+  In instances where a selection list item is absent from the `FROM` clause, it is indicated with a red highlight. <br><br>
 
-   > For example, the column `b.id` in the following SQL script will be highlighted, indicating it is missing from
-   > the `FROM` clause, thereby pinpointing a potential issue within the script.
-   > 
-   > ![](images/ug/Query-analysis-missing-alias-error-example.png)
+  For example, the column `b.id` in the following SQL script will be highlighted, indicating it is missing from
+  the `FROM` clause, thereby pinpointing a potential issue within the script.
+   
+  ![](images/ug/Query-analysis-missing-alias-error-example.png)
   
 * The **Read database table/columns for semantic analysis** feature extends to verifying the existence of database
   objects. If an object referenced in the script does not exist or is not recognized in the database metadata, it is
-  marked with a highlight.
+  marked with a highlight. <br><br>
 
-   > For example, if a script attempts to query a nonexistent column `Biography` as shown below, it will be highlighted
-   > to indicate that the column does not exist in the current database context:
-   > 
-   > ![](images/ug/Query-analysis-non-existing-column-error-example.png)
+  For example, if a script attempts to query a nonexistent column `Biography` as shown below, it will be highlighted
+  to indicate that the column does not exist in the current database context:
+   
+  ![](images/ug/Query-analysis-non-existing-column-error-example.png)
 
 #### Auto close settings
 
