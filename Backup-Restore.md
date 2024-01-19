@@ -25,7 +25,6 @@ This article provides an in-depth guide to the Backup and Restore features avail
   - PostgreSQL
   - MySQL
   - MariaDB
-  - CockroachDB
   - TiDB
   - SingleStore
   - EnterpriseDB
