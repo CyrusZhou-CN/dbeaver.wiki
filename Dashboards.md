@@ -111,7 +111,7 @@ Parameter|Description
 **ID**| Defines dashboard's ID. Make sure that ID has numeric values in it.
 **Name**|Defines dashboard name.
 **Database**|Defines the database driver. To learn more about database drivers, see [Database Drivers](Database-drivers).
-**Data type**|Defines the data type. The following options are available: timerseries (the default option) and statistics. Select timeseries type if you want to track the actual value returned by the server. Select the statistics type if your dashboard will show historical data.
+**Data type**|Defines the data type. The following options are available: timeseries (the default option) and statistics. Select timeseries type if you want to track the actual value returned by the server. Select the statistics type if your dashboard will show historical data.
 **Calc type**|Defines how the data should be calculated. The following options are available: value (the default option) and delta. Select value if you are interested in the current value. Select delta if you want to track the difference between the current value and the previous one. This may be very useful when you work with statistics data, for example.
 **Value type**|Defines the value to be shown on the range domain. The following options are available: decimal (the default option), integer, percent, bytes. Choose the value type in accordance with your data, for example, memory usage is convenient to be tracked in KBytes.
 **Interval**|Defines time interval to be shown on the domain axis. The following time intervals are available: millisecond(the default option), second, minute, hour, day, week, month, year.

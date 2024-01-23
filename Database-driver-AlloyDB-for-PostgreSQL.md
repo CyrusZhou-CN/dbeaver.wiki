@@ -3,7 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
   - [Overview](#overview)
-  - [Feature highlights](#feature-highlights)
+    - [AlloyDB specialty](#alloydb-specialty)
   - [Setting Up](#setting-up)
   - [AlloyDB connection settings](#alloydb-connection-settings)
     - [Connection details](#connection-details)
@@ -29,24 +29,13 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/alloydb/alloydb-drivers.png)
 
-### Feature highlights
+#### AlloyDB specialty
 
-DBeaver extends beyond standard SQL tasks, offering a suite of AlloyDB-specific features. These capabilities enhance the
-functionality and management of AlloyDB databases, catering to specific needs and advanced use cases.
-
-- **Data Types**: DBeaver supports complex data types unique to this system. This includes
-  Arrays and various structures, enabling intricate data organization and manipulation.
-
-- **Extensions and Security**: DBeaver includes robust support for Extensions, broadening the database's
-  functionality. It also provides comprehensive security features, encompassing Permissions, Policies, and
-  Roles management, ensuring thorough control over database access and operations.
-
-- **Data Organization**: For effective data handling, DBeaver supports Partitions. This feature assists in
-  efficient data segmentation and organization, enhancing database performance and management.
-
-- **External Data Integration**: The platform also facilitates the integration of Foreign Tables. This
-  feature enables seamless access and manipulation of external data sources, providing a more flexible and expansive
-  data management environment.
+AlloyDB for PostgreSQL is a fully managed database service, tailored for demanding enterprise workloads. It blends
+the reliability and familiarity of PostgreSQL with Google's advanced technology and supports rich metadata structures,
+including tables, views, indexes, sequences, and various data types. Its setup in DBeaver mostly replicates the PostgreSQL
+driver configuration. AlloyDB includes support for SQL triggers, stored procedures, and user-defined functions, enhancing 
+its utility for complex data operations. For a more comprehensive understanding of AlloyDB, please refer to the [official documentation](https://cloud.google.com/alloydb/docs).
 
 ### Setting Up
 

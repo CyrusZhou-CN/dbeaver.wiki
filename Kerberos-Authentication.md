@@ -12,7 +12,7 @@
 
 Databases that support this feature:
 - Cockroach
-- EnterpiseDB (EDB)
+- EnterpriseDB (EDB)
 - Fujitsu
 - Greenplum
 - HANA

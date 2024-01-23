@@ -1,6 +1,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+  - [Greenplum specialty](#greenplum-specialty)
 - [Setting Up](#setting-up)
   - [Greenplum connection settings](#greenplum-connection-settings)
     - [Connection details](#connection-details)
@@ -16,14 +17,22 @@
 
 This guide provides instructions on how to set up and use Greenplum with DBeaver.
 
-Greenplum, a big data technology, utilizes massively parallel processing (MPP) and is built on PostgreSQL. Its setup in
-DBeaver mostly replicates the PostgreSQL driver configuration.
-
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
 selecting the `Greenplum` option to connect to the Greenplum database. If you have not yet created a
 connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
 
 ![](images/database/greeenplum/greenplum-drivers.png)
+
+### Greenplum specialty
+
+Greenplum is a highly scalable, multi-node relational database system, primarily used for data warehousing and analytics.
+A key characteristic of Greenplum is its columnar data storage capabilities, making it particularly effective for analytics
+and large-scale data processing. Built on PostgreSQL, it supports rich metadata structures, including tables, views, indexes,
+sequences, and various data types. Its setup in DBeaver mostly replicates the PostgreSQL driver configuration. Greenplum
+includes support for SQL triggers, stored procedures, and user-defined functions, enhancing its utility for complex data
+operations. It also provides robust data partitioning options and supports diverse storage models like row and column store,
+optimizing performance for a variety of workloads. For a more comprehensive understanding of Greenplum, please refer
+to the [official documentation](https://docs.vmware.com/en/VMware-Greenplum/index.html).
 
 ## Setting Up
 
