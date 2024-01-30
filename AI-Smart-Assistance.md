@@ -187,19 +187,24 @@ To utilize the **AI Chat** feature in DBeaver:
 
 ##### Resetting query context
 
-To initiate a new conversation or alter the query context in the **AI Chat** select the **Clear history** option in the
-context menu of the **Send** button.
+To start a new conversation or to change the query context in the **AI Chat**, you can use one of the two reset options
+available:
 
-![](images/ai/ai-chat-clear-history-button.png)
+* To clear the entire history, use the reset button located next to the **Save** button.
+* To clear a portion of the conversation history up to a chosen point, use the reset option within the **AI Chat**
+  itself, located at the end of each user's input prompt.
+
+![](images/ai/resetting-query-context.png)
 
 ##### Defining the scope in AI Chat
 
 For enhanced precision, especially in databases with extensive schemas, you can specify database objects in the
 **Scope** field to narrow down the context.
 
-1. In the **AI Chat** interface, click on the arrow button near the **Send** button to open the context menu.
+1. In the **AI Chat** interface, click on the arrow near the **Change scope**
+   button ![](images/ai/change-scope-button.png) to open the context menu.
 
-2. Choose **Change scope** to specify the area of your database that the AI should concentrate on.
+2. Specify the area of your database that the AI should concentrate on.
 
 3. You can choose from:
    - **Current Schema**: Focuses the AI on the schema you are currently using.

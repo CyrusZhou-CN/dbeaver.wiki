@@ -68,17 +68,17 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
    ![](images/database/greeenplum/greenplum-connection-second-page.png)
 
-| Field                                         | Description                                                                                                                                                                |
-|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Show all databases**                        | Displays all databases in the [database navigator](Database-Navigator).                                                                                                 |
-| **Show template databases**                   | Displays template databases. This option is available when **Show all databases** is checked.                                                                              |
-| **Show databases unavailable for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                             |
-| **Show databases statistics**                 | Displays statistics for databases.                                                                                                                                         |
-| **Read all data types**                       | Reads all data types from the server (including arrays).                                                                                                                   |
-| **Read table keys with columns**              | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance. |
-| **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                            |
-| **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                     |
-| **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                |
+| Field                                         | Description                                                                                                                                                                                                      |
+|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Show all databases**                        | Displays all databases in the [database navigator](Database-Navigator).  <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.  |
+| **Show template databases**                   | Displays template databases. This option is available when **Show all databases** is checked.                                                                                                                    |
+| **Show databases unavailable for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                                                                   |
+| **Show databases statistics**                 | Displays statistics for databases.                                                                                                                                                                               |
+| **Read all data types**                       | Reads all data types from the server (including arrays).                                                                                                                                                         |
+| **Read table keys with columns**              | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance.                                       |
+| **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                                                                  |
+| **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                                                           |
+| **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                                                      |
 
 #### Connection details
 

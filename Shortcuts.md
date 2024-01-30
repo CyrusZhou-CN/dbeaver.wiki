@@ -214,11 +214,19 @@ See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
 ### Visual Query Builder
 
-| Shortcut for Windows/Linux      | Shortcut for macOS | Action                             |
-|---------------------------------|--------------------|------------------------------------|
-| Ctrl+B                          | ⌃B                 | Open Visual Query Builder          |
-| Ctrl+Shift+B                    | ⌃⇧B                | Show/hide generated SQL query text |
-| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs               |
+| Shortcut for Windows/Linux                                | Shortcut for macOS                                      | Action                                         |
+|-----------------------------------------------------------|---------------------------------------------------------|------------------------------------------------|
+| Ctrl+B                                                    | ⌃B                                                      | Open Visual Query Builder                      |
+| Ctrl+Shift+B                                              | ⌃⇧B                                                     | Show/hide generated SQL query text             |
+| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Ctrl+⌥+PageUP/PageDown </br> Ctrl+⇧+PageUP/PageDown     | Switch vertical tabs                           |
+| Alt+1                                                     | ⌥1                                                      | Changes focus to the main tab                  |
+| Alt+2                                                     | ⌥2                                                      | Changes focus to the palette                   |
+| Alt+3                                                     | ⌥3                                                      | Changes focus to the outline                   |
+| Alt+4                                                     | ⌥4                                                      | Changes focus to parameters                    |
+| Alt+5                                                     | ⌥5                                                      | Switches to Visual Query Builder settings part |
+| Alt+6                                                     | ⌥6                                                      | Switches to query preview                      |
+
+> **Important**: The shortcuts <kbd>Alt+1</kbd> through <kbd>Alt+6</kbd> are only effective in the DBeaver Keyboard Scheme.
 
 ### Search
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

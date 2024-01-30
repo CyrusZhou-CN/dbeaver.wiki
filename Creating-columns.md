@@ -39,19 +39,22 @@ Creating a new column in DBeaver involves a series of steps that guide you throu
 
 2) When creating a new column, you'll be presented with the **Edit Attribute** window. Here, you can customize the
    column's settings to suit your needs. You can adjust the **Name**, **Data type**, **Identity**, **Collation**,
-   **Not null**, **Default**, and add a **Comment** as needed.
+   **Not null**, **Default**, add a **Comment** as needed, and configure **Keys** for the column.
 
    ![](images/tutorial_images/5_Column_Edit.png)  
 
- Field         | Description                                                                                                             
----------------|-------------------------------------------------------------------------------------------------------------------------
- Name          | Specify the name of the column.                                                                                         
- Data type     | Select the type of data the column will store.                                                                          
- Identity      | Set the column as an identity column, which will auto-increment its value with each <br> new row.                       
- Collation     | Set the collation for the column, which determines how data in the column is sorted <br> and compared.                  
- Not null      | Enforce that the column must always contain a value.                                                                    
- Default value | Set a default value for the column, which will be used when no value is specified for <br> the column during insertion. 
- Comment       | Add a comment for the column, which can be helpful for documentation purposes.                                           
+| Field     | Description                                                                                                             |
+|-----------|-------------------------------------------------------------------------------------------------------------------------|
+| Name      | Specify the name of the column.                                                                                         |
+| Data type | Select the type of data the column will store.                                                                          |
+| Identity  | Set the column as an identity column, which will auto-increment its value with each <br> new row.                       |
+| Collation | Set the collation for the column, which determines how data in the column is sorted <br> and compared.                  |
+| Not null  | Enforce that the column must always contain a value.                                                                    |
+| Default   | Set a default value for the column, which will be used when no value is specified for <br> the column during insertion. |
+| Comment   | Add a comment for the column, which can be helpful for documentation purposes.                                          |
+| Unique    | Select this checkbox to enforce that the values in the column must be unique.                                           |
+| Type      | Choose the type of key for the column: `Primary Key`, or `Unique Key`.                                                  |
+| Name      | Specify the name of the key, which is useful for identification in constraints and indexing.                            |
 
 #### Saving changes
 

@@ -48,6 +48,9 @@ named **Constraints**.
 - You can also utilize the **Create New Constraint** button ![](images/tutorial_images/Constraint_create_button.png) 
   located at the bottom of the **Properties editor**.
 
+> **Tip**: You can create primary key during the column creation process as described in the
+> article [Creating columns](Creating-columns#create).
+
 2) Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Constraints** folder (in the **Database Navigator**), and select **Create New Constraint**. If you're using 
    the third method, simply click the **Create New Constraint** button. This will open a new window where you'll be able

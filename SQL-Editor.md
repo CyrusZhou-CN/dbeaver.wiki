@@ -12,7 +12,8 @@
 - [Additional features](#additional-features)
   - [Active Database](#active-database)
   - [Layout Adjustment](#layout-adjustment)
-  - [Features summary](#features-summary)
+  - [Outline](#outline)
+- [Features summary](#features-summary)
 <!-- END doctoc -->
 
 With the SQL Editor in DBeaver, you can write and execute multiple SQL scripts within a single database connection, save
@@ -158,7 +159,29 @@ To position both panels horizontally, right-click anywhere in the script panel a
 To position both panels vertically, right-click anywhere in the script panel and, on the context menu, click **Layout** ->
 **Vertical**.
 
-#### Features summary
+#### Outline
+
+You can use the Outline feature in SQL Editor to get a structured view of your SQL query. 
+
+![](images/ug/outline-feature-overview.png)
+
+Here's how you can access the Outline:
+
+* Use the shortcut: <kbd>Alt+Shift+Q, O</kbd> (on macOS use <kbd>⌥⌘Q O</kbd>).
+* Click on the **Toggle Outline** button ![](images/ug/toggle-outline-button.png) in the SQL Editor bottom toolbar.
+* Select **Panels -> Toggle outline** from the [Script panel](SQL-Editor#script-panel).
+* Select **SQL Editor -> Panels -> Toggle outline** from [Menu bar](Application-Window-Overview#menu-bar).
+
+When you open the Outline, it shows a tree structure of your SQL query. This representation reflects the components of
+your SQL query and is beneficial for analyzing and moving through large queries. The relationship between the Outline
+and SQL Editor is interactive:
+
+* The tree selection in the Outline automatically follows the cursor movement in the SQL Editor. This synchronization
+  helps you identify the specific section of the query you are editing within its overall structure.
+* Alternatively, clicking an item in the Outline tree will highlight the corresponding fragment in the SQL Editor,
+  facilitating swift navigation to different parts of your SQL query.
+
+### Features summary
 
 The SQL Editor offers a variety of advanced features to enhance your scripting experience. 
 

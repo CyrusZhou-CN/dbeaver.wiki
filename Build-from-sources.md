@@ -1,21 +1,37 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites](#prerequisites)
-- [Build](#build)
+- [Build steps](#build-steps)
 <!-- END doctoc -->
 
-#### Prerequisites
+### Prerequisites
 
- 1. JDK 17+. <a href="https://adoptium.net/" target="_blank">OpenJDK 17</a> is our default Java at the moment.
- 2. <a href="https://maven.apache.org/" target="_blank">Apache Maven 2.9.5+</a>
- 3. git
- 4. Internet access
+Before proceeding with building DBeaver, ensure that your system meets the following prerequisites:
 
-#### Build
+* **JDK 17 or higher**: DBeaver currently uses [OpenJDK 17](https://adoptium.net/) as the default Java Development Kit.
+   Make sure you have JDK 17 or a newer version installed.
+* **Apache Maven 2.9.5 or higher**: This is required for managing the project's build. You can download it from
+   the [Apache Maven website](https://maven.apache.org/).
+* **Git**: Needed for cloning the DBeaver repository. If you do not have Git installed, visit
+   the [official Git website](https://git-scm.com/) for download and installation instructions.
+* **Internet Access**: Required for downloading dependencies and other necessary components during the build process.
 
-```sh
-git clone https://github.com/dbeaver/dbeaver.git dbeaver
-cd dbeaver
-mvn package -Pall-platforms
-```
-Binaries are in `product/community/target/products`
+### Build steps
+
+1. Clone the DBeaver repository:
+   ```sh
+   git clone https://github.com/dbeaver/dbeaver.git dbeaver
+   cd dbeaver
+   ```
+2. To build the project, use the appropriate script for your operating system:
+
+    On Windows, run:
+      ```sh
+      build.cmd
+      ```    
+    On Linux or macOS, run:
+      ```sh
+      ./build.sh
+      ```
+
+After the build process completes, the binaries can be found in the `product/community/target/products` directory.
