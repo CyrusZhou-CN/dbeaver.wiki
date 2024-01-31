@@ -19,7 +19,7 @@ Parameters <kbd>Host</kbd> and <kbd>Port</kbd> may depend on the mail service yo
 
 Then you can use the <kbd>Test connection</kbd> button to verify that the host and credentials are valid.
 
-Please take a look at the [troubleshooting](#Authorization-troubleshooting) section for more information on resolving common authorization problems.
+Please take a look at the [troubleshooting](#authorization-troubleshooting) section for more information on resolving common authorization problems.
 
 ### Setting up data transfer
 When at least one [profile](#SMTP-profile-configuration) is present, you can set up email sending. Create a regular export task, go to the <kbd>Output</kbd> page, and make sure the <kbd>Send results by email</kbd> option is enabled. By pressing the <kbd>Configure</kbd> label near it, you can specify several recipients and the subject for your mail:

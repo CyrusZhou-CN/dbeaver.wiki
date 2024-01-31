@@ -44,7 +44,25 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](images/dt/dt-options-extract.png)
 
-4. Set options for output files or clipboards.
+4. Configure the format settings.
+
+   At this stage you configure the format settings for the output file. These settings determine how the data will
+   be presented and encoded in the exported file.
+
+   ![](images/dt/dt-format-settings.png)
+
+   | Name                     | Description                                                                                                                                                                                                                                                             |
+   |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
+   | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
+   | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
+   | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
+   | **Configure columns**    | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
+
+   > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
+   > format selected for export.
+
+5. Set options for output files or clipboards.
 
    ![](images/dt/dt-options-output.png)
 
@@ -53,7 +71,7 @@ The process of exporting data follows a similar procedure for the supported form
 > button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
 > Ultimate Edition, Team Edition, and CloudBeaver versions.
 
-5. Review what you want to format and which format you will export. You can also save all your settings as a
+6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
 
    ![](images/dt/dt-export-final.png)
