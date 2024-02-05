@@ -80,7 +80,7 @@ Having usability as its main goal, DBeaver offers:
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [ClickHouse](Clickhouse) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Couchbase](Couchbase)
     * [Database driver IBM Db2](Database-driver-IBM-Db2)
     * [Greenplum](Database-driver-Greenplum)
     * [InfluxDB](InfluxDB)
@@ -103,11 +103,15 @@ Having usability as its main goal, DBeaver offers:
     * [Teradata](Database-driver-Teradata)
   * ### Cloud
     * AWS
+      * [Athena](Database-driver-Amazon-Athena) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Redshift](Database-driver-Amazon-Redshift) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Timestream](Database-driver-Amazon-Timestream) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * Azure
       * [CosmosDB](Database-driver-CosmosDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Databricks](Database-driver-Azure-Databricks)
     * Google
       * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [BigQuery](Database-driver-BigQuery) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -115,6 +119,7 @@ Having usability as its main goal, DBeaver offers:
       * [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 * ## Database Navigator panel
@@ -229,7 +234,7 @@ Having usability as its main goal, DBeaver offers:
   * [Lite edition](Lite-Edition)
   * [Ultimate edition](Ultimate-Edition)
   * [Team edition](https://dbeaver.com/dbeaver-team-edition/)
-    * [How to migrate to Team edition](Team-Edition-Migrate)
+    * [How to migrate to Team edition](Team-Edition-Migration)
 
 * ## Tutorials
   * [New table creation](New-Table-Creation)

@@ -1472,7 +1472,8 @@ Ddbeaver
 subfolders
 testaccountcom
 pluginExecutions
-scalable
+gz
+subdirectory
 SSLSocketFactory
 sslResponseTime
 sslfactoryarg
@@ -1484,3 +1485,8 @@ minNumberCount
 minSymbolCount
 requireMixedCase
 customizable
+scalable
+MLlib
+TrueTime
+KV
+sslEnabled
