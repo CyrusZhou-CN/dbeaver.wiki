@@ -1,0 +1,115 @@
+<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Top toolbar](#top-toolbar)
+- [Left side bar](#left-side-bar)
+- [Right side bar](#right-side-bar)
+- [Bottom toolbar](#bottom-toolbar)
+- [Column context menu](#column-context-menu)
+- [Cell context menu](#cell-context-menu)
+<!-- END doctoc -->
+
+
+The Data editor appears:
+* as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;
+* as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
+
+The Data editor allows to view and edit data of a database table or view.
+The central part of the Data editor is the data grid. The editor also provides [top toolbar](#top-toolbar), [bottom toolbar](#bottom-toolbar), [left side bar](#left-side-bar), [right side bar](#right-side-bar) and a filter field:
+
+![](dbeaver/images/ug/Data-Editor-with-markup.png)
+
+To learn how many rows the table data contains, click the **Calculate total row count** button in the bottom toolbar.
+The number of rows appears in a status field next to the button: ![](dbeaver/images/ug/Calculate-rows-button.png)
+
+To learn about ways to navigate data in the table data, see [Navigation](Navigation) article.
+
+### Top toolbar
+The top toolbar contains the following buttons:
+
+ Button                                                     | Name                                               | Description                                                                                                                                                                                                                                                               
+------------------------------------------------------------|----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ ![](dbeaver/images/ug/Remove-all-filters-orderings.png)            | **Remove all filters/orderings**                   | Removes all filters and orderings applied to the data in the filter field.                                                                                                                                                                                                                    
+ ![](dbeaver/images/ug/Save-filter-settings-for-current-object.png) | **Save filter settings for current object**        | Saves the current filter settings for the database object to apply next time when you reopen it in the editor, see details in the [Data Filters](Data-Filters) article.                                                                                                   
+ ![](dbeaver/images/ug/Filter-button.png)                           | **Custom Filters**                                 | Opens the Result Set Order/Filter Settings window. See [Data Filters](Data-Filters) article for more information.                                                                                                                                                         
+ ![](dbeaver/images/ug/History-navigation.png)                      | Forward and backward -  history navigation buttons | Navigate forward and backward in the Data Editor history, see the [history section](Navigation#history) of our article for more information. 
+
+### Left side bar
+The left side bar contains the following tabs:
+
+ Button                            | Name        | Description                                                                                                                                                                                                                                               
+-----------------------------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ ![](dbeaver/images/ug/Grid-button.png)    | **Grid**    | Switches to the grid view of data.                                                                                                                                                                                                                                           
+ ![](dbeaver/images/ug/Text-button.png)    | **Text**    | Switches to the plain text view of data.                                                                                                                                                                                                                                     
+ ![](dbeaver/images/ug/spatial-button.png) | **Spatial** | Switches to the spatial view. For more details, see the [GIS data](Working-with-Spatial-GIS-data) article.                                                                                                                                                                   
+ ![](dbeaver/images/ug/Chart_button.png)   | **Chart**   | Switches to the  chart view. For more details on charts, see the [Managing Charts](Managing-Charts) article.                                                                                                                                                                  
+ ![](dbeaver/images/ug/Record-button.png)  | **Record**  | - Same as pressing <kbd>Tab</kbd><br/>- Switches the positions of rows and columns so that the columns appear as rows, and the rows hide in one **Value** column. See details in the [Table vs. Record Views section](Data-View-and-Format#table-vs-record-views) of our article. 
+
+### Right side bar
+The right side bar contains the following tabs (see the [Panels](Panels) for more information):
+
+ Button                               | Name           | Description                                                     
+--------------------------------------|----------------|-----------------------------------------------------------------
+ ![](dbeaver/images/ug/Panels-button.png)     | **Panels**     | Opens panels on the right side of the Data Editor.              
+ ![](dbeaver/images/ug/Calc-button.png)       | **Calc**       | Opens the result cells calculation panel (SUM, MAX, AVG, etc.). 
+ ![](dbeaver/images/ug/Grouping-button.png)   | **Grouping**   | Opens grouping panel window tools.                              
+ ![](dbeaver/images/ug/Metadata-button.png)   | **Metadata**   | Opens Metadata panel.                                           
+ ![](dbeaver/images/ug/References-button.png) | **References** | Opens References panel.                                         
+ ![](dbeaver/images/ug/Value-button.png)      | **Value**      | Opens Value Viewer.                                             
+
+### Bottom toolbar
+The bottom toolbar provides the following buttons:
+
+ Button                                               | Name                                          | Description                                                                                                                                                                                              
+------------------------------------------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ ![](dbeaver/images/ug/Refresh-button.png)                    | **Refresh**                                   | Refreshes the whole results set, including all items that are not visible on the screen, while its dropdown option allows to customize the refresh frequency over a specific period.                   
+ ![](dbeaver/images/ug/Save-button-Data-Editor.png)           | **Save**                                      | Saves all unsaved changes to the data such as adding, duplicating, deleting rows, inline editing of values. See [the Data Viewing and Editing](Data-Viewing-and-Editing) article for information.        
+ ![](dbeaver/images/ug/Cancel-button-Data-Editor.png)         | **Cancel**                                    | Discards all unsaved changes to the data.                                                                                                                                                                
+ ![](dbeaver/images/ug/Edit-cell-value-button.png)            | **Edit cell value in separate dialog/editor** | Opens the cell in focus for editing in a separate editor or dialog box. See details in the [Cell Editor section](Data-Viewing-and-Editing#cell-editor) of our article.                                   
+ ![](dbeaver/images/ug/Add-new-row-button.png)                | **Add new row**                               | Adds a new empty row below the current row, see details in the [Adding, Copying and Deleting Rows section](Data-Viewing-and-Editing#adding-copying-and-deleting-rows) of our article.                          
+ ![](dbeaver/images/ug/Duplicate-current-row-button.png)      | **Duplicate current row**                     | Copies the current rows and pastes the copy below the current row, see details in [Adding, Copying and Deleting Rows section](Data-Viewing-and-Editing#adding-copying-and-deleting-rows) of our article. 
+ ![](dbeaver/images/ug/Delete-current-row-button.png)         | **Delete current row**                        | Colors the rows in focus in red to mark them for deletion, see details in the [Adding, Copying and Deleting Rows section](Data-Viewing-and-Editing#adding-copying-and-deleting-rows) of our article.     
+ ![](dbeaver/images/ug/Move-to-first-row-button.png)          | **Move to first row**                         | Moves the focus (highlighting) from the current to the first row of the table.                                                                                                                           
+ ![](dbeaver/images/ug/Move-to-previous-row-button.png)       | **Move to previous row**                      | Moves the focus (highlighting) from the current to the previous row of the table.                                                                                                                        
+ ![](dbeaver/images/ug/Move-to-next-row-button.png)           | **Move to next row**                          | Moves the focus (highlighting) from the current to the next row of the table.                                                                                                                            
+ ![](dbeaver/images/ug/Move-to-last-row-button.png)           | **Move to last row**                          | Moves the focus (highlighting) from the current to the last row of the table.                                                                                                                            
+ ![](dbeaver/images/ug/Fetch-all-rows-button.png)             | **Fetch all data**                            | Fetches the whole result set making it ready for display. See the [Scrolling Results Page section](Navigation#scrolling-results-page) of our article.                                         
+ ![](dbeaver/images/ug/Configure-columns-visibility-icon.png) | **Configure**                                 | Opens a menu with settings.                                                                                                                                                                     
+ ![](dbeaver/images/ug/fetch-size-window.png)                 | **Result-set fetch size**                     | Displays the initial fetch number of rows in the result set on loading or refreshing.                                                                                  
+ ![](dbeaver/images/ug/Calculate-total-rows-button.png)       | **Calculate total row count**                 | Calculates the total number of rows in the table.                                                                                                                                                        
+
+**Note**: Some of these buttons may be disabled and may not work if you are using a read-only connection, connecting to
+a read-only database or if you see the result of a complex query, such as joining two or more tables.
+
+### Column context menu
+Each column has a context menu, accessed by clicking the downward arrow button ![](dbeaver/images/ug/downward-arrow.png), providing different filter options.
+
+![](dbeaver/images/ug/column-submenu.png)
+
+### Cell context menu
+Every cell in the table data also has a context menu – right-click the cell to open the menu. The context menu provides the
+following items:
+
+ Menu Item                | Description                                                                                                                                                                                                                                                                                                                                                                                                                                        
+--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ **Copy**                 | Copies the content of the current cell or column to the clipboard.                                                                                                                                                                                                                                                                                                                                                                                 
+ **Advanced Copy**        | Opens advanced copy submenu that allows copying data with preset formatting parameters.                                                                                                                                                                                                                                                                                                                                                            
+ **Paste**                | Pastes the copied content to the cells in focus.                                                                                                                                                                                                                                                                                                                                                                                                   
+ **Advanced Paste**       | Pastes several values delimited with a tabulation or line break starting from the selected cell.                                                                                                                                                                                                                                                                                                                                                                                   
+ **Delete**               | Deletes the row that has the cell in focus.<br/> **NOTE**: In fact, when users click **Delete**, the system only highlights the red row while the actual deletion happens when users click **Save**.                                                                                                                                                                                                                                                    
+ **Edit**                 | Opens a submenu enabling inline editing. See the [Data Viewing and Editing](Data-Viewing-and-Editing) article.                                                                                                                                                                                                                                                                                                                                     
+ **Order**                | Displays a submenu that allows to specify ordering criteria for the data. The submenu contains the most common ordering options that can be applied to the column in focus. See details in [Data Filters](Data-Filters) article. By default, DBeaver orders data by sending a request to the server (the Server-side results ordering checkbox selected). To order data on the client side using DBeaver's internal algorithm, clear the checkbox. 
+ **Filter**               | Displays a submenu that allows to specify filter criteria for the data. The submenu contains the most common filters that can be applied to the cell in focus. See details in [Data Filters](Data-Filters) article. By default, DBeaver filters data by sending a request to the server (the Server-side results ordering checkbox selected). To filter data on the client side using DBeaver's internal algorithm, clear the checkbox.            
+ **View/Format**          | Opens a submenu that provides options for formatting and modifying the view of data. See the [Data View and Format](Data-Filters) article.                                                                                                                                                                                                                                                                                                           
+ **Navigate**             | Opens a submenu that helps users to navigate through the table data. See the [Navigation](Navigation) article.                                                                                                                                                                                                                                                                                                                                     
+ **Layout**               | Changes the layout of data, see the [Data View and Format](Data-View-and-Format#table-vs-record-views) article.                                                                                                                                                                                                                                                                                                                                    
+ **Export data**          | Opens the Data Transfer wizard that guides you through the steps to export data to a selected format. See the [Data Transfer](Data-Transfer) article.<br/>**Note**: The system exports the whole result set including records that are not visible on the screen and preserves all applied data filters and ordering.                                                                                                                                
+ **Generate SQL**         | Opens a submenu where you can select the type of SQL query to generate. See the [SQL Generation](SQL-Generation) article.                                                                                                                                                                                                                                                                                                                       
+ **Generate Mock Data**   | Opens Mock Data Generator. See the [Mock Data Generation in DBeaver](Mock-Data-Generation-in-DBeaver) article.                                                                                                                                                                                                                                                                                                                                     
+ **Logical structure**    | Opens a submenu allowing you to write virtual column expressions. See the article about [Virtual column expressions](Virtual-column-expressions).                                                                                                                                                                                                                                                                                                                                   
+ **Open with**            | Opens the data in external applications like Excel or a web browser.                                                                                                                                                                                                                                                                                                                                                                               
+ **Toggle result panel** | Opens Value Viewer panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                     
+ **Refresh**              | Refreshes the whole results set including all items that are not visible on the screen.                                                                                                                                                                                                                                                                                                                                                            
+
+
+For more information about using the Data Editor, please see the subsections of this article - open them via the contents tree on the right.
