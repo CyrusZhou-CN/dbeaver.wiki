@@ -122,7 +122,7 @@
 - [Lite Edition](Lite-Edition) <!--CMD:SKIP-->
 - [Ultimate Edition](Ultimate-Edition) <!--CMD:SKIP-->
 - [Team Edition](https://dbeaver.com/dbeaver-team-edition/) <!--CMD:SKIP-->
-   - [Migrating to Team Edition from single-user products](Team-Edition-Migrate) <!--CMD:SKIP-->
+   - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP-->
 
 #### Databases support <!-- heading -->
 - Classic
