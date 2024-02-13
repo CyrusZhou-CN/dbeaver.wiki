@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE] -->
-{note_pro_version_but_te}}
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
 **Tip**: For Git functionality specific to the Team Edition, please refer to
 [Team Edition Git documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/).
 
