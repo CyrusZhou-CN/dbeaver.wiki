@@ -1490,3 +1490,7 @@ MLlib
 TrueTime
 KV
 sslEnabled
+Datashares
+subpartitioning
+subpartitions
+Subpartition

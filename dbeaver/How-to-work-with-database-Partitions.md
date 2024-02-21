@@ -4,6 +4,12 @@
 - [Creating Partitions](#creating-partitions)
 - [Creating Partitions using SQL Editor](#creating-partitions-using-sql-editor)
   - [Saving changes](#saving-changes)
+- [Creating Partitions in Oracle](#creating-partitions-in-oracle)
+  - [Step 1: Create a new table and columns](#step-1--create-a-new-table-and-columns)
+  - [Step 2: Modify a partitioning type](#step-2--modify-a-partitioning-type)
+  - [Step 3: Create a new partition](#step-3--create-a-new-partition)
+    - [Creating a subpartition](#creating-a-subpartition)
+  - [Step 4: Save the table](#step-4--save-the-table)
 - [Working with partitioned tables](#working-with-partitioned-tables)
 - [Deleting Partitions](#deleting-partitions)
   - [Database Navigator](#database-navigator)
@@ -56,6 +62,9 @@ CREATE TABLE orders (
 ) PARTITION BY RANGE ("year");
 ```
 
+> **Note**: The example provided above uses PostgreSQL syntax for partitioning. For other databases, such as Oracle,
+> MySQL, or SQL Server, it is necessary to use the syntax that corresponds to the specific database system.
+
 2) Next, you would create Partitions within this table. For instance, if you want to create a Partition for the year `2023`:
 
 ```sql
@@ -70,10 +79,96 @@ table.
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for macOS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](dbeaver/images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
+
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+## Creating Partitions in Oracle
+
+Partitions in Oracle are useful for managing large tables by dividing them into smaller, more manageable pieces. For a detailed guide
+on creating partitions and understanding the benefits of each partitioning type, refer to
+the [Oracle Database Partitioning Documentation](https://docs.oracle.com/en/database/oracle/oracle-database/19/vldbg/partition-concepts.html#GUID-EA7EF5CB-DD49-43AF-889A-F83AAC0D7D51).
+
+To create partitions in Oracle via DBeaver, follow these steps:
+
+> **Tip**: Besides using the GUI for creating partitions, you can also create partitions through the SQL Editor. For
+> instructions on using the SQL Editor for partitioning, refer to
+> the [Creating Partitions using SQL Editor](#creating-partitions-using-sql-editor) section.
+
+### Step 1: Create a new table and columns
+
+1. Create a new table including the columns that you need.
+
+2. Specify the column(s) that will be used for partitioning in the **Partition keys** field.
+
+3. If necessary, specify any subpartition keys by entering the relevant column name(s) in the **Subpartition Keys**
+   field.
+
+> **Tip**: You can list multiple columns separated by commas. The case of the column names does not matter, you can
+   use `column1` or `CoLumN1`.
+
+![](dbeaver/images/database/oracle/partitions/new-table-and-columns-in-oracle.png)
+
+### Step 2: Modify a partitioning type
+
+Optionally, navigate to the **Statistics** tab for partitioning customization.
+
+![](dbeaver/images/database/oracle/partitions/modify-partition-type-in-statistics.png)
+
+| Setting                     | Description                                                         | Default Value |
+|-----------------------------|---------------------------------------------------------------------|---------------|
+| **Partition Type**          | Determines the method used for partitioning the table.              | `RANGE`       |
+| **Subpartition Type**       | Defines the method for subpartitioning, if subpartitions are used.  | `RANGE`       |
+
+> **Note**: You can only change the **Partition Type** and **Subpartition Type** for a new table, not an existing one.
+
+To customize the partition and subpartition types:
+
+1. Click on the **Partition Type** or **Subpartition Type** value field.
+
+2. A dropdown menu will appear where you can select from options such as `RANGE`, `HASH`, `LIST`, or `SYSTEM`.
+
+| Partitioning Type | Description                                                     |
+|-------------------|-----------------------------------------------------------------|
+| **RANGE**         | Organizes data into partitions based on a range of values.      |
+| **HASH**          | Distributes data across partitions based on a hash key.         |
+| **LIST**          | Groups data into partitions based on a list of explicit values. |
+| **SYSTEM**        | Allows manual control over which partition stores each row.     |
+
+Each type serves a different purpose and can be selected based on the specific requirements of your data organization
+strategy.
+
+### Step 3: Create a new partition
+
+1. Go to the **Partitions** tab.
+
+2. Create a new partition with the desired values.
+
+![](dbeaver/images/database/oracle/partitions/new-partition-creation.png)
+
+#### Creating a subpartition
+
+Once you have defined the partition keys and, if needed, subpartition keys, you can create a subpartition by following
+these steps:
+
+1. Navigate to the **Partitions** tab.
+
+2. Right-click on the partition within which you want to create a subpartition.
+
+3. From the context menu, select **Create** and then **Subpartition** from the subsequent options.
+
+> **Important**: Ensure that the subpartitioning keys and types are already defined as these will dictate how the
+> subpartitions are organized.
+
+### Step 4: Save the table
+
+After setting up the partitions, save the table to finalize the creation process.
+
+![](dbeaver/images/database/oracle/partitions/persist-changes-partition.png)
+
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ## Working with partitioned tables
 

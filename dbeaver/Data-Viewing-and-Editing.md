@@ -153,6 +153,7 @@ activated, the following options are presented in a dialog:
 | Feature                  | Description                                                | 
 |--------------------------|------------------------------------------------------------|
 | **Insert multiple rows** | Allows for the pasting of data into multiple rows at once. |
+| **Ignore quotes**        | Disregards quotation marks when parsing pasted values.     |
 | **Insert NULLs**         | Allows for pasting the `NULL` values.                      |
 | **NULL value mark**      | Defines the symbol or text that represents a `NULL` value. |
 

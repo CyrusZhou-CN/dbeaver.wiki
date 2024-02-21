@@ -1,17 +1,4 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
-## Overview
-
-This guide provides instructions for setting up and using Oracle with DBeaver.
-
-Before you start, you must create a connection in DBeaver and select Oracle. If you haven't done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the Oracle server using a specific driver. It also supports Oracle cloud database extensions such
-as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through [Cloud Explorer](Cloud-Explorer).
-
-![](dbeaver/images/database/oracle/oracle-driver.png)
-
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -24,6 +11,19 @@ as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through
   - [Oracle database objects](#oracle-database-objects)
   - [Oracle Features in DBeaver](#oracle-features-in-dbeaver)
 <!-- END doctoc -->
+
+
+## Overview
+
+This guide provides instructions for setting up and using Oracle with DBeaver.
+
+Before you start, you must create a connection in DBeaver and select Oracle. If you haven't done this, please refer to
+our [Database Connection](Create-Connection) article.
+
+DBeaver interacts with the Oracle server using a specific driver. It also supports Oracle cloud database extensions such
+as Oracle Cloud JSON and Oracle NetSuite, both of which can be connected through [Cloud Explorer](Cloud-Explorer).
+
+![](dbeaver/images/database/oracle/oracle-driver.png)
 
 ## Setting Up
 
@@ -133,6 +133,7 @@ various Oracle metadata types, allowing you to interact with a wide variety of d
     - References
     - Triggers
     - Indexes
+    - Partitions
     - Dependencies
   - Views
   - Materialized Views
@@ -175,18 +176,18 @@ various Oracle metadata types, allowing you to interact with a wide variety of d
 DBeaver isn't limited to typical SQL tasks. It also includes numerous unique features specifically for Oracle.
 Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capabilities, such as:
 
-| Category            | Feature                    |
-|---------------------|----------------------------|
-| Data Types          | Oracle Nested Tables       |
-| PL/SQL Support      | PL/SQL Procedures          |
-|                     | PL/SQL Functions           |
-| Security            | Oracle Permissions         |
-|                     | Oracle Profiles            |
-|                     | Oracle Roles               |
-| Data Organization   | Oracle Partitions          |
-| Database Management | Oracle Dependencies        |
-| Performance Tuning  | Oracle Performance Reports |
-|                     | Oracle Execution Plans     |
+| Category            | Feature                                                                                     |
+|---------------------|---------------------------------------------------------------------------------------------|
+| Data Types          | Oracle Nested Tables                                                                        |
+| PL/SQL Support      | PL/SQL Procedures                                                                           |
+|                     | PL/SQL Functions                                                                            |
+| Security            | Oracle Permissions                                                                          |
+|                     | Oracle Profiles                                                                             |
+|                     | Oracle Roles                                                                                |
+| Data Organization   | [Oracle Partitions](How-to-work-with-database-Partitions#creating-partitions-in-oracle)  |
+| Database Management | Oracle Dependencies                                                                         |
+| Performance Tuning  | Oracle Performance Reports                                                                  |
+|                     | Oracle Execution Plans                                                                      |
 
 Additional features compatible with Oracle, but not exclusive to it:
 
@@ -194,7 +195,7 @@ Additional features compatible with Oracle, but not exclusive to it:
 |---------------------|-------------------------------------------------|
 | Data Transfer       | [Data Import](Data-transfer#import-data)     |
 |                     | [Data Export](Data-transfer#export-data)     |
-| Session Management  | Session Manager                                 |
+| Session Management  | [Session Manager](Session-Manager-Guide)     |
 | Backup and Restore  | [How to Backup/Restore data](Backup-Restore) |
 | Schema Management   | [Schema Compare ](Schema-compare)            |
 | Data Visualization  | [GIS Guide](Working-with-Spatial-GIS-data)   |

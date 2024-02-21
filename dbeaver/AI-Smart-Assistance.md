@@ -1,6 +1,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only. For users of the Community edition to access **AI smart completion** feature,
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only. For users of the Community edition to access **AI smart completion** feature,
 first [install the required extension](#installing-the-gpt-extension).
 
 <!-- START doctoc -->
@@ -86,10 +86,10 @@ data privacy are as follows:
   and check the **Write GPT queries to debug log** option.
 - **Selective Metadata Sharing**: If you prefer not to share information about certain tables, adjust the tables in
   scope using the **Scope** field.
-<!-- PRO versions: [EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 - **Disabling AI**: PRO version users can [turn off the AI feature](#disabling-ai-features), while Community Edition
   users can avoid it by not installing the AI plugin.
-<!-- PRO versions: [EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 - **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using.
 
 ### AI settings and customization
@@ -139,7 +139,7 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 | **Model**                           | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
 | **Temperature**                     | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
 | **Write GPT queries to debug log**  | Logs your AI requests.                                                                                                                             |
-<!-- PRO versions: [EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 #### PRO version exclusive settings
 
 For users of the [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, additional
@@ -165,9 +165,9 @@ settings:
 | **API version**  | Select the version of the API you wish to use.                                                                                                                                                             |
 | **Deployment**   | Specify the deployment name chosen during model deployment.                                                                                                                                                |
 | **Context size** | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
-<!-- PRO versions: [EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 ### Utilizing AI capabilities in DBeaver
-<!-- PRO versions: [EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 #### AI Chat usage
 
 To utilize the **AI Chat** feature in DBeaver:
@@ -213,7 +213,7 @@ For enhanced precision, especially in databases with extensive schemas, you can 
    - **Current Database**: Limits the AI to the database currently selected.
    - **Connection**: Sets the AI to consider all schemas within the current database connection.
    - **Custom**: Allows you to define a more specific scope, such as a particular table or schema.
-<!-- PRO versions: [EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 #### AI smart completion usage
 
 To interact with databases using the **AI Smart completion** feature:
@@ -261,14 +261,14 @@ To hide the **GPT smart completion** and **AI Chat** icons in the SQL Editor:
 
 - Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
 - Deselect **Enable smart completion**.
-<!-- PRO versions: [EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 For users with PRO versions wanting to permanently disable this feature:
 
 - Use the system variable by setting `DBEAVER_AI_DISABLED` to `true`.
 - Or, add `Dai.disabled=true` to the `dbeaver.ini` file.
 
 > **Note**: Once this feature is permanently disabled in PRO versions, it cannot be re-enabled via Preferences.
-<!-- PRO versions: [EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 ### Best practices for question formulation
 
 When using AI to generate SQL queries, it's essential to provide clear and specific input. Here's how to optimize
