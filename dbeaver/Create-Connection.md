@@ -71,6 +71,11 @@ Please see the [Database Drivers](Database-drivers) article.
 will be saved.
 * For additional details on handling multiple connections with MFA authentication,
 see [Disable multiple connections opening for MFA authentication](Separate-Connections).
+* DBeaver supports database connections over IPv6, leveraging its Java-based architecture. 
+  * For insights into DBeaver's Java-based implementation, refer
+    to the [Building from Sources](https://github.com/dbeaver/dbeaver/wiki/Build-from-sources) guide. 
+  * For more details on IPv6 support in Java, consult
+    the [Java IPv6 Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/net/ipv6_guide/).
 
 ### Connection management
 

@@ -57,9 +57,6 @@ the password, the minimum count of letters, digits, and symbols required, and th
 and lowercase letters) in the Master password. For detailed instructions on configuring these settings, please refer to
 the [Admin Preference Restrictions](Admin-Preference-Restrictions) article.
 
-> **Note**: Currently, this functionality is limited to Windows users and is only accessible through the Windows
-> Registry.
-
 #### Configuring Master password
 
 ![](dbeaver/images/ug/Secure-storage-preferences.png)

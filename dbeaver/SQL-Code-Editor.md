@@ -40,10 +40,10 @@ Further sections provide descriptions of the SQL Script panel settings.
 
 | Setting                                               | Description                                                                                                                                                                                                          |
 |-------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable semantic analysis (experimental)**           | Highlight anything treated as table or column name and resolve all the aliases and table names according to `FROM` clauses.                                                                                          |
-| **Read database table/columns for semantic analysis** | May be an expensive operation. Validate all the table and column names with respect to real database objects.<br/><br/> This option is only available when **Enable semantic analysis (experimental)** is activated. |
+| **Enable semantic analysis**           | Highlight anything treated as table or column name and resolve all the aliases and table names according to `FROM` clauses.                                                                                          |
+| **Read database table/columns for semantic analysis** | May be an expensive operation. Validate all the table and column names with respect to real database objects.<br/><br/> This option is only available when **Enable semantic analysis** is activated. |
 
-* The **Enable semantic analysis (experimental)** feature highlights column names, their aliases, table names, and
+* The **Enable semantic analysis** feature highlights column names, their aliases, table names, and
   schema names.
 
    ![](dbeaver/images/ug/Query-analysis-example.png)
