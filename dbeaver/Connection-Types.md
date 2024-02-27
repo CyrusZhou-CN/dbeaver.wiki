@@ -47,13 +47,25 @@ To create a connection type:
 
    The window displays existing connection types and their settings.  
 2. Click the new connection type button. A new connection type appears in the list:
+
    ![](dbeaver/images/ug/New-connection-type.png)  
+
 3. Now you can specify the settings for the new connection type:
-   * Enter the connection type`s name into the **Name** field. 
-   * Enter a description into the **Description** field, if needed. 
-   * Click the **Color** box and select the color for the new connection type.  
-   * To set DBeaver to automatically commit changes to the database when connections use this connection type, select the **Auto-commit by default** checkbox. Otherwise, leave it empty. 
-   * To set DBeaver to ask for your confirmation at each execution of SQL statement of ‘transaction’ type, select the **Confirm SQL execution** checkbox. Otherwise, leave it empty.  
+
+   | Setting                                                | Description                                                                                                                                                                                     | 
+   |--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Confirm SQL execution**                              | Displays a confirmation dialog for any non-SELECT SQL operations.                                                                                                                               |
+   | **Confirm data changes**                               | Displays a confirmation dialog before persisting changes in the database.                                                                                                                       |
+   | **Auto-commit by default**                             | Sets SQL operations to commit automatically, making it the default transactional mode.                                                                                                          |
+   | **Smart commit mode**                                  | Initiates a transaction before any data modifying queries (e.g., `INSERT`, `UPDATE`), allowing configuration of additional keywords for transaction activation.                                 |
+   | **Return to auto-commit on transaction end**           | Switches back to auto-commit mode after the transaction is completed (explicit commit or rollback), only active with **Smart commit mode**.                                                     | 
+   | **Automatically end long idle transactions (seconds)** | Closes transactions after a specified idle period with no user activity, performing a rollback before transaction ends.                                                                         |
+   | **Close idle connection after (seconds)**              | Closes connections with no activity after a specified number of seconds. A value of zero and unchecking this option allows the connections with the current type to remain active indefinitely. |
+
+   > **Tip**: For embedded databases, the setting **Close idle connection after (seconds)** is always ignored. This
+   means they will never automatically disconnect, regardless of the configured value.
+
+
 4. Click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window. To discard all changes and return to the previous state, click **Restore Defaults**.
 
 ### Edit Connection Type

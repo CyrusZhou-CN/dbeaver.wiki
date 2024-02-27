@@ -106,10 +106,12 @@ Oracle database connections. For a comprehensive guide on these settings, please
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Oracle database. Guidance on configuring such connections, specifically
-**SSH** and **Proxy** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **SSL**, **Proxy** and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
 - [**SSH Configuration**](SSH-Configuration).
+
+- [**SSL Configuration**](SSL-Configuration#setting-up-ssl-configuration-for-oracle-connections)
 
 - [**Proxy Configuration**](Proxy-configuration).
 
