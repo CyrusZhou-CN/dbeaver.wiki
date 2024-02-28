@@ -1520,4 +1520,8 @@ subpartitions
 Subpartition
 aspectj
 Datashares
+subpartitioning
+subpartitions
+Subpartition
+Anonymized
 IPv

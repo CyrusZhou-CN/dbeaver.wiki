@@ -268,6 +268,7 @@ Having usability as its main goal, DBeaver offers:
       * [How to reassign license](How-to-Reassign-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Windows Silent Install](Windows-Silent-Install)
   * [Snap Installation](Snap-installation)
+  * [Statistics collection](Statistics-Collection)
   * ### Developer tools <!-- heading -->
     * [Debug options](Debug-options)
     * [Build from sources](Build-from-sources)

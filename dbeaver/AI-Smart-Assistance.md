@@ -12,6 +12,7 @@ first [install the required extension](#installing-the-gpt-extension).
   - [Basic configuration](#basic-configuration)
     - [Credentials for OpenAI](#credentials-for-openai)
     - [Credentials for Azure AI](#credentials-for-azure-ai)
+    - [Credentials for Google Gemini](#credentials-for-google-gemini)
   - [Preferences](#preferences)
   - [PRO version exclusive settings](#pro-version-exclusive-settings)
 - [Utilizing AI capabilities in DBeaver](#utilizing-ai-capabilities-in-dbeaver)
@@ -27,12 +28,11 @@ first [install the required extension](#installing-the-gpt-extension).
 <!-- END doctoc -->
 
 DBeaver offers the ability to construct SQL queries using natural language through our **AI smart completion** and **AI
-Chat** features. This capability is achieved through integrations with both
-OpenAI's [GPT-3 language model](https://platform.openai.com/docs/models/gpt-3)
-and [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service).
+Chat** features. This capability is achieved through integrations with
+OpenAI's [GPT language models](https://platform.openai.com/docs/models/), [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service) and [Google Gemini](https://gemini.google.com/).
 
-> **Note**: DBeaver is not affiliated with OpenAI. Integration is achieved through the public API.
-> - To utilize this feature, register with OpenAI and [obtain a secret key](#basic-configuration).
+> **Note**: DBeaver is not affiliated with OpenAI, Microsoft Azure, or Google. Integration with AI features is achieved through the public APIs of OpenAI's GPT, Azure OpenAI Service, and Google Gemini.
+> - To utilize these features, register with the respective service provider and [obtain a secret key](#basic-configuration).
 > - Users of the DBeaver Community version need to [install the GPT extension](#installing-the-gpt-extension) to enable this functionality.
 
 ### Understanding the AI integration in DBeaver
@@ -63,8 +63,7 @@ in the PRO versions.
 4. Save the changes. See the [Basic configuration](#basic-configuration) for secret key details.
    ![](dbeaver/images/ai/ai_smart_assistance_5.png)
 
-For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage)
-and [AI Chat usage](#ai-chat-usage) sections.
+For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage) <!-- PRO versions: [LE, EE, UE, TE] start --> and [AI Chat usage](#ai-chat-usage) sections <!-- PRO versions: [LE, EE, UE, TE] end -->.
 
 #### Data privacy
 
@@ -89,8 +88,9 @@ data privacy are as follows:
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 - **Disabling AI**: PRO version users can [turn off the AI feature](#disabling-ai-features), while Community Edition
   users can avoid it by not installing the AI plugin.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 - **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using.
+- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific data [privacy measures](https://www.gemini.com/legal/privacy-policy).
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### AI settings and customization
 
@@ -100,8 +100,8 @@ to tailor the AI integration according to specific preferences.
 
 #### Basic configuration
 
-By default, AI features are ready to use. To start, you need to specify the service credentials based on the AI
-service you choose: OpenAI or Azure AI.
+By default, AI features are ready to use. <!-- PRO versions: [LE, EE, UE, TE] start -->To start, you need to specify the service credentials based on the AI
+service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ##### Credentials for OpenAI
 
@@ -111,6 +111,10 @@ service you choose: OpenAI or Azure AI.
 
 3. Insert this key into DBeaver's **API token** setting.
 
+> **Note**: OpenAI services are available in specific countries. Consult
+> the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your
+> location.
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ##### Credentials for Azure AI
 
 1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).
@@ -121,6 +125,25 @@ service you choose: OpenAI or Azure AI.
 3. Generate and copy the credentials for the newly created service.
 
 4. Insert these credentials into DBeaver's **Engine Settings**.
+
+##### Credentials for Google Gemini
+
+1. Sign up on the [Google Cloud Platform](https://cloud.google.com/).
+
+2. Navigate to the [Google Cloud Console](https://console.cloud.google.com/) and create a new project.
+
+3. Enable the Gemini API for your project by searching for the Gemini API in the marketplace and clicking **Enable**.
+
+4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose 
+   **Create credentials** and select the appropriate type for your Gemini integration.
+
+5. Copy the generated credentials.
+
+6. Insert these credentials into DBeaver's **Engine Settings**.
+
+> **Note**: Google Gemini services are subject to regional availability. Check the list
+> of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 #### Preferences
 
@@ -135,6 +158,8 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 | **Enable smart completion**         | Displays the AI features in the SQL Editor.                                                                                                        |
 | **Include source in query comment** | Shows your original request above the AI-generated query in the SQL Editor.                                                                        |
 | **Execute SQL immediately**         | Runs the translated SQL query immediately after generation.                                                                                        |
+| **Send attribute type information** | Send attribute type information to the AI vendor. It makes better completion, but consumes more tokens.                                            |
+| **Send object description**         | Send object description to the AI vendor. Improves completion, but may consume significant amount of tokens.                                       |
 | **API token**                       | Input your secret key from the OpenAI platform.                                                                                                    |
 | **Model**                           | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
 | **Temperature**                     | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
@@ -154,8 +179,9 @@ configurations are available:
 | **Format SQL query**                         | Adds formatting to the generated SQL.                  |
 | **Table join rule**                          | Choose between explicit JOIN or JOIN with sub-queries. |
 
-There is also an option to switch the **Service** from OpenAI to Azure OpenAI. Azure provides a set of distinct
-settings:
+There is also an option to switch the **Service** between **OpenAI**, **Azure OpenAI** and **Google Gemini**. 
+
+Azure provides a set of distinct settings:
 
 ![](dbeaver/images/ai/ai_smart_assistance_11.png)
 
@@ -165,6 +191,7 @@ settings:
 | **API version**  | Select the version of the API you wish to use.                                                                                                                                                             |
 | **Deployment**   | Specify the deployment name chosen during model deployment.                                                                                                                                                |
 | **Context size** | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
+
 <!-- PRO versions: [LE, EE, UE, TE] end -->
 ### Utilizing AI capabilities in DBeaver
 <!-- PRO versions: [LE, EE, UE, TE] start -->

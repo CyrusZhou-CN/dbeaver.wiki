@@ -3,14 +3,20 @@
 
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Enabling secure password storage](#enabling-secure-password-storage)
   - [Administrator configuration of Master password policy](#administrator-configuration-of-master-password-policy)
 - [Configuring Master password](#configuring-master-password)
-  - [Setting a password hint](#setting-a-password-hint)
+  - [Changing the Master password](#changing-the-master-password)
   - [Password recovery setup](#password-recovery-setup)
+  - [Setting a password hint](#setting-a-password-hint)
+- [Deleting the Master password](#deleting-the-master-password)
 - [Viewing secured resources](#viewing-secured-resources)
 - [Advanced encryption settings](#advanced-encryption-settings)
 <!-- END doctoc -->
+
+### Overview
+
 The Master password feature strengthens the security of DBeaver by encrypting credentials and sensitive data using a
 secure storage system.
 
@@ -38,7 +44,7 @@ Secure storage is designed with security prioritization, which has certain trade
 > - **Use integrated security**: Utilize your OS' security system, involving a password automatically stored in your
     local user's secure storage. For more information, refer to the [Managing Master password](#configuring-master-password) section.
 
-#### Enabling secure password storage
+### Enabling secure password storage
 
 To enable the Master password functionality, follow these steps:
 
@@ -50,14 +56,18 @@ To enable the Master password functionality, follow these steps:
 For further configuration, proceed to the **Window** -> **Preferences** -> **General** -> **Security** -> **Secure
 Storage**.
 
-##### Administrator configuration of Master password policy
+#### Administrator configuration of Master password policy
 
 Administrators can customize various aspects of the Master password policy. This includes setting the minimum length of
 the password, the minimum count of letters, digits, and symbols required, and the enforcement of mixed case (uppercase
 and lowercase letters) in the Master password. For detailed instructions on configuring these settings, please refer to
 the [Admin Preference Restrictions](Admin-Preference-Restrictions) article.
 
-#### Configuring Master password
+> **Note**: Currently, this functionality is limited to Windows users and is only accessible through the Windows
+> Registry.
+
+### Configuring Master password
+
 
 ![](dbeaver/images/ug/Secure-storage-preferences.png)
 
@@ -66,7 +76,7 @@ Storage**, in the **Passwords** tab, you have the following options:
 
 | Field                                 | Description                                                                                                                                                                                                                                 |
 |---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Clear cached passwords**            | Clears the password cache, requiring re-entry of passwords upon next access to confidential information. This action prevents unauthorized use of stored credentials.                                                                       |
+| **Clear passwords**                   | Clears the password cache, requiring re-entry of passwords upon next access to confidential information. This action prevents unauthorized use of stored credentials.                                                                       |
 | **Choose a Master password provider** | Select from various providers. Options include:                                                                                                                                                                                             |
 |                                       | **OS X Keystore Integration** for macOS users.                                                                                                                                                                                              |
 |                                       | **Windows Integration** for Windows users.                                                                                                                                                                                                  |
@@ -83,7 +93,38 @@ Storage**, in the **Passwords** tab, you have the following options:
 > simplifies the process as there's no need to remember a Master password, but be aware it may offer less security if
 > others have access to your OS user account.
 
-##### Setting a password hint
+#### Changing the Master password
+
+> **Important**: When you change your Master password, the old one cannot be viewed or retrieved after recovery. Ensure
+> you remember your new password or write it down in a secure place.
+
+To change the Master password, follow these steps:
+
+1. Go to **Window** -> **Preferences** -> **General** -> **Security** -> **Secure Storage**
+2. Click on the **Change Password** button.
+
+    1. The **Step 1: Old Password** window will appear. Enter your current Master password and click **Next**.
+    ![](dbeaver/images/ug/change-password-enter-old-password.png)
+    2. The **Step 2: New Password** window will prompt you to enter a new Master password and confirm it. Fill in the
+      fields and click **Next**.
+    ![](dbeaver/images/ug/change-password-set-new-password.png)
+
+3. After setting your new password, you will be asked to provide a [password hint](#setting-a-password-hint). You may
+   skip this step and press **Finish** to conclude the process.
+
+#### Password recovery setup
+
+To set up password recovery:
+
+1. Go to **Window** -> **Preferences** -> **General** -> **Security** -> **Secure Storage** -> **Password Recovery**.
+2. Specify security questions and provide answers for them. This step is essential for recovering a lost Master
+   password.
+
+> **Note**:
+> - The questions and answers are case-sensitive.
+> - Treat the answers as secondary passwords; they should be kept confidential and secure.
+
+#### Setting a password hint
 
 When you create a Master password in DBeaver's [Secure Storage](#managing-master-password), it is recommended to set
 up a password hint. This hint will assist you if you need to recover your password.
@@ -96,19 +137,20 @@ up a password hint. This hint will assist you if you need to recover your passwo
 
    ![](dbeaver/images/ug/Password-recovery.png)
 
-##### Password recovery setup
+### Deleting the Master password
 
-To set up password recovery:
+To remove the Master password, follow these steps:
 
-1. Go to **Window** -> **Preferences** -> **General** -> **Security** -> **Password Recovery**.
-2. Specify security questions and provide answers for them. This step is essential for recovering a lost Master
-   password.
+1. Navigate to **Window -> Preferences -> General -> Security -> Secure Storage**.
+2. Click on the **Contents** tab.
+3. Locate and select `[Default Secure Storage]` -> `org.eclipse.equinox.secure.storage`.
+4. Click on the **Delete** button.
 
-> **Note**:
-> - The questions and answers are case-sensitive.
-> - Treat the answers as secondary passwords; they should be kept confidential and secure.
+![](dbeaver/images/ug/delete-master-password.png)
 
-#### Viewing secured resources
+> **Warning**: Be aware that deleting the Master password will result in the loss of all saved credentials.
+
+### Viewing secured resources
 
 Under the **Secure Storage** section, accessible via the path **Window** -> **Preferences** -> **General** -> **Security** -> **Secure
 Storage**, in the **Contents** tab, you may:
@@ -117,7 +159,7 @@ Storage**, in the **Contents** tab, you may:
   through integrated operating system (OS) security mechanisms.
 - Delete entries if necessary to remove security constraints from the resources.
 
-#### Advanced encryption settings
+### Advanced encryption settings
 
 In the **Advanced** tab, located within the **Secure Storage** section, which can be found by navigating
 through **Window** -> **Preferences** -> **General** -> **Security** -> **Secure Storage**, you have the option to set the encryption
