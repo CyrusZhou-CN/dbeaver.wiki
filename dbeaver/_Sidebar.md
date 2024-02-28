@@ -2,10 +2,10 @@
 <!-- DOCTOC SKIP -->
 #### DBeaver Desktop Documentation
 
-#### General User Guide <!-- heading -->
+#### General User Guide
 - [Installation](Installation)
 - [Application Window Overview](Application-Window-Overview)
-- Views <!-- heading -->
+- Views
   - [Database Navigator](Database-Navigator)
     - [Filter Database Objects](Filter-Database-Objects)
     - [Configure Filters](Configure-Filters)
@@ -47,11 +47,11 @@
   - [Query Execution Plan](Query-Execution-Plan)
   - [Visual Query Builder](Visual-Query-Builder) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Script Management](Script-Management)
-  - Client Side Commands <!-- heading -->
+  - Client Side Commands
     - [Export Command](Export-Command)
-  - Debug <!-- heading -->
+  - Debug
     - [PostgreSQL Debugger](PGDebugger)
-- Search <!-- heading -->
+- Search
   - [File Search](File-Search)
   - [DB Full-Text Search](DB-Full-Text-Search)
   - [DB Metadata Search](DB-Metadata-Search)
@@ -61,7 +61,7 @@
 - [MockData generation](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Spelling](Spelling) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Dashboards, DB monitoring](Dashboards)
-- Projects <!-- heading -->
+- Projects
   - [Project security](Project-security) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Team work (Git)](Project-team-work) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Managing Master password](Managing-Master-Password) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -71,20 +71,20 @@
 - [Shortcuts](Shortcuts)
 - [Accessibility](Accessibility-Guide)
 
-#### Database Management <!-- heading -->
+#### Database Management
 - [Sample Database](Sample-Database)
 - [Database Connections](Create-Connection)
   - [Edit Connection](Edit-Connection)
   - [Invalidate/Reconnect to Database](Invalidate-and-Reconnect-to-Database)
   - [Disconnect from Database](Disconnect-from-Database)
   - [Change current user password](Change-current-user-password)
-  - Advanced settings <!-- heading -->
+  - Advanced settings
     - [SSH Configuration](SSH-Configuration)
     - [Proxy configuration](Proxy-configuration)
     - [Kubernetes configuration](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Kerberos authentication](Kerberos-Authentication) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
-  - Cloud configuration settings <!-- heading -->
+  - Cloud configuration settings
     - [AWS Credentials](AWS-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [AWS SSO](AWS-SSO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [AWS Permissions](AWS-Permissions)
@@ -94,14 +94,14 @@
 - [Connection Types](Connection-Types)
 - [Configure Connection Initialization Settings](Configure-Connection-Initialization-Settings)
 - [Tableau integration](Tableau-integration-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Transactions <!-- heading -->
+- Transactions
   - [Auto and Manual Commit Modes](Auto-and-Manual-Commit-Modes)
   - [Transaction Log](Transaction-Log)
   - [Pending transactions](Pending-Transactions)
-- Drivers <!-- heading -->
+- Drivers
   - [Database drivers](Database-drivers)
   - [JDBC-ODBC bridge](ODBC-JDBC-Driver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Tasks <!-- heading -->
+- Tasks
   - [Data export/import](Data-transfer)
   - [Data migration](Data-migration)
   - [Data Import and Replace](Data-Import-and-Replace)
@@ -117,14 +117,14 @@
   - [Google](Google-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Cloud File Explorer](Cloud-File-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
-#### DBeaver PRO <!-- heading -->
+#### DBeaver PRO
 - [Enterprise Edition](Enterprise-Edition)
 - [Lite Edition](Lite-Edition) <!--CMD:SKIP-->
 - [Ultimate Edition](Ultimate-Edition) <!--CMD:SKIP-->
 - [Team Edition](https://dbeaver.com/dbeaver-team-edition/) <!--CMD:SKIP-->
    - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP-->
 
-#### Databases support <!-- heading -->
+#### Databases support
 - Classic
   - [Apache Hive/Spark/Impala](Apache-Hive)
   - [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -144,17 +144,17 @@
   - [SQLite](Database-driver-SQLite)
   - [Teradata](Database-driver-Teradata)
 - Cloud
-  - AWS <!-- heading -->
+  - AWS
     - [Athena](Database-driver-Amazon-Athena) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [DocumentDB](AWS-DocumentDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [DynamoDB](AWS-DynamoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Keyspaces](AWS-Keyspaces) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Redshift](Database-driver-Amazon-Redshift) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Timestream](Database-driver-Amazon-Timestream) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - Azure <!-- heading -->
+  - Azure
     - [CosmosDB](Database-driver-CosmosDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Databricks](Database-driver-Azure-Databricks)
-  - Google <!-- heading -->
+  - Google
     - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [BigQuery](Database-driver-BigQuery) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Bigtable](Google-Bigtable) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -164,13 +164,13 @@
     - [Spanner](Database-driver-Google-Cloud-Spanner) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Snowflake](Snowflake) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
-#### Customizing DBeaver <!-- heading -->
+#### Customizing DBeaver
 - [Changing interface language](UI-Language)
 - [DBeaver extensions - Office, Debugger, SVG](Optional-extensions) <!--CMD:SKIP-->
 - [Installing extensions - Themes, version control, etc](Eclipse-extensions)
 - [User Interface Themes](User-Interface-Themes)
 
-#### Troubleshooting <!-- heading -->
+#### Troubleshooting
 - [Command Line](Command-Line)
 - [Reset UI settings](Reset-UI-settings)
 - [Reset workspace](Reset-workspace)
@@ -180,7 +180,7 @@
 - [JDBC trace](JDBC-Tracing)
 - [Thread dump](Making-a-thread-dump)
 
-#### Admin Guide <!-- heading -->
+#### Admin Guide
 - [Managing connections](Admin-Manage-Connections)
 - [Managing variables](Admin-Variables)
 - [Managing drivers](Admin-Manage-Drivers)
@@ -189,12 +189,12 @@
 - [Windows Silent Install](Windows-Silent-Install)
 - [Snap installation](Snap-installation) <!--CMD:SKIP-->
 
-#### License management <!-- heading -->
+#### License management
 - [License Administration](License-Administration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [How to Import License](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [How to Reassign License](How-to-Reassign-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
-#### Tutorials <!-- heading -->
+#### Tutorials
 - [Connecting to Oracle Database using JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver)
 - [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
 - [SSL configuration](SSL-Configuration)
@@ -206,7 +206,7 @@
   - [Creating Indexes](Creating-Indexes)
   - [Incorporating Triggers](Incorporating-Triggers)
 
-#### Development <!-- heading -->  <!--CMD:SKIP-->
+#### Development  <!--CMD:SKIP-->
 - [Build from sources](Build-from-sources) <!--CMD:SKIP-->
 - [Develop in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
 - [Develop in IDEA](Develop-in-IDEA) <!--CMD:SKIP-->
