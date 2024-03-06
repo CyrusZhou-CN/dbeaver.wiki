@@ -85,7 +85,7 @@ for debugging purposes. Once configured, however, Eclipse will not be needed unl
 
 9. If there are any other missing dependencies, add all folders in `eclipse-ide-path/plugins/org.jkiss*`. 
 
-    > **Tip**: If you require tests, manually download and add Mockito and JUnit.
+> **Tip**: If you require tests, manually download and add Mockito and JUnit.
 
 10. Before compiling, you will need to build parser grammar files. To do this, locate `org.jkiss.dbeaver.model.lsm` in
     your Project. Right-click on the module and select **Open In -> Terminal**. Then, execute `mvn clean install` in the
@@ -94,8 +94,8 @@ for debugging purposes. Once configured, however, Eclipse will not be needed unl
 11. If the module does not compile, first build the `dbeaver-common` components, and then, in the `dbeaver` folder, run the
     build process again.
 
-    > **Tip**: If your processor has more than one core, execute the command `mvn clean install -T 1C` to speed up
-    compilation. This will not be effective if there is insufficient RAM.
+> **Tip**: If your processor has more than one core, execute the command `mvn clean install -T 1C` to speed up
+> compilation. This will not be effective if there is insufficient RAM.
 
 12. To avoid version conflict when compiling **JSCH** module open in project explorer `External Libraries -> ECLIPSE`
     and locate two libraries called `com.jcraft.jsch_*.jar` remove the older version before proceeding.
