@@ -21,7 +21,7 @@ You can use the `dbeaver-cli.exe [parameters]` executable. This executable does 
 Parameters can be passed to DBeaver in one of two ways:
 
 - Use the open command followed by the `-a` flag and the name of the application, along with any necessary arguments. Depending on the version of DBeaver, you might need to specify `DBeaver.app`, `DBeaverLite.app`, `DBeaverEE.app`, `DBeaverUltimate.app`, or `DBeaverTeam.app`. For example: `open -a "DBeaver.app" --args [parameters]`. <br>**Note**: This method does not redirect logging messages, stdout, and stderr to the terminal.
-- Pass parameters directly to the DBeaver executable in the terminal using the path where the `.app` file is located. For example: `/Application/DBeaver.app/Content/MacOS/dbeaver [parameters]`. This method redirects logging messages, stdout, and stderr to the terminal.
+- Pass parameters directly to the DBeaver executable in the terminal using the path where the `.app` file is located. For example: `/Applications/DBeaver.app/Content/MacOS/dbeaver [parameters]`. This method redirects logging messages, stdout, and stderr to the terminal.
 
 <br><br>
 For both Windows and Mac, parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the file, with each parameter on its own line.
