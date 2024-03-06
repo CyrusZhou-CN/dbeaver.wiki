@@ -85,7 +85,7 @@ for debugging purposes. Once configured, however, Eclipse will not be needed unl
 
 9. If there are any other missing dependencies, add all folders in `eclipse-ide-path/plugins/org.jkiss*`. 
 
-    >**Tip**: If you require tests, manually download and add Mockito and JUnit.
+    > **Tip**: If you require tests, manually download and add Mockito and JUnit.
 
 10. Before compiling, you will need to build parser grammar files. To do this, locate `org.jkiss.dbeaver.model.lsm` in
     your Project. Right-click on the module and select **Open In -> Terminal**. Then, execute `mvn clean install` in the
@@ -127,18 +127,18 @@ special JAR file found in the Eclipse plugins folder, which we need to add direc
 The initial launch arguments are set for Windows. You will need to adjust these manually for macOS or Linux. Open the
 debug configuration "Debug DBeaver Community" and locate these parameters:
 
-```
+```properties
 -os
 win32
 -ws
 win32
 -arch
 x86_64
-``` 
+```
 
 You may need to replace them. Eclipse debug configurations automatically use the correct arguments. Open the
 Eclipse debug configuration you created while following [Develop in Eclipse](Develop-in-Eclipse), and
-press `Show Command Line`. This action opens a dialog window containing the necessary arguments. Copy these arguments
+press **Show Command Line**. This action opens a dialog window containing the necessary arguments. Copy these arguments
 and paste them into the IDEA debug configuration.
 
 ### Troubleshooting
