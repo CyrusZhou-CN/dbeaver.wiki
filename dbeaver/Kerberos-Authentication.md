@@ -3,87 +3,161 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Possible settings](#possible-settings)
-- [Using the keytab file](#using-the-keytab-file)
-- [Using kinit](#using-kinit)
-- [Using a password](#using-a-password)
-- [Extra options](#extra-options)
-- [Oracle](#oracle)
+- [Overview](#overview)
+  - [Supported databases](#supported-databases)
+- [Settings](#settings)
+  - [Extra configuration](#extra-configuration)
+    - [Using the kinit](#using-the-kinit)
+    - [Using the keytab file](#using-the-keytab-file)
+      - [Windows specifics](#windows-specifics)
+    - [Local Kerberos configuration file](#local-kerberos-configuration-file)
+  - [Additional settings](#additional-settings)
+  - [Troubleshooting](#troubleshooting)
+    - [Oracle JDBC driver and Kerberos authentication](#oracle-jdbc-driver-and-kerberos-authentication)
 <!-- END doctoc -->
-Databases that support this feature:
+
+## Overview
+
+DBeaver includes support for Kerberos authentication, enabling secure connections to your databases.
+
+![](dbeaver/images/auth_methods/Kerberos/kerberos-authentication.png)
+
+Kerberos authentication is a secure method for verifying user identities over non-secure networks. It is widely used in
+various environments, especially in database management systems, to ensure that communication between the client and
+server remains encrypted and authenticated.
+
+This guide is designed to help you configure Kerberos authentication on the client machine, where DBeaver is installed.
+It assumes that the Kerberos Key Distribution Center (KDC) and the necessary server configurations have already been
+completed.
+
+### Supported databases
+
+- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)
 - Cockroach
 - EnterpriseDB (EDB)
 - Fujitsu
-- Greenplum
+- [Greenplum](Database-driver-Greenplum)
 - HANA
-- MySQL
-- MariaDB
-- [Oracle](#oracle)
-- PostgreSQL
+- [MariaDB](Database-driver-MariaDB)
+- [MySQL](Database-driver-MySQL)
+- [Oracle](Oracle)
+- [PostgreSQL](Database-driver-PostgreSQL)
 - PrestoDB
-- PrestoSQL (Kerberos can be used with SSL from JKS)
-- Redshift
-- Teradata
+- PrestoSQL
+- [Redshift](Database-driver-Amazon-Redshift)
+- [Teradata](Database-driver-Teradata)
 - TimescaleDB
+- Trino
 - Yellowbrick
 - YugabyteDB
 
-There are a lot of ways to use Kerberos in your database authentication. On this page, you will learn a few of them. This page describes only the part that you need to do on the client machine (the one on which DBeaver is installed), and it is implied that Kerberos KDC and the necessary configuration are already done on the server.
+## Settings
 
-### Possible settings
+The table below lists the basic settings required for Kerberos authentication in DBeaver. These settings are essential
+for establishing a secure connection to your database using Kerberos, providing user identification, authentication, and
+access control.
 
-Setting|Description
----------------|-----------
-**Authentication**| 
-Username|Name of the user/role in the database
-Kerberos User|A Kerberos user represents a unique identity in a Kerberos system to which Kerberos can assign tickets to access the Kerberos-aware services.
-Realm|A Kerberos realm is the domain over which a Kerberos authentication server has the authority to authenticate a user, host, or service. A realm name is often, but not always the upper case version of the name of the DNS domain over which it presides.
-KDC Server|The hostname of your KDC server. The Kerberos Key Distribution Center (KDC) is a network service that supplies session tickets and temporary session keys to users and computers within an Active Directory domain. The KDC runs on each domain controller as part of the Active Directory Domain Services (AD DS). So the KDC hostname is the hostname of your DC.
-Password|The password of your Kerberos user.
-**Extra configuration** |
-Use keytab|Select this checkbox if you want to use a keytab file on your machine instead of entering a password.
-Use kinit|Select this checkbox if you use the kinit tool on your machine. kinit is a tool that obtains and caches an initial ticket-granting ticket for the user. If this checkbox is selected, you will only need to fill in your Kerberos username in most cases.
-Custom krb5.conf|Path to your local Kerberos configuration file.
-Debug Kerberos Connection|Select this checkbox if you want to see full Kerberos connection information in your [log files](Log-files).
+| Setting           | Description                                                                                                                                                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Username**      | Specifies the name of the user or role within the database. This is the identity under which you will connect to your database.                                                                                                       |
+| **Kerberos user** | A unique identity in the Kerberos system to which Kerberos can assign tickets, enabling access to services that are Kerberos-aware.                                                                                                   |
+| **Realm**         | The domain over which a Kerberos authentication server can authenticate users, hosts, or services. It's often the uppercase version of the DNS domain name it oversees.                                                               |
+| **KDC Server**    | The hostname of your Kerberos Key Distribution Center (KDC), which is a service that provides session tickets and keys within an Active Directory domain.                                                                             |
+| **Password**      | The password associated with your Kerberos user. This method involves directly entering your password. It's a simple, manual process suitable for environments where automated authentication methods are not preferred or available. |
 
-**Important Note** Some settings can be saved in a session cache. If you have changed the settings and it does not help to connect - restart DBeaver.
+Below are additional Kerberos authentication settings for advanced configuration:
 
+| Extra configuration           | Description                                                                                                                                                                                                                                                                                                                                                         |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Use kinit**                 | When selected, it indicates the use of the `kinit` tool on your machine, which obtains and caches an initial ticket-granting ticket. Generally, you only need to provide your Kerberos username when this option is selected. Selecting this option makes the **Password** field inactive because authentication is managed through the ticket obtained by `kinit`. |
+| **Use keytab**                | A checkbox option for those who prefer to use a keytab file instead of manually entering a password. Selecting this option also makes the **Password** field inactive because the keytab file contains encrypted keys that the Kerberos system uses for authentication.                                                                                             |
+| **Custom krb5.conf**          | Allows you to specify the path to your local Kerberos configuration file. This file contains settings that define the Kerberos realms, KDCs, and other parameters for your environment.                                                                                                                                                                             |
+| **Debug Kerberos Connection** | A checkbox that, when selected, enables the logging of detailed Kerberos connection information in your [log files](Log-files).                                                                                                                                                                                                                                  |
 
-### Using the keytab file
+> **Note**: Some settings may be stored in a session cache. If you have updated the settings and still encounter
+> connection issues, restarting DBeaver might be necessary to apply the changes effectively.
 
-A keytab is a file containing pairs of Kerberos principals and encrypted keys (which are derived from the Kerberos password). You can use a keytab file to authenticate various remote systems using Kerberos without entering a password. However, when you change your Kerberos password, you will need to recreate all your keytabs.
-Keytab files are commonly used to allow scripts to authenticate automatically using Kerberos without requiring human interaction or access to a password stored in a plain-text file. The script can then use the acquired credentials to access files stored on a remote system.
-For DBeaver, it means that when you use a keytab file, you still need to provide all of the credentials other than a password.
-You can find this setting in the "Extra configuration" section.
+### Extra configuration
 
-![](dbeaver/images/kerberos-keytab.png)
+The **Extra configuration** section within DBeaver's connection settings offers advanced options for customizing the
+Kerberos. This section allows users to specify detailed settings, such as the use of a keytab file, `kinit` commands, or
+a custom `krb5.conf`/`krb5.ini` file.
 
-### Using kinit
+#### Using the kinit
 
-kinit is a command-line/terminal tool that obtains and caches an initial ticket-granting ticket for the Kerberos user. All of the credentials are provided either in a configuration file or in a command-line interface. This means that to authenticate with kinit in DBeaver, you only need to provide a kerberos username and select this checkbox to use kinit. You can find this setting in the "Extra configuration" section.
+The `kinit` command is a utility Kerberos provides to obtain and cache an initial ticket-granting ticket (TGT).
 
-![](dbeaver/images/kerberos-kinit.png)
+In the context of using DBeaver, the `kinit` command streamlines the authentication process by obtaining and caching an
+initial ticket-granting ticket (TGT). This mechanism enables users to authenticate against Kerberos-enabled services,
+reducing the need for continuous password inputs during the session.
 
-### Using a password
+To configure Kerberos authentication using `kinit` command, follow these steps:
 
-This method is almost the same as using a keytab file, but instead of providing an encrypted file, you must manually enter a password.
+1. Make sure you have a valid Kerberos ticket-granting ticket (TGT), which can be obtained using the `kinit` command.
+   For a detailed guide, refer to the [official documentation](https://www.ibm.com/docs/en/aix/7.3?topic=k-kinit-command)
+   on `kinit` command.
+2. Specify the path to your `kinit` tool in the **Extra Configuration** section in the **Use kinit** field.
+3. Try connecting to your database. With these settings, DBeaver will use the `kinit` command for authentication.
 
-![](dbeaver/images/kerberos_password.png)
+![](dbeaver/images/auth_methods/Kerberos/kerberos-kinit-settings.png)
 
-### Extra options
+#### Using the keytab file
 
-Sometimes you may need to specify the path to the Kerberos configuration file. You can do it in the "Extra configuration" settings section.
-You can also specify the path to Kerberos credential cache file near the "Use kinit" checkbox.
+A keytab is a file containing pairs of Kerberos principals and encrypted keys derived from the Kerberos password. It
+enables authentication to various remote systems using Kerberos without entering a password.
 
-![](dbeaver/images/kerberos-config.png)
+In the context of using DBeaver, the keytab file simplifies the authentication process by requiring the user to provide
+all necessary credentials except the password.
 
-If your database Kerberos authentication requires the remote coordinator Kerberos service name, add it to the "Service" field.
-If SSL on the server is not trusted - you can check the "Use SSL from JKS" setting and manually add a path to your .jks file. A Java keystore (JKS) file is a secure file format used to hold certificate information for Java applications. SSL JKS password can be added in the "SSL JKS" field.
-For now, these settings are only available for the PrestoSQL connection.
+To configure Kerberos authentication using a keytab file, follow these steps:
 
-![](dbeaver/images/kerberos-keystore.png)
+1. Utilize the `ktutil` command-line utility to generate a keytab file. This involves adding entries for your principals
+   along with their encrypted keys. For comprehensive instructions on creating a keytab file, consult
+   the [official documentation](https://www.ibm.com/docs/en/pasc/1.1.1?topic=file-creating-kerberos-principal-keytab)
+   on creating a Kerberos keytab file. 
+2. Specify the path to your keytab file in the **Extra Configuration** section in the **Use keytab** field. 
+3. Attempt to connect to your database. DBeaver will utilize the specified keytab file for authentication.
 
-### Oracle
+![](dbeaver/images/auth_methods/Kerberos/kerberos-keytab-settings.png)
 
-Oracle JDBC driver 21 has broken Kerberos authentication, at least for most of the old configurations.  
-Use an older driver (12.x or 19.x) in order to use Kerberos authentication in Oracle.  
+##### Windows specifics
+
+On Linux and macOS, `kinit` and keytab files are supported natively. However, Windows does not support these
+functionalities natively. To enable these features, Windows users need to install additional software.
+
+A key tool for Windows users is [MIT Kerberos](https://ist.mit.edu/mit-apps/kerberos-win) for Windows. It allows the use
+of `kinit` and provides utilities for managing keytab files, bridging the gap between Windows and Kerberos
+authentication standards.
+
+#### Local Kerberos configuration file
+
+If you have a custom Kerberos configuration file (`krb5.conf`/`krb5.ini`), input the complete file path in the **Custom
+krb5.conf** field.
+
+The configuration file includes necessary configuration details such as KDCs and admin server locations for Kerberos
+realms, default values for the current Realm, and hostname to Kerberos realm mappings. If a custom configuration file path
+is provided, it is not necessary to fill in the standard authentication fields, as the configuration file contains all
+the required information.
+
+### Additional settings
+
+When configuring PrestoSQL and Trino connections, especially in environments that utilize Kerberos authentication and SSL, certain
+additional settings might be necessary for connection:
+
+| Setting              | Description                                                                                                                                                                                                                                                                                                                               |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Service name**     | Add the Kerberos service name of the remote coordinator.                                                                                                                                                                                                                                                                                  |
+| **Use SSL from JKS** | Check this setting and manually add the file path to your `.jks` file if you need an SSL certificate from a JKS file. This is useful when the server's SSL certificate is not automatically trusted. If your JKS file is password-protected, add the password to the **SSL JKS Password** field to allow database to access the keystone. |
+| **SSL JKS Password** | For additional security, the JKS file is password-protected. Add the password to the "SSL JKS" field to allow database to access the keystone.                                                                                                                                                                                            |
+
+### Troubleshooting
+
+#### Oracle JDBC driver and Kerberos authentication
+
+When configuring Kerberos authentication for Oracle databases, it is important to be aware of compatibility issues with
+certain JDBC driver versions. Specifically, Oracle JDBC driver version 21 has been known to cause issues with
+Kerberos authentication, often not working with older configurations.
+
+To ensure Kerberos authentication functions properly with Oracle databases, it is recommended to use an older version of
+the Oracle JDBC driver. Versions 12.x or 19.x are known to be compatible and should be used for Kerberos authentication.
+By selecting one of these older driver versions, you can avoid the authentication problems introduced in version 21.

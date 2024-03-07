@@ -1523,6 +1523,10 @@ Datashares
 subpartitioning
 subpartitions
 Subpartition
+KDCs
+TGT
+ktutil
+Trino
 Anonymized
 IPv
 IDE's
