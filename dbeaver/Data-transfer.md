@@ -46,6 +46,18 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](dbeaver/images/dt/dt-options-extract.png)
 
+   | Setting name               | Description                                                                                                                                |
+   |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
+   | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
+   | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
+   | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
+   | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
+   | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
+
+   > **Tip:** The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
+   the number of threads to match the number of cores in your computer for optimal performance.
+   
 4. Configure the format settings.
 
    At this stage you configure the format settings for the output file. These settings determine how the data will
@@ -53,7 +65,7 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](dbeaver/images/dt/dt-format-settings.png)
 
-   | Name                     | Description                                                                                                                                                                                                                                                             |
+   | Setting name             | Description                                                                                                                                                                                                                                                             |
    |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
    | **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
    | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
@@ -68,17 +80,17 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](dbeaver/images/dt/dt-options-output.png)
 
-> **Tip**: You can export files to a remote file system
-> via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
-> button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
-> Ultimate Edition, Team Edition, and CloudBeaver versions.
+   > **Tip**: You can export files to a remote file system
+   > via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
+   > button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
+   > Ultimate Edition, Team Edition, and CloudBeaver versions.
 
 6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
 
    ![](dbeaver/images/dt/dt-export-final.png)
 
-6. Press finish. See extraction progress. You can keep working with your database during the export process as the
+7. Press finish. See extraction progress. You can keep working with your database during the export process as the
    extraction will be performed in the background.
 
    ![](dbeaver/images/dt/dt_message-success.png)
@@ -101,9 +113,9 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](dbeaver/images/dt/dt-import-files.png)
 
-> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
-> clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
-> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+   > **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+   > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
+   > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 
 4. Set mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
@@ -113,7 +125,7 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](dbeaver/images/dt/dt-options-load.png)
 
-Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn more about the replacing method option.
+   Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn more about the replacing method option.
 
 6. Review which file(s) and to which table(s) you will import. You can also save all your settings as a task in this
    step:

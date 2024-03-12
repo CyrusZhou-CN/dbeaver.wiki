@@ -90,10 +90,10 @@ Having usability as its main goal, DBeaver offers:
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [ClickHouse](Clickhouse) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Couchbase](Couchbase)
+    * [Couchbase](Couchbase) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Database driver IBM Db2](Database-driver-IBM-Db2)
     * [Greenplum](Database-driver-Greenplum)
-    * [InfluxDB](InfluxDB)
+    * [InfluxDB](InfluxDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
     * [MongoDB](MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [MongoDB authentication](Authentication-MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

@@ -129,10 +129,10 @@
   - [Apache Hive/Spark/Impala](Apache-Hive)
   - [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [ClickHouse](Clickhouse) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Couchbase](Couchbase)
+  - [Couchbase](Couchbase) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Greenplum](Database-driver-Greenplum)
   - [IBM Db2](Database-driver-IBM-Db2)
-  - [InfluxDB](InfluxDB)
+  - [InfluxDB](InfluxDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [MariaDB](Database-driver-MariaDB)
   - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
   - [MongoDB](MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
