@@ -114,9 +114,6 @@ structure representations to suit your needs.
   > **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-- **Mikami-Tabuchi (Experimental)**: An experimental routing type that applies an algorithm for pathfinding in the
-  diagram.
-
 #### Setting Notation and Routing type
 
 To set notation or routing type in an ER Diagram:
