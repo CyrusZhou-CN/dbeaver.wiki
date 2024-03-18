@@ -167,7 +167,7 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 #### PRO version exclusive settings
 
-For users of the [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, additional
+For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, additional
 configurations are available:
 
 ![](dbeaver/images/ai/ai_smart_assistance_7.png)

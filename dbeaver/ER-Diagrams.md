@@ -91,9 +91,9 @@ structure representations to suit your needs.
   > **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
-- **Crows Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
+- **Crow's Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
   relationships between entities. More information is available
-  on [Crows Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
+  on [Crow's Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
 
   ![](dbeaver/images/ug/Crows-foot-notation-sample.png)
 
