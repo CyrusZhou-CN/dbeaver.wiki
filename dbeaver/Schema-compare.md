@@ -94,7 +94,7 @@ For example, it is possible not to show sequences, views, or external keys in th
 ![](dbeaver/images/ug/tools/schema_compare_settings_types.png)
 
 > **Tip**: You can export the results of a schema compare operation to a remote file system
-> via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
+> via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
 > button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
 > Ultimate Edition, Team Edition, and CloudBeaver versions.
 

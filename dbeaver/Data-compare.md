@@ -61,7 +61,7 @@ You can export results either by:
 1. Setting the **Export compare results to file** option found on the last page
 2. Pressing the **Preview SQL diff** button found in the compare viewer
 
-> **Tip**: You can export the results to a remote file system via [Cloud File Explorer](Cloud-File-Explorer) by using
+> **Tip**: You can export the results to a remote file system via [Cloud Storage](Cloud-Storage) by using
 > the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > available exclusively to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 

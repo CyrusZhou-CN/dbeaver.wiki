@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition),[Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
 
 <!-- START doctoc -->
 #### Table of contents

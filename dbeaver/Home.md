@@ -55,7 +55,7 @@ Having usability as its main goal, DBeaver offers:
     * [Azure AD](Authentication-Azure-AD) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Authentication MongoDB](Authentication-MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
-    * [PostgreSQL SSPI](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Oracle authentication models](Connecting-to-Oracle-databases)
     * [Authentication Salesforce](Authentication-Salesforce)
     * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -67,7 +67,7 @@ Having usability as its main goal, DBeaver offers:
       * [AWS Cloud Explorer](AWS-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Azure Cloud Explorer](Azure-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Google Cloud Explorer](Google-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Cloud File Explorer](Cloud-File-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Cloud Storage](Cloud-Storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     <!-- heading -->
     * #### Cloud settings in DBeaver
       * [Managing AWS permissions](AWS-Permissions)
@@ -104,8 +104,8 @@ Having usability as its main goal, DBeaver offers:
     * [PostgreSQL](Database-driver-PostgreSQL)
       * [Arrays](PostgreSQL-Arrays)
       * [Extensions](PostgreSQL-Extensions)
-      * [PostgreSQL Pgpass authentication](Authentication-PostgreSQL-Pgpass)
-      * [PostgreSQL SSPI authentication](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Pgpass authentication](Authentication-PostgreSQL-Pgpass)
+      * [SSPI authentication (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Redis](Redis) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Salesforce](Database-driver-Salesforce) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Salesforce authentication](Authentication-Salesforce)
@@ -230,7 +230,7 @@ Having usability as its main goal, DBeaver offers:
   * [File Search](File-Search)
 <!-- heading -->
 * ## Tasks
-  * [Task management](Task-Management) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Task management](Task-Management)
   * [Task Scheduler](Task-Scheduler) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Composite Tasks](Composite-Tasks) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 <!-- heading -->

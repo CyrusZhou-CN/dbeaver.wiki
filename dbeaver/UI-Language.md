@@ -48,6 +48,7 @@ Replace `XX` with the language code from the list below:
 | **Japanese**            | jp    |
 | **Korean**              | ko    |
 | **Portuguese (BR)**     | pt_BR |
+| **Romanian**            | ro    |
 | **Russian**             | ru    |
 | **Simplified Chinese**  | zh    |
 | **Spanish**             | es    |

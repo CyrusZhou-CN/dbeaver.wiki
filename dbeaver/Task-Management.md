@@ -1,5 +1,5 @@
-<!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [CE, EE, UE, TE] -->
+**Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -14,7 +14,6 @@
 ### Creating tasks
 The task is a saved configuration of a database tool. It can be started from the task management view or from the menu by a single click.
 You can create tasks for frequently used tools.
-Also, tasks can be [[scheduled|Task Scheduler]] for regular execution.
 
 ### Create a task from tool configuration
 You can save the tool configuration into a task and run your task later with a single click.
@@ -84,7 +83,10 @@ You can choose a project for the new task folder and add a new unique name.
 You can change the task folder for an existing task in the task Edit dialog (use button `Back`). Or you can drag your task to another task folder in the View.
 
 The task folder as a task can be deleted with the button `Delete`.
-
+<!-- PRO versions: [EE, UE, TE] start -->
 ### Scheduling tasks
 
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 You can schedule tasks for later/regular execution. See the [[Task Scheduler]] article.
+<!-- PRO versions: [EE, UE, TE] end -->

@@ -80,10 +80,10 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](dbeaver/images/dt/dt-options-output.png)
 
-   > **Tip**: You can export files to a remote file system
-   > via [Cloud File Explorer](Cloud-File-Explorer) using the **Browser remote file system**
-   > button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
-   > Ultimate Edition, Team Edition, and CloudBeaver versions.
+> **Tip**: You can export files to a remote file system
+> via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
+> button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
+> Ultimate Edition, Team Edition, and CloudBeaver versions.
 
 6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
@@ -113,9 +113,9 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](dbeaver/images/dt/dt-import-files.png)
 
-   > **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
-   > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
-   > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
+> clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
+> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 
 4. Set mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
@@ -152,7 +152,7 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
 3) In the following window, choose the file that contains the data you wish to import into the table. Select the appropriate settings described below, then click **Next**.
 
-> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
 > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 
@@ -211,7 +211,7 @@ When importing from Excel files, DBeaver provides additional features to enhance
 
    ![](dbeaver/images/dt/xml/dt-xml-input-file.png)
 
-> **Tip**: You can import files from a remote file system using the [Cloud File Explorer](Cloud-File-Explorer) by
+> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
 > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 

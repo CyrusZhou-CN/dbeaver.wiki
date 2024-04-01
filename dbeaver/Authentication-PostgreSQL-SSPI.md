@@ -9,7 +9,8 @@
 ## Overview
 
 DBeaver comes with SSPI (Security Support Provider Interface) authentication support, allowing secure access to
-[PostgreSQL](Database-driver-PostgreSQL) databases. 
+[PostgreSQL](Database-driver-PostgreSQL) databases. This authentication type enables Windows Single Sign-On (SSO),
+allowing users to authenticate using their existing Windows account credentials.
 
 ![](dbeaver/images/auth_methods/SSPI/sspi-authentication-configuration.png)
 

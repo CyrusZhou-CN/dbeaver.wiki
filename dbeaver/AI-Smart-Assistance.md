@@ -53,7 +53,7 @@ interactions.
 
 To activate the AI features in DBeaver, configure the API token:
 
-1. Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
+1. Navigate to **Window** -> **Preferences** -> **General** -> **AI**.
 
 2. Ensure the **Enable smart completion** option is activated. This option is typically enabled by default
 in the PRO versions.
@@ -149,7 +149,7 @@ service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE
 
 For specific requirements or troubleshooting, you might want to adjust some of the following settings:
 
-- Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)** to access these settings.
+- Navigate to **Window** -> **Preferences** -> **General** -> **AI** to access these settings.
 
   ![](dbeaver/images/ai/ai_smart_assistance_5.png)
 
@@ -286,7 +286,7 @@ offering a track record of your SQL queries and AI interactions.
 
 To hide the **GPT smart completion** and **AI Chat** icons in the SQL Editor:
 
-- Navigate to **Window** -> **Preferences** -> **General** -> **AI (GPT)**.
+- Navigate to **Window** -> **Preferences** -> **General** -> **AI**.
 - Deselect **Enable smart completion**.
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 For users with PRO versions wanting to permanently disable this feature:
@@ -362,12 +362,12 @@ Follow these steps to install the GPT extension in the Community version:
 
 1. Navigate to **Help** from the main menu and select **Install New Software**.
 
-2. Within the installation dialog, locate the **Work with** dropdown. Choose **DBeaver AI (GPT) integration** from the
+2. Within the installation dialog, locate the **Work with** dropdown. Choose **DBeaver AI integration** from the
    list.
 
    ![](dbeaver/images/ai/ai_smart_assistance_8.png)
 
-3. Check the box next to **AI (GPT) Support**. Click **Next** and proceed through the installation prompts.
+3. Check the box next to **AI Support**. Click **Next** and proceed through the installation prompts.
 
 4. A **Trust Artifacts** window will appear. Ensure you select all the artifacts listed and click on **Trust Selected**.
 

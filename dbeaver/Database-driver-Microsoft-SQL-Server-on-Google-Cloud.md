@@ -174,7 +174,6 @@ DBeaver provides additional features compatible with Google Cloud SQL Server, bu
 | Data Transfer      | [Data Import](Data-transfer#import-data)     |
 |                    | [Data Export](Data-transfer#export-data)     |
 | Session Management | [Session Manager](Session-Manager-Guide)     |
-| Lock Management    | Lock Manager                                    |
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |

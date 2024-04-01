@@ -42,7 +42,8 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 |                           | Amazon ElastiCache (Redis) | 
 |                           | Amazon Timestream          |
 |                           | Amazon Neptune             |
-| **Google Cloud Platform** | Microsoft SQL Server       |
+| **Google Cloud Platform** | AlloyDB for PostgreSQL     |
+|                           | Microsoft SQL Server       |
 |                           | PostgreSQL                 |
 |                           | MySQL                      |
 |                           | Spanner                    |

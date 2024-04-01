@@ -25,7 +25,7 @@ depends on (and which are not included in the standard Eclipse distribution):
 
    ![](dbeaver/images/development/eclipse/dbv_repo.png)
 
-4. Do the same for `http://eclipse-color-theme.github.io/update`.
+4. Do the same for `https://eclipse-color-theme.github.io/update` (optional).
 
 5. Restart Eclipse.
 

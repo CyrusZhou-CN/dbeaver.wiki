@@ -49,10 +49,10 @@ You can also show and hide panels by clicking the **Configure** button (![](dbea
 The  **Value Viewer** panel displays the value currently in focus and allows editing. The toolbar of the **Value Viewer**
 contains the following common buttons for all data types:
 
-| Button                                                                             | Name                   | Description                                                                                                                                                                                                     |
-|------------------------------------------------------------------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="images/ug/Apply-cell-value-button.png" style="width:19px; height:19px"/> | **Apply cell changes** | Displays the data table changes in the Value viewer.                                                                                                                                                            |
-| <img src="images/ug/Auto-apply-value-button.png" style="width:19px; height:19px"/> | **Auto-apply value**   | Enables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer. |
+| Button                                      | Name                   | Description                                                                                                                                                                                                     |
+|---------------------------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](dbeaver/images/ug/Apply-cell-value-button.png)  | **Apply cell changes** | Displays the data table changes in the Value viewer.                                                                                                                                                            |
+| ![](dbeaver/images/ug/Auto-apply-value-button.png)  | **Auto-apply value**   | Enables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer. |
 
 **Note**: This buttons does not save changes made to the database. To save the changes in the database, you need to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor).   
 

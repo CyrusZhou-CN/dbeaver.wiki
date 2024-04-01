@@ -106,7 +106,7 @@
   - [Data migration](Data-migration)
   - [Data Import and Replace](Data-Import-and-Replace)
   - [Database backup/restore](Backup-Restore) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Task management](Task-Management) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Composite tasks](Composite-Tasks) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Sending results by e-mail](Data-transfer-email) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -115,7 +115,7 @@
   - [AWS](AWS-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Azure](Azure-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Google](Google-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Cloud File Explorer](Cloud-File-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Cloud Storage](Cloud-Storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### DBeaver PRO
 - [Enterprise Edition](Enterprise-Edition)
