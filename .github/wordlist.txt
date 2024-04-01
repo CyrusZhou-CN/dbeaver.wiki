@@ -1537,3 +1537,10 @@ jsvg
 logback
 lsm
 websocket
+DOCTYPE
+appendStrategy
+includeDoctype
+replaceAll
+showHeader
+trimString
+userTableName
