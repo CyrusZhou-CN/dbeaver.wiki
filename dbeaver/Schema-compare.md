@@ -166,7 +166,11 @@ Also, generating a changelog or schema comparison can be part of the [composite 
 
 If you have a Liquibase PRO key, then you can use it with DBeaver.
 Steps you need:
-- Find and open your dbeaver.ini file. It is located in the DBeaver root directory.
+- Find and open your dbeaver.ini file.
+
+> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
 - Find -vmargs command
 - Add a new line after this command: -Dliquibase.license.key=yourKey (example: -Dliquibase.license.key=ABwwGgQU...)
 - Open DBeaver and the "Schema compare" window. The key will be checked at this step.

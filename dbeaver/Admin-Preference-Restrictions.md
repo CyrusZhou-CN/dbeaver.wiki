@@ -16,6 +16,9 @@ This guide outlines the steps for enhancing security and control in DBeaver by r
 
 For Windows, Mac, and Linux, restrictions in the `dbeaver.ini` file can be implemented, while Windows users can also leverage the Registry for additional control.
 
+> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
 Follow the appropriate steps based on your operating system and preference.
 
 ### Modifying the DBeaver configuration file

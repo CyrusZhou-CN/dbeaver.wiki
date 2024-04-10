@@ -53,8 +53,12 @@ Full drivers.xml example:
 ### Provide predefined drivers configuration
 
 In some cases you may need to provide a driver's configuration or driver `jar` files for a number of DBeaver installations automatically.  
+
 This can be done by adding a special parameter in the `dbeaver.ini` file:
 `-Ddbeaver.drivers.configuration-file=c:\some-path\dbeaver-drivers-config.xml`
+
+> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
 
 This file has the same structure as `drivers.xml` file (see above) and it will be loaded _before_ `drivers.xml`.  
 

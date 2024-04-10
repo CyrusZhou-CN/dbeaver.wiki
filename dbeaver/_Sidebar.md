@@ -137,6 +137,7 @@
   - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
   - [MongoDB](MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [MySQL](Database-driver-MySQL)
+  - [Netezza](Database-driver-Netezza)
   - [Oracle](Oracle)
   - [PostgreSQL](Database-driver-PostgreSQL)
   - [Redis](Redis) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -161,6 +162,7 @@
     - [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Firestore](Database-driver-Firestore) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Spanner](Database-driver-Google-Cloud-Spanner) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Snowflake](Snowflake)
 

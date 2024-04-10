@@ -52,7 +52,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Alt+Shift+R                | ⌃8                 | Rollback changes in current session                                          |
 | Ctrl+0                          | ⌃0                 | Select active schema for current database                                    |
 | Ctrl+9                          | ⌃9                 | Select connection for current editor                                         |
-| Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs                                                         |
+| Alt+Shift+Down/Up               | Alt+⌥+Down/Up      | Switch vertical tabs                                                         |
 
 ### Result Set
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                   |

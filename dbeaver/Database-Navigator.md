@@ -45,6 +45,7 @@ Menu item|Description
 **SQL Editor**|Opens a new SQL editor for the connection
 **Recent SQL Editor**|Opens the most recently opened SQL editor
 **Edit Connection**|Opens the Connection Configuration window that allows configuring connection settings
+**Connection view**|Adjusts the display of database objects, offering **Simple**, **Advanced**, or **Custom** views for tailored navigation.
 **View [objects]**|Opens the object in a separate viewer
 **Edit [object]**|Opens the object in a separate editor
 **Create new [object]**|Opens an editor in which you can specify properties and save the new object

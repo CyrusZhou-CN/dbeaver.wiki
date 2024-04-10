@@ -22,18 +22,29 @@ Then you can use the <kbd>Test connection</kbd> button to verify that the host a
 Please take a look at the [troubleshooting](#authorization-troubleshooting) section for more information on resolving common authorization problems.
 
 ### Setting up data transfer
-When at least one [profile](#SMTP-profile-configuration) is present, you can set up email sending. Create a regular export task, go to the <kbd>Output</kbd> page, and make sure the <kbd>Send results by email</kbd> option is enabled. By pressing the <kbd>Configure</kbd> label near it, you can specify several recipients and the subject for your mail:
+
+After configuring at least one [SMTP profile](#SMTP-profile-configuration), you are able to set up the email
+notification for data transfer. To do this, follow these steps:
+
+1. Create an [export task](Data-transfer#export-data).
+2. Navigate to the **Output** page.
+3. Ensure the **Send results by E-mail** option is checked.
+4. Click the **Configure** button to set up email details.
 
 ![](dbeaver/images/ug/data-transfer/mail-configuration.png)
 
-You also have control over the specifics of what you receive, as follows:
+Within the email configuration, define the following settings:
 
-* **Omit Empty Results**: Enable this option to prevent emails from being sent when no results are displayed.
-* **Report Task Failure**: Enable this option to receive an email alert whenever a task fails.
-* **Bypass Server Certificate Verification**: This option can be used when working with self-signed certificates and you wish to bypass the standard certificate validation process.
+| Setting                                    | Description                                                                   |
+|--------------------------------------------|-------------------------------------------------------------------------------|
+| **Send success reports**                   | Sends an email upon successful completion of a task.                          |
+| **Don't attach produced files**            | Excludes the output files from the email notification.                        |
+| **Don't send if produced files are empty** | Prevents sending an email when the output files have no data.                 |
+| **Send failure reports**                   | Notifies by email if a task encounters a failure.                             |
+| **Bypass server certificate verification** | Disables server certificate validation, useful for self-signed certificates.  |
 
-That's it. After completing the task, the specified recipients will receive an email containing the exported file in a specified format during the data transfer.
-
+Once the task runs, the recipients you configure will receive an email. The email will contain the exported file in the
+selected format if the appropriate options are enabled.
 
 ### Authorization troubleshooting
 

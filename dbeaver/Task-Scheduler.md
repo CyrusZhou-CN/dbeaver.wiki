@@ -164,8 +164,12 @@ COM-based implementation is used by default, starting from the 21.1 version of D
 If you encounter an error in Windows which contains the following text: `com.sun.jna.platform.win32.COM.COMException`,
 
 do the following:
-1. Open the file `dbeaver.ini` in the directory with your DBeaver installation
-1. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
+1. Open the file `dbeaver.ini`.
+
+   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+   > in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
+2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
 
 #### Windows Task Scheduler - Incorrect Date Format
 ##### Applicable to Legacy Scheduler

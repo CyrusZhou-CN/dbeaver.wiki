@@ -26,6 +26,9 @@ Parameters can be passed to DBeaver in one of two ways:
 <br><br>
 For both Windows and Mac, parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the file, with each parameter on its own line.
 
+> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
 ## Command line parameters
 
 ### DBeaver control

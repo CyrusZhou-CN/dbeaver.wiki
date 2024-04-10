@@ -52,4 +52,7 @@ DBeaver Ultimate | ue
 You can add the command line parameter `license <license-path>` to the DBeaver EE shortcut.
 Also, you can add this parameter to the `dbeaver.ini` config file.
 
+> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
 [Command line](Command-Line) reference.

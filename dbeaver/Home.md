@@ -94,11 +94,12 @@ Having usability as its main goal, DBeaver offers:
     * [Database driver IBM Db2](Database-driver-IBM-Db2)
     * [Greenplum](Database-driver-Greenplum)
     * [InfluxDB](InfluxDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Database driver Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
+    * [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
     * [MongoDB](MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [MongoDB authentication](Authentication-MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [MySQL](Database-driver-MySQL)
       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Netezza](Database-driver-Netezza)
     * [Oracle](Oracle)
       * [Oracle authentication models](Connecting-to-Oracle-databases)
     * [PostgreSQL](Database-driver-PostgreSQL)
@@ -133,6 +134,7 @@ Having usability as its main goal, DBeaver offers:
       * [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Firestore](Database-driver-Firestore) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Snowflake](Snowflake)
 <!-- heading -->
@@ -253,6 +255,7 @@ Having usability as its main goal, DBeaver offers:
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
   * [Certificate management](Managing-Truststore-Settings) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Configuration files](Configuration-files-in-DBeaver)
 <!-- heading -->
 * ## DBeaver editions
   * [Enterprise edition](Enterprise-Edition)

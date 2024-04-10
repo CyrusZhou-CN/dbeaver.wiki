@@ -5,12 +5,16 @@ It usually happens because the driver is not compliant with the JDBC API specifi
 
 To understand what is going on inside the driver, you can enable JDBC tracing:
 
-1. Find `dbeaver.ini` file (it is located in the same folder where DBeaver is installed)
-1. Add line `-Ddbeaver.jdbc.trace=true` in the end of `dbeaver.ini`
-1. Restart DBeaver
-1. Connect to your database and browse the metadata in the database navigator/object editors.
-1. In DBeaver [[Workspace|Workspace-Location]] go to `.metadata` folder
-1. File `jdbc-api-trace.log` contains all JDBC API invocations and all queries with results.
+1. Find `dbeaver.ini` file.
+
+   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+   > in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+
+2. Add line `-Ddbeaver.jdbc.trace=true` in the end of `dbeaver.ini`.
+3. Restart DBeaver.
+4. Connect to your database and browse the metadata in the database navigator/object editors.
+5. In DBeaver [[Workspace|Workspace-Location]] go to `.metadata` folder.
+6. File `jdbc-api-trace.log` contains all JDBC API invocations and all queries with results.
 
 Analyzing contents of `jdbc-api-trace.log` you can understand what is wrong with the metadata. Attach the piece of the trace file in the GitHub ticket if you think that something is wrong on DBeaver's side.
 

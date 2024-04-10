@@ -26,7 +26,10 @@ directly through the interface. If this occurs, please proceed to modify the con
 
 #### Changing interface language in configuration file
 
-1. Locate the `dbeaver.ini` file within the DBeaver installation directory.
+1. Locate the `dbeaver.ini` file.
+
+   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+   > in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
 
 2. Using a text editor, open this file to make changes.
 
