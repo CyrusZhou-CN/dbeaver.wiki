@@ -1,4 +1,4 @@
-<!-- META products: [EE, UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -8,7 +8,7 @@
 - [ERD](#erd)
 <!-- END doctoc -->
 
-**Note**: This driver is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 ### Overview 
 
 [[AWS Keyspaces|https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html]] is a key-value database based on [[Apache Cassandra|Cassandra]].  

@@ -5,6 +5,7 @@
 - [Log files](#log-files)
 - [Java fatal logs](#java-fatal-logs)
 - [Log files for Team Edition](#log-files-for-team-edition)
+- [Gathering log files for error reporting](#gathering-log-files-for-error-reporting)
 <!-- END doctoc -->
 
 
@@ -36,9 +37,6 @@ Two typical places to find emergency logs:
 - `<install-path>/configuration`
 - `${HOME}/.eclipse/org.jkiss.dbeaver.product_<dbeaver-version>`
 
-If you are reporting an error, please attach the applicable part of the log - not the complete file.  
-Logs are very useful. Many errors cannot be reproduced and fixed without a full error stacktrace (all the details).
-
 ### Java fatal logs
 
 On the rare occasion that the DBeaver process dies, it does not leave any valuable logs. This is caused by a Java VM crash.  
@@ -54,3 +52,12 @@ Log files usually reside in the [[workspace|Workspace-Location]]/team-workspace/
 - In Linux just type `cd $XDG_DATA_HOME/DBeaverData/team-workspace/.metadata`
 - In MacOS open path `~/Library/DBeaverData/team-workspace/.metadata` in Finder.
   - To view hidden folders press <kbd>Cmd+Shift+.</kbd> in the folder view.
+
+### Gathering log files for error reporting
+
+When encountering an issue with DBeaver, providing log files is essential for diagnosis. To gather the logs:
+
+1. Navigate to **Help -> Collect Diagnostic info**.
+2. Select the folder to save the collected log information.
+
+> **Important**: Diagnostic info may contain sensitive information. Be cautious when sharing it with third parties.

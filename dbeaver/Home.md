@@ -271,7 +271,7 @@ Having usability as its main goal, DBeaver offers:
     * [Creating Indexes](Creating-Indexes)
     * [Implementing constraints](Implementing-Constraints)
     * [Utilizing foreign keys](Utilizing-Foreign-Keys)
-  * [How to create sample database](Sample-Database)
+  * [How to create a sample database](Sample-Database)
   * [How to work with database Partitions](How-to-work-with-database-Partitions)
 <!-- heading -->
 * ## Support and development
@@ -283,6 +283,7 @@ Having usability as its main goal, DBeaver offers:
     * [Admin preference restrictions](Admin-Preference-Restrictions)
     * [Admin variables](Admin-Variables)
   * ### [Command line](Command-Line)
+  * ### [Session manager](Session-Manager-Guide)
 <!-- heading -->
   * ### Troubleshooting in DBeaver
     * [Error Log](Log-files)

@@ -30,10 +30,12 @@ database search, and other cloud-specific settings.
 
 The **Cloud Explorer** allows you to easily connect with and manage various databases. Here is the list of databases it supports:
 
+
 | Providers                 | Databases                  |
 |---------------------------|----------------------------|
 | **Amazon Web Services**   | PostgreSQL                 | 
 |                           | MySQL                      | 
+|                           | Oracle                     | 
 |                           | Amazon Redshift            | 
 |                           | Amazon Athena              | 
 |                           | Amazon DocumentDB          | 
@@ -47,9 +49,10 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 |                           | PostgreSQL                 |
 |                           | MySQL                      |
 |                           | Spanner                    |
+|                           | Firestore                  |
 |                           | BigQuery                   |
 |                           | Bigtable                   |
-| **Microsoft Azure**       | Microsoft SQL Server       | 
+| **Microsoft Entra ID**    | Microsoft SQL Server       | 
 |                           | PostgreSQL                 |
 |                           | MySQL                      |
 |                           | CosmosDB (MongoDB)         |
