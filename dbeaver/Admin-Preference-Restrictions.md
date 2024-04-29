@@ -48,11 +48,12 @@ DBeaver configuration file.
 
 ##### General system restrictions
 
-| Registry key/Variable Name         | Type              | Default value | Allowed values          | Description                                                                |
-|------------------------------------|-------------------|---------------|-------------------------|----------------------------------------------------------------------------|
-| `policy.data.export.disabled`      | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                           |
-| `policy.software.install.disabled` | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace. |
-| `policy.software.update.disabled`  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                             |
+| Registry key/Variable Name                | Type              | Default value | Allowed values          | Description                                                                  |
+|-------------------------------------------|-------------------|---------------|-------------------------|------------------------------------------------------------------------------|
+| `policy.data.export.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                             |
+| `policy.software.install.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.   |
+| `policy.software.update.disabled`         | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                               |
+| `connection.credentials.save.restricted`  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles.  |
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 ##### Master password policy settings

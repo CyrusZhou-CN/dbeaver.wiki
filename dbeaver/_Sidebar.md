@@ -3,8 +3,12 @@
 #### DBeaver Desktop Documentation
 
 #### General User Guide
-- [Installation](Installation)
-- [Application Window Overview](Application-Window-Overview)
+- [Getting started](Getting-started)
+  - [Installation](Installation)
+  - [How to import license](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Application window overview](Application-Window-Overview)
+  - [Basic operations in DBeaver](Basic-operations-with-DBeaver)
+
 - Views
   - [Database Navigator](Database-Navigator)
     - [Filter Database Objects](Filter-Database-Objects)
@@ -63,7 +67,7 @@
 - [Dashboards, DB monitoring](Dashboards)
 - Projects
   - [Project security](Project-security) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Team work (Git)](Project-team-work) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Team work (Git)](Project-team-work)
 - [Managing Master password](Managing-Master-Password) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Security in PRO products](Security-in-DBeaver-PRO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Certificate Management](Managing-Truststore-Settings) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -128,7 +132,7 @@
 - Classic
   - [Apache Hive/Spark/Impala](Apache-Hive)
   - [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [ClickHouse](Clickhouse) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [ClickHouse](Clickhouse)
   - [Couchbase](Couchbase) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Greenplum](Database-driver-Greenplum)
   - [IBM Db2](Database-driver-IBM-Db2)
@@ -146,11 +150,11 @@
   - [Teradata](Database-driver-Teradata)
 - Cloud
   - AWS
-    - [Athena](Database-driver-Amazon-Athena) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Athena](Database-driver-Amazon-Athena)
     - [DocumentDB](AWS-DocumentDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [DynamoDB](AWS-DynamoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Keyspaces](AWS-Keyspaces) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    - [Redshift](Database-driver-Amazon-Redshift) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Redshift](Database-driver-Amazon-Redshift)
     - [Timestream](Database-driver-Amazon-Timestream) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - Azure
     - [CosmosDB](Database-driver-CosmosDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

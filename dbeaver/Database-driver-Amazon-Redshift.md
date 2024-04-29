@@ -1,5 +1,4 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -182,19 +181,19 @@ various Redshift metadata types, allowing you to interact with a wide variety of
 
 DBeaver provides additional features compatible with Redshift, but not exclusive to it:
 
-| Category           | Feature                                                                  |
-|--------------------|--------------------------------------------------------------------------|
-| Data Transfer      | [Data Import](Data-transfer#import-data)                              |
-|                    | [Data Export](Data-transfer#export-data)                              |
-| Data Visualization | [ERD Guide](ER-Diagrams)                                              |
-|                    | [Query Execution plan](Query-Execution-Plan)                          |
+| Category           | Feature                                            |
+|--------------------|----------------------------------------------------|
+| Data Transfer      | [Data Import](Data-transfer#import-data)        |
+|                    | [Data Export](Data-transfer#export-data)        |
+| Data Visualization | [ERD Guide](ER-Diagrams)                        |
+|                    | [Query Execution plan](Query-Execution-Plan)    |
+| Session Management | [Session Manager](Session-Manager-Guide)        | 
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 Features in PRO versions:
 
 | Category           | Feature                                                    |
 |--------------------|------------------------------------------------------------|
-| Session Management | [Session Manager](Session-Manager-Guide)                | 
 | Schema Management  | [Schema Compare](Schema-compare)                        |
 | Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
 <!-- PRO versions: [LE, EE, UE, TE] end -->

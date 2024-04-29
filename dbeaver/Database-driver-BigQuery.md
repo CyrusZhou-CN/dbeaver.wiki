@@ -120,3 +120,5 @@ DBeaver provides additional features compatible with BigQuery, but not exclusive
 | Schema Management | [Schema Compare](Schema-compare)                        |
 |                   | [ERD Guide](ER-Diagrams)                                |
 | Data Generation   | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
+| Query insights    | [Result details](Panels#result-details-panel)           |
+

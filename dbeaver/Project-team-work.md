@@ -1,124 +1,137 @@
-<!-- META products: [LE, EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
-**Tip**: For Git functionality specific to the Team Edition, please refer to
-[Team Edition Git documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/).
+<!-- META products: [CE, LE, EE, UE] -->
+**Note**: This feature is available in Community, [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only. For Git functionality specific to the Team Edition, please refer to
+[Team Edition Git documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/). For users of the Community
+edition to access **Git** feature, first [install the required extension](#installing-the-git-extension).
 
 <!-- START doctoc -->
 #### Table of contents
-- [Create Repository](#create-repository)
-  - [Share Existing Project](#share-existing-project)
-  - [Cloning existing repositories](#cloning-existing-repositories)
-  - [Work with Project](#work-with-project)
-- [Pulling New Changes from Upstream Branch](#pulling-new-changes-from-upstream-branch)
+- [Overview](#overview)
+- [Create and share a Project repository](#create-and-share-a-project-repository)
+- [Cloning Existing Repositories](#cloning-existing-repositories)
+- [Updating remote repository with changes](#updating-remote-repository-with-changes)
+- [Pulling new changes from remote branch](#pulling-new-changes-from-remote-branch)
+- [Installing the Git extension](#installing-the-git-extension)
 <!-- END doctoc -->
 
-DBeaver is fully integrated with the Git team work/version control system.
-You can keep your project configuration, scripts, diagrams, bookmarks and other artifacts in a Git repository.
+### Overview
 
-This extension is included in the EE version. It can also be installed manually to the CE version.
+DBeaver supports full integration with Git, a version control system. This integration allows users to maintain project
+configurations, scripts, diagrams, bookmarks, and other artifacts in a Git repository. It facilitates project management
+by enabling version control and collaboration within DBeaver.
 
-Marketplace URL:https://marketplace.eclipse.org/content/dbeaver-git-support
+In this guide, we will cover the foundational Git operations in DBeaver, such as creating and cloning repositories,
+committing changes, and pulling updates.
 
-P2 repository URL:https://dbeaver.io/update/git/latest/
-### Create Repository
-#### Share Existing Project
-This includes three main steps:
-1) creating a local git repository
-2) creating a remote git repository
-3) sharing your project
+DBeaver's Git support is built on the Eclipse platform. For advanced Git functionalities like branching, and merging
+conflicts, refer to the [Eclipse EGit documentation](https://github.com/eclipse-egit/egit/wiki/User-Guide).
 
-Here is how to do these steps in detail:
+>  **Important**: DBeaver's Git integration is designed to work only with GitHub.
 
-1. Open **Projects tab**, then choose the Project that you need to share and choose `Team - Share project` from the context menu:
+### Create and share a Project repository
 
-![image](https://user-images.githubusercontent.com/31996417/106870275-f93aff00-66e1-11eb-9a78-08cf2b3305a4.png)
+To share an existing project, follow these steps:
 
-2. Create a new local repository or choose an existing one:
+1. Navigate to the **Projects tab**, select the project you want to share, and choose **Team -> Share project** from the
+   context menu.
 
-![image](https://user-images.githubusercontent.com/31996417/106871019-d4935700-66e2-11eb-8fce-1fae7b5de90c.png)
+   ![](dbeaver/images/ug/git/share-project.png)
 
-3. Create a new GitHub repository. Make sure to pay attention to the security. The repository should not be **public** as there are credentials to the databases you are working with. Here you fill in the `Repository name`, `Description`, `Accessibility` and click **Create repository**: 
+2. Create a new local repository.
 
-![image](https://user-images.githubusercontent.com/49681450/189151679-b963497e-5277-4444-bbe8-37fabd06076d.png)
+3. On the repository page on GitHub copy the repository URL/SSH.
 
-4. Then, on the page of the repository at GitHub, click on the **Code** button and copy the URL:
-![image](https://user-images.githubusercontent.com/49681450/189152796-cad7251a-5684-48b9-919c-5d25cb8c26c3.png)
+   > **Tip**: For more details on creating GitHub repository you can refer to the
+   > official [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
+4. Generate a GitHub **access token** in **Settings -> Developer Settings -> Personal access tokens -> Tokens
+   (classic) -> Generate new token (classic)**. Select all options in the `‘repo’` section and `‘read:org’`
+   under `admin:org`.
 
-5. Paste the URL of the GitHub repository on DBeaver's side. You have to specify the GitHub `User` and `Password`. You have to use your GitHub username. However, instead of a password you have to specify the GitHub **access token**. We also recommend ticking `Store in Secure Store` in DBeaver below:
+   > **Important**: DBeaver supports all types of Git tokens, including fine-grained and Personal access tokens (classic).
 
-![image](https://user-images.githubusercontent.com/49681450/189149843-ca95761f-cac9-4de9-aa9f-6f2520a225ac.png)
+5. In DBeaver, right-click the project node and choose **Team -> Commit…** or use the shortcut <kbd>Ctrl+#</kbd>. Stage
+   the files you wish to include in the commit by clicking **Add**. Enter a clear and concise commit message, then click
+   **Commit** to finalize your changes.
 
-6. The GitHub access token is located at `Settings/Developer Settings/Personal access tokens`. You need to generate the new one and tick some options: all from the `‘repo’` section (`repo:status`, `repo_deployment`, etc.). You should also tick `‘read:org’` in section `admin:org`. You will see the **only once** token:
+   ![](dbeaver/images/ug/git/commit-changes.png)
 
-![image](https://user-images.githubusercontent.com/49681450/189156244-99b0327c-e883-40e8-86c0-da167a852273.png)
+6. Use the **Push HEAD** button and paste the GitHub repository URL/SSH and provide your GitHub **User** and **access
+   token** as the **Password**.
 
-7. When you click **Finish** on the Source Git Repository form, you will have to generate a password for all the secure data in DBeaver. You must remember this password.
+   ![](dbeaver/images/ug/git/push-master.png)
 
+7. Push changes to the remote repository by using the **Push** button.
 
-8. Commit the project by right-clicking the project node and selecting `Team - Commit…` or `Ctrl+#` from the context menu. Enter a commit message (the first line should be headline-like, as it will appear in the history view) and hit the **Commit** button. If the commit was successful, the question icons will have turned into repository icons:
+### Cloning Existing Repositories
 
-![image](https://user-images.githubusercontent.com/31996417/106871822-b548f980-66e3-11eb-9a00-1ddc4329c29e.png)
+To clone an existing repository, ensure you have a GitHub account and follow these steps:
 
-9. Then push changes to a remote repository using **Push HEAD** button:
+1. Click on **Create Project from Git** ![](dbeaver/images/ug/git/create-project-from-git-button.png) at the **Projects** Tab or
+   navigate through **File -> Git -> Create Project from Git** in the [Main menu](Application-Window-Overview#menu-bar).
 
-You can learn more [here](https://wiki.eclipse.org/EGit/User_Guide#GitHub_Tutorial)
+2. Obtain the remote repository's URL from its GitHub page by clicking the **Code** button and copying the URL/SSH.
 
-#### Cloning existing repositories
+3. Generate a GitHub **access token** in **Settings -> Developer Settings -> Personal access tokens -> Tokens
+   (classic) -> Generate new token (classic)**. Select all options in the `‘repo’` section and `‘read:org’`
+   under `admin:org`.
 
+4. In the wizard, enter the remote repository location. Use your GitHub **User** (it is commonly `git`) and
+   **access token** instead of a **Password**. 
 
-You need to have a GitHub account.
+5. Choose which branches to clone from the remote repository.
 
-1. Choose **Create Project from Git** button at **Projects** Tab or `File - Git - Create Project` in the Main menu:
+6. Define the local file system location for the repository storage and set initial configurations.
 
-![image](https://user-images.githubusercontent.com/31996417/122201593-da752200-cea4-11eb-9175-e131e3fb45e4.png)
+7. Select the desired wizard type for the project setup and complete the cloning process. The project will now be
+   visible in the [Project Explorer](Project-Explorer).
 
-2. On the first page of the wizard, enter the location of the remote repository. Make sure the repository's owner has given you access to it. Here you have to specify the GitHub `User` and `Password`. You have to use your GitHub username, but instead of a password, you specify the GitHub **access token**. We also recommend ticking `Store in the Secure Store` in DBeaver below: 
+### Updating remote repository with changes
 
-![image](https://user-images.githubusercontent.com/31996417/106876474-c9dbc080-66e8-11eb-9db2-b152ebaaf9a4.png)
+After making changes to your project, such as creating, deleting, or modifying connections, scripts, or ERDs, follow
+these steps to update your remote repository:
 
-3. The remote repository's location comes from the repository's page at GitHub. Click on the **Code** button and copy the URL:
+1. Right-click on the project in the **Projects** tab and select **Team -> Commit** to open the commit interface.
 
-![image](https://user-images.githubusercontent.com/49681450/189152796-cad7251a-5684-48b9-919c-5d25cb8c26c3.png)
+   ![](dbeaver/images/ug/git/commit-changes.png)
 
-4.  The GitHub access token is located at `Settings/Developer Settings/Personal access tokens`. You need to generate the new one and tick some options. Please, tick all from `‘repo’` section (`repo:status`, `repo_deployment`, etc.). You should also tick `‘read:org’` in the `admin:org` section. You will see the **only once** token:
+2. In the **Git Staging** tab at the bottom, you will see **Unstaged Changes**. Use the **Add Selected files to the
+   index** ![](dbeaver/images/ug/git/add-selected-files-to-the-index-button.png) or **Add all files to the index ** ![](dbeaver/images/ug/git/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
+   commit message and then execute the commit using the **Commit** button or <kbd>Ctrl+Enter</kbd>. The commit will then
+   be visible in the **History** tab (**Window -> Show view -> Other -> Version Control(Team) -> History**).
 
-![image](https://user-images.githubusercontent.com/49681450/189156244-99b0327c-e883-40e8-86c0-da167a852273.png)
+3. To push your commit to the remote repository, you can use the **Commit and Push** button. Alternatively, to push
+   changes manually, navigate through the project's context menu (**Team -> Remote -> Push**) or from the **History** tab by
+   right-clicking on the desired commit and selecting **Push commit**. This updates your git repository with the new
+   changes.
 
+### Pulling new changes from remote branch
 
-5. On the next page, choose which branches should be cloned from the remote repository:
+To incorporate new changes from the remote branch into your local project, follow these steps:
 
-![image](https://user-images.githubusercontent.com/31996417/106876529-d7914600-66e8-11eb-900d-267769a535b7.png)
+1. Right-click on the project in the **Project** tab and select **Team -> Pull**. Alternatively, if you are in the Git
+   Repositories view, you can right-click on the repository and select **Pull**. This action fetches and merges any new
+   changes from the branch your local repository is tracking into your current branch.
 
-6. On the next page in DBeaver define where you want to store the repository on the local file system and define some initial settings:
+2. If you have not made any local changes, or if you wish to discard your local changes and synchronize with the
+   remote branch, you can use the **Team -> Reset** command. This will reset your local repository to the state of the
+   remote repository, discarding any local changes that have not been committed.
 
-![image](https://user-images.githubusercontent.com/31996417/106876376-ae70b580-66e8-11eb-945b-269954600385.png)
+This process ensures your project is up to date with the latest changes from the remote branch, facilitating
+collaboration and avoiding potential merge conflicts.
 
-7. Choose the type of wizard you want to use and then finish the repository cloning. The project should now appear in the Navigator/Project Explorer:
+### Installing the Git extension
 
-![image](https://user-images.githubusercontent.com/31996417/122201831-1dcf9080-cea5-11eb-8adb-d0e527fe352c.png)
+Community Edition users can manually install the Git extension by following these steps:
 
-More information can be found [here](https://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories)
+1. **Via Eclipse Marketplace:**
+   - Visit the Eclipse Marketplace [URL](https://marketplace.eclipse.org/content/dbeaver-git-support)
+   - Follow the instructions to install the Git support extension directly through your DBeaver installation.
 
-#### Work with Project
+2. **Via P2 Repository:**
+   - Open DBeaver, and navigate to **Help -> Install New Software**.
+   - Enter the P2 repository [URL](https://dbeaver.io/update/git/latest/) in the **Work with** field.
+   - Select the Git extension from the list of available software and follow the on-screen instructions to complete the
+     installation.
 
-If some changes were made, e.g., Connection, Script or ERD was created, deleted or changed and you want to update your remote repository, you should:
-
-1. Go to the Context menu of the project (**Projects** tab) and choose `Team - Commit`:
-
-![image](https://user-images.githubusercontent.com/31996417/122196400-e3172980-ce9f-11eb-9f37-a8f226e3cfc6.png)
-
-2. **Git Staging** tab is opened at the bottom of the screen. **Unstaged Changes** are shown here. Add needed changes to the index using **Add Selected files to the index** or **Add all files to the index** button (highlighted at the picture), input commit message and then Commit changes (**Commit** button or `Ctrl+Enter`). Commit appears on the History tab (Main menu: `Window - Show view - Other - Version Control(Team) - History`): 
-
-![image](https://user-images.githubusercontent.com/31996417/122196920-5caf1780-cea0-11eb-849b-b81b010078b0.png)
-
-3. The `Commit and Push` button can also be used. In case you need to Push changes, it can be done from the Project context menu (`Team - Remote - Push`) or from the **History** tab if all commits do not need to be pushed (right click at needed commit - Push commit). The changes will appear in your git repository.
-
-More information can be found [here](https://wiki.eclipse.org/EGit/User_Guide#Committing_Changes)
-
-### Pulling New Changes from Upstream Branch
-
-Right-click on a project in the **Project** Tab and select `Team - Pull` or right-click on a repository in the Git Repositories view and select **Pull** to pull new changes from the upstream branch that your local branch is tracking. 
-
-If no local change was made or you want to discard your local changes, use `Team - Reset`
-
+After installation, restart DBeaver for the changes to take effect, and you will have access to Git functionality within
+your DBeaver environment.

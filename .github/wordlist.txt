@@ -1579,6 +1579,8 @@ jsvg
 logback
 lsm
 websocket
+ERDs
+VCS
 LRU
 hyperloglogs
 leaderboards
@@ -1600,3 +1602,4 @@ showHeader
 trimString
 userTableName
 decrypting
+Entra

@@ -19,10 +19,11 @@ Having usability as its main goal, DBeaver offers:
 <!-- heading -->
 # Table of contents
 <!-- heading -->
-* ## Getting started
+* ## [Getting started](Getting-started)
   * [Installation guide](Installation)
-  * [Application window overview](Application-Window-Overview)
   * [How to import license](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Application window overview](Application-Window-Overview)
+  * [Basic operations](Basic-operations-with-DBeaver)
 
 <!-- heading -->
 * ## Configure connection
@@ -89,7 +90,7 @@ Having usability as its main goal, DBeaver offers:
   * ### Classic
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [ClickHouse](Clickhouse) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [ClickHouse](Clickhouse)
     * [Couchbase](Couchbase) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Database driver IBM Db2](Database-driver-IBM-Db2)
     * [Greenplum](Database-driver-Greenplum)
@@ -116,11 +117,11 @@ Having usability as its main goal, DBeaver offers:
   * ### Cloud
   <!-- heading -->
     * AWS
-      * [Athena](Database-driver-Amazon-Athena) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Athena](Database-driver-Amazon-Athena)
       * [DocumentDB](AWS-DocumentDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [DynamoDB](AWS-DynamoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Keyspaces](AWS-Keyspaces) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Redshift](Database-driver-Amazon-Redshift) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Redshift](Database-driver-Amazon-Redshift)
       * [Timestream](Database-driver-Amazon-Timestream) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       <!-- heading -->
     * Azure
@@ -237,7 +238,7 @@ Having usability as its main goal, DBeaver offers:
   * [Composite Tasks](Composite-Tasks) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 <!-- heading -->
 * ## Integrated tools
-  * [GIT integration](Project-team-work) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [GIT integration](Project-team-work)
   * [Tableau integration](Tableau-integration-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Database debugger (PostgreSQL)](PGDebugger)
   * [Optional extensions](Optional-extensions)

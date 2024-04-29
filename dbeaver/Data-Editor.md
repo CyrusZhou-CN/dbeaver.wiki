@@ -48,14 +48,17 @@ The left side bar contains the following tabs:
 ### Right side bar
 The right side bar contains the following tabs (see the [Panels](Panels) for more information):
 
- Button                               | Name           | Description                                                     
---------------------------------------|----------------|-----------------------------------------------------------------
- ![](dbeaver/images/ug/Panels-button.png)     | **Panels**     | Opens panels on the right side of the Data Editor.              
- ![](dbeaver/images/ug/Calc-button.png)       | **Calc**       | Opens the result cells calculation panel (SUM, MAX, AVG, etc.). 
- ![](dbeaver/images/ug/Grouping-button.png)   | **Grouping**   | Opens grouping panel window tools.                              
- ![](dbeaver/images/ug/Metadata-button.png)   | **Metadata**   | Opens Metadata panel.                                           
- ![](dbeaver/images/ug/References-button.png) | **References** | Opens References panel.                                         
- ![](dbeaver/images/ug/Value-button.png)      | **Value**      | Opens Value Viewer.                                             
+| Button                                   | Name               | Description                                                           |
+|------------------------------------------|--------------------|-----------------------------------------------------------------------|
+| ![](dbeaver/images/ug/Panels-button.png)         | **Panels**         | Opens panels on the right side of the Data Editor.                    |
+| ![](dbeaver/images/ug/Calc-button.png)           | **Calc**           | Opens the result cells calculation panel (`SUM`, `MAX`, `AVG`, etc.). |
+| ![](dbeaver/images/ug/Grouping-button.png)       | **Grouping**       | Opens grouping panel window tools.                                    |
+| ![](dbeaver/images/ug/Metadata-button.png)       | **Metadata**       | Opens Metadata panel.                                                 |
+| ![](dbeaver/images/ug/References-button.png)     | **References**     | Opens References panel.                                               |
+| ![](dbeaver/images/ug/Value-button.png)          | **Value**          | Opens Value Viewer.                                                   |
+| ![](dbeaver/images/ug/Result-details-button.png) | **Result details** | Opens Result Details panel.                                           |
+
+> **Note**: The **Result Details** panel is only compatible with certain databases, including [BigQuery](Database-driver-BigQuery).
 
 ### Bottom toolbar
 The bottom toolbar provides the following buttons:

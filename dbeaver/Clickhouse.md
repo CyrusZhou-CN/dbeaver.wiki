@@ -1,5 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [CE, LE, EE, UE, TE] -->
 
 <!-- START doctoc -->
 #### Table of contents
@@ -104,7 +103,7 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration).
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration). <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ### Powering ClickHouse with DBeaver
 
@@ -134,13 +133,13 @@ Beyond regular SQL operations, DBeaver provides a range of ClickHouse-specific c
 
 Additional features compatible with ClickHouse, but not exclusive to it:
 
-| Category             | Feature                                                           |
-|----------------------|-------------------------------------------------------------------|
-| Data Transfer        | [Data Import](Data-transfer#import-data)                       |
-|                      | [Data Export](Data-transfer#export-data)                       |
-| Schema Management    | [Schema Compare ](Schema-compare)                              |
-| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation-in-DBeaver) |
-| Data Visualization   | [Query Execution plan](Query-Execution-Plan)                   |
+| Category             | Feature                                                                        |
+|----------------------|--------------------------------------------------------------------------------|
+| Data Transfer        | [Data Import](Data-transfer#import-data)                                    |
+|                      | [Data Export](Data-transfer#export-data)                                    |
+| Schema Management    | [Schema Compare ](Schema-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>                              |
+| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> |
+| Data Visualization   | [Query Execution plan](Query-Execution-Plan) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>                               |
 
 > **Note**: As a column-oriented database management system, ClickHouse does not include support for referential
 > integrity, such as foreign keys. This particular limitation means that Entity-Relationship (ER) diagrams, which are
