@@ -43,7 +43,7 @@ depending on which editor is active in the workspace. Only enabled buttons apply
 or editor.
 
 > **Tip**: The toolbar can be customized. For more information, please
-> consult [our customization guide](Toolbar-Customization#top-toolbar).
+> consult [our customization guide](Toolbar-Customization#top-toolbar-customization).
 
 ## Shortcut Bar
 

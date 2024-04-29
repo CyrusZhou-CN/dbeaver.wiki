@@ -44,10 +44,8 @@ Refer to these resources for comprehensive support in your database operations.
 - **[Database Navigator](Database-Navigator)**
   <br>Navigate through your database schemas and objects with ease.
 
-
 - **[Data Editor and Viewer](Data-Editor)**
   <br>Manage and manipulate your data directly within DBeaver.
-
 
 - **[Database objects](Database-Object-Editor)**
   <br>Create, modify, and manage your database objects.
@@ -55,22 +53,17 @@ Refer to these resources for comprehensive support in your database operations.
 - **[Run queries](SQL-Execution)**
   <br>Start executing your SQL queries and scripts.
 
-
 - **[Create tables](New-Table-Creation)**
   <br>Define and create new tables within your database.
-
 
 - **[Database diagrams](ER-Diagrams)**
   <br>Visualize and design your database structure.
 
-
 - **[Schema comparison](Schema-compare) and [Migration](Data-migration)**
   <br>Compare and synchronize database schemas.
 
-
 - **[Export and Import](Data-transfer)**
   <br>Move data and objects in and out of your database.
-
 
 - **[Backup and Restore databases](Backup-Restore)**
   <br>Protect and recover your database data efficiently.
@@ -82,14 +75,11 @@ Here are some resources for additional support and information:
 - **[DBeaver Blog](https://dbeaver.com/blog/)**
   <br>Read about the latest developments, features, and insights from the DBeaver team on our official blog.
 
-
 - **[YouTube channel](https://www.youtube.com/channel/UC-yOjsQLSaJVEghg6UB3N7A)**
   <br>Watch tutorials, feature overviews, and other helpful videos to get the most out of DBeaver.
 
-
 - **[Twitter updates](https://twitter.com/dbeaver_news)**
   <br>Follow DBeaver on Twitter for the latest news, updates, and tips.
-
 
 - **[Edition comparison](https://dbeaver.com/edition/)**
   <br>Compare different DBeaver editions to find the one that fits your needs the best.

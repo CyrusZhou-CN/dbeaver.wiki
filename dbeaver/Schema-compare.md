@@ -169,7 +169,7 @@ Steps you need:
 - Find and open your dbeaver.ini file.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
 
 - Find -vmargs command
 - Add a new line after this command: -Dliquibase.license.key=yourKey (example: -Dliquibase.license.key=ABwwGgQU...)
