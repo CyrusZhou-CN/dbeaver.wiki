@@ -16,16 +16,16 @@ Having usability as its main goal, DBeaver offers:
 - Capability to work with various extensions for integration with Excel, Git, and others.
 - Great number of features 
 - Multiplatform support
-<!-- heading -->
-# Table of contents
-<!-- heading -->
-* ## [Getting started](Getting-started)
-  * [Installation guide](Installation)
-  * [How to import license](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * [Application window overview](Application-Window-Overview)
-  * [Basic operations](Basic-operations-with-DBeaver)
 
-<!-- heading -->
+# Table of contents
+
+* [Getting started](Getting-started)
+* [Installation guide](Installation)
+* [How to import license](How-to-Import-License)
+* [Application window overview](Application-Window-Overview)
+* [Basic operations](Basic-operations-with-DBeaver)
+
+
 * ## Configure connection
   * [Guide to creating database connections](Create-Connection)
   * [Disconnecting from database](Disconnect-from-Database)
@@ -37,46 +37,46 @@ Having usability as its main goal, DBeaver offers:
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
   * [Managing Master password](Managing-Master-Password) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  <!-- heading -->
+  
   * ### Network configuration settings
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
     * [Proxy configuration](Proxy-configuration)
     * [Kubernetes configuration](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    <!-- heading -->
+    
     * #### System operations and security
       * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
       * [Changing current user password](Change-current-user-password)
-      <!-- heading -->
+      
   * ### Databases authentication models
     * [Authentication models overview](Database-authentication-models)
     * [Database native](Authentication-Database-Native)
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Azure AD](Authentication-Azure-AD) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Authentication MongoDB](Authentication-MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Authentication MongoDB](Authentication-MongoDB)
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
     * [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Oracle authentication models](Connecting-to-Oracle-databases)
     * [Authentication Salesforce](Authentication-Salesforce)
     * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    <!-- heading -->
+    
   * ### Cloud databases configuration
-    <!-- heading -->
+    
     * #### Cloud Explorer tools
       * [Cloud Explorer overview](Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [AWS Cloud Explorer](AWS-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Azure Cloud Explorer](Azure-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Google Cloud Explorer](Google-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [AWS Cloud Explorer](AWS-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Azure Cloud Explorer](Azure-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Google Cloud Explorer](Google-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Cloud Storage](Cloud-Storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    <!-- heading -->
+    
     * #### Cloud settings in DBeaver
-      * [Managing AWS permissions](AWS-Permissions)
+      * [Managing AWS permissions](AWS-Permissions) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Working with AWS SSO](AWS-SSO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Working with Google Cloud Explorer SSO](GCP-SSO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [AWS credentials](AWS-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [Google Cloud Explorer credentials](GCP-Credentials)
-      <!-- heading -->
+      * [Google Cloud Explorer credentials](GCP-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      
   * ### Driver settings
     * [Database drivers](Database-drivers) 
     * [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver)
@@ -86,7 +86,7 @@ Having usability as its main goal, DBeaver offers:
     * [JDBC tracing](JDBC-Tracing)
 
 * ## Databases support
-  <!-- heading -->
+  
   * ### Classic
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -97,7 +97,7 @@ Having usability as its main goal, DBeaver offers:
     * [InfluxDB](InfluxDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
     * [MongoDB](MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [MongoDB authentication](Authentication-MongoDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [MongoDB authentication](Authentication-MongoDB)
     * [MySQL](Database-driver-MySQL)
       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Netezza](Database-driver-Netezza)
@@ -113,9 +113,9 @@ Having usability as its main goal, DBeaver offers:
       * [Salesforce authentication](Authentication-Salesforce)
     * [SQLite](Database-driver-SQLite)
     * [Teradata](Database-driver-Teradata)
-    <!-- heading -->
+    
   * ### Cloud
-  <!-- heading -->
+  
     * AWS
       * [Athena](Database-driver-Amazon-Athena)
       * [DocumentDB](AWS-DocumentDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -123,11 +123,11 @@ Having usability as its main goal, DBeaver offers:
       * [Keyspaces](AWS-Keyspaces) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Redshift](Database-driver-Amazon-Redshift)
       * [Timestream](Database-driver-Amazon-Timestream) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      <!-- heading -->
+      
     * Azure
       * [CosmosDB](Database-driver-CosmosDB) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Databricks](Database-driver-Azure-Databricks)
-      <!-- heading -->
+      
     * Google
       * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [BigQuery](Database-driver-BigQuery) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -138,53 +138,53 @@ Having usability as its main goal, DBeaver offers:
       * [Firestore](Database-driver-Firestore) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Snowflake](Snowflake)
-<!-- heading -->
+
 * ## Database Navigator panel
   * [Database Navigator overview](Database-Navigator)
   * [Simple and advanced View](Simple-and-Advanced-View)
   * [Configuring Filters](Configure-Filters)
   * [Filter Database objects](Filter-Database-Objects)
   * [Bookmarks](Bookmarks)
-<!-- heading -->
+
 * ## Projects workspace
   * [Projects overview](Projects)
   * [Projects View](Projects-View)
   * [Project Explorer](Project-Explorer)
   * [Project security](Project-security) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- heading -->
+
 * ## Editors in DBeaver
   * [Editors overview](Database-Object-Editor)
-  <!-- heading -->
+  
   * ### Data Editor tools
     * [Data Editor overview](Data-Editor)
-    <!-- heading -->
+    
     * #### Viewing and editing data
       * [Data View and Format](Data-View-and-Format)
       * [Data Filters](Data-Filters)
       * [Data viewing and editing](Data-Viewing-and-Editing)
       * [Data refresh](Data-Refresh)
       * [Navigation](Navigation)
-      <!-- heading -->
+      
     * #### Data operations
       * [Managing Panels](Panels)
       * [Managing Data formats](Managing-Data-Formats)
       * [Managing Charts](Managing-Charts) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      <!-- heading -->
+      
     * #### Advanced data types
       * [Working with Spatial Geographic Information System (GIS) data](Working-with-Spatial-GIS-data)
         * [GIS examples](GIS-examples)
       * [Working with XML and JSON](Working-with-XML-and-JSON)
       * [Virtual column expressions](Virtual-column-expressions)
     * [Mock Data generation](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    <!-- heading -->
+    
   * ### SQL Editor tools
     * [SQL Editor overview](SQL-Editor)
-    <!-- heading -->
+    
     * #### Query execution and management tools
       * [SQL Execution](SQL-Execution)
       * [Query execution plan](Query-Execution-Plan)
       * [Script management](Script-Management)
-      <!-- heading -->
+      
     * #### Query development and assistance tools
       * [SQL Assist and Auto Complete](SQL-Assist-and-Auto-Complete)
       * [SQL templates](SQL-Templates)
@@ -193,10 +193,10 @@ Having usability as its main goal, DBeaver offers:
       * [Variables panel](Variables-panel)
       * [Spelling](Spelling) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [SQL Terminal](SQL-Terminal)
-    * [AI Smart Assistance](AI-Smart-Assistance) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [AI Smart Assistance](AI-Smart-Assistance)
     * [Client side scripting](Client-Side-Scripting)
       * [Export Command](Export-Command)
-      <!-- heading -->
+      
   * ### Entity Relation Diagrams
     * [ER Diagrams overview](ER-Diagrams)
     * [Database Structure ER Diagrams](Database-Structure-Diagrams)
@@ -205,13 +205,13 @@ Having usability as its main goal, DBeaver offers:
   * [Properties Editor](Properties-Editor)
   * [SQL Code Editor](SQL-Code-Editor)
   * [Dashboards](Dashboards)
-  <!-- heading -->
+  
   * ### Work with transactions in DBeaver
     * [Transaction log](Transaction-Log)
     * [Pending Transactions](Pending-Transactions)
     * [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
   * [Query Manager](Query-Manager)
-<!-- heading -->
+
 * ## Data import/export and operations
   * [Data transfer](Data-transfer)
   * [Data import and replace](Data-Import-and-Replace)
@@ -220,51 +220,51 @@ Having usability as its main goal, DBeaver offers:
   * [Data transfer external storage](Data-transfer-external-storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Data compare](Data-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Backup and restore](Backup-Restore) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- heading -->
+
 * ## Schema compare
-  * [Schema compare overview](Schema-compare)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Schema compare overview](Schema-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- heading -->
+
 * ## Search
   * [Search overview](Search)
   * [Data Search](Data-Search)
   * [Database full text Search](DB-Full-Text-Search)
   * [Database metadata Search](DB-Metadata-Search)
   * [File Search](File-Search)
-<!-- heading -->
+
 * ## Tasks
   * [Task management](Task-Management)
   * [Task Scheduler](Task-Scheduler) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Composite Tasks](Composite-Tasks) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- heading -->
+
 * ## Integrated tools
   * [GIT integration](Project-team-work)
   * [Tableau integration](Tableau-integration-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  * [Database debugger (PostgreSQL)](PGDebugger)
+  * [Database debugger (PostgreSQL)](PGDebugger) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Optional extensions](Optional-extensions)
-<!-- heading -->
+
 * ## DBeaver configuration
-<!-- heading -->
+
   * ### User interface in DBeaver
     * [Accessibility](Accessibility-Guide)
     * [User interface themes](User-Interface-Themes)
     * [UI language](UI-Language)
     * [Toolbar customization](Toolbar-Customization)
-    <!-- heading -->
+    
     * #### Workspace
       * [Workspace location](Workspace-Location)
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
   * [Certificate management](Managing-Truststore-Settings) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Configuration files](Configuration-files-in-DBeaver)
-<!-- heading -->
+
 * ## DBeaver editions
   * [Enterprise edition](Enterprise-Edition)
   * [Lite edition](Lite-Edition)
   * [Ultimate edition](Ultimate-Edition)
   * [Team edition](https://dbeaver.com/dbeaver-team-edition/)
-    * [How to migrate to Team edition](Team-Edition-Migration)
-<!-- heading -->
+    * [How to migrate to Team edition](Team-Edition-Migration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
 * ## Tutorials
   * [New table creation](New-Table-Creation)
     * [Incorporating triggers](Incorporating-Triggers)
@@ -274,9 +274,9 @@ Having usability as its main goal, DBeaver offers:
     * [Utilizing foreign keys](Utilizing-Foreign-Keys)
   * [How to create a sample database](Sample-Database)
   * [How to work with database Partitions](How-to-work-with-database-Partitions)
-<!-- heading -->
+
 * ## Support and development
-<!-- heading -->
+
   * ### Admin preferences in DBeaver
     * [Admin manage preferences](Admin-Manage-Preferences)
     * [Admin manage connections](Admin-Manage-Connections)
@@ -285,7 +285,7 @@ Having usability as its main goal, DBeaver offers:
     * [Admin variables](Admin-Variables)
   * ### [Command line](Command-Line)
   * ### [Session manager](Session-Manager-Guide)
-<!-- heading -->
+
   * ### Troubleshooting in DBeaver
     * [Error Log](Log-files)
     * [Background Tasks](Background-Tasks)
@@ -293,15 +293,15 @@ Having usability as its main goal, DBeaver offers:
     * [Making a thread dump](Making-a-thread-dump)
     * [Posting issues](Posting-issues)
     * [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver.ini-is-read-only)
-    <!-- heading -->
+    
     * #### License administration
       * [License administration overview](License-Administration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      * [How to import license](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [How to import license](How-to-Import-License)
       * [How to reassign license](How-to-Reassign-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Windows Silent Install](Windows-Silent-Install)
   * [Snap Installation](Snap-installation)
   * [Statistics collection](Statistics-Collection)
-<!-- heading -->
+
   * ### Developer tools
     * [Debug options](Debug-options)
     * [Build from sources](Build-from-sources)

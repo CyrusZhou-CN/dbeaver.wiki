@@ -41,8 +41,9 @@ Password | Database user password | *****
 Save password | Saves the user/password information in the local DBeaver configuration |
 Role | Role for connection | SYS
 Authenticator | Authenticator parameter/option | https://<okta_account_name>.okta.com
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 ### Private key
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Parameter | Description | Example
 ----|-----|----
@@ -53,6 +54,7 @@ Save password | Saves the user/password information in the local DBeaver configu
 Role | Role for connection | SYS
 
 ### SSO Browser
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 Connection with the help of an external browser will be used.
 
@@ -60,7 +62,7 @@ Parameter | Description | Example
 ----|-----|----
 Username| Database user name | ADMIN
 Role | Role for connection | SYS
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ### DBeaver Profile
 
 You can use preconfigured connection profile here.

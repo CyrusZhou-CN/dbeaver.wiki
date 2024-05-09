@@ -22,19 +22,19 @@ To ensure a smooth start with DBeaver, we have outlined the initial steps you ne
 from download and installation to basic database operations, helping you to become familiar with DBeaver's environment and its
 powerful features.
 
-1) **[Download DBeaver](https://dbeaver.com/download/)**
+- **[Download DBeaver](https://dbeaver.com/download/)**
   <br>Please download DBeaver from the official website. Choose the appropriate version for your operating system
 
-2) **[Install DBeaver](Installation)**
+- **[Install DBeaver](Installation)**
   <br>Follow the instructions to install DBeaver on your operating system.
 
-3) **[Import license](How-to-Import-License)**
+- **[Import license](How-to-Import-License)**
   <br>If you have a PRO version, learn how to import your license to unlock the full capabilities of DBeaver.
 
-4) **[Interface overview](Application-Window-Overview)**
+- **[Interface overview](Application-Window-Overview)**
   <br>Get familiar with DBeaver's user interface to navigate through the tool efficiently.
 
-5) **[Basic operations](Basic-operations-with-DBeaver)**
+- **[Basic operations](Basic-operations-with-DBeaver)**
   <br>Walk through the basic steps for your first use of DBeaver.
 
 ### DBeaver essentials

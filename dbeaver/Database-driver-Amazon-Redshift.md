@@ -30,8 +30,10 @@ this process.
 
 ![](dbeaver/images/database/redshift/redshift-drivers.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
 > editions of DBeaver can connect to their AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+<!-- PRO versions: [UE, TE] end -->
 
 #### Redshift specialty
 
@@ -138,9 +140,9 @@ refer to these articles:
 - [**Proxy Configuration**](Proxy-configuration).
 
 - [**SSL Configuration**](SSL-Configuration).
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 - [**Kubernetes Configuration**](Kubernetes-configuration).  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ## Powering Redshift with DBeaver
 
 DBeaver provides a host of features designed for Redshift databases. This includes the ability to view schemas,
@@ -163,37 +165,26 @@ various Redshift metadata types, allowing you to interact with a wide variety of
         - Functions
         - Data types
         - Aggregate functions
-    <!-- PRO versions: [LE, EE, UE, TE] start -->
     - Users <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - Groups <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - Roles <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    <!-- PRO versions: [LE, EE, UE, TE] end -->
 - Administer
   - Jobs
   - Session Manager
-- System info <!-- PRO versions: [LE, EE, UE, TE] start -->
 - Datashares <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - Objects <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - Consumers <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Redshift additional features in DBeaver
 
 DBeaver provides additional features compatible with Redshift, but not exclusive to it:
 
-| Category           | Feature                                            |
-|--------------------|----------------------------------------------------|
-| Data Transfer      | [Data Import](Data-transfer#import-data)        |
-|                    | [Data Export](Data-transfer#export-data)        |
-| Data Visualization | [ERD Guide](ER-Diagrams)                        |
-|                    | [Query Execution plan](Query-Execution-Plan)    |
-| Session Management | [Session Manager](Session-Manager-Guide)        | 
-
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-Features in PRO versions:
-
-| Category           | Feature                                                    |
-|--------------------|------------------------------------------------------------|
-| Schema Management  | [Schema Compare](Schema-compare)                        |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+| Category           | Feature                                                                      |
+|--------------------|------------------------------------------------------------------------------|
+| Data Transfer      | [Data Import](Data-transfer#import-data)                                  |
+|                    | [Data Export](Data-transfer#export-data)                                  |
+| Data Visualization | [ERD Guide](ER-Diagrams)                                                  |
+|                    | [Query Execution plan](Query-Execution-Plan)                              |
+| Session Management | [Session Manager](Session-Manager-Guide)                                  | 
+| Schema Management  | [Schema Compare](Schema-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>                        |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> |

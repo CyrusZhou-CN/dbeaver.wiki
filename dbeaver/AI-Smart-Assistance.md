@@ -63,7 +63,7 @@ in the PRO versions.
 4. Save the changes. See the [Basic configuration](#basic-configuration) for secret key details.
    ![](dbeaver/images/ai/ai_smart_assistance_5.png)
 
-For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage) <!-- PRO versions: [LE, EE, UE, TE] start --> and [AI Chat usage](#ai-chat-usage) sections <!-- PRO versions: [LE, EE, UE, TE] end -->.
+For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage) and [AI Chat usage](#ai-chat-usage) sections.
 
 #### Data privacy
 
@@ -85,12 +85,10 @@ data privacy are as follows:
   and check the **Write GPT queries to debug log** option.
 - **Selective Metadata Sharing**: If you prefer not to share information about certain tables, adjust the tables in
   scope using the **Scope** field.
-<!-- PRO versions: [LE, EE, UE, TE] start -->
 - **Disabling AI**: PRO version users can [turn off the AI feature](#disabling-ai-features), while Community Edition
-  users can avoid it by not installing the AI plugin.
-- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using.
-- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific data [privacy measures](https://www.gemini.com/legal/privacy-policy).
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+  users can avoid it by not installing the AI plugin. <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using. <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific data [privacy measures](https://www.gemini.com/legal/privacy-policy). <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ### AI settings and customization
 
@@ -100,8 +98,8 @@ to tailor the AI integration according to specific preferences.
 
 #### Basic configuration
 
-By default, AI features are ready to use. <!-- PRO versions: [LE, EE, UE, TE] start -->To start, you need to specify the service credentials based on the AI
-service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE, UE, TE] end -->
+By default, AI features are ready to use. To start, you need to specify the service credentials based on the AI
+service you choose: OpenAI, Azure AI or Google Gemini.
 
 ##### Credentials for OpenAI
 
@@ -114,8 +112,9 @@ service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE
 > **Note**: OpenAI services are available in specific countries. Consult
 > the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your
 > location.
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 ##### Credentials for Azure AI
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).
 
@@ -127,6 +126,7 @@ service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE
 4. Insert these credentials into DBeaver's **Engine Settings**.
 
 ##### Credentials for Google Gemini
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1. Sign up on the [Google Cloud Platform](https://cloud.google.com/).
 
@@ -143,7 +143,6 @@ service you choose: OpenAI, Azure AI or Google Gemini.<!-- PRO versions: [LE, EE
 
 > **Note**: Google Gemini services are subject to regional availability. Check the list
 > of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 #### Preferences
 
@@ -164,8 +163,9 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 | **Model**                           | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
 | **Temperature**                     | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
 | **Write GPT queries to debug log**  | Logs your AI requests.                                                                                                                             |
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 #### PRO version exclusive settings
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, additional
 configurations are available:
@@ -192,10 +192,10 @@ Azure provides a set of distinct settings:
 | **Deployment**   | Specify the deployment name chosen during model deployment.                                                                                                                                                |
 | **Context size** | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 ### Utilizing AI capabilities in DBeaver
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 #### AI Chat usage
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 To utilize the **AI Chat** feature in DBeaver:
 
@@ -240,7 +240,7 @@ For enhanced precision, especially in databases with extensive schemas, you can 
    - **Current Database**: Limits the AI to the database currently selected.
    - **Connection**: Sets the AI to consider all schemas within the current database connection.
    - **Custom**: Allows you to define a more specific scope, such as a particular table or schema.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 #### AI smart completion usage
 
 To interact with databases using the **AI Smart completion** feature:
@@ -277,10 +277,8 @@ This action narrows down the AI's focus, ensuring it generates more relevant que
 
 ##### Accessing query history
 
-Query history allows you to review previous requests. 
-<!-- PRO versions: [LE, EE, UE, TE] start -->In the PRO version, this includes history from past sessions,
+Query history allows you to review previous requests. In the PRO version, this includes history from past sessions,
 offering a track record of your SQL queries and AI interactions.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 #### Disabling AI features
 
@@ -288,7 +286,7 @@ To hide the **GPT smart completion** and **AI Chat** icons in the SQL Editor:
 
 - Navigate to **Window** -> **Preferences** -> **General** -> **AI**.
 - Deselect **Enable smart completion**.
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 For users with PRO versions wanting to permanently disable this feature:
 
 - Use the system variable by setting `DBEAVER_AI_DISABLED` to `true`.
@@ -298,7 +296,7 @@ Detailed instructions on finding `dbeaver.ini` are available
 in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
 
 > **Note**: Once this feature is permanently disabled in PRO versions, it cannot be re-enabled via Preferences.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ### Best practices for question formulation
 
 When using AI to generate SQL queries, it's essential to provide clear and specific input. Here's how to optimize

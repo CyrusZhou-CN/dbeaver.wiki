@@ -134,6 +134,7 @@ Depending on the authentication method selected, DBeaver also compares:
     and focusing only on the method's selection.
 
 <!-- PRO versions: [UE, TE] start -->
+
 ### Configuring Cloud SSH Tunnels
 
 - To configure Cloud SSH Tunnels, start by navigating to the **Cloud Explorer** button ![](dbeaver/images/ug/cloud-explorer/cloud-explorer-button.png) in the Toolbar.

@@ -28,8 +28,10 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](dbeaver/images/database/gcp_sqlserver/gcp-sql-server-drivers.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for SQL Server
 > databases using the [Cloud Explorer](Cloud-Explorer).
+<!-- PRO versions: [UE, TE] end -->
 
 ### Feature Highlights
 

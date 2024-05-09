@@ -1,4 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [EE, UE, TE] -->
 **Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
@@ -9,7 +9,7 @@ Sometimes in software development we need to generate mock, but valid, data for 
 
 ![](dbeaver/images/mockdata_button.png)
 
-> _Disclaimer:_ The idea behind Mock Data is to generate mock data in a table but it should **NOT TO BE USED IN PRODUCTION ENVIRONMENTS**. Please make sure you have a backup of your database before running the Mock Data generation process.
+> **Disclaimer**: The idea behind Mock Data is to generate mock data in a table but it should **NOT TO BE USED IN PRODUCTION ENVIRONMENTS**. Please make sure you have a backup of your database before running the Mock Data generation process.
 
 Th following are features of the DBeaver Mock Data generator:
 

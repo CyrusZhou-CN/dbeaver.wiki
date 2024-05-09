@@ -1,5 +1,5 @@
-<!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [UE, TE] -->
+**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
 #### Table of contents

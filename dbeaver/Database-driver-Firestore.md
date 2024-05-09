@@ -26,8 +26,10 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](dbeaver/images/database/firestore/firestore-drivers.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
 > editions of DBeaver can connect to their Firestore databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+<!-- PRO versions: [UE, TE] end -->
 
 ### Firestore specialty
 

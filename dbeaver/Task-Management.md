@@ -86,7 +86,5 @@ The task folder as a task can be deleted with the button `Delete`.
 <!-- PRO versions: [EE, UE, TE] start -->
 ### Scheduling tasks
 
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 You can schedule tasks for later/regular execution. See the [[Task Scheduler]] article.
 <!-- PRO versions: [EE, UE, TE] end -->

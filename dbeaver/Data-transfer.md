@@ -113,9 +113,11 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](dbeaver/images/dt/dt-import-files.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
 > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+<!-- PRO versions: [UE, TE] end -->
 
 4. Set mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
@@ -137,9 +139,9 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
    In the end, you will see the following status message:
 
    ![](dbeaver/images/dt/dt_message-success_import.png)  
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-### Importing data from Excel file
 
+### Importing data from Excel file
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1) Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.
@@ -152,9 +154,11 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
 3) In the following window, choose the file that contains the data you wish to import into the table. Select the appropriate settings described below, then click **Next**.
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
 > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+<!-- PRO versions: [UE, TE] end -->
 
    ![](dbeaver/images/dt/xlsx/dt-xlsx-input-files.png)
 
@@ -195,7 +199,7 @@ When importing from Excel files, DBeaver provides additional features to enhance
 
 - **Allow importing multiple sheets into different tables**: DBeaver allows you to import multiple sheets from a single
   `XLSX` file into different tables in your database.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ### Importing data from XML file
 
 1) Select the database table (or tables) where you want to import data. Do this by right-clicking on the table name in
@@ -211,9 +215,11 @@ When importing from Excel files, DBeaver provides additional features to enhance
 
    ![](dbeaver/images/dt/xml/dt-xml-input-file.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
 > clicking the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
+<!-- PRO versions: [UE, TE] end -->
 
 4) In the next window set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-define-data-mapping).
 

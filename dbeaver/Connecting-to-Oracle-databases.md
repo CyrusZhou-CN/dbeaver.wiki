@@ -98,7 +98,9 @@ Kerberos is the most complicated authentication in Oracle.
  Realm         | Kerberos realm                        | THE-REALM            
  KDC server    | KDC server address                    | krb5.your-domain.com 
  Password      | Kerberos user password                |
+
 <!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ## Oracle Cloud connections
 
 DBeaver supports Oracle Cloud Autonomous databases connectivity.  
@@ -113,8 +115,7 @@ There are two ways to authenticate:
 
 ### Oracle Wallet connection
 
-It is the default authentication type for the Oracle Cloud.  
-.
+It is the default authentication type for the Oracle Cloud.
 
 - Download Wallet from the Oracle Cloud website
 - Expand the wallet archive to a folder

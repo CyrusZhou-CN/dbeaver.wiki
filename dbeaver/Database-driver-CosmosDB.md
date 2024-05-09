@@ -45,10 +45,12 @@ refer to these articles:
 Unlike MongoDB, CosmosDB does not have a [Session Manager](Session-Manager-Guide) in DBeaver. This means that you would not be able to manage server
 sessions directly within DBeaver when using CosmosDB.
 
+<!-- PRO versions: [UE, TE] start -->
 ### Azure Connection
 
 Unique to CosmosDB, DBeaver provides the option to connect through the [Cloud Explorer](Cloud-Explorer) feature, specifically for Azure.
 This feature allows you to browse and manage your Azure resources directly from DBeaver. You can view your CosmosDB
-instances, along with other Azure resources, in a structured tree view.  
+instances, along with other Azure resources, in a structured tree view.
 
 ![](dbeaver/images/database/cosmosdb/cosmosdb-cloud-explorer.png)
+<!-- PRO versions: [UE, TE] end -->

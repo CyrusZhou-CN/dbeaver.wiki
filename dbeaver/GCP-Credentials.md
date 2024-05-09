@@ -1,4 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Default credentials](#default-credentials)

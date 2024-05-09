@@ -1,3 +1,4 @@
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -5,6 +6,7 @@
   - [Context menu](#context-menu)
 - [Preferences](#preferences)
 <!-- END doctoc -->
+
 
 ### Overview
 

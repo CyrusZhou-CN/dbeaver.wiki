@@ -28,8 +28,10 @@ in DBeaver, please refer to our [Creating a Connection](Create-Connection) artic
 
 ![](dbeaver/images/database/gcp_mysql/gcp-mysql-drivers.png)
 
+<!-- PRO versions: [UE, TE] start -->
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for MySQL
 > databases using the [Cloud Explorer](Cloud-Explorer).
+<!-- PRO versions: [UE, TE] end -->
 
 ### Feature highlights
 

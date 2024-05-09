@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Managing Dashboards Panel](#managing-dashboards-panel)

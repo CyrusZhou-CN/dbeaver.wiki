@@ -3,9 +3,9 @@
 #### DBeaver Desktop Documentation
 
 #### General User Guide
-- [Getting started](Getting-started)
+  - [Getting started](Getting-started)
   - [Installation](Installation)
-  - [How to import license](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [How to import license](How-to-Import-License)
   - [Application window overview](Application-Window-Overview)
   - [Basic operations in DBeaver](Basic-operations-with-DBeaver)
 
@@ -43,7 +43,7 @@
   - [Toolbar Customization](Toolbar-Customization)
   - [SQL Templates](SQL-Templates)
   - [SQL Assist and Auto-Complete](SQL-Assist-and-Auto-Complete)
-  - [AI Smart Assistance (ChatGPT)](AI-Smart-Assistance) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [AI Smart Assistance (ChatGPT)](AI-Smart-Assistance)
   - [SQL Formatting](SQL-Formatting)
   - [SQL Execution](SQL-Execution)
   - [SQL Terminal](SQL-Terminal)
@@ -54,7 +54,7 @@
   - Client Side Commands
     - [Export Command](Export-Command)
   - Debug
-    - [PostgreSQL Debugger](PGDebugger)
+    - [PostgreSQL Debugger](PGDebugger) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Search
   - [File Search](File-Search)
   - [DB Full-Text Search](DB-Full-Text-Search)
@@ -91,8 +91,8 @@
   - Cloud configuration settings
     - [AWS Credentials](AWS-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [AWS SSO](AWS-SSO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    - [AWS Permissions](AWS-Permissions)
-    - [GCP Credentials](GCP-Credentials)
+    - [AWS Permissions](AWS-Permissions) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [GCP Credentials](GCP-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [GCP SSO](GCP-SSO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Local Client Configuration](Local-Client-Configuration)
 - [Connection Types](Connection-Types)
@@ -116,9 +116,9 @@
   - [Sending results by e-mail](Data-transfer-email) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Uploading result to external storage](Data-transfer-external-storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Cloud Explorer](Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [AWS](AWS-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Azure](Azure-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Google](Google-Cloud-Explorer)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [AWS](AWS-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Azure](Azure-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Google](Google-Cloud-Explorer) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Cloud Storage](Cloud-Storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### DBeaver PRO
@@ -126,7 +126,7 @@
 - [Lite Edition](Lite-Edition) <!--CMD:SKIP-->
 - [Ultimate Edition](Ultimate-Edition) <!--CMD:SKIP-->
 - [Team Edition](https://dbeaver.com/dbeaver-team-edition/) <!--CMD:SKIP-->
-   - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP-->
+   - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP--> <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### Databases support
 - Classic
@@ -197,7 +197,7 @@
 
 #### License management
 - [License Administration](License-Administration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [How to Import License](How-to-Import-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [How to Import License](How-to-Import-License)
 - [How to Reassign License](How-to-Reassign-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### Tutorials
