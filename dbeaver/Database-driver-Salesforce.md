@@ -80,14 +80,16 @@ of the Salesforce platform in mind, focusing solely on providing the ability to 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Salesforce database. Guidance on configuring such connections, specifically
-**SSH** and **Proxy** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH** **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering Salesforce with DBeaver
 

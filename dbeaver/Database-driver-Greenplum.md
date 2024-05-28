@@ -109,6 +109,7 @@ You can customize the Greenplum driver in DBeaver via the **Edit Driver** page, 
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Greenplum database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Greenplum database connections via ODBC/JDBC drivers. This
@@ -117,20 +118,23 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Greenplum database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
+- [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Powering Greenplum with DBeaver
 

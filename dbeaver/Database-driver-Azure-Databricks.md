@@ -88,14 +88,16 @@ Databricks database connections. For a comprehensive guide on these settings, pl
 #### Secure connection configurations
 
 DBeaver supports secure connections to your Databricks database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ### Powering Databricks with DBeaver
 

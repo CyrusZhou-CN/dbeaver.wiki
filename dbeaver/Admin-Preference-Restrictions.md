@@ -5,7 +5,8 @@
 - [Modifying the DBeaver configuration file](#modifying-the-dbeaver-configuration-file)
 - [Using Windows Registry](#using-windows-registry)
   - [Configuration options](#configuration-options)
-    - [General system restrictions](#general-system-restrictions)
+    - [Registry and configuration file parameters](#registry-and-configuration-file-parameters)
+    - [Configuration file parameters](#configuration-file-parameters)
     - [Master password policy settings](#master-password-policy-settings)
 <!-- END doctoc -->
 
@@ -17,7 +18,7 @@ This guide outlines the steps for enhancing security and control in DBeaver by r
 For Windows, Mac, and Linux, restrictions in the `dbeaver.ini` file can be implemented, while Windows users can also leverage the Registry for additional control.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-find-configuration-files).
+> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
 
 Follow the appropriate steps based on your operating system and preference.
 
@@ -46,14 +47,25 @@ Follow the appropriate steps based on your operating system and preference.
 This section consolidates the configuration options, applicable through Windows Registry keys and as settings in the
 DBeaver configuration file.
 
-##### General system restrictions
+##### Registry and configuration file parameters
 
-| Registry key/Variable Name                | Type              | Default value | Allowed values          | Description                                                                  |
-|-------------------------------------------|-------------------|---------------|-------------------------|------------------------------------------------------------------------------|
-| `policy.data.export.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                             |
-| `policy.software.install.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.   |
-| `policy.software.update.disabled`         | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                               |
-| `connection.credentials.save.restricted`  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles.  |
+This section outlines the parameters that can be configured either through the Windows Registry or directly in the
+`dbeaver.ini`.
+
+| Registry key/Variable Name               | Type              | Default value | Allowed values           | Description                                                                 |
+|------------------------------------------|-------------------|---------------|--------------------------|-----------------------------------------------------------------------------|
+| `policy.data.export.disabled`            | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Restricts ability to export data from databases.                            |
+| `policy.software.install.disabled`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Blocks ability to install new software and access the Eclipse marketplace.  |
+| `policy.software.update.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Prevents ability to check for DBeaver updates.                              |
+| `connection.credentials.save.restricted` | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Disables the ability to save database credentials across all user profiles. |
+
+##### Configuration file parameters
+
+This section details the parameters that can be set only in the `dbeaver.ini`.
+
+| Variable Name                    | Default Value | Allowed Values  | Description                                                 |
+|----------------------------------|---------------|-----------------|-------------------------------------------------------------|
+| `dbeaver.disable.secure.masking` | `false`       | `false`, `true` | Disables the masking of sensitive information in log files. |
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 ##### Master password policy settings

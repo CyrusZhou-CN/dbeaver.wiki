@@ -123,16 +123,16 @@ configure data sources, and establish connections in DBeaver in our [ODBC Driver
 ## Secure Connection Configurations
 
 DBeaver supports secure connections to your Db2 database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, **SSL** and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive
-understanding, please refer to these articles:
+**SSH**, **Proxy**, **SSL**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
+refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
- 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering Db2 with DBeaver
 

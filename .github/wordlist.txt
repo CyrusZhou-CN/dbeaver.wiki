@@ -1603,3 +1603,9 @@ trimString
 userTableName
 decrypting
 Entra
+SSM
+ssm
+dbeaverini
+AWSCLI
+SessionManagerPlugin
+sessionmanagerplugin

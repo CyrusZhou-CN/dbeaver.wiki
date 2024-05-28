@@ -113,6 +113,7 @@ You can customize the SQL Server driver in DBeaver via the **Edit Driver** windo
 Settings** button on the first page of the driver settings. This window offers a range of settings that can influence your
 Google Cloud SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Google Cloud SQL Server database connections via ODBC/JDBC drivers. This
@@ -121,20 +122,23 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Google Cloud SQL Server database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, **SSL**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
- 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**SSL Configuration**](SSL-Configuration)
+
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering Google Cloud SQL Server with DBeaver
 

@@ -96,15 +96,16 @@ Timestream database connections. For a comprehensive guide on these settings, pl
 ### Secure connection configurations
 
 DBeaver supports secure connections to your Timestream database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration)
 
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ### Powering Timestream with DBeaver
 

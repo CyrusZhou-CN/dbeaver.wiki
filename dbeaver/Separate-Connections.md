@@ -29,7 +29,7 @@ You can set up opening separate connection for each editor in Preferences->Edito
 If you choose `Never` option, then DBeaver will use single connection - no new connections will be opened.
 
 `Default` option means that DBeaver will create separate connections for SQL Editor and/or metadata read for most databases except these:
-- SQLServer Azure AD MFA
+- SQLServer Azure Entra ID MFA
 - BigQuery
 - BigTable
 - Spanner

@@ -3,67 +3,121 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Preparing the tool](#preparing-the-tool)
-- [Changing columns mapping](#changing-columns-mapping)
+- [Overview](#overview)
+- [Steps for comparing data](#steps-for-comparing-data)
+  - [Choose tables](#choose-tables)
+  - [Keys configuration](#keys-configuration)
+  - [Column mapping](#column-mapping)
+  - [Compare settings](#compare-settings)
+  - [Execution log](#execution-log)
 - [Viewing the results](#viewing-the-results)
-- [Exporting the results](#exporting-the-results)
-- [Under the hood](#under-the-hood)
+  - [Additional tools](#additional-tools)
 <!-- END doctoc -->
-Sometimes you need to compare data from two sources (tables) which have almost identical data with just a few differences. 
-There may be plenty reasons to do so: quickly visualize and navigate through all the differences; copy different rows or individual values; export them using [Data Transfer](Data-transfer).
 
-### Preparing the tool
-1. You will need to choose one or two desired tables in the [Database Navigator](Database-Navigator) - it may be the
-  tables from the same databases or from different databases or even from different RDBMS (e.g. PostgreSQL and MySQL).
-1. Then choose <kbd>Database</kbd> &rArr; <kbd>Compare/Migrate</kbd> &rArr; <kbd>Data Compare</kbd> from the menu and the
-  Data Compare Wizard will appear. Here you can preview selected tables or choose other ones. Then you can navigate
-  to the second page.
-1. On the second page you should choose the columns that will be used as a **unique key** during the comparison (the amount of columns must be equal).
-  If the _keys_ chosen are wrong, it may lead to invalid results. By default, if the table has a unique key in it, it will
-  be chosen automatically during the initial setup:
-  ![](dbeaver/images/ug/tools/data-compare-wizard-constraints.png)
-  Without unique keys the rows cannot be compared properly, since there is no way to distinguish between individual rows.
-1. After reaching the last page, you can tweak limits (e.g. you only care about the `N` first rows) and exclude categories
-  of the resulting rows (e.g. you are not interested in modified rows). Also, you can press the <kbd>Save task</kbd> button
-  to save the configuration in [Task](Task-Management) to use it later, or [Schedule](Task-Scheduler) it.
+### Overview
 
-### Changing columns mapping
-If tables you want to compare have different ordering, naming or quantity of columns,
-you can tweak their mappings and/or entirely skip columns you're not interested in:
+When you work with data, it is common to encounter scenarios where two tables contain almost identical datasets with
+minor differences. Comparing data across these tables can be crucial for several tasks:
 
-![](dbeaver/images/ug/tools/data-compare-wizard-mappings.png)
+- Visualizing and navigating differences quickly.
+- Exporting the differing data.
 
-Please note that this page only features columns that aren't used as primary key configured on a previous page.
+### Steps for comparing data
 
-Pressing the **Auto assign** button will attempt to link columns with same names.
+#### Choose tables
+
+1. First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
+
+![](dbeaver/images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
+
+> **Tip**: You can compare tables from the same or different databases, or even from different RDBMS, such as 
+> PostgreSQL and MySQL.
+
+2. Navigate to **Database -> Compare/Migrate -> Data Compare** in the menu. This will open the **Data Compare** wizard. At
+   this stage, confirm your choice of source and target tables for the comparison.
+
+![](dbeaver/images/ug/tools/data-compare/choose-tables.png)
+
+#### Keys configuration
+
+Select the columns that will serve as the **unique key** for the comparison. Ensure that the number of columns selected
+is equal. Choosing the wrong **keys** may result in invalid comparison results.
+
+![](dbeaver/images/ug/tools/data-compare/keys-configuration.png)
+
+> **Note**: By default, if the table has a unique key, it will be selected automatically during the initial setup.
+> Without unique keys, rows cannot be properly compared as there is no way to distinguish between individual rows.
+
+#### Column mapping
+
+If the tables you are comparing have different ordering, naming, or quantities of columns, you can adjust their
+mappings or skip columns that are not of interest.
+
+You can use the **Auto assign** button to automatically link columns with the same names.
+   
+![](dbeaver/images/ug/tools/data-compare/column-mapping.png)
+
+> **Note**: This page will only feature columns that are not used as the primary key configured on the previous page.
+
+#### Compare settings
+
+On the final page of the **Data Compare** wizard, configure settings to tailor the data comparison to your needs:
+
+![](dbeaver/images/ug/tools/data-compare/compare-settings.png)
+
+| Setting                            | Description                                                                                                                                                                                                                   |
+|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Open viewer on finish**          | Opens the compare viewer for a visual overview of the differences once the comparison is complete.                                                                                                                            |
+| **Export compare results to file** | Exports the SQL script diff to a file. You can choose the output format and specify the output file path.                                                                                                                     |
+| **Limit compared rows to**         | Limits how many rows must be compared against each other before ending the comparison.                                                                                                                                        | 
+| **Limit different rows to**        | Limits how many rows must be differ between each other before ending the comparison.                                                                                                                                          | 
+| **Limit fetch size to**            | Determines how many rows should be fetched at once, which helps manage memory and performance during comparison.                                                                                                              | 
+| **Show modified rows**             | Determines whether modified rows should be included in the diff or not, allowing you to track changes in the data.                                                                                                            | 
+| **Show deleted rows**              | Determines whether deleted rows should be included in the diff or not, providing insight into data that has been removed from the database.                                                                                   |
+| **Show inserted rows**             | Determines whether newly inserted rows should be included in the diff or not, allowing you to see additions to the database.                                                                                                  |
+| **Store results in memory**        | Stores results in memory for further processing. Note that DBeaver might run out of memory when comparing large tables if this option is enabled. When disabled, results will be stored in a temporary database.              |
+| **Open new connections**           | Opens new physical connections for data reading, which can help manage resources and ensure the stability of data comparison operations.                                                                                      |
+| **Query rows count**               | Queries row count before performing compare. This lets you track the progress of the comparison but may cause performance faults in some cases.                                                                               |
+| **Save task**                      | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the compare process. This window provides options and settings for creating and configuring a task related to the compare operation. |                                                                                                                                                                                                                               
+
+<!-- PRO versions: [UE, TE] start -->
+> **Tip**: You can export file to a remote file system via [Cloud Storage](Cloud-Storage) using the
+> **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png).
+<!-- PRO versions: [UE, TE] end -->
+
+#### Execution log
+
+Once you have configured all settings and clicked **Proceed**, the Data Compare wizard will perform the comparison
+operation:
+
+- An **Execution Log** window will display the progress and outcome of the comparison process.
+- Simultaneously, a separate window will open showing the comparison results. This window provides a detailed view
+  of differences between the datasets based on the specified settings.
+
+![](dbeaver/images/ug/tools/data-compare/execution-log.png)
 
 ### Viewing the results
-After finishing the wizard, you can press the <kbd>Start</kbd> button to begin the actual comparison process - it may take
-some time depending on the databases you are comparing, the amount of data in them, and your network speed (*).
 
-When the results are ready, DBeaver will play a _beep_ sound, and the editor will open:
-![](dbeaver/images/ug/tools/data-compare-viewer.png)
-Here you can examine the differences, swap the panels using the <kbd>Swap Containers</kbd> button in the toolbar,
-or preview the summary including the statistics by using the <kbd>Show Summary</kbd> button in the toolbar too. Everything you can
-do in the regular data editor is possible to perform here - you can copy data or transfer it to another database, except modify the values.
+After the comparison process is complete, you can view the results in the viewer. It highlights the differences between
+the datasets in detail, with each row that shows a discrepancy being clearly marked.
 
-_* - Please note that the actual preview is only available when Data Compare is launched through the wizard - otherwise only
-the statistics will be written into the [Task Log](Task-Management#Execution-log)._
+![](dbeaver/images/ug/tools/data-compare/data-compare-viewer.png)
 
-### Exporting the results
+> **Note**: A complete visual preview of the results is available only when **Data Compare** is launched through the
+> wizard. If launched as part of a task, the visual editor will not open. Instead, only statistics will be recorded in
+> the [execution log](Task-Scheduler#monitoring-task-execution).
 
-You can export results as an SQL script containing statements that will turn the second table into the first one by
-`DELETE`-ing unrelated rows, `INSERT`-in new ones, and `UPDATE`-ing existing ones, so the data will look the same.
+#### Additional tools
 
-![](dbeaver/images/ug/tools/data-compare-export.png)
+The viewer not only displays the differences but also provides tools to manage and interpret these differences
+effectively. Here's what you can do within the compare viewer:
 
-You can export results either by:
-1. Setting the **Export compare results to file** option found on the last page
-2. Pressing the **Preview SQL diff** button found in the compare viewer
+| Feature            | Button image                                                | Description                                                                                                                                                                                                                                                                                   |
+|--------------------|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Export changes** | ![](dbeaver/images/ug/tools/data-compare/export-changes-button.png) | The results of the **Data Compare** can be exported as an SQL script, which includes `DELETE`, `INSERT`, and `UPDATE` statements to make the data in the second table match the first. Alternatively, you can export the results in an `HTML` format as a table for easy viewing and sharing. |
+| **Swap tables**    | ![](dbeaver/images/ug/tools/data-compare/swap-tables-button.png)    | The **Swap tables** button allows you to switch the positions of the source and target data panels within the viewer.                                                                                                                                                                         |
+| **Show summary**   | ![](dbeaver/images/ug/tools/data-compare/show-summary-button.png)   | By clicking the **Show Summary** button, you can access a statistical summary and analysis of the differences found between the datasets. This summary provides a quick overview of the total changes, including the number of modified, deleted, and inserted rows.                          |
 
-> **Tip**: You can export the results to a remote file system via [Cloud Storage](Cloud-Storage) by using
-> the **Browser remote file system** button ![](dbeaver/images/dt/Browser-remote-file-system-button.png). This feature is
-> available exclusively to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
-
-### Under the hood
-This section is under construction. It will include information about the engine's implementation details and more.
+> **Tip**: You can also export the comparison results table through [Export data](Data-transfer) button
+> ![](dbeaver/images/ug/tools/data-compare/export-data-button.png) in the bottom toolbar
+> or [copy](Data-Viewing-and-Editing#copying-and-pasting-cells) rows or individual values that differ.

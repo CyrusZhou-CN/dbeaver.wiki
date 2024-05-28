@@ -102,16 +102,18 @@ MongoDB database connections. For a comprehensive guide on these settings, pleas
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your MongoDB database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
+- [**SSL Configuration**](SSL-Configuration)
 
 - [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering MongoDB with DBeaver
 
@@ -177,7 +179,7 @@ db.createUser({
 
 This example returns all documents in the collection 'test_col':
 ```js
-db.test_col.find().toArray()
+db.test_col.find()
 ```
 
 **Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
@@ -319,7 +321,7 @@ To query data in JavaScript, follow this example:
 ```js
 db.dates.find({
     value: { $gte: new Date('2018-05-18T16:00:00Z') }
-}).toArray()
+})
 ```
 
 When querying data in the SQL dialect, you can use either the ISO format or UNIX timestamp (in milliseconds):

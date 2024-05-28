@@ -127,16 +127,18 @@ configure data sources, and establish connections in DBeaver in our [ODBC Driver
 ### Secure connection configurations
 
 DBeaver supports secure connections to your AlloyDB database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, **Kubernetes**, and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
+- [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering AlloyDB with DBeaver
 

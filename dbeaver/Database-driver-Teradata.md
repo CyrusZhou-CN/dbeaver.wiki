@@ -82,6 +82,7 @@ You can customize the Teradata driver in DBeaver via the **Edit Driver** page, a
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Teradata database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Teradata database connections via ODBC/JDBC drivers. This
@@ -91,18 +92,21 @@ specific DBeaver drivers are not available.
 This process is similar across most databases that support ODBC/JDBC drivers. For a comprehensive, step-by-step guide on
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Teradata database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Powering Teradata with DBeaver
 

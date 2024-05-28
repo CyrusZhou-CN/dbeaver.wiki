@@ -46,7 +46,7 @@ Name|Value|Example
 -bringToFront|Brings the DBeaver window on top of other applications|
 -var <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with "-var". Used right before -runTask. Template: `-var variableName=variableValue`|`-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.
 -vars|Path to a property file with variables|`-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file)
--runTask <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>PRO versions only. See [[task scheduler]].
+-runTask <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Executes specified task|`-runTask "@projectName:taskName"`.<br/>PRO versions only. See [Task Scheduler](Task-Scheduler).
 -license <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Path to the license file|`-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.
 
 

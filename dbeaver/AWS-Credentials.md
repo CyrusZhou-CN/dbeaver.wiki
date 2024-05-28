@@ -39,6 +39,9 @@ settings.
 | **3rd party account**        | Check this box if you want to access using a 3rd party role-based account.                                                                                                                                                       |
 | **Use AWS Secrets Manager**  | Check this box if you want to connect to [AWS Secrets Manager](#aws-secrets-manager) to access the database credentials. When selected, a field **Secret Name** will appear where you can input the name of your **AWS Secret**. |
 
+> **Tip**: DBeaver also supports AWS Systems Manager (SSM) for accessing databases. For detailed instructions on setting
+> up AWS SSM, refer to the [AWS SSM setup guide](AWS-SSM-Configuration).
+
 ## Credentials
 
 Choose the type of credentials by selecting the appropriate option from the **Credentials** dropdown menu.

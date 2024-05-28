@@ -81,14 +81,16 @@ operations and workflow. For detailed guides on these settings, please refer to 
 ### Secure connection configurations
 
 DBeaver supports secure connections to your BigQuery database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration)
+
+- [**AWS SSM**](AWS-SSM-Configuration)
 
 ## Powering BigQuery with DBeaver
 

@@ -85,7 +85,7 @@ Cloud configuration is different for each cloud service provider.
  **Access/Secret Key**    | Allows you to choose which credentials profile you want to use. If you have an [AWS Secret](AWS-Credentials#aws-secrets-manager) set up, enter it in the [Connection settings](Edit-Connection). | [AWS Access/Secret Key](AWS-Credentials#AWS-Credentials#access-keys) 
  **Single Sign-On (SSO)** | Allows access to AWS resources without explicitly specifying user credentials in DBeaver connections configuration.                                                                       | [AWS SSO guide](AWS-SSO)                                             
 
-About permissions, read [AWS managed policies](AWS-Permissions) article. 
+> **Tip**: About permissions, read [AWS managed policies](AWS-Permissions) article. 
 
 #### Google Cloud Platform
 
@@ -97,9 +97,15 @@ About permissions, read [AWS managed policies](AWS-Permissions) article.
 
 #### Microsoft Azure
 
- Name          | Description                                                                                                   | Additional article                           
----------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------
- **Client ID** | Allows you to provide the ID of the application (client) used for authentication and database access. | [Azure Cloud Explorer](Azure-Cloud-Explorer) 
+| Name                       | Description                                                                                                          |
+|----------------------------|----------------------------------------------------------------------------------------------------------------------|
+| **Default credentials**    | Utilizes Azure identity to authenticate using the identity assigned to the service or local development environment. |
+| **Enterprise application** | Represents a service principal identity in Azure Active Directory.                                                   |
+| **Client secret**          | A confidential string created in the Azure portal to authenticate your application to Azure services.                |
+| **Client certificate**     | Uses a certificate to authenticate an application with Azure Active Directory.                                       |
+
+> [Read more](Azure-Cloud-Explorer#authentication-types-in-azure-cloud-explorer) about available Microsoft Azure credentials types.
+
 
 #### Configuring SSH Tunnels
 

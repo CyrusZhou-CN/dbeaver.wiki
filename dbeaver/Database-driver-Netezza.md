@@ -91,6 +91,7 @@ You can customize the Netezza driver in DBeaver via the **Edit Driver** page, ac
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Netezza database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing Netezza database connections via ODBC/JDBC drivers. This
@@ -99,18 +100,21 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your Netezza database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Powering Netezza with DBeaver
 

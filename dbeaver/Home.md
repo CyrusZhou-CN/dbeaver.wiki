@@ -53,7 +53,7 @@ Having usability as its main goal, DBeaver offers:
     * [Database native](Authentication-Database-Native)
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-    * [Azure AD](Authentication-Azure-AD) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     * [Authentication MongoDB](Authentication-MongoDB)
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
     * [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
@@ -298,9 +298,13 @@ Having usability as its main goal, DBeaver offers:
       * [License administration overview](License-Administration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       * [How to import license](How-to-Import-License)
       * [How to reassign license](How-to-Reassign-License) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      * [Differences between license types](Differences-between-license-types) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   * [Windows Silent Install](Windows-Silent-Install)
   * [Snap Installation](Snap-installation)
   * [Statistics collection](Statistics-Collection)
+  * [Release cycles](DBeaver-release-cycles) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  * [Technical support information](Customer-technical-support-information) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  
 
   * ### Developer tools
     * [Debug options](Debug-options)

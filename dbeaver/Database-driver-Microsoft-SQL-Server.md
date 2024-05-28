@@ -49,7 +49,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Host**                     | If you are connecting via host, enter the host address of your SQL Server database here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Database/Schema**          | Enter the name of the SQL Server database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Port**                     | Enter the port number for your SQL Server database. The default SQL Server port is `1433`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Authentication**           | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - SQL Server Authentication (coming soon) <br>    - Active Directory - Integrated (coming soon) <br> - Active Directory - MFA (coming soon) <br> - Active Directory - MSI (coming soon) <br> - Active Directory - Password (coming soon) <br> - [Azure AD for SQL Server](Authentication-Azure-AD) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br> - Custom (coming soon) <br>  - [DBeaver profile](Authentication-DBeaver-profile) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [Kerberos](Kerberos-Authentication)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>- NTLM (coming soon) <br> - Window Authentication (coming soon) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
+| **Authentication**           | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - SQL Server Authentication (coming soon) <br>    - Active Directory - Integrated (coming soon) <br> - Active Directory - MFA (coming soon) <br> - Active Directory - MSI (coming soon) <br> - Active Directory - Password (coming soon) <br> - [Azure AD for SQL Server](Authentication-Microsoft-Entra-ID) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br> - Custom (coming soon) <br>  - [DBeaver profile](Authentication-DBeaver-profile) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>  - [Kerberos](Kerberos-Authentication)  <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/><br>- NTLM (coming soon) <br> - Window Authentication (coming soon) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
 | **Show All Schemas**         | Shows all database schemas. If disabled shows only non-empty schemas.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | **Trust Server Certificate** | If `true`, the SQL Server SSL certificate is automatically trusted  when the communication layer is encrypted using SSL. If `false`, the Microsoft JDBC Driver for SQL Server validates the server SSL certificate. If the server certificate validation fails, the driver raises an error and terminates the connection. To configure certificate settings in DBeaver, refer to our detailed article on [Truststore](Managing-Truststore-Settings).                                                                                                                                                                                                                                                                                                                                                           |
 | **Connection Details**       | Provide [additional connection details](#sql-server-driver-properties) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
@@ -85,6 +85,7 @@ You can customize the SQL Server driver in DBeaver via the **Edit Driver** windo
 Settings** button on the first page of the driver settings. This window offers a range of settings that can influence your
 SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing SQL Server database connections via ODBC/JDBC drivers. This
@@ -93,20 +94,23 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 ### Secure Connection Configurations
 
 DBeaver supports secure connections to your SQL Server database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, **SSL**, and **Kubernetes** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
- 
-- [**Kubernetes Configuration**](Kubernetes-configuration).
+- [**SSL Configuration**](SSL-Configuration)
+
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Powering SQL Server with DBeaver
 

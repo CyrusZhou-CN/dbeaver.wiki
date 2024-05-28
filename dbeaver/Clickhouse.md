@@ -81,6 +81,7 @@ You can customize the ClickHouse driver in DBeaver via the **Edit Driver** page,
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 ClickHouse database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 #### ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing ClickHouse database connections via ODBC/JDBC drivers. This
@@ -90,20 +91,23 @@ specific DBeaver drivers are not available.
 This process is similar across most databases that support ODBC/JDBC drivers. For a comprehensive, step-by-step guide on
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 #### Secure connection configurations
 
 DBeaver supports secure connections to your ClickHouse database. Guidance on configuring such connections, specifically
-**SSH**, **Proxy**, **Kubernetes**, and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
+**SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration).
+- [**SSH Configuration**](SSH-Configuration)
 
-- [**Proxy Configuration**](Proxy-configuration).
+- [**Proxy Configuration**](Proxy-configuration)
 
-- [**SSL Configuration**](SSL-Configuration).
+- [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration). <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ### Powering ClickHouse with DBeaver
 

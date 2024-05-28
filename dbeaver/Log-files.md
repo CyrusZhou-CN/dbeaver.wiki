@@ -60,4 +60,6 @@ When encountering an issue with DBeaver, providing log files is essential for di
 1. Navigate to **Help -> Collect Diagnostic info**.
 2. Select the folder to save the collected log information.
 
-> **Important**: Diagnostic info may contain sensitive information. Be cautious when sharing it with third parties.
+> **Important**: Diagnostic info may contain sensitive information. You can disable sensitive data in the
+> logs by following the guidelines in [our guide](Admin-Preference-Restrictions#general-system-restrictions). Be
+> cautious when sharing logs with third parties.

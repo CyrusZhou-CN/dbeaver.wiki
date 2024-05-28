@@ -1,39 +1,62 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Parameters](#parameters)
+  - [For install](#for-install)
+  - [For uninstall](#for-uninstall)
 - [Installer return codes](#installer-return-codes)
 <!-- END doctoc -->
 
 
-It is possible to install DBeaver in silent mode using the Windows Installer command line parameters.  
-This might be very useful for mass install automation (SSCM and other similar systems).  
-Installer was improved in DBeaver 5.3.3, special thanks to the [https://github.com/Drizin/NsisMultiUser](https://github.com/Drizin/NsisMultiUser) team.  
+### Overview
+
+It is possible to install/uninstall DBeaver in silent mode using the Windows Installer command line parameters.  
+This might be beneficial for mass install automation (SSCM and other similar systems).  
 
 ### Parameters 
 
-Command line parameters supported by DBeaver installer:
+Command line parameters supported by DBeaver installer/uninstaller:
 
-Parameter|Description
----|---
-/S | silent mode, requires /allusers or /currentuser, case-sensitive
-/D=path | (installer only) set install directory, must be last parameter, without quotes, case-sensitive
-/allusers | (un)install for all users, case-insensitive
-/currentuser | (un)install for current user only, case-insensitive
-/uninstall | (installer only) run uninstaller, requires /allusers or /currentuser, case-insensitive
+| Parameter      | Description                                                                                                        |
+|----------------|--------------------------------------------------------------------------------------------------------------------|
+| `/S`           | Enables silent mode. Requires either `/allusers` or `/currentuser`. Case-sensitive.                                |
+| `/D=path`      | Sets the installation directory. This parameter must be the last one used and is case-sensitive. No quotes needed. |
+| `/allusers`    | Installs or uninstalls the software for all users. Case-insensitive.                                               |
+| `/currentuser` | Installs or uninstalls the software for the current user only. Case-insensitive.                                   |
 
-In order to install with the `/allusers` parameter the current user must have the administrator's permission.
+#### For install
+
+To install DBeaver, navigate to the directory where the installer is located and append the desired parameters to
+the command:
+
+For instance:
+```plaintext
+C:\Program Files\DBeaver> [parameters]
+```
+
+> **Note**: To install with the `/allusers` parameter the current user must have the administrator's permission.
+
+#### For uninstall
+To uninstall DBeaver, use the `Uninstaller.exe` from the DBeaver directory with the required parameters:
+
+For instance:
+```plaintext
+C:\Program Files\DBeaver>Uninstaller.exe [parameters]
+```
 
 ### Installer return codes
 
-Code|Meaning
----|---
-0 | normal execution (no error)
-1 | (un)installation aborted by user (Cancel button)
-2 | (un)installation aborted by script
-666660 | invalid command-line parameters
-666661 | elevation is not allowed by defines
-666662 | uninstaller detected there is no installed version
-666663 | executing uninstaller from the installer failed
-666666 | cannot start elevated instance
-other | Windows error code when trying to start elevated instance"
+| Code     | Meaning                                                    |
+|----------|------------------------------------------------------------|
+| `0`      | normal execution (no error)                                |
+| `1`      | (un)installation aborted by user (Cancel button)           |
+| `2`      | (un)installation aborted by script                         |
+| `666660` | invalid command-line parameters                            |
+| `666661` | elevation is not allowed by defines                        |
+| `666662` | uninstaller detected there is no installed version         |
+| `666663` | executing uninstaller from the installer failed            |
+| `666666` | cannot start elevated instance                             |
+| other    | Windows error code when trying to start elevated instance" |
+
+> Installer was improved in DBeaver 5.3.3, special thanks to the [NsisMultiUser](https://github.com/Drizin/NsisMultiUser) team.  

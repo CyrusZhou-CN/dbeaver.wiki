@@ -19,6 +19,7 @@
     - [Show duplicates only](#show-duplicates-only)
 - [References panel](#references-panel)
 - [Result details panel](#result-details-panel)
+- [Query Trace panel](#query-trace-panel)
 <!-- END doctoc -->
 
 
@@ -253,3 +254,17 @@ The **Result details** panel provides you with information about the execution o
 | **Total rows**            | The number of rows returned by the query.                                                                                                                                                                                                                                             |
 | **Total bytes processed** | The amount of data processed by the query. This is important for cost calculations as costs are incurred based on the amount of data processed. If the **Total bytes processed** is zero, it indicates that the query results were served from the cache, which does not incur costs. |
 | **DML affected rows**     | The number of rows affected by a Data Manipulation Language (DML) statement.                                                                                                                                                                                                          |
+
+## Query Trace panel
+
+**Query trace** panel allows you to monitor the progression of reads and writes across the database, providing a detailed
+breakdown of how a query is executed internally.
+
+> **Note**: This feature is specific to [Cassandra](Cassandra) and Yugabyte CQL.
+
+| Name       | Description                                                                                   |
+|------------|-----------------------------------------------------------------------------------------------|
+| **Event**  | Describes the specific action or stage of the query being logged.                             |
+| **Time**   | The timestamp or duration (in milliseconds) indicating when the event occurred or its length. |
+| **Source** | The IP address or identifier of the node where the event originated.                          |
+| **Thread** | The thread or process within the source that executed the event.                              |
