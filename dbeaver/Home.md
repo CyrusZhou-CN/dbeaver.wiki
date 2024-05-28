@@ -43,6 +43,7 @@ Having usability as its main goal, DBeaver offers:
     * [SSL configuration](SSL-Configuration)
     * [Proxy configuration](Proxy-configuration)
     * [Kubernetes configuration](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    * [AWS SSM configuration](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     
     * #### System operations and security
       * [Shell commands](Working-with-Shell-Commands-in-DBeaver)

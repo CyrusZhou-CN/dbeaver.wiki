@@ -87,6 +87,7 @@
     - [Proxy configuration](Proxy-configuration)
     - [Kubernetes configuration](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Kerberos authentication](Kerberos-Authentication) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [AWS SSM configuration](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
   - Cloud configuration settings
     - [AWS Credentials](AWS-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
