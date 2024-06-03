@@ -3,7 +3,7 @@
 #### DBeaver Desktop Documentation
 
 #### General User Guide
-  - [Getting started](Getting-started)
+- [Getting started](Getting-started)
   - [Installation](Installation)
   - [How to import license](How-to-Import-License)
   - [Application window overview](Application-Window-Overview)
@@ -59,21 +59,23 @@
   - [File Search](File-Search)
   - [DB Full-Text Search](DB-Full-Text-Search)
   - [DB Metadata Search](DB-Metadata-Search)
-- [Schema compare](Schema-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Data compare](Data-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [MockData generation](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Spelling](Spelling) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Dashboards, DB monitoring](Dashboards)
+- Data management
+  - [Schema compare](Schema-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Data compare](Data-compare) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [MockData generation](Mock-Data-Generation-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Usability enhancements
+  - [Spelling](Spelling) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Dashboards, DB monitoring](Dashboards)
+  - [Shortcuts](Shortcuts)
+  - [Accessibility](Accessibility-Guide)
+  - [Bookmarks](Bookmarks)
+- Security
+  - [Managing Master password](Managing-Master-Password) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Security in PRO products](Security-in-DBeaver-PRO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Projects
   - [Project security](Project-security) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Team work (Git)](Project-team-work)
-- [Managing Master password](Managing-Master-Password) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Security in PRO products](Security-in-DBeaver-PRO) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Certificate Management](Managing-Truststore-Settings) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Bookmarks](Bookmarks)
-- [Shortcuts](Shortcuts)
-- [Accessibility](Accessibility-Guide)
 
 #### Database Management
 - [Sample Database](Sample-Database)
@@ -88,6 +90,7 @@
     - [Kubernetes configuration](Kubernetes-configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Kerberos authentication](Kerberos-Authentication) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [AWS SSM configuration](AWS-SSM-Configuration) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+    - [Certificate Management](Managing-Truststore-Settings) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
     - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
   - Cloud configuration settings
     - [AWS Credentials](AWS-Credentials) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
