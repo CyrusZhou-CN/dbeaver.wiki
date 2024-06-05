@@ -13,6 +13,7 @@ first [install the required extension](#installing-the-gpt-extension).
     - [Credentials for OpenAI](#credentials-for-openai)
     - [Credentials for Azure AI](#credentials-for-azure-ai)
     - [Credentials for Google Gemini](#credentials-for-google-gemini)
+    - [Credentials for Ollama](#credentials-for-ollama)
   - [Preferences](#preferences)
   - [PRO version exclusive settings](#pro-version-exclusive-settings)
 - [Utilizing AI capabilities in DBeaver](#utilizing-ai-capabilities-in-dbeaver)
@@ -99,7 +100,7 @@ to tailor the AI integration according to specific preferences.
 #### Basic configuration
 
 By default, AI features are ready to use. To start, you need to specify the service credentials based on the AI
-service you choose: OpenAI, Azure AI or Google Gemini.
+service you choose: OpenAI, Azure AI, Ollama or Google Gemini.
 
 ##### Credentials for OpenAI
 
@@ -113,8 +114,8 @@ service you choose: OpenAI, Azure AI or Google Gemini.
 > the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your
 > location.
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ##### Credentials for Azure AI
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).
 
@@ -126,7 +127,6 @@ service you choose: OpenAI, Azure AI or Google Gemini.
 4. Insert these credentials into DBeaver's **Engine Settings**.
 
 ##### Credentials for Google Gemini
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 1. Sign up on the [Google Cloud Platform](https://cloud.google.com/).
 
@@ -144,6 +144,18 @@ service you choose: OpenAI, Azure AI or Google Gemini.
 > **Note**: Google Gemini services are subject to regional availability. Check the list
 > of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
 
+##### Credentials for Ollama
+
+Ensure that Ollama is already installed and running on a server. You will need the host address where Ollama is
+installed to proceed.
+
+1. Specify the host address of your Ollama server in the **Instance host** field, ensuring it follows the
+   format `http://host:port`.
+2. Click **Load Models**. If the host address is correct, DBeaver will display the available models from your Ollama
+   server in the **Model** dropdown menu.
+3. Select the model you need for your integration.
+
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 #### Preferences
 
 For specific requirements or troubleshooting, you might want to adjust some of the following settings:
@@ -152,17 +164,17 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 
   ![](dbeaver/images/ai/ai_smart_assistance_5.png)
 
-| Setting                             | Description                                                                                                                                        |
-|-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable smart completion**         | Displays the AI features in the SQL Editor.                                                                                                        |
-| **Include source in query comment** | Shows your original request above the AI-generated query in the SQL Editor.                                                                        |
-| **Execute SQL immediately**         | Runs the translated SQL query immediately after generation.                                                                                        |
-| **Send attribute type information** | Send attribute type information to the AI vendor. It makes better completion, but consumes more tokens.                                            |
-| **Send object description**         | Send object description to the AI vendor. Improves completion, but may consume significant amount of tokens.                                       |
-| **API token**                       | Input your secret key from the OpenAI platform.                                                                                                    |
-| **Model**                           | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
-| **Temperature**                     | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
-| **Write GPT queries to debug log**  | Logs your AI requests.                                                                                                                             |
+| Setting                                   | Description                                                                                                                                        |
+|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable smart completion**               | Displays the AI features in the SQL Editor.                                                                                                        |
+| **Include source in query comment**       | Shows your original request above the AI-generated query in the SQL Editor.                                                                        |
+| **Execute SQL immediately**               | Runs the translated SQL query immediately after generation.                                                                                        |
+| **Send attribute type information**       | Send attribute type information to the AI vendor. It makes better completion, but consumes more tokens.                                            |
+| **Send object description**               | Send object description to the AI vendor. Improves completion, but may consume significant amount of tokens.                                       |
+| **API token**                             | Input your secret key from the OpenAI platform.                                                                                                    |
+| **Model**                                 | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
+| **Temperature**                           | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
+| **Write GPT/Ollama queries to debug log** | Logs your AI requests.                                                                                                                             |
 
 #### PRO version exclusive settings
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
@@ -179,7 +191,7 @@ configurations are available:
 | **Format SQL query**                         | Adds formatting to the generated SQL.                  |
 | **Table join rule**                          | Choose between explicit JOIN or JOIN with sub-queries. |
 
-There is also an option to switch the **Service** between **OpenAI**, **Azure OpenAI** and **Google Gemini**. 
+There is also an option to switch the **Service** between **OpenAI**, **Azure OpenAI**, **Google Gemini** and **Ollama**. 
 
 Azure provides a set of distinct settings:
 

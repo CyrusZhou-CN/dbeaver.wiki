@@ -275,6 +275,7 @@ Having usability as its main goal, DBeaver offers:
     * [Utilizing foreign keys](Utilizing-Foreign-Keys)
   * [How to create a sample database](Sample-Database)
   * [How to work with database Partitions](How-to-work-with-database-Partitions)
+  * [How to import connections from external tools](How-to-import-Connections-from-External-Tools)
 
 * ## Support and development
 

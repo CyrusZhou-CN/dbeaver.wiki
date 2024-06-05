@@ -1609,3 +1609,7 @@ dbeaverini
 AWSCLI
 SessionManagerPlugin
 sessionmanagerplugin
+DBVisualizer
+Navicat
+Ollama
+Entra's

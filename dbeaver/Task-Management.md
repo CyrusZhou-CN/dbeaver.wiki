@@ -86,5 +86,5 @@ The task folder as a task can be deleted with the button `Delete`.
 <!-- PRO versions: [EE, UE, TE] start -->
 ### Scheduling tasks
 
-You can schedule tasks for later/regular execution. See the [[Task Scheduler]] article.
+You can schedule tasks for later/regular execution. See the [Task Scheduler](Task-Scheduler) article.
 <!-- PRO versions: [EE, UE, TE] end -->
