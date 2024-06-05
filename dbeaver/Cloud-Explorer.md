@@ -52,7 +52,7 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 |                           | Firestore                  |
 |                           | BigQuery                   |
 |                           | Bigtable                   |
-| **Microsoft Entra ID**    | Microsoft SQL Server       | 
+| **Microsoft Azure**       | Microsoft SQL Server       | 
 |                           | PostgreSQL                 |
 |                           | MySQL                      |
 |                           | CosmosDB (MongoDB)         |

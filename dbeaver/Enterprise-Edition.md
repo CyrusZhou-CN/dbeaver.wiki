@@ -2,225 +2,259 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+- [Enterprise Edition features](#enterprise-edition-features)
+  - [Subscription model](#subscription-model)
   - [Integrated database drivers](#integrated-database-drivers)
-  - [Extended Enterprise Edition features](#extended-enterprise-edition-features)
-- [Subscription model](#subscription-model)
   - [Supported databases](#supported-databases)
-    - [SQL databases](#sql-databases)
-    - [Non-SQL databases](#non-sql-databases)
+    - [Relational databases](#relational-databases)
+    - [Non-Relational databases](#non-relational-databases)
 <!-- END doctoc -->
 
 
 ### Overview
 
-[DBeaver Enterprise Edition](https://dbeaver.com/dbeaver-enterprise/) builds upon the features of the Community
-and [Lite editions](Lite-Edition) by offering advanced capabilities tailored for businesses. This edition includes
-comprehensive SQL script editing, advanced data management, enhanced visualization options, and extensive database
-administration tools.
+[DBeaver Enterprise Edition](https://dbeaver.com/dbeaver-enterprise/) is ideal for users who need a powerful set of
+tools for complex data environments. This edition goes beyond simple database tasks, enhancing data visualization, query
+development, security features, and administrative tasks. It is a vital tool for professionals looking to improve their
+productivity and manage data more effectively.
+
+> **Note**: The DBeaver Enterprise Edition is designed for individual use only.
+
+### Enterprise Edition features
+
+The Enterprise Edition provides specialized tools and features that cater to the needs of businesses:
+
+- **Data visualization**
+    - **Data filtering and sorting**: Provides tools to filter and sort data directly within the
+      database interface. [Learn more](Data-Filters).
+    - **Color coding and highlighting**: Simplifies data analysis by color-coding and highlighting
+      table rows and fields based on conditions. [Learn more](SQL-Code-Editor).
+    - **Functional panels**: Enhance data manipulation by offering additional space in the Data Editor for managing
+      complex data types, accessible via tabs in a dedicated panel. [Learn more](Panels).
+    - **Tableau integration**: Facilitates integration with Tableau for advanced data visualization and
+      analysis. [Learn more](Tableau-integration-in-DBeaver).
+
+- **Query development**
+    - **SQL Editor**: Provides code completion for easier writing, auto-formatting, spelling checks, and support for
+      variables. [Learn more](SQL-Editor).
+    - **Execution plan visualization**: Provides detailed visualizations of SQL execution
+      plans. [Learn more](Query-Execution-Plan).
+    - **Additional tools for query creation**:
+        - **Visual Query Builder (VQB)**: Provides a graphical interface to construct SQL queries without writing
+          code. [Learn more](Visual-Query-Builder).
+        - **AI assistant**: Integrates an AI assistant and AI Chat to offer guidance and automation within the
+          SQL Editor. [Learn more](AI-Smart-Assistance).
+    - **SQL debugger**: Offers an SQL debugger specifically designed for PostgreSQL, aiding in query
+      development and troubleshooting. [Learn more](PGDebugger)
+
+- **Administrative tasks**
+    - **Reverse engineering (ERD)**: Provides capabilities for reverse engineering databases into entity-relationship
+      diagrams. [Learn more](ER-Diagrams).
+    - **Forward engineering**:
+        - **Metadata editor**: Enables the management and editing of database metadata.
+        - **Edit mode for ER-Diagrams**: Offers functionalities for editing entity-relationship diagrams to aid in
+          database design. [Learn more](Edit-mode).
+    - **Administrative tools**:
+        - **Backup and Restore**: Offers functionalities for backing up and restoring databases, ensuring data
+          safety. [Learn more](Backup-Restore).
+        - **Analyze and vacuum**: Tools for optimizing database performance by analyzing and vacuuming database objects.
+    - **Permission and user management**: Manages database permissions and user accounts.
+    - **Schema comparison**: Provides tools for comparing database schemas either within the same database or across
+      different databases. [Learn more](Data-compare).
+    - **Data comparison**: Offers tools for comparing data across databases or within different parts of the same
+      database. [Learn more](Schema-compare).
+    - **Mock data generator**: Provides tools for generating mock data, useful for testing and development
+      purposes. [Learn more](Mock-Data-Generation-in-DBeaver).
+
+- **Data migration**
+    - **Export and Import from files**: Supports data export and import in up to 10 different file
+      formats. [Learn more](Data-transfer).
+    - **Direct transfer between databases**: Provides tools for efficient data migration directly between different
+      databases or systems. [Learn more](Data-migration).
+
+- **Security**
+    - **Database authentication**: Implements database authentication mechanisms to secure access.
+    - **Master and Project Password**:
+      - **Master password**: Enables the use of a master password to enhance security across the
+        DBeaver. [Learn more](Managing-Master-Password).
+      - **Project password**: Facilitates the use of project-specific password to secure
+        projects. [Learn more](Project-security).
+
+- **Automation**
+    - **Task manager**: A tool for managing and monitoring database tasks, enhancing productivity and
+      organization. [Learn more](Task-Management).
+    - **Task scheduler**: Allows for scheduling database tasks, automating routine
+      operations. [Learn more](Task-Scheduler).
+    - **Git integration**: Supports integration with Git for version control, and change
+      tracking. [Learn more](Project-team-work).
+
+#### Subscription model
+
+The DBeaver Enterprise Edition is offered as an annual subscription, which should be renewed to continue receiving updates and
+support.
+
+[Discover more about the DBeaver Enterprise Edition and subscribe](https://dbeaver.com/dbeaver-lite/).
 
 #### Integrated database drivers
 
-Enterprise Edition includes a comprehensive set of JDBC drivers and support for a versatile ODBC driver, offering
-seamless connectivity to a wide range of databases without the need for separate downloads and configurations. For
-additional details on utilizing the ODBC driver, please consult the
-[ODBC-JDBC Driver](ODBC-JDBC-Driver) article.
+The Enterprise Edition has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
+separate downloads and configurations. Additionally, a versatile ODBC driver is supported for broader database
+compatibility.
 
-#### Extended Enterprise Edition features
-
-The Enterprise Edition expands on the functionalities of the Community
-and [Lite Editions](Lite-Edition#extended-lite-edition-features) by incorporating a unique set of features tailored
-for the advanced requirements of large-scale operations:
-
-- **Data import/export**
-  - **Data migration tools**: Provides tools for efficient data migration between different databases or
-    systems. [Learn more](Data-migration)
-  - **Backup and Restore**: Offers functionalities for backing up and restoring databases, ensuring data
-    safety. [Learn more](Backup-Restore)
-
-- **Data visualization**
-  - **Server health monitoring**: Enables monitoring of server health and performance through
-    dashboards. [Learn more](Dashboards)
-  - **Tableau integration**: Facilitates integration with Tableau for advanced data visualization and
-    analysis. [Learn more](Tableau-integration-in-DBeaver)
-
-- **Query development**
-  - **SQL debugger for PostgreSQL**: Offers a SQL debugger specifically designed for PostgreSQL, aiding in query
-    development and troubleshooting. [Learn more](PGDebugger)
-  - **Mock data generation**: Provides tools for generating mock data, useful for testing and development
-    purposes. [Learn more](Mock-Data-Generation-in-DBeaver)
-  - **Version control integration**: Supports integration with version control systems for collaborative development and
-    history tracking. [Learn more](Project-team-work)
-  - **Liquibase integration**: Enables database schema changes tracking and management using
-    Liquibase. [Learn more](Using-Liquibase-in-DBeaver)
-
-- **Database administration**
-  - **Task manager**: A tool for managing and monitoring database tasks, enhancing productivity and
-    organization. [Learn more](Task-Management)
-  - **Task scheduler**: Allows for scheduling database tasks, automating routine
-    operations. [Learn more](Task-Scheduler)
-  - **Entity relationship diagrams edit mode**: Provides functionalities for editing entity-relationship diagrams,
-    aiding in database design. [Learn more](Edit-mode)
-  - **Data comparison**: Offers tools for comparing data across databases or within different parts of the same
-    database. [Learn more](Data-compare)
-
-### Subscription model
-
-DBeaver Enterprise Edition is offered as an annual subscription, which can be renewed to continue receiving updates and
-support.
-
-By opting for Enterprise Edition, users not only get access to advanced features but also contribute to the ongoing
-development and improvement of the DBeaver Community Edition.
-
-[Discover more about DBeaver Enterprise Edition and subscribe](https://dbeaver.com/dbeaver-enterprise/).
+> For additional details on utilizing the ODBC driver, please consult the [ODBC-JDBC driver](ODBC-JDBC-Driver) article.
 
 #### Supported databases
 
-The Enterprise Edition provides support for a wide range of databases. The table below details these databases, indicating
-whether the driver is pre-downloaded and if enhanced features are supported in this edition compared to the Community
-Edition.
+The Enterprise Edition provides support for a wide range of databases. Below are tables listing the databases available and
+specifying whether the Enterprise Edition offers enhanced features compared to the Community Edition.
 
-##### SQL databases
+> **<sup>*</sup>** Enhanced features may include additional metadata capabilities, such as the ability to manage and
+> interact with specific database objects unique to certain systems. For instance, managing **Datashares** in Redshift or
+> handling **Sequences** in Netezza. These features also cover various advanced authentication methods, and numerous other
+> functionalities designed to improve security and data management.
 
-| Database name                     | Pre-downloaded driver | Enhanced features compared to the Community Edition |
-|-----------------------------------|:---------------------:|:---------------------------------------------------:|
-| **Altibase**                      |          No           |                         No                          |
-| **Apache Arrow**                  |          Yes          |                         No                          |
-| **Apache Calcite Avatica**        |          Yes          |                         Yes                         |
-| **Apache Kylin**                  |          No           |                         No                          |
-| **Azure Databricks**              |          No           |                         Yes                         |
-| **Azure SQL Server**              |          Yes          |                         Yes                         |
-| **Babelfish via TDS (beta)**      |          Yes          |                         Yes                         |
-| **CUBRID**                        |          No           |                         Yes                         |
-| **Cache**                         |          Yes          |                         No                          |
-| **ClickHouse**                    |          Yes          |                         No                          |
-| **ClickHouse (Legacy)**           |          Yes          |                         Yes                         |
-| **CloudSQL - MySQL**              |          Yes          |                         No                          |
-| **CloudSQL - PostgreSQL**         |          Yes          |                         Yes                         |
-| **CloudSQL - SQL Server**         |          Yes          |                         Yes                         |
-| **CockroachDB**                   |          Yes          |                         No                          |
-| **CrateDB**                       |          Yes          |                         No                          |
-| **CrateDB (Legacy)**              |          No           |                         No                          |
-| **Dameng**                        |          Yes          |                         No                          |
-| **Data Virtuality**               |          Yes          |                         No                          |
-| **Db2 for IBM i**                 |          Yes          |                         Yes                         |
-| **Db2 for LUW**                   |          Yes          |                         No                          |
-| **Db2 for z/OS**                  |          Yes          |                         Yes                         |
-| **Denodo 8**                      |          Yes          |                         No                          |
-| **Derby Embedded**                |          Yes          |                         No                          |
-| **Derby Server**                  |          Yes          |                         No                          |
-| **Dremio**                        |          Yes          |                         No                          |
-| **DuckDB**                        |          Yes          |                         No                          |
-| **EDB**                           |          Yes          |                         Yes                         |
-| **Exasol**                        |          Yes          |                         Yes                         |
-| **Firebird**                      |          Yes          |                         Yes                         |
-| **Fujitsu Enterprise Postgres**   |          Yes          |                         Yes                         |
-| **Google AlloyDB**                |          Yes          |                         No                          |
-| **Google Cloud Spanner**          |          Yes          |                         Yes                         |
-| **Greenplum**                     |          Yes          |                         Yes                         |
-| **H2 Embedded**                   |          Yes          |                         Yes                         |
-| **H2 Embedded V.2**               |          Yes          |                         No                          |
-| **H2 Server**                     |          Yes          |                         Yes                         |
-| **H2GIS Embedded**                |          Yes          |                         No                          |
-| **H2GIS Server**                  |          Yes          |                         No                          |
-| **HANA**                          |          Yes          |                         Yes                         |
-| **HSQL Embedded**                 |          Yes          |                         No                          |
-| **HSQL Server**                   |          Yes          |                         No                          |
-| **Informix**                      |          Yes          |                         Yes                         |
-| **Ingres**                        |          Yes          |                         No                          |
-| **InterSystems IRIS**             |          Yes          |                         No                          |
-| **JDBCX**                         |          Yes          |                         No                          |
-| **Jennifer**                      |          Yes          |                         No                          |
-| **Kognitio**                      |          Yes          |                         No                          |
-| **MS Access (UCanAccess)**        |          Yes          |                         No                          |
-| **MariaDB**                       |          Yes          |                         Yes                         |
-| **Materialize**                   |          Yes          |                         No                          |
-| **MaxDB**                         |          Yes          |                         No                          |
-| **Mimer SQL**                     |          Yes          |                         No                          |
-| **MonetDB**                       |          No           |                         No                          |
-| **MySQL**                         |          Yes          |                         Yes                         |
-| **MySQL 5 (Legacy)**              |          Yes          |                         Yes                         |
-| **NDB Cluster**                   |          Yes          |                         No                          |
-| **NetSuite**                      |          No           |                         Yes                         |
-| **Netezza**                       |          Yes          |                         Yes                         |
-| **NuoDB**                         |          Yes          |                         No                          |
-| **ODBC**                          |          No           |                         Yes                         |
-| **OceanBase**                     |          Yes          |                         No                          |
-| **Ocient**                        |          Yes          |                         No                          |
-| **OmniSci (formerly MapD)**       |          No           |                         No                          |
-| **OpenEdge**                      |          No           |                         No                          |
-| **OpenSearch**                    |          Yes          |                         Yes                         |
-| **Oracle**                        |          Yes          |                         Yes                         |
-| **Pervasive SQL**                 |          No           |                         No                          |
-| **PostgreSQL**                    |          Yes          |                         Yes                         |
-| **PrestoDB**                      |          Yes          |                         No                          |
-| **PrestoSQL**                     |          No           |                         No                          |
-| **Raima**                         |          Yes          |                         No                          |
-| **Redshift**                      |          Yes          |                         Yes                         |
-| **RisingWave**                    |          Yes          |                         No                          |
-| **SAP ASE jConnect**              |          Yes          |                         No                          |
-| **SQL Server**                    |          Yes          |                         Yes                         |
-| **SQL Server (Old driver, jTDS)** |          Yes          |                         Yes                         |
-| **SQLite**                        |          Yes          |                         Yes                         |
-| **SQLite Crypt**                  |          Yes          |                         Yes                         |
-| **SQream DB**                     |          No           |                         No                          |
-| **Salesforce**                    |          No           |                         No                          |
-| **Salesforce CDP**                |          Yes          |                         No                          |
-| **SingleStore**                   |          No           |                         Yes                         |
-| **Snowflake**                     |          No           |                         Yes                         |
-| **StarRocks**                     |          Yes          |                         No                          |
-| **Sybase jConnect**               |          Yes          |                         Yes                         |
-| **Sybase jTDS**                   |          Yes          |                         Yes                         |
-| **Teradata**                      |          Yes          |                         Yes                         |
-| **TiDB**                          |          Yes          |                         No                          |
-| **Trino**                         |          Yes          |                         No                          |
-| **Vertica**                       |          Yes          |                         Yes                         |
-| **Virtuoso**                      |          Yes          |                         No                          |
-| **Yellowbrick**                   |          Yes          |                         No                          |
-| **YugabyteDB**                    |          Yes          |                         No                          |
+##### Relational databases
 
-##### Non-SQL databases
+| Database name                                                                        | Enhanced features<sup>*</sup> compared to the Community Edition |
+|--------------------------------------------------------------------------------------|:---------------------------------------------------------------:|
+| **Altibase**                                                                         |                                -                                |
+| **Apache Arrow**                                                                     |               Not available in Community Edition                |
+| **Apache Calcite Avatica**                                                           |                                ✓                                |
+| **Apache Kylin**                                                                     |                                -                                |
+| **Azure Databricks**                                                                 |                                ✓                                |
+| **Azure SQL Server**                                                                 |                                ✓                                |
+| **Babelfish via TDS (beta)**                                                         |                                ✓                                |
+| **CUBRID**                                                                           |                                ✓                                |
+| **Cache**                                                                            |                                -                                |
+| [**ClickHouse**](Clickhouse)                                                      |                                -                                |
+| [**ClickHouse (Legacy)**](Clickhouse)                                             |                                ✓                                |
+| [**CloudSQL - MySQL**](Database-driver-MySQL-on-Google-Cloud)                     |               Not available in Community Edition                |
+| [**CloudSQL - PostgreSQL**](Database-driver-PostgreSQL-on-Google-Cloud)           |               Not available in Community Edition                |
+| [**CloudSQL - SQL Server**](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) |               Not available in Community Edition                |
+| **CockroachDB**                                                                      |                                -                                |
+| **CrateDB**                                                                          |                                -                                |
+| **CrateDB (Legacy)**                                                                 |                                -                                |
+| **Dameng**                                                                           |                                -                                |
+| **Data Virtuality**                                                                  |                                -                                |
+| [**Db2 for IBM i**](Database-driver-IBM-Db2)                                      |                                ✓                                |
+| [**Db2 for LUW**](Database-driver-IBM-Db2)                                        |                                -                                |
+| [**Db2 for z/OS**](Database-driver-IBM-Db2)                                       |                                ✓                                |
+| **Denodo 8**                                                                         |                                -                                |
+| **Derby Embedded**                                                                   |                                -                                |
+| **Derby Server**                                                                     |                                -                                |
+| **Dremio**                                                                           |                                -                                |
+| **DuckDB**                                                                           |                                -                                |
+| **EDB**                                                                              |                                ✓                                |
+| **Exasol**                                                                           |                                ✓                                |
+| **Firebird**                                                                         |                                ✓                                |
+| **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
+| [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
+| **Google Cloud Spanner**                                                             |                                ✓                                |
+| [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
+| **H2 Embedded**                                                                      |                                ✓                                |
+| **H2 Embedded V.2**                                                                  |                                -                                |
+| **H2 Server**                                                                        |                                ✓                                |
+| **H2GIS Embedded**                                                                   |                                -                                |
+| **H2GIS Server**                                                                     |                                -                                |
+| **HANA**                                                                             |                                ✓                                |
+| **HSQL Embedded**                                                                    |                                -                                |
+| **HSQL Server**                                                                      |                                -                                |
+| **Informix**                                                                         |                                ✓                                |
+| **Ingres**                                                                           |                                -                                |
+| **InterSystems IRIS**                                                                |                                -                                |
+| **JDBCX**                                                                            |                                -                                |
+| **Jennifer**                                                                         |                                -                                |
+| **Kognitio**                                                                         |                                -                                |
+| **MS Access (UCanAccess)**                                                           |                                -                                |
+| [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |
+| **Materialize**                                                                      |                                -                                |
+| **MaxDB**                                                                            |                                -                                |
+| **Mimer SQL**                                                                        |                                -                                |
+| **MonetDB**                                                                          |                                -                                |
+| [**MySQL**](Database-driver-MySQL)                                                |                                ✓                                |
+| [**MySQL 5 (Legacy)**](Database-driver-MySQL)                                     |                                ✓                                |
+| **NDB Cluster**                                                                      |                                -                                |
+| **NetSuite**                                                                         |               Not available in Community Edition                |
+| [**Netezza**](Database-driver-Netezza)                                            |                                ✓                                |
+| **NuoDB**                                                                            |                                -                                |
+| **ODBC**                                                                             |               Not available in Community Edition                |
+| **OceanBase**                                                                        |                                -                                |
+| **Ocient**                                                                           |                                -                                |
+| **OmniSci (formerly MapD)**                                                          |                                -                                |
+| **OpenEdge**                                                                         |                                -                                |
+| **OpenSearch**                                                                       |                                ✓                                |
+| [**Oracle**](Oracle)                                                              |                                ✓                                |
+| **Pervasive SQL**                                                                    |                                -                                |
+| [**PostgreSQL**](Database-driver-PostgreSQL)                                      |                                ✓                                |
+| **PrestoDB**                                                                         |                                -                                |
+| **PrestoSQL**                                                                        |                                -                                |
+| **Raima**                                                                            |               Not available in Community Edition                |
+| [**Redshift**](Database-driver-Amazon-Redshift)                                   |                                ✓                                |
+| **RisingWave**                                                                       |                                -                                |
+| **SAP ASE jConnect**                                                                 |                                -                                |
+| [**SQL Server**](Database-driver-Microsoft-SQL-Server)                            |                                ✓                                |
+| [**SQL Server (Old driver, jTDS)**](Database-driver-Microsoft-SQL-Server)         |                                ✓                                |
+| [**SQLite**](Database-driver-SQLite)                                              |                                ✓                                |
+| [**SQLite Crypt**](Database-driver-SQLite)                                        |               Not available in Community Edition                |
+| **SQream DB**                                                                        |                                -                                |
+| [**Salesforce**](Database-driver-Salesforce)                                      |               Not available in Community Edition                |
+| **Salesforce Data Cloud**                                                            |                                -                                |
+| **SingleStore**                                                                      |                                ✓                                |
+| [**Snowflake**](Snowflake)                                                        |                                ✓                                |
+| **StarRocks**                                                                        |                                -                                |
+| **Sybase jConnect**                                                                  |                                ✓                                |
+| **Sybase jTDS**                                                                      |                                ✓                                |
+| [**Teradata**](Database-driver-Teradata)                                          |                                ✓                                |
+| **TiDB**                                                                             |                                -                                |
+| **Trino**                                                                            |                                -                                |
+| **Vertica**                                                                          |                                ✓                                |
+| **Virtuoso**                                                                         |                                -                                |
+| **Yellowbrick**                                                                      |                                -                                |
+| **YugabyteDB**                                                                       |                                -                                |
 
-| Database name                 | Pre-downloaded driver | Enhanced features compared to the Community Edition |
-|-------------------------------|:---------------------:|:---------------------------------------------------:|
-| **Apache Drill**              |          Yes          |                         Yes                         |
-| **Apache Hive**               |          Yes          |                         Yes                         |
-| **Apache Ignite**             |          Yes          |                         No                          |
-| **Apache Kyuubi**             |          No           |                         No                          |
-| **Apache Phoenix**            |          Yes          |                         No                          |
-| **Apache Spark**              |          Yes          |                         No                          |
-| **Athena**                    |          Yes          |                         Yes                         |
-| **CSV**                       |          Yes          |                         No                          |
-| **Cassandra**                 |          Yes          |                         Yes                         |
-| **Cloudera Impala**           |          No           |                         No                          |
-| **CosmosDB (Cassandra)**      |          No           |                         No                          |
-| **CosmosDB (MongoDB)**        |          Yes          |                         Yes                         |
-| **CouchDB**                   |          Yes          |                         No                          |
-| **Couchbase**                 |          Yes          |                         No                          |
-| **Couchbase 5+**              |          Yes          |                         No                          |
-| **DBF**                       |          Yes          |                         No                          |
-| **DocumentDB**                |          Yes          |                         No                          |
-| **DynamoDB**                  |          Yes          |                         No                          |
-| **Elasticsearch**             |          Yes          |                         Yes                         |
-| **Firestore**                 |          No           |                         No                          |
-| **Gemfire XD**                |          No           |                         No                          |
-| **Google BigQuery**           |          Yes          |                         No                          |
-| **Google Cloud Bigtable**     |          Yes          |                         No                          |
-| **InfluxDB**                  |          Yes          |                         No                          |
-| **InfluxDB 2**                |          Yes          |                         No                          |
-| **InfluxDB 3**                |          Yes          |                         Yes                         |
-| **Keyspaces**                 |          Yes          |                         No                          |
-| **Machbase**                  |          Yes          |                         No                          |
-| **MongoDB**                   |          Yes          |                         Yes                         |
-| **Neo4j**                     |          Yes          |                         No                          |
-| **Neptune**                   |          Yes          |                         No                          |
-| **Open Distro Elasticsearch** |          No           |                         Yes                         |
-| **OrientDB**                  |          Yes          |                         No                          |
-| **Redis**                     |          Yes          |                         No                          |
-| **ScyllaDB**                  |          No           |                         No                          |
-| **SnappyData**                |          No           |                         No                          |
-| **Solr**                      |          No           |                         No                          |
-| **TDengine**                  |          No           |                         Yes                         |
-| **TDengine Cloud**            |          No           |                         Yes                         |
-| **TimescaleDB**               |          Yes          |                         No                          |
-| **Timestream**                |          Yes          |                         No                          |
-| **Yugabyte CQL**              |          Yes          |                         No                          |
+##### Non-Relational databases
+
+| Database name                                          | Enhanced features<sup>*</sup> compared to the Community Edition |
+|--------------------------------------------------------|:---------------------------------------------------------------:|
+| **Apache Drill**                                       |                                ✓                                |
+| [**Apache Hive**](Apache-Hive)                      |                                ✓                                |
+| **Apache Ignite**                                      |                                -                                |
+| **Apache Kyuubi**                                      |                                -                                |
+| **Apache Phoenix**                                     |                                -                                |
+| **Apache Spark**                                       |                                -                                |
+| [**Athena**](Database-driver-Amazon-Athena)         |                                ✓                                |
+| **CSV**                                                |                                -                                |
+| [**Cassandra**](Cassandra)                          |               Not available in Community Edition                |
+| **Cloudera Impala**                                    |                                -                                |
+| **CosmosDB (Cassandra)**                               |               Not available in Community Edition                |
+| [**CosmosDB (MongoDB)**](Database-driver-CosmosDB)  |               Not available in Community Edition                |
+| **CouchDB**                                            |               Not available in Community Edition                |
+| [**Couchbase**](Couchbase)                          |               Not available in Community Edition                |
+| [**Couchbase 5+**](Couchbase)                       |               Not available in Community Edition                |
+| **DBF**                                                |                                -                                |
+| [**DocumentDB**](AWS-DocumentDB)                    |               Not available in Community Edition                |
+| [**DynamoDB**](AWS-DynamoDB)                        |               Not available in Community Edition                |
+| **Elasticsearch**                                      |                                ✓                                |
+| [**Firestore**](Database-driver-Firestore)          |               Not available in Community Edition                |
+| **Gemfire XD**                                         |                                -                                |
+| [**Google BigQuery**](Database-driver-BigQuery)     |                                ✓                                |
+| [**Google Cloud Bigtable**](Google-Bigtable)        |               Not available in Community Edition                |
+| [**InfluxDB**](InfluxDB)                            |               Not available in Community Edition                |
+| [**InfluxDB 2**](InfluxDB)                          |               Not available in Community Edition                |
+| [**InfluxDB 3**](InfluxDB)                          |               Not available in Community Edition                |
+| [**Keyspaces**](AWS-Keyspaces)                      |               Not available in Community Edition                |
+| **Machbase**                                           |                                -                                |
+| [**MongoDB**](MongoDB)                              |               Not available in Community Edition                |
+| **Neo4j**                                              |                                ✓                                |
+| **Neptune**                                            |               Not available in Community Edition                |
+| **Open Distro Elasticsearch**                          |                                ✓                                |
+| **OrientDB**                                           |                                -                                |
+| [**Redis**](Redis)                                  |               Not available in Community Edition                |
+| **ScyllaDB**                                           |               Not available in Community Edition                |
+| **SnappyData**                                         |                                -                                |
+| **Solr**                                               |                                -                                |
+| **TDengine**                                           |                                ✓                                |
+| **TDengine Cloud**                                     |                                ✓                                |
+| **TimescaleDB**                                        |                                -                                |
+| [**Timestream**](Database-driver-Amazon-Timestream) |               Not available in Community Edition                |
+| **Yugabyte CQL**                                       |               Not available in Community Edition                |

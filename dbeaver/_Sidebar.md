@@ -126,9 +126,9 @@
 - [Cloud Storage](Cloud-Storage) <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 #### DBeaver PRO
+- [Lite Edition](Lite-Edition)
 - [Enterprise Edition](Enterprise-Edition)
-- [Lite Edition](Lite-Edition) <!--CMD:SKIP-->
-- [Ultimate Edition](Ultimate-Edition) <!--CMD:SKIP-->
+- [Ultimate Edition](Ultimate-Edition)
 - [Team Edition](https://dbeaver.com/dbeaver-team-edition/) <!--CMD:SKIP-->
    - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP--> <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 

@@ -21,7 +21,6 @@ environment:
 
 - AWS: [Amazon Simple Storage Service (S3)](https://aws.amazon.com/s3/)
 - GCP: [Google Cloud Storage](https://cloud.google.com/storage/)
-- Azure: [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/)
 
 > **Tip**: For detailed setup instructions, refer to the [Cloud configuration](Cloud-Explorer#cloud-configuration)
 > section in the **Cloud Explorer** article.
