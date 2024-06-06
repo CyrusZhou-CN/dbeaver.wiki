@@ -1611,6 +1611,8 @@ dbeaverini
 AWSCLI
 SessionManagerPlugin
 sessionmanagerplugin
+customizations
+Grafana
 DBVisualizer
 Navicat
 Ollama

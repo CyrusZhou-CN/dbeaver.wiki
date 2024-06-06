@@ -24,6 +24,7 @@
 - [Step 7 Export completion notification](#step-7-export-completion-notification)
 <!-- END doctoc -->
 
+**Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ### Overview
 
