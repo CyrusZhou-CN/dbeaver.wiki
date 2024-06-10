@@ -30,7 +30,8 @@ first [install the required extension](#installing-the-gpt-extension).
 
 DBeaver offers the ability to construct SQL queries using natural language through our **AI smart completion** and **AI
 Chat** features. This capability is achieved through integrations with
-OpenAI's [GPT language models](https://platform.openai.com/docs/models/), [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service) and [Google Gemini](https://gemini.google.com/).
+OpenAI's [GPT language model](https://platform.openai.com/docs/models/), [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service), [Google Gemini](https://gemini.google.com/)
+and [Ollama](https://ollama.com/).
 
 > **Note**: DBeaver is not affiliated with OpenAI, Microsoft Azure, or Google. Integration with AI features is achieved through the public APIs of OpenAI's GPT, Azure OpenAI Service, and Google Gemini.
 > - To utilize these features, register with the respective service provider and [obtain a secret key](#basic-configuration).
