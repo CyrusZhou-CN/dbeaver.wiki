@@ -1,50 +1,51 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
 #### Table of contents
-- [Creating a composite task](#creating-a-composite-task)
-- [Setting up a composite task](#setting-up-a-composite-task)
+- [Overview](#overview)
+- [Creating a Composite task](#creating-a-composite-task)
+- [Editing a Composite task](#editing-a-composite-task)
 <!-- END doctoc -->
-As the name suggests, the _composite task_ is a type of task that consists of other tasks. 
-Just like the other type of tasks, the composite tasks can be scheduled via [[Task Scheduler]].
-Let's take a look at what they can offer.
 
-### Creating a composite task
+### Overview
 
-The first thing we need to open is the _Create a task_ dialog. You can do it in multiple ways:
+DBeaver allows you to create composite tasks that incorporate multiple other tasks. For example, you can group various
+data export tasks into a composite task, making managing and running them together at a set time simpler.
 
-- From the context menu in the database navigator -> Tools -> Create new task... -> Composite task
+### Creating a Composite task
 
-- By clicking Database -> Tasks -> Create new task... -> Composite task
+1. To start creating a composite task, open the **Create a task** dialog. You can do this by:
+    - Right-clicking in the database navigator and selecting **Tools -> Create new task...**
+    - Clicking on **Database -> Tasks -> Create new task...**
+    - Navigating to **Database -> Tasks -> Database tasks**, right-clicking, and choosing **Create new task...**
 
-- From the context menu in the Database Tasks view.
+   ![](images/ug/tasks/creating-a-composite-task.png)
 
-Choose _Composite task_, enter the task name, description (optional), and hit _Next_.
+   In the **Create a task** wizard, select **Composite task**. Enter a name, and optionally add a description and a task
+   folder. Click **Next** to continue.
 
-You will be presented with the following dialog:
+2. In the task configuration dialog, you can add tasks to your composite task using these controls:
 
-![](images/comp-task-settings-dialog.png)
+   ![](images/ug/tasks/specify-tasks.png)
 
-### Setting up a composite task
+| Button/Checkbox Name        | Button Image                                            | Description                                                                              |
+|-----------------------------|---------------------------------------------------------|------------------------------------------------------------------------------------------|
+| **+ (Add)**                 | ![](images/ug/tasks/add-task-button.png)                | Click to add existing tasks.                                                             |
+| **Create and add new task** | ![](images/ug/tasks/create-and-add-new-task-button.png) | Directly creates a new task and adds it to the composite task.                           |
+| **Edit task**               | ![](images/ug/tasks/edit-task-button.png)               | Change the settings of a selected task.                                                  |
+| **Delete task**             | ![](images/ug/tasks/delete-task-button.png)             | Removes the selected task from the composite task.                                       |
+| **Drag-and-drop area**      |                                                         | Drag tasks from **Database tasks** and drop them here to add them to the composite task. |
+| **Ignore task error**       |                                                         | Allows the composite task to continue even if one task fails.                            |
+| **Show all notifications**  |                                                         | Shows all notifications for the tasks within the composite task.                         |
 
-When creating a composite task, you need to specify which tasks the composite task consists of.
+> **Note**: A composite task can also include other composite tasks.
 
-This can be done:
+3. After setting up the tasks, click **Proceed** to save and start the composite task.
 
-1. By adding an existing task. To do that, click the button with the plus sign
+### Editing a Composite task
 
-2. By creating a new task and adding it simultaneously. To do that, click the button 
-   below the aforementioned button with the plus sign
+To edit a composite task, go to **Database -> Tasks -> Database Tasks**. Here, you can edit, delete, or rearrange tasks
+in your composite task.
 
-3. By drag-and-dropping a task from the _Database tasks panel.
-
-As a side note, you can add a composite task to your new composite task.
-
-You can edit tasks in the same dialog, 
-delete a task from a composite task, and change the execution order.
-
-There is also a very important checkbox, _Ignore task error_. 
-The tasks from the _composite task_ are executed in the order they appear in the settings dialog. 
-Executing a task from a _composite task_ might produce an error that will block the next tasks from proceeding. 
-The _Ignore task error_ checkbox can be used to bypass this behavior.
+![](images/ug/tasks/database-tasks.png)
