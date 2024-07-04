@@ -113,7 +113,7 @@
   - [Data export/import](Data-transfer)
   - [Data migration](Data-migration)
   - [Data Import and Replace](Data-Import-and-Replace)
-  - [Database backup/restore](Backup-Restore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Database backup/restore](Backup-Restore)
   - [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
   - [Composite tasks](Composite-Tasks) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>

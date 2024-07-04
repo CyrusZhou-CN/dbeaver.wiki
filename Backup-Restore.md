@@ -1,5 +1,5 @@
-<!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [CE, EE, UE, TE] -->
+**Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -15,7 +15,7 @@
 - [Additional features](#additional-features)
   - [Execute Script Command](#execute-script-command)
   - [Extra command arguments](#extra-command-arguments)
-  - [Scheduling dump and restore operations as tasks](#scheduling-dump-and-restore-operations-as-tasks)
+  - [Dump and restore operations as tasks](#dump-and-restore-operations-as-tasks)
 <!-- END doctoc -->
 ### Overview
 
@@ -285,7 +285,7 @@ By doing this, the resulting process won't contain any data or structure from th
 > **Note**: Always consult the database's official documentation for a comprehensive list and explanation of available
 > command-line arguments.
 
-#### Scheduling dump and restore operations as tasks
+#### Dump and restore operations as tasks
 
 You can set up both restore and dump operations as tasks. To save an operation as a task, click the **Save
 task** button ![](images/ug/tools/backup-restore/save-task-button.png) during the dump/restore process. For detailed
