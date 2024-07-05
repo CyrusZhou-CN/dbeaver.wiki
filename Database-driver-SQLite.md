@@ -7,6 +7,7 @@
     - [General SQLite connection settings](#general-sqlite-connection-settings)
     - [SQLite Crypt connection settings](#sqlite-crypt-connection-settings)
     - [SQLite extensions](#sqlite-extensions)
+      - [Extensions in Community Edition](#extensions-in-community-edition)
     - [Remote database connection](#remote-database-connection)
       - [Synchronization](#synchronization)
   - [Connection details](#connection-details)
@@ -73,7 +74,10 @@ This subsection outlines the settings to establish a connection to encrypted SQL
 | **Password**          | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                         |
 | **Cipher parameters** | These parameters are read-only and change according to the chosen Cipher. You can customize them only if you select **Custom** in the Cipher field.                                                                                                                                                                                        |
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 #### SQLite extensions
+
 DBeaver supports the addition of SQLite extensions to enhance database functionality. Extensions can introduce new
 custom functions, collating sequences, or virtual tables, which are useful for advanced data manipulation or utilizing
 encryption algorithms not natively supported.
@@ -88,7 +92,21 @@ To import an SQLite extension, do the following:
 
 3. Enter the path to the extension file you wish to import.
 
-**Note**: Make sure the extension you are importing matches your operating system and CPU architecture to ensure compatibility.
+> **Note**: Make sure the extension you are importing matches your operating system and CPU architecture to ensure
+> compatibility.
+
+<!-- PRO versions: [LE, EE, UE, TE] end -->
+
+##### Extensions in Community Edition
+
+To enable and load SQLite extensions in the Community Edition, follow these steps:
+
+1. Set the `enable_load_extension` property to `true` in Driver properties tab.
+2. Execute `SELECT load_extension('extension-name.so')` either as a bootstrap query in
+   the [Connection Initialization Settings](Configure-Connection-Initialization-Settings) or in
+   the [SQL editor](SQL-Editor).
+
+> **Note**: You need to have a 64-bit version of the extension library. 
 
 #### Remote database connection
 
