@@ -2,12 +2,12 @@
 
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-    - [Athena specialty](#athena-specialty)
-  - [Setting up](#setting-up)
-  - [Athena connection settings](#athena-connection-settings)
-    - [Connection details](#connection-details)
-  - [Secure connection configurations](#secure-connection-configurations)
+- [Overview](#overview)
+  - [Athena specialty](#athena-specialty)
+- [Setting up](#setting-up)
+- [Athena connection settings](#athena-connection-settings)
+  - [Connection details](#connection-details)
+- [Secure connection configurations](#secure-connection-configurations)
 - [Powering Athena with DBeaver](#powering-athena-with-dbeaver)
   - [Athena database objects](#athena-database-objects)
   - [Athena additional features in DBeaver](#athena-additional-features-in-dbeaver)
@@ -23,8 +23,10 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 ![](images/database/athena/athena-drivers.png)
 
 <!-- PRO versions: [UE, TE] start -->
+
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
 > editions of DBeaver can connect to their AWS Athena databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+
 <!-- PRO versions: [UE, TE] end -->
 
 #### Athena specialty
@@ -94,12 +96,12 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
-## Powering Athena with DBeaver
+### Powering Athena with DBeaver
 
 DBeaver provides a host of features designed for Athena databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Athena database objects
+#### Athena database objects
 
 DBeaver lets you view a range of Athena database objects, such as:
 
@@ -110,7 +112,7 @@ DBeaver lets you view a range of Athena database objects, such as:
     - Columns
   - Procedures
 
-### Athena additional features in DBeaver
+#### Athena additional features in DBeaver
 
 DBeaver provides additional features compatible with Athena, but not exclusive to it:
 

@@ -33,13 +33,16 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
 5. Clone the common components with: `git clone https://github.com/dbeaver/dbeaver-common.git`.
    > **Tip**: Optionally, for documentation purposes, clone the WIKI repository
    with: `git clone https://github.com/dbeaver/dbeaver.wiki.git` (skip this step if you do not need the WIKI).
-6. Execute the `generate_workspace` script in either the dbeaver or CloudBeaver repo, depending on the workspace you need.
-     Once dependencies are downloaded and IDEA configs created, the folder `dbeaver-workspace` will appear. The IDEA configuration, by default, will be generated in `dbeaver-workspace/dbeaver-ce` or `dbeaver-workspace/dbeaver/cloudbeaver-ce`, which can be opened in IntelliJ IDEA. 
-7. Launch IDEA and open the idea project in the folder. it should contain all launch configurations
-8. Before compiling, you will need to build parser grammar files. To do this, locate `org.jkiss.dbeaver.model.lsm` in
-   your Project. Right-click on the module and select **Open In -> Terminal**. Then, execute `mvn clean install` in the
-   terminal.
-9. For DBeaver, everything is set up and ready. Hit <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the additional steps below to launch properly
+6. Open the `dbeaver-common` folder in the console and run `mvn clean install`.
+7. Execute the `generate_workspace` script in either the DBeaver or CloudBeaver repository, depending on the workspace
+   you need. Once dependencies are downloaded and IDEA configurations are created, the `dbeaver-workspace` folder will
+   appear. The IDEA configuration, by default, will be generated in `dbeaver-workspace/dbeaver-ce`
+   or `dbeaver-workspace/cloudbeaver-ce`, which can be opened in IntelliJ IDEA.
+8. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
+9. Before compiling, you will need to build the parser grammar files. To do this, you will need to build DBeaver using
+   Maven. Open the Terminal and execute `mvn clean install` in the `dbeaver` folder.
+10. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the following
+    additional steps to launch properly:
 
 #### Additional steps for Cloudbeaver
 1. To launch CloudBeaver, we first need to execute the `build.sh` or `build.bat` script in `cloudbeaver/deploy`.

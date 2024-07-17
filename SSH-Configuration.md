@@ -5,7 +5,7 @@
 - [Configuring SSH Tunnels](#configuring-ssh-tunnels)
   - [Configuring Jump servers](#configuring-jump-servers)
     - [Practical use](#practical-use)
-  - [Advanced options](#advanced-options)
+  - [Advanced settings](#advanced-settings)
     - [Port Forwarding](#port-forwarding)
     - [SSH and URL based connections](#ssh-and-url-based-connections)
   - [SSH shared tunnels](#ssh-shared-tunnels)
@@ -61,26 +61,34 @@ To add a jump server:
 
 Repeat step 3 for each additional jump host you need to add, configuring each one within the **Settings** section.
 
-
 ##### Practical use
 Imagine you have the following situation: your database is located on remote machine with IP address `100.100.100.100` and which is accessible through SSH. You cannot access this IP directly from your machine because of your network settings or firewall, but you can access other machines with the IP address `200.200.200.200` through SSH and which **is able** to access the desired remote machine.
 You will need to specify `100.100.100.100` as a host in regular SSH configuration and `200.200.200.200` as a host in a gateway configuration to achieve such a "connection order": `localhost` &rarr; `200.200.200.200` &rarr; `100.100.100.100`.
 
-#### Advanced options
+#### Advanced settings
 
 ![](images/ug/network/ssh/advanced-options.png)
 
-1. Optional port forwarding configuration, see information at [below](SSH-Configuration#port-forwarding).
-2. Keep-alive interval. Can be used to "ping" a remote machine to make sure that the SSH connection is still alive.
-3. Connection timeout. If the destination SSH machine is quite slow and the connection takes ages to complete, you can adjust the value of this parameter.
+| Setting                                  | Description                                                                                                                                                                                                                                              |
+|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Implementation                           | Specifies the SSH library used for the connection.                                                                                                                                                                                                       |
+| Bypass host verification                 | If checked, disables verification of the server's identity by not checking the remote host's fingerprint, which may lead to security risks such as Man-In-The-Middle attacks.                                                                            |
+| Share this tunnel with other connections | If checked, allows multiple connections to share the same SSH tunnel. This can improve connection speed and reduce server load. Sessions remain open until all connections using the tunnel are closed, even if the initiating connection is terminated. |
+| Keep-Alive interval (ms)                 | Sets the interval in milliseconds for sending a keep-alive packet to keep the connection active. A value of 0 disables keep-alive packets.                                                                                                               |
+| Tunnel connect timeout (ms)              | Sets the maximum time in milliseconds to establish a tunnel connection before timing out.                                                                                                                                                                |
 
 ##### Port Forwarding
 
-Port forwarding is used to expose some socket sitting on a remote port to your local port, allowing you to communicate with it. After the SSH connection to the remote machine is established, you now need to connect to the database on that machine. Now you need to pass the port on which the database is listening to from that remote machine to your local machine. This is when port forwarding becomes handy.
+Port forwarding is used to expose a socket sitting on a remote port to your local port, allowing you to communicate with
+it. After the SSH connection to the remote machine is established, you need to connect to the database on that machine.
+You must pass the port on which the database is listening from that remote machine to your local machine. This is when
+port forwarding becomes handy.
 
-By default, it randomly chooses the local port and forwards it to the destination port set in <kbd>Connection settings</kbd> &rArr; <kbd>Main</kbd>
+By default, it randomly chooses the local port and forwards it to the destination port set in **Connection
+settings -> Main**
 
-It is not usually required to change this configuration, but it can be useful e.g. when you want to use a particular local port.
+It is not usually required to change this configuration, but it can be useful, for example, when you want to use a
+particular local port.
 
 ##### SSH and URL based connections
 

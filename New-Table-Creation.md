@@ -49,7 +49,7 @@ There are also various ways to create a table: from the **Properties editor** an
 **View schema** from the context menu. In the window that opens, navigate to the **Properties** tab, select the
 **Tables** section, right-click on the window, and choose **Create New Table**.
 
-- From **[ER Diagram](ER-Diagrams)**: In the **Database Navigator**, double-click on the database name or table name. In the window that
+- From **[ER Diagram](ER-Diagrams)** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> : In the **Database Navigator**, double-click on the database name or table name. In the window that
 opens, navigate to the **ER Diagram** tab, right-click on the window, and choose **Create New Table**. Alternatively, in
 the **Database Navigator**, right-click on the database/table name and click **View Diagram**. In the window that opens,
 you can right-click and choose **Create New Table**.
