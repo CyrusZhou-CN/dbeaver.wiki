@@ -124,9 +124,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 > **Note**: For SSL configuration, the required properties are set within the
 > DBeaver [Driver settings](#couchbase-driver-properties).

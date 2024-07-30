@@ -12,21 +12,21 @@ This feature is supported for the following data sources:
 
 * MySQL
 * PostgreSQL
-* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * Oracle
 * DB2 LUW
 * SAP HANA
-* Google Cloud SQL for PostgreSQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Google Cloud SQL for SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Google Cloud SQL for MySQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Google Cloud SQL for PostgreSQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Google Cloud SQL for SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Google Cloud SQL for MySQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * Firebird
 * Exasol
 * HSQLDB
-* Vertica <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Vertica <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * OceanBase
 * Ocient
 

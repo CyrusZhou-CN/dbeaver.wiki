@@ -27,15 +27,12 @@ There are several ways to automate the license management process. It makes sens
    - Windows
      - `%HOMEPATH%\`
      - `%APPDATA%\DBeaverData\workspace6\.metadata\`
-     - `%AppData%/.jkiss-lm`
    - MacOS X
      - `~/` (user home)
      - `~/Library/DBeaverData/workspace6/.metadata/`
-     - `~/Library/.jkiss-lm`
    - Linux
      - `~/` (user home)
      - `$XDG_DATA_HOME/DBeaverData/workspace6/.metadata/`
-     - `$XDG_DATA_HOME/.jkiss-lm`
 4. Launch DBeaver from Start Menu
 
 Product prefixes:

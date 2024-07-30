@@ -19,7 +19,7 @@ Data transfer is a crucial feature that enables you to export and import data in
 
 You can transfer data from one database to another or export it in different types and formats:
 - `CSV`
-- `XLSX` (Excel spreadsheet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- `XLSX` (Excel spreadsheet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - `HTML`
 - `XML`
 - `TXT`

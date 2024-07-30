@@ -88,9 +88,9 @@ data privacy are as follows:
 - **Selective Metadata Sharing**: If you prefer not to share information about certain tables, adjust the tables in
   scope using the **Scope** field.
 - **Disabling AI**: PRO version users can [turn off the AI feature](#disabling-ai-features), while Community Edition
-  users can avoid it by not installing the AI plugin. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific data [privacy measures](https://www.gemini.com/legal/privacy-policy). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  users can avoid it by not installing the AI plugin. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific data [privacy measures](https://www.gemini.com/legal/privacy-policy). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ### AI settings and customization
 
@@ -110,6 +110,15 @@ service you choose: OpenAI, Azure AI, Ollama or Google Gemini.
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
 
 3. Insert this key into DBeaver's **API token** setting.
+
+Here is a list of the currently supported models:
+
+- **gpt-3.5-turbo-16k**.
+- **gpt-3.5-turbo** (recommended for SQL).
+- **gpt-3.5-turbo-instruct**.
+- **gpt-4**.
+- **gpt-4-turbo**.
+- **gpt-4o**.
 
 > **Note**: OpenAI services are available in specific countries. Consult
 > the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your
@@ -173,7 +182,7 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 | **Send attribute type information**       | Send attribute type information to the AI vendor. It makes better completion, but consumes more tokens.                                            |
 | **Send object description**               | Send object description to the AI vendor. Improves completion, but may consume significant amount of tokens.                                       |
 | **API token**                             | Input your secret key from the OpenAI platform.                                                                                                    |
-| **Model**                                 | Choose the AI model (recommended: **gpt-3.5-turbo** for SQL).                                                                                      |
+| **Model**                                 | Choose the AI model.                                                                                                                               |
 | **Temperature**                           | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
 | **Write GPT/Ollama queries to debug log** | Logs your AI requests.                                                                                                                             |
 

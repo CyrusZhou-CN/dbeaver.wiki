@@ -32,11 +32,11 @@ DBeaver's support of spatial data covers the following databases:
 - DuckDB
 - Exasol
 - Altibase
-- Oracle <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- BigQuery <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Snowflake <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Oracle <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- BigQuery <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Snowflake <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.

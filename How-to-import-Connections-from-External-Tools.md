@@ -21,6 +21,7 @@ recreate each connection.
 You can import connection settings from the following tools:
 
 - DBVisualizer
+- JetBrains IDE
 - Navicat
 - Oracle SQL Developer
 - SQL Squirrel

@@ -1,5 +1,4 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
 - [Connecting to the Snowflake database.](#connecting-to-the-snowflake-database.)
@@ -10,6 +9,8 @@
   - [DBeaver Profile](#dbeaver-profile)
 - [Metadata](#metadata)
 <!-- END doctoc -->
+
+
 You can read more about the Snowflake database in the Snowflake [documentation](https://docs.snowflake.com/).
 
 ## Connecting to the Snowflake database.
@@ -77,12 +78,15 @@ DBeaver provides an opportunity to view and manipulate such types of metadata:
 - Tables
 - Views
 - Procedures and functions
-- Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+> **Tip:** You can improve the performance in Snowflake by disabling metadata queries. For more information,
+> see [Disabling Metadata Queries](Data-Editor#disabling-metadata-queries).
 
 ![](images/database/snowflake/metadata-types.png)
 

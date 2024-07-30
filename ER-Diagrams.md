@@ -49,6 +49,10 @@ You can do the following structural changes in the diagrams.
    Now click the tables that you want to connect with each other in turn, one by one. To stop the connection line, double-click the last table
 *  (Available for [Custom Diagrams](Custom-Diagrams) only) - removes tables and connections: right-click the table or connection and click **Delete** on the context menu or just click the table or connection and press <kbd>Delete</kbd>.
 
+> **Tip**: In cases where tables lack actual foreign keys, dragging one column onto another allows you to set up
+> a [virtual foreign key](Virtual-Keys#creating-a-virtual-foreign-key). This can be useful for managing data
+> relationships in environments where physical constraints are not defined.
+
 ### View Adjustment
 You can adjust the view of any diagram in the following ways:
 * Enable/disable the diagram grid: Click **Toggle Grid** (![](images/ug/Toggle-grid.png)) in the toolbar.

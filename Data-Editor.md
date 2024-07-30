@@ -5,8 +5,11 @@
 - [Left side bar](#left-side-bar)
 - [Right side bar](#right-side-bar)
 - [Bottom toolbar](#bottom-toolbar)
+- [Table status indicators](#table-status-indicators)
 - [Column context menu](#column-context-menu)
 - [Cell context menu](#cell-context-menu)
+- [Additional features](#additional-features)
+  - [Disabling metadata queries](#disabling-metadata-queries)
 <!-- END doctoc -->
 
 
@@ -86,6 +89,20 @@ The bottom toolbar provides the following buttons:
 **Note**: Some of these buttons may be disabled and may not work if you are using a read-only connection, connecting to
 a read-only database or if you see the result of a complex query, such as joining two or more tables.
 
+### Table status indicators
+
+When working in the Data Editor grid, you might notice icons in the top left corner of each table. These icons are tools
+to help you quickly understand why you may encounter limitations while attempting to edit data in specific tables. Here
+is a guide to understanding what each icon means and how it can help you:
+
+| Icon                                        | Indicator                                                   | Description                                                                                                               |
+|---------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| ![](images/ug/no-unique-key-found.png)      | No unique key was found. Data modification is not possible. | The table lacks a unique key, restricting editing.                                                                        |
+| ![](images/ug/unique-key-found.png)         | PRIMARY KEY `column_name`                                   | A unique key enables editing of the table.                                                                                |
+| ![](images/ug/virtual-unique-key-found.png) | VIRTUAL PRIMARY KEY `column_name`.                          | A virtual key enables editing of the table. For more information about virtual keys, see [Virtual keys](Virtual-Keys). |
+| ![](images/ug/table-metadata-not-found.png) | Table metadata not found. Data edit is not possible.        | Unavailable metadata prevents editing of the table.                                                                       |
+| ![](images/ug/read-only-connection.png)     | Read-only connection.                                       | A read-only connection prevents any edits.                                                                                |
+
 ### Column context menu
 Each column has a context menu, accessed by clicking the downward arrow button ![](images/ug/downward-arrow.png), providing different filter options.
 
@@ -116,5 +133,25 @@ following items:
  **Toggle result panel** | Opens Value Viewer panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                     
  **Refresh**              | Refreshes the whole results set including all items that are not visible on the screen.                                                                                                                                                                                                                                                                                                                                                            
 
+### Additional features
 
-For more information about using the Data Editor, please see the subsections of this article - open them via the contents tree on the right.
+#### Disabling metadata queries
+
+If you want to improve performance and save money in databases where you pay for each query, you can stop reading the
+metadata queries in the Data Editor. This means the editor would not automatically ask for information about tables and 
+columns.
+
+To enable, navigate to **Window -> Properties -> Connections -> Metadata** and check the option **Do not read tables
+information in SQL and data editors**.
+
+- **Benefits**:
+  - Makes the Editor work faster because it runs fewer queries.
+  - Saves money in databases where each query costs you, by only running queries that you start yourself.
+
+- **Disadvantages**:
+  - You won't have auto-completion or other tools that need metadata.
+  - Results from queries are read-only. To check if modifications are possible, look for an indicator in the top left
+    corner of the table grid. For more information on indicators,
+    see [Table status indicators](#table-status-indicators).
+
+> **Tip:** This setting is particularly valuable for managing databases like Google BigQuery or Snowflake.

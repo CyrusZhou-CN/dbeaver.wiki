@@ -77,6 +77,9 @@ see [Disable multiple connections opening for MFA authentication](Separate-Conne
   * For more details on IPv6 support in Java, consult
     the [Java IPv6 Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/net/ipv6_guide/).
 
+> **Important:** DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
+purchase a separate Java license to use DBeaver.
+
 ### Connection management
 
 In DBeaver, connections are managed within the **Database Navigator** and **Projects** views. Here, you can:

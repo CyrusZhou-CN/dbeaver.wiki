@@ -30,7 +30,7 @@ from [context menu](#context-menu) associated with sub-entities, and utilize rel
 ### Toolbar controls
 
 The toolbar at the bottom of the editor provides the following tools for the majority of sub-entities, except for some
-specific ones like SQL-based views ([**DDL** and **Source**](SQL-Editor#sql-script-editors)):
+specific ones like SQL-based views ([**DDL** and **Source**](SQL-Editor#script-panel)):
 
  Button                                               | Name                           | Description                                                                                                                                                                                                                        
 ------------------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

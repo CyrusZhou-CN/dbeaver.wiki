@@ -25,6 +25,9 @@ locate its directory in the DBeaver installation and execute it from there.
 > **Important**: The `jstack` tool is not included in the tar.gz without Java on
 > the [DBeaver download page](https://dbeaver.io/download/), and in Downstream packages.
 
+> DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
+purchase a separate Java license to use DBeaver.
+
 ### Finding jstack
 
 The location of `jstack` varies depending on your operating system:

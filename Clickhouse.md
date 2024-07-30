@@ -49,7 +49,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Host**                  | If you are connecting via Host, enter the host address of your ClickHouse database here.                                                                                                                                                                                                                                                                                                                                       |
 | **Database/Schema**       | Enter the name of the ClickHouse database you want to connect to.                                                                                                                                                                                                                                                                                                                                                              |
 | **Port**                  | Enter the port number for your ClickHouse database. The default ClickHouse port is `8123`.                                                                                                                                                                                                                                                                                                                                     |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                     |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#clickhouse-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
@@ -105,9 +105,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ### Powering ClickHouse with DBeaver
 
@@ -141,9 +141,9 @@ Additional features compatible with ClickHouse, but not exclusive to it:
 |----------------------|--------------------------------------------------------------------------------|
 | Data Transfer        | [Data Import](Data-transfer#import-data)                                    |
 |                      | [Data Export](Data-transfer#export-data)                                    |
-| Schema Management    | [Schema Compare ](Schema-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>                              |
-| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/> |
-| Data Visualization   | [Query Execution plan](Query-Execution-Plan) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>                               |
+| Schema Management    | [Schema Compare ](Schema-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                              |
+| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> |
+| Data Visualization   | [Query Execution plan](Query-Execution-Plan) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                               |
 
 > **Note**: As a column-oriented database management system, ClickHouse does not include support for referential
 > integrity, such as foreign keys. This particular limitation means that Entity-Relationship (ER) diagrams, which are

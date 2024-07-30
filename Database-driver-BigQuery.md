@@ -115,12 +115,12 @@ DBeaver lets you view and manipulate a range of BigQuery database objects, such 
 
 DBeaver provides additional features compatible with BigQuery, but not exclusive to it:
 
-| Category          | Feature                                                    |
-|-------------------|------------------------------------------------------------|
-| Data Transfer     | [Data Import](Data-transfer#import-data)                |
-|                   | [Data Export](Data-transfer#export-data)                |
-| Schema Management | [Schema Compare](Schema-compare)                        |
-|                   | [ERD Guide](ER-Diagrams)                                |
-| Data Generation   | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
-| Query insights    | [Result details](Panels#result-details-panel)           |
-
+| Category          | Feature                                                               |
+|-------------------|-----------------------------------------------------------------------|
+| Data Transfer     | [Data Import](Data-transfer#import-data)                           |
+|                   | [Data Export](Data-transfer#export-data)                           |
+| Schema Management | [Schema Compare](Schema-compare)                                   |
+|                   | [ERD Guide](ER-Diagrams)                                           |
+| Data Generation   | [Mock Data Generation](Mock-Data-Generation-in-DBeaver)            |
+| Query insights    | [Result details](Panels#result-details-panel)                      |
+|                   | [Disable metadata queries](Data-Editor#disabling-metadata-queries) |

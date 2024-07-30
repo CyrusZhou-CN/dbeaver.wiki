@@ -40,8 +40,8 @@ To start working with the SQL Editor, you have several options:
     - Navigate to **SQL Editor -> New SQL Editor** on the main menu.
     - Press <kbd>F3</kbd> and click **New Script** in the **Choose SQL Script** window.
 
-**Note**: SQL Editor for a connection is different from SQL console for a table or view. Unlike the console, it can save
-scripts and changes made to them.
+> **Note**: SQL Editor for a connection is different from SQL console for a table or view. Unlike the console, it can save
+> scripts and changes made to them.
 
 You can see all your saved SQL scripts in the [Project Explorer](Project-Explorer) view in the **Scripts** folder.
 
@@ -51,7 +51,8 @@ The SQL Editor contains the Script panel, the Toolbar, and the Result panel.
 
 ![](images/ug/SQL-Editor.png)
 
-**Tip**: You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd> or right-click and navigate to **Preferences**.
+> **Tip**: You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd> or right-click and navigate to
+**Preferences**.
 
 #### Script panel
 
@@ -108,8 +109,8 @@ To use the Multiple results feature in the SQL Editor, follow these steps:
     - To view multiple results in a single tab, execute queries using the **Execute SQL Script** button ![](images/ug/execute-button.png).
     - You can collapse some result sets according to your preference by clicking the arrow button ![](images/ug/toggle-button.png).
 
-**Important**: When using two or more queries in parallel, exercise caution as this may lead to client UI freeze, high
-database server load, or transaction deadlock.
+> **Important**: When using two or more queries in parallel, exercise caution as this may lead to client UI freeze, high
+> database server load, or transaction deadlock.
 
 ### Additional features
 
@@ -140,9 +141,9 @@ If there are many schemas, and they do not fit in the dialog box use the search 
 To configure the set of columns to be visible for each schema in the dialog box, click the **Configure columns**
 button ![](images/ug/Configure-columns-visibility-icon.png).
 
-**Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Database Navigator (the
-focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
-or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
+> **Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Database Navigator (the
+> focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
+> or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
 
 #### Layout Adjustment
 

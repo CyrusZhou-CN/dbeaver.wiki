@@ -54,6 +54,6 @@ You will need to choose one or more options provided below:
 |Name|Description|
 |---|---|
 |Task run history|Contains information about previously run tasks along with logs collected during their execution|
-|Query log history <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>|Contains information about previously run (user and meta) SQL queries|
+|Query log history <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>|Contains information about previously run (user and meta) SQL queries|
 
 When you're happy with the options, click the `Apply and Restart` button to continue.

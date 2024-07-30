@@ -36,6 +36,8 @@ users have several options:
 
 Once in inline editing mode, the cell becomes editable, allowing the user to modify its value.
 
+> **Tip**: If your table doesn't have unique keys, DBeaver lets you create [virtual keys](Virtual-Keys) to edit data.
+
 ### Cell Editor
 
 The Cell Editor in DBeaver is a tool designed for detailed data editing within individual cells. To access the Cell
