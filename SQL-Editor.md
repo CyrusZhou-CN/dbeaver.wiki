@@ -14,6 +14,7 @@
   - [Active Database](#active-database)
   - [Layout Adjustment](#layout-adjustment)
   - [Outline](#outline)
+  - [Error indication](#error-indication)
 - [Features summary](#features-summary)
 <!-- END doctoc -->
 
@@ -183,6 +184,21 @@ and SQL Editor is interactive:
   helps you identify the specific section of the query you are editing within its overall structure.
 * Alternatively, clicking an item in the Outline tree will highlight the corresponding fragment in the SQL Editor,
   facilitating swift navigation to different parts of your SQL query.
+
+#### Error indication
+
+The SQL Editor indicates errors during the execution of an incorrect query by displaying an error
+icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hovering over this icon reveals a tooltip.
+
+- **Tooltip**: A tooltip will show a detailed list of errors.
+- **Error list**: Moving the mouse over an error in the list will highlight it directly in the query.
+- **Error types**: The SQL Editor detects and displays server issues, semantic errors, and spelling mistakes.
+
+> **Note:** Semantic errors are displayed only when the **Enable semantic analysis** setting is activated and the
+> database in use is relational. For more information,
+> see [Query analysis settings](SQL-Code-Editor#query-analysis-settings).
+
+![](images/ug/sql-editor-error-highlighting.png)
 
 ### Features summary
 
