@@ -55,5 +55,5 @@ Replace `XX` with the language code from the list below:
 | **Russian**             | ru    |
 | **Simplified Chinese**  | zh    |
 | **Spanish**             | es    |
-| **Traditional Chinese** | zh    |
+| **Traditional Chinese** | tw    |
 | **Ukrainian**           | uk    |

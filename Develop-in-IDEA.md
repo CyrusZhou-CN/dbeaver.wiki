@@ -39,9 +39,10 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
    appear. The IDEA configuration, by default, will be generated in `dbeaver-workspace/dbeaver-ce`
    or `dbeaver-workspace/cloudbeaver-ce`, which can be opened in IntelliJ IDEA.
 8. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
-9. Before compiling, you will need to build the parser grammar files. To do this, you will need to build DBeaver using
+9. If you see a popup about importing Maven projects, **press Skip**. Otherwise, IDEA might add all existing modules as Maven projects, breaking the project build. 
+10. Before compiling, you need to build the parser grammar files. To do this, then you need to build DBeaver using
    Maven. Open the Terminal and execute `mvn clean install` in the `dbeaver` folder.
-10. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the following
+11. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the following
     additional steps to launch properly:
 
 #### Additional steps for Cloudbeaver

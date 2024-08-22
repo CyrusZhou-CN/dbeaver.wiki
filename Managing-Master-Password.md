@@ -43,6 +43,10 @@ Secure storage is designed with security prioritization, which has certain trade
     option for securing sensitive data.
 > - **Use integrated security**: Utilize your OS' security system, involving a password automatically stored in your
     local user's secure storage. For more information, refer to the [Managing Master password](#configuring-master-password) section.
+> - **Automation (console)**: Automation for tasks execution in console mode (e.g. task scheduler). 
+>   It is not secure because local credentials can be decrypted by anyone who has access to local machine.
+>   Enable it only on machines where you need to execute DBeaver tasks in console mode. For example for automated tasks execution or scheduler.
+>   Custom password can be set in environment variable DBEAVER_MASTER_PASSWORD (plain unencrypted password) or DBEAVER_MASTER_PASSWORD_PATH (path to a file where password is stored).
 
 ### Enabling secure password storage
 
