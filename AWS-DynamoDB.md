@@ -58,7 +58,7 @@ You view, search and edit JSON documents. Double-click on a document to activate
 DBeaver supports simple SQL dialect for DynamoDB.  
 You can use the WHERE clause in the same fashion as in regular SQL in order to find or filter documents.  
 
-You can also use JSON requests syntax to query documents. See [[Amazon DynamoDB query reference|https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html]].
+You can also use JSON requests syntax to query documents. See [Amazon DynamoDB query reference](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html).
 
 ![](images/database/dynamodb/sql-query-simple.png)
 
