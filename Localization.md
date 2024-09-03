@@ -2,6 +2,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Localization](#localization)
+  - [Adding new languages](#adding-new-languages)
   - [Environment setup](#environment-setup)
   - [Localizing tools](#localizing-tools)
     - [Eclipse IDE](#eclipse-ide)
@@ -26,6 +27,27 @@ See the complete list of property files below.
 
 bundle.properties contains an original string in the English language.
 All translated resources are placed in bundle_XX.properties files where XX is a two-letter language code.
+
+### Adding new languages
+
+If you want to add a new language that was not previously supported, you need to register it to be shown in the UI:
+1. Open the file `plugins/org.jkiss.dbeaver.registry/plugin.xml`
+2. Navigate to the line containing `<extension point="org.jkiss.dbeaver.language">`
+3. Copy one of the existing `<language>` elements and change the `id` and `name` attributes to the desired values. `id` must match the language code.
+4. Now, you need to localize the language name. Open the file `OSGI-INF/l10n/bundle.properties` and add it here.
+
+> Example of adding Hebrew language:
+>
+> ```patch
+> --- a/plugins/org.jkiss.dbeaver.registry/plugin.xml
+> +++ b/plugins/org.jkiss.dbeaver.registry/plugin.xml
+> @@ -36,6 +36,7 @@
+>          <language code="es" label="%language.es.label"/>
+>          <language code="tw" label="%language.tw.label"/>
+>          <language code="uk" label="%language.uk.label"/>
+> +        <language code="he" label="%language.he.label"/>
+>      </extension>
+> ```
 
 ### Environment setup
 - Clone DBeaver repository
