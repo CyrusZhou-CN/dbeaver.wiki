@@ -5,7 +5,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Steps for comparing data](#steps-for-comparing-data)
-  - [Choose tables](#choose-tables)
+  - [Choose a comparison type](#choose-a-comparison-type)
   - [Keys configuration](#keys-configuration)
   - [Column mapping](#column-mapping)
   - [Compare settings](#compare-settings)
@@ -16,27 +16,34 @@
 
 ### Overview
 
-When you work with data, it is common to encounter scenarios where two tables contain almost identical datasets with
-minor differences. Comparing data across these tables can be crucial for several tasks:
+DBeaver provides functionality to compare two tables or query results, which is useful when you need to identify minor
+differences in datasets that appear almost identical. This capability is essential for tasks such as:
 
-- Visualizing and navigating differences quickly.
-- Exporting the differing data.
+- Quickly visualizing and navigating differences.
+- Exporting data that differs between sources.
 
 ### Steps for comparing data
 
-#### Choose tables
-
-1. First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
+First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
 
 ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
 
-> **Tip**: You can compare tables from the same or different databases, or even from different RDBMS, such as 
-> PostgreSQL and MySQL.
+#### Choose a comparison type
 
-2. Navigate to **Database -> Compare/Migrate -> Data Compare** in the menu. This will open the **Data Compare** wizard. At
-   this stage, confirm your choice of source and target tables for the comparison.
+Select what you will compare by choosing the appropriate tab in the **Source** / **Target** windows.
 
-![](images/ug/tools/data-compare/choose-tables.png)
+- **Tables**: Compare two tables.
+
+    ![](images/ug/tools/data-compare/choose-tables.png)
+
+- **Table to Query**: Compare a table with the result of an SQL query.
+
+    ![](images/ug/tools/data-compare/choose-query-and-table.png)
+
+- **Queries**: Compare the results of two SQL queries.
+
+> **Tip**: You can compare objects from the same or different databases, or even between different Relational Database
+> Management Systems (RDBMS), such as PostgreSQL and MySQL.
 
 #### Keys configuration
 
@@ -50,11 +57,11 @@ is equal. Choosing the wrong **keys** may result in invalid comparison results.
 
 #### Column mapping
 
-If the tables you are comparing have different ordering, naming, or quantities of columns, you can adjust their
+If the objects you are comparing have different ordering, naming, or quantities of columns, you can adjust their
 mappings or skip columns that are not of interest.
 
 You can use the **Auto assign** button to automatically link columns with the same names.
-   
+
 ![](images/ug/tools/data-compare/column-mapping.png)
 
 > **Note**: This page will only feature columns that are not used as the primary key configured on the previous page.

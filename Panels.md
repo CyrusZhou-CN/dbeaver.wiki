@@ -23,11 +23,11 @@
 <!-- END doctoc -->
 
 
-Panels provide additional space in the [Data editor](Data-Editor) in which you can manipulate data. The panels are handy if you work with complex types (structures, arrays), long text data, or BLOBs. Panels appear as tabs in an additional pane in the right hand side of the Data tab:
+Panels provide additional space in the [Data editor](Data-Editor) in which you can manipulate data. The panels are handy if you work with complex types (structures, arrays), long text data, or BLOBs. Panels appear as tabs in an additional panel in the right hand side of the Data tab:
 
 ![](images/ug/Panels.png)
 
-This additional pane appears only when you open one of the four panels:
+This additional panel appears only when you open one of the four panels:
 
 * Calc
 * Grouping

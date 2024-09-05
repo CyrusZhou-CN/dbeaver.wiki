@@ -4,8 +4,10 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+  - [Security provider options](#security-provider-options)
 - [Enabling secure password storage](#enabling-secure-password-storage)
-  - [Administrator configuration of Master password policy](#administrator-configuration-of-master-password-policy)
+  - [Changing the secure password provider](#changing-the-secure-password-provider)
+- [Administrator configuration of Master password policy](#administrator-configuration-of-master-password-policy)
 - [Configuring Master password](#configuring-master-password)
   - [Changing the Master password](#changing-the-master-password)
   - [Password recovery setup](#password-recovery-setup)
@@ -38,15 +40,22 @@ Secure storage is designed with security prioritization, which has certain trade
 
 > **Tip**: When you first attempt to save secure data (for example, accessing [Cloud Explorer](Cloud-Explorer),
 > performing [Git operations](Project-team-work), or configuring [email profile settings](Data-transfer-email)),
-> DBeaver will prompt you to set up a Master password if you haven't already established one. You will have two options:
-> - **Set up a Master password (recommended)**: Choose this to create a new Master password. This is the preferred
-    option for securing sensitive data.
-> - **Use integrated security**: Utilize your OS' security system, involving a password automatically stored in your
+> DBeaver will prompt you to set up a Master password if you haven't already established one. 
+
+#### Security provider options
+
+DBeaver has three security provider options:
+
+- **DBeaver Master Password (recommended)**: Choose this to create a new Master password. This is the preferred
+    option for securing sensitive data. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Integrated security**: Utilize your OS' security system, involving a password automatically stored in your
     local user's secure storage. For more information, refer to the [Managing Master password](#configuring-master-password) section.
-> - **Automation (console)**: Automation for tasks execution in console mode (e.g. task scheduler). 
->   It is not secure because local credentials can be decrypted by anyone who has access to local machine.
->   Enable it only on machines where you need to execute DBeaver tasks in console mode. For example for automated tasks execution or scheduler.
->   Custom password can be set in environment variable DBEAVER_MASTER_PASSWORD (plain unencrypted password) or DBEAVER_MASTER_PASSWORD_PATH (path to a file where password is stored).
+- **Automation (console)**: Enable this option for the [task scheduler](Task-Scheduler). This setting allows for
+    uninterrupted task performance, such as sending emails, without continuous password prompts. However,
+    it is less secure as local credentials can be decrypted by anyone with access to the machine. Only enable this on
+    machines where task execution is critical and security can be controlled. To use a custom password,
+    set `DBEAVER_MASTER_PASSWORD` in your environment variables for an unencrypted password
+    or `DBEAVER_MASTER_PASSWORD_PATH` for a password stored in a file.
 
 ### Enabling secure password storage
 
@@ -60,7 +69,20 @@ To enable the Master password functionality, follow these steps:
 For further configuration, proceed to the **Window** -> **Preferences** -> **General** -> **Security** -> **Secure
 Storage**.
 
-#### Administrator configuration of Master password policy
+#### Changing the secure password provider
+
+You can switch between different secure password providers by selecting the checkbox next to the provider's name.
+
+If you have configured one of the secure password providers and want to switch to another, select the new provider's
+option, click **Apply**, and follow the prompts to update your settings.
+
+> **Tip:** Multiple providers can be enabled simultaneously, except for **Automation (console)**. Any other enabled
+> security setting will override it.
+
+> **Important:** If Automation (console) is chosen, this mode should be the only active option, as any other enabled
+> security setting will override it.
+
+### Administrator configuration of Master password policy
 
 Administrators can customize various aspects of the Master password policy. This includes setting the minimum length of
 the password, the minimum count of letters, digits, and symbols required, and the enforcement of mixed case (uppercase
@@ -72,21 +94,21 @@ the [Admin Preference Restrictions](Admin-Preference-Restrictions) article.
 
 ### Configuring Master password
 
-
 ![](images/ug/Secure-storage-preferences.png)
 
 Under the **Secure Storage** section, accessible via the path **Window** -> **Preferences** -> **General** -> **Security** -> **Secure
 Storage**, in the **Passwords** tab, you have the following options:
 
-| Field                                 | Description                                                                                                                                                                                                                                 |
-|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Clear passwords**                   | Clears the password cache, requiring re-entry of passwords upon next access to confidential information. This action prevents unauthorized use of stored credentials.                                                                       |
-| **Choose a Master password provider** | Select from various providers. Options include:                                                                                                                                                                                             |
-|                                       | **OS X Keystore Integration** for macOS users.                                                                                                                                                                                              |
-|                                       | **Windows Integration** for Windows users.                                                                                                                                                                                                  |
-|                                       | **DBeaver Master Password** provider (default), which is available to all PRO users regardless of the operating system. <br/> <br/> When using the **DBeaver Master Password** provider, you will be prompted to specify a master password. |
-| **Change Passwords**                  | If a Master password has not been set, this option initiates the process of creating one. If a Master password is already in place, it allows for changing to a new master password.                                                        |
-| **Recover password**                  | Available after setting a Master password, this feature uses password hints and recovery questions to help recover a forgotten master password.                                                                                             |
+| Field                                 | Description                                                                                                                                                                          |
+|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Clear passwords**                   | Clears the password cache, requiring re-entry of passwords upon next access to confidential information. This action prevents unauthorized use of stored credentials.                |
+| **Choose a Master password provider** | Select from various providers. For more information on providers, see [Security provider options](#security-provider-options). Options include:                                      |
+|                                       | **DBeaver Master Password** provider (default). When using the **DBeaver Master Password** provider, you will be prompted to specify a master password.                              |
+|                                       | **OS X Keystore Integration** for macOS users.                                                                                                                                       |
+|                                       | **Windows Integration** for Windows users.                                                                                                                                           |
+|                                       | **Automation (console)**. Used primarily with the task scheduler.                                                                                                                    |
+| **Change Passwords**                  | If a Master password has not been set, this option initiates the process of creating one. If a Master password is already in place, it allows for changing to a new master password. |
+| **Recover password**                  | Available after setting a Master password, this feature uses password hints and recovery questions to help recover a forgotten master password.                                      |
 
 > **Important**: DBeaver does not store the Master Password. If both the password
 > and [password hints](#setting-a-password-hint) are forgotten, the Master Password cannot be recovered or reset.
@@ -130,7 +152,7 @@ To set up password recovery:
 
 #### Setting a password hint
 
-When you create a Master password in DBeaver's [Secure Storage](#managing-master-password), it is recommended to set
+When you create a Master password in DBeaver's [Secure Storage](#enabling-secure-password-storage), it is recommended to set
 up a password hint. This hint will assist you if you need to recover your password.
 
 1. When prompted, select **Yes** to provide a password hint after creating a Master password.
@@ -150,7 +172,7 @@ To remove the Master password, follow these steps:
 3. Locate and select `[Default Secure Storage]` -> `org.eclipse.equinox.secure.storage`.
 4. Click on the **Delete** button.
 
-![](images/ug/delete-master-password.png)
+    ![](images/ug/delete-master-password.png)
 
 > **Warning**: Be aware that deleting the Master password will result in the loss of all saved credentials.
 

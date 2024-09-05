@@ -20,6 +20,7 @@
       - [Applicable to Legacy Scheduler](#applicable-to-legacy-scheduler)
   - [macOS - Unable to read or write to crontab](#macos---unable-to-read-or-write-to-crontab)
   - [Tasks from password-protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
+  - [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
 DBeaver can schedule execution for regular tasks.
 DBeaver supports `Windows Task Scheduler` on Windows and `cron` on macOS and GNU/Linux.
@@ -149,14 +150,11 @@ To enable this you need to:
    - For Mail profile you can open mail settings and click Ok
    - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** -> **Enterprise security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
 
-
-
-
 ### Overview of Windows Scheduler
 There are two implementations of the Windows scheduler present:
 1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
 2. COM-based (**New**): uses COM API to communicate with the scheduler; more flexible and provides more features than the CLI version.
-   
+
 COM-based implementation is used by default, starting from the 21.1 version of DBeaver EE.
 
 #### Windows Task Scheduler
@@ -216,3 +214,11 @@ dbeaver.project.password=@General:p4$$w0rd,@Other:12345
 The syntax for a single entry is `@ <name of the project> : <password of the project>`; others are separated by the `,` symbol.
 
 Please note that `@` and `:` symbols are mandatory.
+
+### Console task execution without password interruptions
+
+For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)
+setting. This setting allows for uninterrupted task performance, preventing continuous password prompts during
+operation. Only enable this on machines where task execution is critical and security can be controlled.
+
+> **Tip**: For setup and management details, see [Managing Master Password](Managing-Master-Password).

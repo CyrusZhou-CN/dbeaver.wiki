@@ -44,12 +44,12 @@ To configure AWS SSM, follow these steps:
 2) Add a Network Handler for **AWS SSM**. To do this, click on the **Network configurations...**
    button and select **AWS SSM** tab.
 
-    ![](images/ug/network/ssm/add-aws-ssm.png)
+   ![](images/ug/network/ssm/add-aws-ssm.png)
 
 3) After making your selection, a new tab will appear in the menu at the top, where you can proceed to configure the
    various settings.
 
-    ![](images/ug/network/ssm/connection-aws-ssm.png)
+   ![](images/ug/network/ssm/connection-aws-ssm.png)
 
 Here you need to fill out the following fields:
 
