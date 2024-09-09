@@ -25,7 +25,7 @@
 DBeaver can schedule execution for regular tasks.
 DBeaver supports `Windows Task Scheduler` on Windows and `cron` on macOS and GNU/Linux.
 In addition, you can manually configure schedulers
-[using command line](#running-tasks-from-the-command-line-any-os).
+[using command line](#running-tasks-from-the-command-line).
 
 ## Task Scheduling from the Tasks View
 ### For Windows Users

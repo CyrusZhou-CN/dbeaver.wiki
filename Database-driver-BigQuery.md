@@ -124,3 +124,4 @@ DBeaver provides additional features compatible with BigQuery, but not exclusive
 | Data Generation   | [Mock Data Generation](Mock-Data-Generation-in-DBeaver)            |
 | Query insights    | [Result details](Panels#result-details-panel)                      |
 |                   | [Disable metadata queries](Data-Editor#disabling-metadata-queries) |
+| Dashboards        | [Bytes Processed for Project](Dashboards)                          |

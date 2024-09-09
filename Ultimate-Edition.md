@@ -178,6 +178,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **Exasol**                                                                           |                                ✓                                |                -                 |
 | **Firebird**                                                                         |                                ✓                                |                -                 |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |                -                 |
+| **GaussDB**                                                                          |                                -                                |                -                 |
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |                ✓                 |
 | **Google Cloud Spanner**                                                             |                                ✓                                |                ✓                 |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |                -                 |

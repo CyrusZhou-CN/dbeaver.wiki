@@ -41,14 +41,25 @@ Select what you will compare by choosing the appropriate tab in the **Source** /
     ![](images/ug/tools/data-compare/choose-query-and-table.png)
 
 - **Queries**: Compare the results of two SQL queries.
+  When comparing the results of two SQL queries, you have two methods to perform this operation:
+
+  - **Use Source/Target Query tabs**
+
+    Select the **Query** tab in both the **Source** and **Target** windows. Enter your SQL queries directly into these
+    fields to set up the comparison.
+
+  - **Use SQL Editor**
+
+    Alternatively, write your SQL queries in the [SQL Editor](SQL-Editor). Highlight the queries and choose **Execute
+    -> Data Compare from query**.
 
 > **Tip**: You can compare objects from the same or different databases, or even between different Relational Database
 > Management Systems (RDBMS), such as PostgreSQL and MySQL.
 
 #### Keys configuration
 
-Select the columns that will serve as the **unique key** for the comparison. Ensure that the number of columns selected
-is equal. Choosing the wrong **keys** may result in invalid comparison results.
+Select one column that will serve as the **unique key** for the comparison. Choosing the wrong **keys** may result in
+invalid comparison results.
 
 ![](images/ug/tools/data-compare/keys-configuration.png)
 

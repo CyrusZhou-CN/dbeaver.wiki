@@ -10,8 +10,7 @@
 - [Working with database credentials](#working-with-database-credentials)
 - [Database Tasks and Scheduling](#database-tasks-and-scheduling)
 - [Version Control](#version-control)
-- [Migration overview](#migration-overview)
-  - [Migration steps](#migration-steps)
+- [Migration steps](#migration-steps)
 <!-- END doctoc -->
 
 
@@ -139,42 +138,24 @@ In DBeaver Team Edition, Git integration is engineered for collaborative work:
 For further details on version control within DBeaver Team Edition, refer to
 the [Git TE integration documentation](https://dbeaver.com/docs/cloudbeaver/Team-Edition-Git/). For Desktop DBeaver, see the [Project team work documentation](Project-team-work).
 
-### Migration overview
+### Migration steps
 
-The decision to migrate entire projects in DBeaver Team Edition is driven by two main factors:
+To migrate the project from DBeaver Desktop to Team Edition, follow these steps:
 
-* **Comprehensive content**: A project encapsulates all necessary elements, such as connections, scripts, and datasets.
-  Migrating the project as a whole keeps these components together.
+- Open DBeaver Team Edition and log in as an administrator.
+- Go to **File -> Import local project to Team Edition**.
+- In the import window:
+  
+  | Field                        | Action                                                                                                                  |
+  |------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+  | **Select root directory**    | Choose the project directory. For information on how to find directory, see [Workspace Location](Workspace-Location) |
+  | **Select archive file**      | Choose the project archive file.                                                                                        |
+  | **Choose source project**    | Select the project to import.                                                                                           |
+  | **Import user credentials**  | Check this option if you wish to include user credentials for connections in the import.                                |
+  | **Target project**           | Enter a name for the new project in Team Edition.                                                                       |
+  | **Team project description** | Optionally, provide a description for the project.                                                                      |
+  
+- Click **Finish** to initiate the project import.
+- Find the imported project in the Projects view.
 
-* **Role-based access control**: In DBeaver Team Edition, permissions are assigned at the project level,
-  and the number of permissions available varies based on user roles. This makes it important to migrate entire projects
-  to match the unique structure in Team Edition. For more details about roles, see
-  in [related section](#projects-teams-and-roles-in-dbeaver-team-edition).
-
-Below, we explore the steps for migrating your project, focusing on a scenario where DBeaver Team Edition has been
-deployed using Docker. We offer a range of deployment options for DBeaver Team Edition, each with its own specific steps
-and requirements. For detailed information and a complete list of these deployment methods, please refer to
-the [DBeaver Team Edition deployment guide](https://github.com/dbeaver/team-edition-deploy#deployment).
-
-> **Important** If you have set a [Project password](Project-security) in the DBeaver Desktop version or enabled
-> the `use secure password storage` option (located at **Window -> Preferences -> General -> Security**), you may
-> encounter issues during migration. To avoid these issues, consider temporarily removing these security measures before
-> migration.
-
-#### Migration steps
-
-1. In your terminal find the container ID and Name of `dbeaver/cloudbeaver-rm`. You
-    can do this by running the `docker ps` command. Copy the container Name (you will need it later).
-
-2. Find the path to your project in DBeaver Desktop:
-    - In DBeaver Desktop, go to the Projects tab (**Window -> Projects**), select your project, and then, for Windows,
-      click on the project and press **Alt+Enter** or for macOS, press **⌘I**. This action will open a dialog where
-      you can copy the **Location** of your workspace path.
-
-3. In another terminal window, copy your project folder into the Docker container using the following command (
-    replace `project_path` with the actual path to your project and `container_name` with the copied container Name):
-    ```
-    docker cp project_path container_name:/opt/resource-manager/workspace/shared-projects
-    ```
-
-4. If everything is done correctly, you will see a message confirming the successful copy.
+> **Tip**: Open the Projects view through **Window -> Projects** if it is not already open.

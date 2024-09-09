@@ -148,6 +148,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **Exasol**                                                                           |                                ✓                                |
 | **Firebird**                                                                         |                                ✓                                |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
+| **GaussDB**                                                                          |                                -                                |
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
 | **Google Cloud Spanner**                                                             |                                ✓                                |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |

@@ -178,7 +178,7 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 
    ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
 
-6) Select your data load settings in the subsequent window, and then click **Next**. For more information, please refer to our article's section [**Data load settings**](Data-migration#data-load-settings) article.
+6) Select your data load settings in the subsequent window, and then click **Next**. For more information, please refer to our article's section [**Data load settings**](Data-migration#step-5-data-load-settings) article.
 
    ![](images/dt/xlsx/dt-xlsx-data-load-settings.png)
 
@@ -221,7 +221,7 @@ When importing from Excel files, DBeaver provides additional features to enhance
 > exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
 <!-- PRO versions: [UE, TE] end -->
 
-4) In the next window set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-define-data-mapping).
+4) In the next window set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-tables-mapping).
 
    ![](images/dt/xml/dt-xml-table-mapping.png)
 

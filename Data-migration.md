@@ -79,12 +79,12 @@ Buttons:
 
 Fields:
 
-| Option               | Description                                                                                                                                   |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| **Target container** | Defines the database or schema for the data transfer. For more details, see the [Target Container](#target-container) section.                |
-| **Source**           | Displays the names of selected tables and their columns.                                                                                      |
-| **Target**           | Shows the names of destination tables.                                                                                                        |
-| **Mapping**          | Lists the available actions for data transfer. For more details, see the [Mapping](#mapping) section.                                         |
+| Option               | Description                                                                                                                                       |
+|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Target container** | Defines the database or schema for the data transfer. For more details, see the [Target Container](#target-container-and-target-table) section.   |
+| **Source**           | Displays the names of selected tables and their columns.                                                                                          |
+| **Target**           | Shows the names of destination tables.                                                                                                            |
+| **Mapping**          | Lists the available actions for data transfer. For more details, see the [Mapping](#mapping) section.                                             |
 | **Transform**        | Allows for the transformation of column values during the data transfer. For more details, see the [Transform](#transform-column-values) section. |
 
 ##### Target container and target table

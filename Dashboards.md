@@ -33,6 +33,7 @@
   - [Web charts](#web-charts)
   - [Tableau charts](#tableau-charts)
 <!-- END doctoc -->
+
 ### Overview 
 
 **Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of
@@ -40,15 +41,16 @@ connections, and other important KPIs associated with a single [database connect
 
 By default, DBeaver comes equipped with predefined charts sets for several popular databases. These include:
 
-| Database                                    | Predefined charts                                                                 |
-|---------------------------------------------|-----------------------------------------------------------------------------------|
-| **Exasol**                                  | Connections, User activity                                                        |
-| [MySQL](Database-driver-MySQL)           | InnoDB data, InnoDB memory, Key Efficiency, Queries, Server sessions, Traffic     |
-| [Oracle](Oracle)                         | CPU usage, Global Query Stats, IO Stats, Memory usage, Memory usage by components |
-| [PostgreSQL](Database-driver-PostgreSQL) | Block IO, Server sessions, Transactions per second                                |
+| Database                                     | Predefined charts                                                                  |
+|----------------------------------------------|------------------------------------------------------------------------------------|
+| **Exasol**                                   | Connections, User activity.                                                        |
+| [MySQL](Database-driver-MySQL)            | InnoDB data, InnoDB memory, Key Efficiency, Queries, Server sessions, Traffic.     |
+| [Oracle](Oracle)                          | CPU usage, Global Query Stats, IO Stats, Memory usage, Memory usage by components. |
+| [PostgreSQL](Database-driver-PostgreSQL)  | Block IO, Server sessions, Transactions per second.                                |
+| [BigQuery](Database-driver-BigQuery)      | Bytes Processed for Project.                                                       |
 
 In addition to these predefined charts, DBeaver also supports the creation of custom charts. For more
-information on customizing a dashboard panel, refer to the [Managing Dashboards](#managing-dashboards) section.
+information on customizing a dashboard panel, refer to the [Managing Dashboards](#managing-dashboard-panel) section.
 
 ### Dashboard Types
  
@@ -96,8 +98,6 @@ Once you open the Dashboards panel, the following controls are available on the 
 | **Settings**            | ![](images/ug/dashboards/Dashboard_Settings_icon.png)    | Opens the dashboard's configuration.                                                                                                                                                               |
 | **Add chart**           | ![](images/ug/dashboards/Dashboard_Add_icon.png)         | Opens a window where you can select which chart to add to the dashboard.                                                                                                                           |
 | **Show charts catalog** | ![](images/ug/dashboards/show-charts-catalog-button.png) | Opens the side menu displaying available charts.                                                                                                                                                   |
-| **Remove chart**        | ![](images/ug/dashboards/Dashboard_Remove_icon.png)      | Removes a chart from the dashboard panel.                                                                                                                                                          |
-| **Reset dashboards**    | ![](images/ug/dashboards/Dashboard_Reset_icon.png)       | Restarts the chart's calculations.                                                                                                                                                                 |
 | **Delete dashboards**   | ![](images/ug/dashboards/Dashboard_Delete_icon.png)      | Deletes the Dashboard panel. Default dashboards cannot be permanently deleted and will be restored automatically if removed; however, custom dashboards, once deleted, must be manually recreated. |
 
 #### Adding charts
@@ -118,8 +118,6 @@ To add a chart to the Dashboards panel:
 
 To remove a chart from the Dashboards panel:
 
-- Click on the chart you want to remove and press the **Remove chart**
-  button ![](images/ug/dashboards/Dashboard_Remove_icon.png) on the Dashboards toolbar.
 - Press the **Remove chart** button ![](images/ug/dashboards/Dashboard_Remove_icon.png) located on the chart panel's toolbar.
 - Select the **Remove chart** option from the chart's context menu.
 
@@ -253,7 +251,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
-3. In the **Manage dashboards** window, click the **New chart...** button.
+3. In the **Manage dashboard charts** window, click the **New Database chart** button.
 4. Set up all configuration parameters as required and press **OK**. 
 
 > **Tip**: To learn more about the chart's configuration parameters,
@@ -265,7 +263,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
-3. In the **Manage dashboards** window, select any of the existing charts from the list and click **Copy**.
+3. In the **Manage dashboard charts** window, select any of the existing charts from the list and click **Copy**.
 4. Adjust all configuration parameters as required and press **OK**.
 
 #### Editing charts
@@ -278,7 +276,7 @@ If you need to change the chart's name, ID, or any other configuration setting, 
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
-3. In the **Manage dashboards** window, select any of the custom charts from the list and click **Edit...**.
+3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Edit...**.
 4. Adjust all configuration parameters as required and press **OK**.
 
 #### Deleting Dashboards
@@ -291,7 +289,7 @@ If you want to delete a dashboard, follow the steps described below.
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
-3. In the **Manage dashboards** window, select any of the custom charts from the list and click **Delete**.
+3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Delete**.
 
 ### Managing web-based dashboards
 
@@ -309,8 +307,8 @@ To add a web chart to a dashboard, follow these steps:
 > to [Toolbar Customization](Toolbar-Customization) article.
 
 2. In the new dashboard, navigate to **Add chart -> Manage charts**.
-3. Choose **Web** and click on the **New chart** button.
-4. You will be prompted to enter ID, Name, Description and the URL of the Web chart. 
+3. Choose **Web** and click on the **New Web chart** button.
+4. You will be prompted to enter `ID`, `Name`, `Description` and the `URL` of the Web chart. 
 
   ![](images/ug/dashboards/web-based-charts.png)
 

@@ -23,7 +23,7 @@ Please take a look at the [troubleshooting](#authorization-troubleshooting) sect
 
 ### Setting up data transfer
 
-After configuring at least one [SMTP profile](#SMTP-profile-configuration), you are able to set up the email
+After configuring at least one [SMTP profile](#smtp-profile-configuration), you are able to set up the email
 notification for data transfer. To do this, follow these steps:
 
 1. Create an [export task](Data-transfer#export-data).
