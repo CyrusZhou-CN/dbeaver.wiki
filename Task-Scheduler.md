@@ -165,7 +165,7 @@ do the following:
 1. Open the file `dbeaver.ini`.
 
    > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
 

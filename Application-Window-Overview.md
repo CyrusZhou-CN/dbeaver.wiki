@@ -55,8 +55,9 @@ shortcuts of views and editors and appear if at least one view or editor is mini
 Views are windows within the workspace that provide presentations and ways to navigate the information. For more
 information about particular views, see the [Views](Views) article.
 
-Editors are windows in which you can interact with the content of files and databases. For more information about
-particular editors, see the [Editors](Editors) article.
+Editors are windows in which you can interact with the content of files and databases. 
+
+> For more information on Editors, see [Database Object Editor](Database-Object-Editor).
 
 Both views and editors can appear as separate windows or tabs stacked with other views/editors in a tabbed window.
 The following image shows the title bar of a tabbed window. They become hidden if tabs do not fit in the title bar of a

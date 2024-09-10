@@ -45,7 +45,7 @@ For both Windows and Mac, parameters can also be added in the `dbeaver.ini` conf
 at the beginning of the file, with each parameter on its own line.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 ### Command line parameters
 

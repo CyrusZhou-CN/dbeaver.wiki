@@ -253,6 +253,7 @@ Having usability as its main goal, DBeaver offers:
     * [User interface themes](User-Interface-Themes)
     * [UI language](UI-Language)
     * [Toolbar customization](Toolbar-Customization)
+    * [Views](Views)
     
     * #### Workspace
       * [Workspace location](Workspace-Location)
@@ -287,6 +288,7 @@ Having usability as its main goal, DBeaver offers:
     * [Admin manage drivers](Admin-Manage-Drivers)
     * [Admin preference restrictions](Admin-Preference-Restrictions)
     * [Admin variables](Admin-Variables)
+    * [Pre-configured variables](Pre-configured-Variables)
   * ### [Command line](Command-Line)
   * ### [Session manager](Session-Manager-Guide)
 

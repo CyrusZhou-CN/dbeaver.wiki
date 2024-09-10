@@ -50,6 +50,6 @@ You can add the command line parameter `license <license-path>` to the DBeaver E
 Also, you can add this parameter to the `dbeaver.ini` config file.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 [Command line](Command-Line) reference.

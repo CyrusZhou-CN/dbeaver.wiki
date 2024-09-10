@@ -8,7 +8,7 @@ To understand what is going on inside the driver, you can enable JDBC tracing:
 1. Find `dbeaver.ini` file.
 
    > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 2. Add line `-Ddbeaver.jdbc.trace=true` in the end of `dbeaver.ini`.
 3. Restart DBeaver.

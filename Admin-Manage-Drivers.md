@@ -58,7 +58,7 @@ This can be done by adding a special parameter in the `dbeaver.ini` file:
 `-Ddbeaver.drivers.configuration-file=c:\some-path\dbeaver-drivers-config.xml`
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 This file has the same structure as `drivers.xml` file (see above) and it will be loaded _before_ `drivers.xml`.  
 
