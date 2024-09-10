@@ -315,7 +315,7 @@ For users with PRO versions wanting to permanently disable this feature:
 - Or, add `Dai.disabled=true` to the `dbeaver.ini` file.
 
 Detailed instructions on finding `dbeaver.ini` are available
-in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaverini).
+in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 > **Note**: Once this feature is permanently disabled in PRO versions, it cannot be re-enabled via Preferences.
 
