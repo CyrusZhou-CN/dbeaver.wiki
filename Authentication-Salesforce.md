@@ -1,10 +1,11 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
 
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 ## Overview
 
@@ -15,7 +16,7 @@ DBeaver is fully compatible with the Salesforce authentication method, offering 
 
 ## Settings
 
-**Note**: Having a security token is necessary for securely connecting to Salesforce from DBeaver. This token can be generated in your Salesforce account settings.
+> **Note**: Having a security token is necessary for securely connecting to Salesforce from DBeaver. This token can be generated in your Salesforce account settings.
 
 Here are the steps to configure Salesforce authentication:
 

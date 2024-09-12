@@ -16,7 +16,7 @@ Before proceeding with building DBeaver, ensure that your system meets the follo
 > **Important:** OpenJDK is an open-source version of Java. This means you do not need to purchase a separate Java
 license to use DBeaver.
 
-* **Apache Maven 2.9.5 or higher**: This is required for managing the project's build. You can download it from
+* **Apache Maven 3.9.0 or higher**: This is required for managing the project's build. You can download it from
    the [Apache Maven website](https://maven.apache.org/).
 * **Git**: Needed for cloning the DBeaver repository. If you do not have Git installed, visit
    the [official Git website](https://git-scm.com/) for download and installation instructions.

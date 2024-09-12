@@ -55,11 +55,11 @@ Having usability as its main goal, DBeaver offers:
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    * [Authentication MongoDB](Authentication-MongoDB)
+    * [Authentication MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
     * [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Oracle authentication models](Connecting-to-Oracle-databases)
-    * [Authentication Salesforce](Authentication-Salesforce)
+    * [Authentication Salesforce](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     
   * ### Cloud databases configuration
@@ -98,7 +98,7 @@ Having usability as its main goal, DBeaver offers:
     * [InfluxDB](InfluxDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
     * [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      * [MongoDB authentication](Authentication-MongoDB)
+      * [MongoDB authentication](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [MySQL](Database-driver-MySQL)
       * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Netezza](Database-driver-Netezza)
@@ -111,7 +111,7 @@ Having usability as its main goal, DBeaver offers:
       * [SSPI authentication (Windows SSO)](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      * [Salesforce authentication](Authentication-Salesforce)
+      * [Salesforce authentication](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [SQLite](Database-driver-SQLite)
     * [Teradata](Database-driver-Teradata)
     
