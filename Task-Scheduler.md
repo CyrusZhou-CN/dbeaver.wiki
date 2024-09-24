@@ -3,6 +3,7 @@
 
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Task Scheduling from the Tasks View](#task-scheduling-from-the-tasks-view)
   - [For Windows Users](#for-windows-users)
   - [For macOS or GNU and Linux Users](#for-macos-or-gnu-and-linux-users)
@@ -11,6 +12,8 @@
   - [macOS or Linux](#macos-or-linux)
 - [Monitoring Task Execution](#monitoring-task-execution)
 - [Running tasks from the command line](#running-tasks-from-the-command-line)
+- [Shared tasks](#shared-tasks)
+  - [Limitations](#limitations)
 - [Troubleshooting](#troubleshooting)
   - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
   - [Overview of Windows Scheduler](#overview-of-windows-scheduler)
@@ -22,10 +25,12 @@
   - [Tasks from password-protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
   - [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
-DBeaver can schedule execution for regular tasks.
-DBeaver supports `Windows Task Scheduler` on Windows and `cron` on macOS and GNU/Linux.
-In addition, you can manually configure schedulers
-[using command line](#running-tasks-from-the-command-line).
+
+## Overview
+
+DBeaver allows you to schedule the execution of regular tasks. It supports `Windows Task Scheduler` on Windows
+and `cron` on macOS and GNU/Linux. Additionally, you can manually configure task
+scheduling [via the command line](#running-tasks-from-the-command-line).
 
 ## Task Scheduling from the Tasks View
 ### For Windows Users
@@ -131,6 +136,32 @@ In Windows, you can use the `dbeaver-cli` executable to run tasks.
 Please note that if you use `dbeaver` executable (for any reason),
 you will need to add the command line parameter `-nosplash` to avoid a splash screen appearance.
 
+<!-- PRO versions: [TE] start -->
+
+## Shared tasks
+
+In Team Edition, you can create shared tasks that are visible to all users with access to a specific project. This
+feature allows teams to collaborate more effectively by providing a centralized view of all scheduled tasks within a
+project.
+
+> For more information on Projects,
+> see [Projects in Team Edition](https://dbeaver.com/docs/cloudbeaver/Projects-in-Team-Edition/).
+
+> **Note:** Only users with the **Admin** or **Developer** roles can access and execute scheduled tasks. For more
+> information on roles, see [Roles in Team Edition](https://dbeaver.com/docs/cloudbeaver/Roles-in-Team-Edition/).
+
+### Limitations
+
+In Team Edition, shared tasks have certain limitations for [data import and export](Data-transfer). A scheduled
+task will not run if the export or import is set to a **local file**. To use shared
+tasks, [Cloud Storage](Cloud-Storage) must be the target or source for all export and import tasks.
+
+For exports, data needs to be saved in **Cloud Storage**. Similarly, for imports, the data must come from Cloud Storage.
+
+> **Tip:** You can export and import data directly between databases without needing Cloud Storage.
+
+<!-- PRO versions: [TE] end -->
+
 ## Troubleshooting
 
 ### User Authentication and Corporate Security
@@ -141,8 +172,9 @@ When you
 
 Then these settings won't be accessible in scheduled tasks by default. But you can use default OS-specific encryption for that. Master password won't be used, so it is a bit less secure configuration (credentials are still encrypted, but they may be stolen if hacker will gain access to your computer).  
  
-To enable this you need to:
 ![](images/secure-storage-OS.png)
+
+To enable this you need to:
 
 - Go to Preferences->General->Security->Secure Storage
 - Disable "DBeaver Enterprise Password provider" and "UI prompt"
