@@ -71,7 +71,7 @@
   - [Accessibility](Accessibility-Guide)
   - [Bookmarks](Bookmarks)
 - Security
-  - [Managing Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Managing Master password](Managing-Master-Password)
   - [Security in PRO products](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Projects
   - [Project security](Project-security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

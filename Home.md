@@ -35,7 +35,7 @@ Having usability as its main goal, DBeaver offers:
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
-  * [Managing Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  * [Managing Master password](Managing-Master-Password)
   * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   
   * ### Network configuration settings

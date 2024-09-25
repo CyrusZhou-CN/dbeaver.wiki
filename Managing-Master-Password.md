@@ -1,5 +1,5 @@
-<!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [CE, LE, EE, UE] -->
+**Note**: This feature is available in Community, [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -46,11 +46,11 @@ Secure storage is designed with security prioritization, which has certain trade
 
 DBeaver has three security provider options:
 
-- **DBeaver Master Password (recommended)**: Choose this to create a new Master password. This is the preferred
-    option for securing sensitive data. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **DBeaver Master Password (recommended)** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> : Choose this to create a new Master password. This is the preferred
+    option for securing sensitive data.
 - **Integrated security**: Utilize your OS' security system, involving a password automatically stored in your
     local user's secure storage. For more information, refer to the [Managing Master password](#configuring-master-password) section.
-- **Automation (console)**: Enable this option for the [task scheduler](Task-Scheduler). This setting allows for
+- **Automation (console)** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> : Enable this option for the [task scheduler](Task-Scheduler). This setting allows for
     uninterrupted task performance, such as sending emails, without continuous password prompts. However,
     it is less secure as local credentials can be decrypted by anyone with access to the machine. Only enable this on
     machines where task execution is critical and security can be controlled. To use a custom password,
