@@ -1,20 +1,20 @@
 <!-- META products: [LE, EE, UE, TE] -->
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
-## Overview
+### Overview
 
 DBeaver is fully compatible with the MongoDB authentication method, offering you a secure way to access
 your [MongoDB](MongoDB) databases.
 
 ![](images/auth_methods/MongoDB/mongodb-authentication-configuration.png)
 
-## Settings
+### Settings
 
 Here are the steps to configure MongoDB authentication:
 

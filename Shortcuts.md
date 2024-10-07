@@ -44,7 +44,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Alt+Enter                  | ⌃⌥↩                | Open a new SQL console. No script file will be created.                      |
 | Ctrl+]                          | ⌃]                 | Create a new SQL script([***](#cur_connection))                              |
 | F3                              | F3                 | Open existing SQL script ([***](#cur_connection))                            |
-| Ctrl+Enter                      | ⌃↩                 | Open most recent SQL script([***](#cur_connection)) for an active connection |
+| Ctrl+Enter                      | ⌘↩                 | Open most recent SQL script([***](#cur_connection)) for an active connection |
 | Ctrl+Alt+Shift+K                | ⌃4                 | Commit changes in current session                                            |
 | Alt+`                           | ⌃V                 | Shows context menu with database tools                                       |
 | Ctrl+Alt+Shift+U                | ⌃⌥⇧U               | Generates UUID/GUID and inserts into an active text editor or data editor    |
@@ -186,7 +186,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |----------------------------|--------------------|---------------------------------------------------------|
 | Alt+X                      | ⌥X                 | Execute SQL script([**](#cur_script))                   |
 | Alt+N                      | ⌥N                 | Execute SQL script natively                             |
-| Ctrl+Enter                 | ⌃↩                 | Execute SQL statement([*](#cur_query))                  |
+| Ctrl+Enter                 | ⌘↩                 | Execute SQL statement([*](#cur_query))                  |
 | Ctrl+                      | ⌃                  | Execute SQL statement in a new tab                      |
 | Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs    |
 | Ctrl+/                     | ⌃/                 | Add or remove single line comment                       |
@@ -197,7 +197,8 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Shift+F               | ⌃⇧F                | Format text                                             |
 | Ctrl+Alt+'                 | ⌃⌥'                | Select value of the selected SQL expression             |
 | Ctrl+Shift+E               | ⌃⇧E                | Explain execution plan                                  |
-| Ctrl+Shift+[               | ⌃⇧[                | Position cursor on the matching bracket                 |
+| Ctrl+Shift+[               | ⌃⇧[                | Jump to the corresponding bracket                       |
+| Ctrl+Shift+]               | ⌃⇧]                | Select the text between brackets                        |
 | Ctrl+Alt+Shift+O           | ⌃⌥⇧O               | Load SQL script from file system                        |
 | Ctrl+Shift+T               | ⌃⇧T                | Maximize/normalize results panel                        |
 | Alt+Down                   | ⌥↓                 | Switch to the next query                                |

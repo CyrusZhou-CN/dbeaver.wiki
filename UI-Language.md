@@ -42,18 +42,19 @@ XX
 
 Replace `XX` with the language code from the list below:
 
-| Language                | Code  |
-|-------------------------|-------|
-| **English**             | en    |
-| **French**              | fr    |
-| **German**              | de    |
-| **Italian**             | it    |
-| **Japanese**            | jp    |
-| **Korean**              | ko    |
-| **Portuguese (BR)**     | pt_BR |
-| **Romanian**            | ro    |
-| **Russian**             | ru    |
-| **Simplified Chinese**  | zh    |
-| **Spanish**             | es    |
-| **Traditional Chinese** | tw    |
-| **Ukrainian**           | uk    |
+| Language                | Code    |
+|-------------------------|---------|
+| **English**             | `en`    |
+| **Arabic**              | `ar`    |
+| **French**              | `fr`    |
+| **German**              | `de`    |
+| **Italian**             | `it`    |
+| **Japanese**            | `jp`    |
+| **Korean**              | `ko`    |
+| **Portuguese (BR)**     | `pt_BR` |
+| **Romanian**            | `ro`    |
+| **Russian**             | `ru`    |
+| **Simplified Chinese**  | `zh`    |
+| **Spanish**             | `es`    |
+| **Traditional Chinese** | `tw`    |
+| **Ukrainian**           | `uk`    |
