@@ -13,7 +13,7 @@ DBeaver is an [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) appli
 
 ## Opening workspace in Eclipse
 
-You will need to set up Eclipse IDE for RCP and RAP Developers. The current default Eclipse version is `2023-12`. As the
+You will need to set up Eclipse IDE for RCP and RAP Developers. The current default Eclipse version is `2024-09` (Actual version is specified in Maven property `eclipse-version` in the dbeaver-common repository). As the
 build may fail on older and newer versions, you will need to install a few additional Eclipse plugins which DBeaver
 depends on (and which are not included in the standard Eclipse distribution):
 
