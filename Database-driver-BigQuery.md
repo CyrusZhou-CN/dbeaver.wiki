@@ -1,5 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- META products: [CE, LE, EE, UE, TE] -->
 
 <!-- START doctoc -->
 #### Table of contents
