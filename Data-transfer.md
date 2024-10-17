@@ -1,50 +1,81 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
+  - [Supported formats](#supported-formats)
+- [Transferring data between database tables](#transferring-data-between-database-tables)
 - [Export data](#export-data)
 - [Import data](#import-data)
-  - [Importing data from CSV file](#importing-data-from-csv-file)
-  - [Importing data from Excel file](#importing-data-from-excel-file)
-    - [Import parameters](#import-parameters)
-    - [Additional features](#additional-features)
-  - [Importing data from XML file](#importing-data-from-xml-file)
-  - [Importing data from the database table](#importing-data-from-the-database-table)
-  - [Patterns for data and time format](#patterns-for-data-and-time-format)
+- [Export parameters](#export-parameters)
+  - [CSV](#csv)
+  - [DBUnit](#dbunit)
+  - [JSON](#json)
+  - [Markdown](#markdown)
+  - [Source code](#source-code)
+  - [SQL](#sql)
+  - [TXT](#txt)
+  - [XML](#xml)
+  - [XLSX](#xlsx)
+  - [HTML](#html)
+- [Import parameters](#import-parameters)
+- [Patterns for data and time format](#patterns-for-data-and-time-format)
 <!-- END doctoc -->
 
 
-Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data between tables in the same or to different databases.
+### Overview
 
-**Note:** The data transfer operation runs in the background, allowing you to continue working with your database during the export or import process. However, try to avoid changing data in the tables that have been selected for export or import until the process is complete.
+Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data
+between tables in the same or to different databases.
 
-## Export data
+> **Note:** The data transfer operation runs in the background, allowing you to continue working with your database
+> during the export or import process. However, try to avoid changing data in the tables that have been selected for
+> export or import until the process is complete.
 
-You can transfer data from one database to another or export it in different types and formats:
-- `CSV`
-- `XLSX` (Excel spreadsheet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- `HTML`
-- `XML`
-- `TXT`
-- `JSON`
-- `Markdown` files
-- `SQL` statements
-- Source code arrays
+#### Supported formats
 
-The process of exporting data follows a similar procedure for the supported formats. Therefore, in this guide, we will focus on the data exporting process using the `CSV` format.
+| **Export**                                             | **Import**               |
+|--------------------------------------------------------|--------------------------|
+| [Database](#transferring-data-between-database-tables) | `CSV`                    |
+| `CSV`                                                  | `XLSX` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> |
+| `DbUnit`                                               | `XML` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  |
+| `HTML`                                                 | `Table`                  |
+| `JSON`                                                 |                          |
+| `Markdown`                                             |                          |
+| `SQL`                                                  |                          |
+| `Source code`                                          |                          |
+| `TXT`                                                  |                          |
+| `XML`                                                  |                          |
+| `Parquet` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                            |                          |
+| `XLSX` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                               |                          |
+
+### Transferring data between database tables
+
+DBeaver provides data migration capabilities, allowing you to both export and import data between database
+tables. You can transfer data from one table to another within the same database or between different databases.
+
+> For more detailed instructions, see [Data Migration](Data-migration).
+
+### Export data
+
+The process of exporting data follows a similar procedure for the [supported formats](#supported-formats). Therefore,
+in this guide, we will focus on the data exporting process using the `CSV` format. 
+
+> **Note:** Each format may have [specific configuration settings](#export-parameters) that can be
+> adjusted to meet your needs.
 
 1. Select the table or tables you want to export. In the context menu, choose **Export Data**.  
-   **Note**: you can also export data from custom SQL query results. To do that, choose **Export data** in the results
-   context menu.
 
-   ![](images/dt/dt-export_menu.png)
+   ![](images/dt/dt-export_menu.png)   
+
+   > **Note:** you can also export data from custom SQL query results. To do that, choose **Export data** in the results
+   > context menu.
 
 2. In the window that appears, choose `CSV` and click **Next**.
 
    ![](images/dt/dt-export-format.png)
 
 3. Set your data extraction options (how the data will be read from the tables). This may affect the extraction's
-   performance.
-   And set the export format option. They are specific to the data format you chose in step 2:
+   performance. And set the export format option. They are specific to the data format you chose in step 2:
 
    ![](images/dt/dt-options-extract.png)
 
@@ -62,8 +93,9 @@ The process of exporting data follows a similar procedure for the supported form
    
 4. Configure the format settings.
 
-   At this stage you configure the format settings for the output file. These settings determine how the data will
-   be presented and encoded in the exported file.
+   At this stage, you configure the format settings for the output file. These settings determine how the data will
+   be presented and encoded in the exported file. For more details on exporter settings,
+   see [Export parameters](#export-parameters).
 
    ![](images/dt/dt-format-settings.png)
 
@@ -82,10 +114,13 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](images/dt/dt-options-output.png)
 
-> **Tip**: You can export files to a remote file system
-> via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
-> button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
-> Ultimate Edition, Team Edition, and CloudBeaver versions.
+<!-- PRO versions: [UE, TE] start -->
+
+> **Tip**: You can export files to a remote file system via [Cloud Storage](Cloud-Storage) using the **Browser
+remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively
+available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
+
+<!-- PRO versions: [UE, TE] end -->
 
 6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
@@ -97,95 +132,183 @@ The process of exporting data follows a similar procedure for the supported form
 
    ![](images/dt/dt_message-success.png)
 
-## Import data
+### Import data
 
-You can import data to your database from `CSV`, `XLSX`, and `XML` files.
+The process of importing data follows a similar procedure for the [supported formats](#supported-formats). Therefore,
+in this guide, we will focus on the data exporting process using the `XLSX` format. 
 
-### Importing data from CSV file
-
-1. Select one or more tables to which you want to import data. In the context menu, choose  **Import Data**:
-
-   ![](images/dt/dt-import-menu.png)
-
-2. In the window that appears, choose `CSV` and click **Next**.
-
-   ![](images/dt/dt-import-format.png)
-
-3. Select the input `CSV` file for each table you want to import. You can change the Importer settings (format specific) during this step:
-
-   ![](images/dt/dt-import-files.png)
-
-<!-- PRO versions: [UE, TE] start -->
-> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
-> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
-> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
-<!-- PRO versions: [UE, TE] end -->
-
-4. Set mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
-
-   ![](images/dt/dt-import-mappings.png)
-
-5. Set options for loading data in the database. These options may affect the loading's performance:
-
-   ![](images/dt/dt-options-load.png)
-
-   Read our guide on [Data Import and Replace](Data-Import-and-Replace) to learn more about the replacing method option.
-
-6. Review which file(s) and to which table(s) you will import. You can also save all your settings as a task in this
-   step:
-
-   ![](images/dt/dt-import-final.png)
-
-7. Press finish. See extraction progress. You can keep working with your database during the export process as the data
-   loading will be performed in the background.
-   In the end, you will see the following status message:
-
-   ![](images/dt/dt_message-success_import.png)  
-
-### Importing data from Excel file
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
-1) Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
+1. Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.
 
    ![](images/dt/xlsx/dt-xlsx-import-files.png)
 
-2) In the window that appears, choose `XLSX` and click **Next**.
+2. In the window that appears, choose `XLSX` and click **Next**.
 
    ![](images/dt/xlsx/dt-xlsx-import-source.png)
 
-3) In the following window, choose the file that contains the data you wish to import into the table. Select the
-   appropriate settings described in the [section](#import-parameters) below, then click **Next**.
+3. In the following window, choose the file that contains the data you wish to import into the table, select the
+   appropriate settings, then click **Next**. For more details on importer settings,
+   see [Import parameters](#import-parameters).
 
    ![](images/dt/xlsx/dt-xlsx-input-files.png)
 
-<!-- PRO versions: [UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+
 > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
-> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
-> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
-<!-- PRO versions: [UE, TE] end -->
+> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This
+> feature is exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
 
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
-4) In the next window, set XLSX-to-table mappings. Please refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
+4. In the next window, set XLSX-to-table mappings. Please refer to
+   our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
    ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
 
-5) Select your data load settings in the subsequent window, and then click **Next**. For more information, please refer to our article's section [**Data load settings**](Data-migration#step-5-data-load-settings) article.
+5. Select your data load settings in the subsequent window, and then click **Next**. For more information, please refer
+   to our article's section [**Data load settings**](Data-migration#step-5-data-load-settings) article.
 
    ![](images/dt/xlsx/dt-xlsx-data-load-settings.png)
 
-6) In the final window, you can review all the settings you selected earlier. If you missed something, you could go **Back**
-   and fix it. When you are ready, finish the import by clicking **Proceed**.
+6. In the final window, you can review all the settings you selected earlier. If you missed something, you could go 
+   **Back** and fix it. When you are ready, finish the import by clicking **Proceed**.
 
    ![](images/dt/xlsx/dt-xlsx-confirm.png)
 
-7) If the `XLSX` file is valid and there are no errors, you will see a notification window with information about the
+7. If the `XLSX` file is valid and there are no errors, you will see a notification window with information about the
    completion of the task. You can keep working with your database during export, as the data
    loading will be performed in the background.
 
    ![](images/dt/xml/dt-xml-complete.png)
 
-#### Import parameters
+### Export parameters
+
+In this section, you will find specific configuration settings for each supported export format. These settings allow
+you to customize the export process according to the requirements of the data format you choose.
+
+#### CSV
+
+| Setting name      | Description                                                                           | Available options                                               |
+|-------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------|
+| Characters escape | Bad characters escaping model (surrounded with quotes or escaped with '\' character). | `quotes`/`escape`                                               |
+| Delimiter         | Column delimiter.                                                                     | You can use special characters like ``\t``, ``\n``, and ``\r``. |
+| File extension    | The default file extension for the exported file.                                     | `csv`                                                           |
+| Format numbers    | Format numeric values using locale settings.                                          | `true`/`false`                                                  |
+| Header            | CSV header settings.                                                                  | `none`/`top`/`bottom`                                           |
+| Header case       | You can choose lower or upper case for column names or descriptions in the header.    | `as is`/`upper`/`lower`                                         |
+| Header format     | Defines the formatting of the header.                                                 | `label`/`description`/`both`                                    |
+| NULL string       | String which will be used instead of NULL values.                                     |                                                                 |
+| Quote always      | Quote all cell values. Cannot be used with "Quote Never".                             | `disabled`/`all`/`strings`/`all but numbers`/`all but nulls`    |
+| Quote character   | Character which will be used to quote strings (space means no quote).                 |                                                                 |
+| Quote never       | Do not quote cell values. Cannot be used with "Quote Always".                         | `true`/`false`                                                  |
+| Row delimiter     | Row delimiter. Default is system-specific line feed delimiter.                        | `default`/`\n`/`\r`/`\r\n`/`\n\r`                               |
+
+#### DBUnit
+
+| Setting name                  | Description                                            | Available options |
+|-------------------------------|--------------------------------------------------------|-------------------|
+| File extension                | The default file extension for the exported file.      | `xml`             |
+| Force upper case column names | Convert all column names to upper case.                | `true`/`false`    |
+| Force upper case table name   | Convert the table name to upper case.                  | `true`/`false`    |
+| Include NULL values in export | Include NULL values in the exported data.              | `true`/`false`    |
+| Replace NULL values with      | Specify a string to replace NULL values in the export. |                   |
+
+#### JSON
+
+| Setting name             | Description                                        | Available options |
+|--------------------------|----------------------------------------------------|-------------------|
+| File extension           | The default file extension for the exported file.  | `json`            |
+| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.        | `true`/`false`    |
+| Print table name         | Include the table name in the exported file.       | `true`/`false`    |
+
+#### Markdown
+
+| Setting name          | Description                                        | Available Options |
+|-----------------------|----------------------------------------------------|-------------------|
+| Confluence format     | Enable Confluence-specific Markdown formatting.    | `true`/`false`    |
+| File extension        | The default file extension for the exported file.  | `md`              |
+| Format numbers        | Format numeric values using locale settings.       | `true`/`false`    |
+| NULL string           | String to represent NULL values in the export.     |                   |
+| Show header separator | Include a separator line below the header.         | `true`/`false`    |
+
+#### Source code
+
+| Setting name             | Description                                                     | Available options                     |
+|--------------------------|-----------------------------------------------------------------|---------------------------------------|
+| File extension           | The default file extension for the exported file.               | `php`                                 |
+| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.                     | `true`/`false`                        |
+| Language                 | Specifies the PHP version compatibility for the generated code. | `PHP < 5.4`, `PHP 5.4+`               |
+| Quote character          | Character which will be used to quote strings.                  | `"`, `'`                              |
+| Row delimiter            | Row delimiter. Default is system-specific line feed delimiter.  | `default`, `\n`, `\r`, `\r\n`, `\n\r` |
+
+#### SQL
+
+| Setting name              | Description                                                                                          | Available options                                                                                      |
+|---------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| Data rows per statement   | Specifies the number of data rows in a single insert statement.                                      | `integer`                                                                                              |
+| File extension            | The default file extension for the exported file.                                                    | `sql`                                                                                                  |
+| Identifier case           | Allows selection of lower or upper keyword case for table and column names.                          | `as is`/`upper`/`lower`                                                                                |
+| Include generated columns | Specifies whether to include auto-generated columns (e.g., auto-increment) in SQL INSERT statements. | `true`/`false`                                                                                         |
+| Insert line before rows   | Specifies inserting a line feed before values in multi-row inserts.                                  | `true`/`false`                                                                                         |
+| Keyword case              | Allows selection of lower or upper keyword case.                                                     | `upper`/`lower`                                                                                        |
+| Native date/time format   | Specifies using native date/time format in INSERT statements.                                        | `true`/`false`                                                                                         |
+| Omit schema name          | Specifies omitting schema/catalog name in INSERT statements.                                         | `true`/`false`                                                                                         |
+| On conflict expression    | Provides an expression for the end of the statement. This setting is specific to the database.       |                                                                                                        |
+| Target table name         | Allows specification of the target table name to generate an INSERT statement.                       |                                                                                                        |
+| Upsert keyword            | Allows selection of different upsert keywords.                                                       | `INSERT`/`INSERT ALL`/`UPDATE OR`/`UPSERT INTO`/`REPLACE INTO`/`ON DUPLICATE KEY UPDATE`/`ON CONFLICT` |
+
+#### TXT
+
+| Setting name            | Description                                                                                     | Available options |
+|-------------------------|-------------------------------------------------------------------------------------------------|-------------------|
+| Batch size              | Specifies the number of records per batch.                                                      | `integer`         |
+| File extension          | Specifies the file type for output.                                                             | `txt`             |
+| In-between delimiter    | Adds a custom character between data values.                                                    |                   |
+| Max column length       | Specifies the maximum length of data in a column; longer values will be cropped.                | `integer`         |
+| Min column length       | Specifies the minimum length of data in a column; shorter values will be padded with spaces.    | `integer`         |
+| Print header            | Specifies whether to print column names at the top of the file.                                 | `true`/`false`    |
+| Show header delimiter   | Adds hyphen characters either in the first row without a header or between the header and data. | `true`/`false`    |
+| Show leading delimiter  | Adds a pipe character at the start of the row.                                                  | `true`/`false`    |
+| Show NULLs              | Controls the display of NULL values in the output.                                              | `true`/`false`    |
+| Show trailing delimiter | Adds a pipe character at the end of the row.                                                    | `true`/`false`    |
+
+#### XML
+
+| Setting name                 | Description                                                                   | Available options |
+|------------------------------|-------------------------------------------------------------------------------|-------------------|
+| File extension               | Specifies the file type for output.                                           | `xml`             |
+| Include DOCTYPE declaration  | Specifies whether to include the DOCTYPE declaration in the XML file export.  | `true`/`false`    |
+
+#### XLSX 
+
+| Setting name         | Description                                                                                              | Available options                                                                                                |
+|----------------------|----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| Append strategy      | Strategy used when appending data to an existing file.                                                   | `create new sheets`/`use existing sheets`                                                                        |
+| Boolean string FALSE | String that replaces FALSE boolean values in the exported file.                                          | `true`/`false`                                                                                                   |
+| Boolean string TRUE  | String that replaces TRUE boolean values in the exported file.                                           | `true`/`false`                                                                                                   |
+| Border style         | Style of cell borders in the exported file.                                                              | `NONE`/`THIN`/`THICK`                                                                                            |
+| Excel date format    | Date and time format used in the Excel file (modifiable in Excel application).                           | `m/d/yy` / `d-mmm-yy` / `d-mmm` / `mmm-yy` / `h:mm AM/PM` / `h:mm:ss AM/PM` / `h:mm` / `h:mm:ss` / `m/d/yy h:mm` |
+| Column group         | Column number used for grouping rows on a sheet by column value.                                         | `integer`                                                                                                        |
+| Export SQL           | Specifies whether to export SQL to a second sheet in the Excel file.                                     | `true`/`false`                                                                                                   |
+| File extension       | File extension for the exported document.                                                                | `xlsx`                                                                                                           |
+| Header format        | Format of the header in the exported file.                                                               | `label`/`description`/`both`/`none`                                                                              |
+| Header row font      | Font styling for the first row in the exported file.                                                     | `NONE`/`BOLD`/`ITALIC`/`STRIKEOUT`/`UNDERLINE`                                                                   |
+| Max row on sheet     | Maximum number of rows allowed on a single sheet, after which data will split into another sheet.        | `integer`                                                                                                        |
+| NULL string          | String used instead of displaying NULL values in the exported file.                                      |                                                                                                                  |
+| Row number(s)        | Includes the row index as the first column in the exported file.                                         | `true`/`false`                                                                                                   |
+| Split SQL Text       | Splits exported SQL into rows by CR (Carriage Return) in the exported file.                              | `true`/`false`                                                                                                   |
+| Trim strings         | Removes extra leading and trailing spaces from all string values in the exported file.                   | `true`/`false`                                                                                                   |
+
+#### HTML
+
+| Setting name          | Description                                                              | Available options |
+|-----------------------|--------------------------------------------------------------------------|-------------------|
+| File extension        | File extension for the exported document.                                | `html`            |
+| Images                | Extracts images to graphic files.                                        | `true`/`false`    |
+| Output column headers | Outputs column names as an additional row in the generated table.        | `true`/`false`    |
+| Output table header   | Outputs the query or table name as the first row in the generated table. | `true`/`false`    |
+
+### Import parameters
 
 |  Setting name             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -198,58 +321,6 @@ You can import data to your database from `CSV`, `XLSX`, and `XML` files.
 | **Sample rows count**     | Determines the number of rows that will be used as a sample to estimate the length and data types of the imported data.                                                                                                                                                                                                                                                                                                                                             |
 | **Minimum column length** | This value is used when creating a new column and, if necessary, specifying its type. It indicates the minimum number of characters or digits expected in the column. This information helps determine the appropriate data type and size for the column during the creation process.                                                                                                                                                                               |
 | **Save task**             | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the data transfer process. This window provides options and settings for creating and configuring a task related to the data transfer operation.                                                                                                                                                                                                                           |
-
-#### Additional features
-
-When importing from Excel files, DBeaver provides additional features to enhance your data transfer experience:
-
-- **Allow importing multiple sheets into different tables**: DBeaver allows you to import multiple sheets from a single
-  `XLSX` file into different tables in your database.
-
-### Importing data from XML file
-
-1) Select the database table (or tables) where you want to import data. Do this by right-clicking on the table name in
-   the **Database Navigator** section, then clicking on **Import Data**.
-
-   ![](images/dt/xlsx/dt-xlsx-import-files.png)
-
-2) In the window that appears, select `XML` and then click **Next**.
-
-   ![](images/dt/xml/dt-xml-import-source.png)
-
-3) In the following window, select the `XML` file that contains the data you want to import, then click **Next**.
-
-   ![](images/dt/xml/dt-xml-input-file.png)
-
-<!-- PRO versions: [UE, TE] start -->
-> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
-> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is
-> exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver versions.
-<!-- PRO versions: [UE, TE] end -->
-
-4) In the next window set XLSX-to-table mappings. Please refer to our guide for detailed information on the [mapping process](Data-migration#step-3-tables-mapping).
-
-   ![](images/dt/xml/dt-xml-table-mapping.png)
-
-5) select your data load settings in the subsequent window, and then click **Next**. For more information, please refer to our article's section [**Data load settings**](Data-migration#data-load-settings).
-
-   ![](images/dt/xml/dt-xml-data-load-settings.png)
-
-6) In the final window, you can review all the settings you selected earlier. If you missed something, you can go back
-   and adjust it. Once you are happy with everything, finish the import by clicking **Proceed**.
-
-   ![](images/dt/xml/dt-xml-confirm.png)
-
-7) If the file is valid and there are no errors, you will see a notification window with information about the completion
-   of the task. You can keep working with your database during export, as the data
-   loading will be performed in the background.
-
-   ![](images/dt/xml/dt-xml-complete.png)
-
-### Importing data from the database table
-
-DBeaver offers seamless data migration capabilities, allowing you to transfer data from one database table to another.
-For more detailed instructions and insights on data migration, you can refer to our [Data Migration](Data-migration) guide.
 
 ### Patterns for data and time format
 
