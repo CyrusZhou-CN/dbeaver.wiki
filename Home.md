@@ -20,13 +20,12 @@ Having usability as its main goal, DBeaver offers:
 # Table of contents
 
 * [Getting started](Getting-started)
-* [Installation guide](Installation)
-* [How to import license](How-to-Import-License)
-* [Application window overview](Application-Window-Overview)
-* [Basic operations](Basic-operations-with-DBeaver)
+  * [Installation guide](Installation)
+  * [How to import license](How-to-Import-License)
+  * [Application window overview](Application-Window-Overview)
+  * [Basic operations](Basic-operations-with-DBeaver)
 
-
-* ## Configure connection
+* ## Configure connection 
   * [Guide to creating database connections](Create-Connection)
   * [Disconnecting from database](Disconnect-from-Database)
   * [Editing database connection](Edit-Connection)
@@ -37,19 +36,16 @@ Having usability as its main goal, DBeaver offers:
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
   * [Managing Master password](Managing-Master-Password)
   * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  
-  * ### Network configuration settings
+  * ### Network configuration settings 
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
     * [Proxy configuration](Proxy-configuration)
     * [Kubernetes configuration](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [AWS SSM configuration](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    
-    * #### System operations and security
+    * #### System operations and security 
       * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
       * [Changing current user password](Change-current-user-password)
-      
-  * ### Databases authentication models
+  * ### Databases authentication models 
     * [Authentication models overview](Database-authentication-models)
     * [Database native](Authentication-Database-Native)
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -61,24 +57,20 @@ Having usability as its main goal, DBeaver offers:
     * [Oracle authentication models](Connecting-to-Oracle-databases)
     * [Authentication Salesforce](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Mysql two-factor authentication](Authentication-MySQL-Two-factor) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    
-  * ### Cloud databases configuration
-    
-    * #### Cloud Explorer tools
+  * ### Cloud databases configuration 
+    * #### Cloud Explorer tools 
       * [Cloud Explorer overview](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [AWS Cloud Explorer](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Azure Cloud Explorer](Azure-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Google Cloud Explorer](Google-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Cloud Storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    
-    * #### Cloud settings in DBeaver
+    * #### Cloud settings in DBeaver 
       * [Managing AWS permissions](AWS-Permissions) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Working with AWS SSO](AWS-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Working with Google Cloud Explorer SSO](GCP-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [AWS credentials](AWS-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Google Cloud Explorer credentials](GCP-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      
-  * ### Driver settings
+  * ### Driver settings 
     * [Database drivers](Database-drivers) 
     * [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver)
     * [ODBC JDBC driver](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -87,8 +79,7 @@ Having usability as its main goal, DBeaver offers:
     * [JDBC tracing](JDBC-Tracing)
 
 * ## Databases support
-  
-  * ### Classic
+  * ### Classic 
     * [Apache Hive](Apache-Hive)
     * [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [ClickHouse](Clickhouse)
@@ -114,10 +105,8 @@ Having usability as its main goal, DBeaver offers:
       * [Salesforce authentication](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [SQLite](Database-driver-SQLite)
     * [Teradata](Database-driver-Teradata)
-    
-  * ### Cloud
-  
-    * AWS
+  * ### Cloud 
+    * AWS 
       * [Athena](Database-driver-Amazon-Athena)
       * [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -125,12 +114,10 @@ Having usability as its main goal, DBeaver offers:
       * [Neptune](Database-driver-Neptune) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Redshift](Database-driver-Amazon-Redshift)
       * [Timestream](Database-driver-Amazon-Timestream) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      
-    * Azure
+    * Azure 
       * [CosmosDB](Database-driver-CosmosDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Databricks](Database-driver-Azure-Databricks)
-      
-    * Google
+    * Google 
       * [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [BigQuery](Database-driver-BigQuery)
       * [Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -140,55 +127,45 @@ Having usability as its main goal, DBeaver offers:
       * [Firestore](Database-driver-Firestore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Snowflake](Snowflake)
-
-* ## Database Navigator panel
+* ## Database Navigator panel 
   * [Database Navigator overview](Database-Navigator)
   * [Simple and advanced View](Simple-and-Advanced-View)
   * [Configuring Filters](Configure-Filters)
   * [Filter Database objects](Filter-Database-Objects)
   * [Bookmarks](Bookmarks)
-
-* ## Projects workspace
+* ## Projects workspace 
   * [Projects overview](Projects)
   * [Projects View](Projects-View)
   * [Project Explorer](Project-Explorer)
   * [Project security](Project-security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
-* ## Editors in DBeaver
+* ## Editors in DBeaver 
   * [Editors overview](Database-Object-Editor)
-  
-  * ### Data Editor tools
+  * ### Data Editor tools 
     * [Data Editor overview](Data-Editor)
-    
-    * #### Viewing and editing data
+    * #### Viewing and editing data 
       * [Data View and Format](Data-View-and-Format)
       * [Data Filters](Data-Filters)
       * [Data viewing and editing](Data-Viewing-and-Editing)
       * [Data refresh](Data-Refresh)
       * [Navigation](Navigation)
-      
-    * #### Data operations
+    * #### Data operations 
       * [Managing Panels](Panels)
       * [Managing Data formats](Managing-Data-Formats)
       * [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      
-    * #### Advanced data types
+    * #### Advanced data types 
       * [Working with Spatial Geographic Information System (GIS) data](Working-with-Spatial-GIS-data)
         * [GIS examples](GIS-examples)
       * [Working with XML and JSON](Working-with-XML-and-JSON)
       * [Virtual column expressions](Virtual-column-expressions)
       * [Virtual keys](Virtual-Keys)
     * [Mock Data generation](Mock-Data-Generation-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    
-  * ### SQL Editor tools
+  * ### SQL Editor tools 
     * [SQL Editor overview](SQL-Editor)
-    
-    * #### Query execution and management tools
+    * #### Query execution and management tools 
       * [SQL Execution](SQL-Execution)
       * [Query execution plan](Query-Execution-Plan)
       * [Script management](Script-Management)
-      
-    * #### Query development and assistance tools
+    * #### Query development and assistance tools 
       * [SQL Assist and Auto Complete](SQL-Assist-and-Auto-Complete)
       * [SQL templates](SQL-Templates)
       * [Visual Query builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -199,8 +176,7 @@ Having usability as its main goal, DBeaver offers:
     * [AI Smart Assistance](AI-Smart-Assistance)
     * [Client side scripting](Client-Side-Scripting)
       * [Export Command](Export-Command)
-      
-  * ### Entity Relation Diagrams
+  * ### Entity Relation Diagrams 
     * [ER Diagrams overview](ER-Diagrams)
     * [Database Structure ER Diagrams](Database-Structure-Diagrams)
     * [Custom ER diagrams](Custom-Diagrams)
@@ -208,14 +184,12 @@ Having usability as its main goal, DBeaver offers:
   * [Properties Editor](Properties-Editor)
   * [SQL Code Editor](SQL-Code-Editor)
   * [Dashboards](Dashboards)
-  
-  * ### Work with transactions in DBeaver
+  * ### Work with transactions in DBeaver 
     * [Transaction log](Transaction-Log)
     * [Pending Transactions](Pending-Transactions)
     * [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
   * [Query Manager](Query-Manager)
-
-* ## Data import/export and operations
+* ## Data import/export and operations 
   * [Data transfer](Data-transfer)
   * [Data import and replace](Data-Import-and-Replace)
   * [Data migration](Data-migration)
@@ -223,51 +197,44 @@ Having usability as its main goal, DBeaver offers:
   * [Data transfer external storage](Data-transfer-external-storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Data compare](Data-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Backup and restore](Backup-Restore)
-
-* ## Schema compare
+* ## Schema compare 
   * [Schema compare overview](Schema-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
-* ## Search
+* ## Search 
   * [Search overview](Search)
   * [Data Search](Data-Search)
   * [Database full text Search](DB-Full-Text-Search)
   * [Database metadata Search](DB-Metadata-Search)
   * [File Search](File-Search)
-
-* ## Tasks
+* ## Tasks 
   * [Task management](Task-Management)
   * [Task Scheduler](Task-Scheduler) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Composite Tasks](Composite-Tasks) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
-* ## Integrated tools
+* ## Integrated tools 
   * [GIT integration](Project-team-work)
   * [Tableau integration](Tableau-integration-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Database debugger (PostgreSQL)](PGDebugger) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Optional extensions](Optional-extensions)
-
-* ## DBeaver configuration
-  * ### User interface in DBeaver
+* ## DBeaver configuration 
+  * ### User interface in DBeaver 
     * [Accessibility](Accessibility-Guide)
     * [User interface themes](User-Interface-Themes)
     * [UI language](UI-Language)
     * [Toolbar customization](Toolbar-Customization)
     * [Views](Views)
-    * #### Workspace
+    * #### Workspace 
       * [Workspace location](Workspace-Location)
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
   * [Certificate management](Managing-Truststore-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Configuration files](Configuration-files-in-DBeaver)
-
-* ## DBeaver editions
+* ## DBeaver editions 
   * [Enterprise edition](Enterprise-Edition)
   * [Lite edition](Lite-Edition)
   * [Ultimate edition](Ultimate-Edition)
   * [Team edition](https://dbeaver.com/dbeaver-team-edition/)
     * [How to migrate to Team edition](Team-Edition-Migration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
-* ## Tutorials
+* ## Tutorials 
   * [New table creation](New-Table-Creation)
     * [Incorporating triggers](Incorporating-Triggers)
     * [Creating columns](Creating-columns)
@@ -277,10 +244,8 @@ Having usability as its main goal, DBeaver offers:
   * [How to create a sample database](Sample-Database)
   * [How to work with database Partitions](How-to-work-with-database-Partitions)
   * [How to import connections from external tools](How-to-import-Connections-from-External-Tools)
-
-* ## Support and development
-
-  * ### Admin preferences in DBeaver
+* ## Support and development 
+  * ### Admin preferences in DBeaver 
     * [Admin manage preferences](Admin-Manage-Preferences)
     * [Admin manage connections](Admin-Manage-Connections)
     * [Admin manage drivers](Admin-Manage-Drivers)
@@ -289,16 +254,14 @@ Having usability as its main goal, DBeaver offers:
     * [Pre-configured variables](Pre-configured-Variables)
   * ### [Command line](Command-Line)
   * ### [Session manager](Session-Manager-Guide)
-
-  * ### Troubleshooting in DBeaver
+  * ### Troubleshooting in DBeaver 
     * [Error Log](Log-files)
     * [Background Tasks](Background-Tasks)
     * [Troubleshooting system issues](Troubleshooting-system-issues)
     * [Making a thread dump](Making-a-thread-dump)
     * [Posting issues](Posting-issues)
     * [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver.ini-is-read-only)
-    
-    * #### License administration
+    * #### License administration 
       * [License administration overview](License-Administration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [How to import license](How-to-Import-License)
       * [How to reassign license](How-to-Reassign-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -308,9 +271,7 @@ Having usability as its main goal, DBeaver offers:
   * [Statistics collection](Statistics-Collection)
   * [Release cycles](DBeaver-release-cycles) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Technical support information](Customer-technical-support-information) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  
-
-  * ### Developer tools
+  * ### Developer tools 
     * [Debug options](Debug-options)
     * [Build from sources](Build-from-sources)
     * [How to manage DBeaver snap package](How-to-manage-DBeaver-snap-package)
@@ -318,7 +279,6 @@ Having usability as its main goal, DBeaver offers:
     * [3rd party dependencies](3rd-party-dependencies)
     * [Developing in IDEA](Develop-in-IDEA)
     * [Eclipse extensions](Eclipse-extensions)
-      * [Working with extension SVG format](Extension-SVG-Format)
       * [Extension office for Data Transfer](Extension-Office)
     * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
     * [Contribute your code](Contribute-your-code)
