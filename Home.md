@@ -247,14 +247,12 @@ Having usability as its main goal, DBeaver offers:
   * [Optional extensions](Optional-extensions)
 
 * ## DBeaver configuration
-
   * ### User interface in DBeaver
     * [Accessibility](Accessibility-Guide)
     * [User interface themes](User-Interface-Themes)
     * [UI language](UI-Language)
     * [Toolbar customization](Toolbar-Customization)
     * [Views](Views)
-    
     * #### Workspace
       * [Workspace location](Workspace-Location)
       * [Resetting your workspace](Reset-workspace)
