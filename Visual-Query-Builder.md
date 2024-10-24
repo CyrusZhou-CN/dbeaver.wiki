@@ -3,144 +3,248 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Opening Visual Query Builder](#opening-visual-query-builder)
-- [Creating Visual Query](#creating-visual-query)
-- [Adjusting Query Settings](#adjusting-query-settings)
+- [Overview](#overview)
+- [Getting started](#getting-started)
+- [Visual Query Builder interface](#visual-query-builder-interface)
+- [Executing queries](#executing-queries)
+- [Query configuration](#query-configuration)
+  - [Tables](#tables)
   - [Columns](#columns)
+    - [Selecting columns in the workspace](#selecting-columns-in-the-workspace)
+    - [Using the Columns tab in the Query settings](#using-the-columns-tab-in-the-query-settings)
+      - [Adding and removing columns](#adding-and-removing-columns)
+      - [Adjusting column order](#adjusting-column-order)
+      - [Aliases](#aliases)
+      - [Grouping and aggregation](#grouping-and-aggregation)
   - [Conditions](#conditions)
+      - [Adding and removing conditions](#adding-and-removing-conditions)
   - [Joins](#joins)
+    - [Modifying joins](#modifying-joins)
   - [Sorting](#sorting)
+    - [Adding and removing sorting conditions](#adding-and-removing-sorting-conditions)
   - [Miscellaneous](#miscellaneous)
-- [Executing Visual Query](#executing-visual-query)
 <!-- END doctoc -->
-**Query Builder** is a user-friendly visualization tool that will help you make sense of your complex database designs. It can be useful when you need to understand the various relationships between different tables. Also, it can be helpful for those who are not very familiar with SQL scripting or if you do not want to insert script commands manually. The tool creates SQL scripts automatically based on the visual schema you have created. 
 
-## Opening Visual Query Builder 
+## Overview
 
-To open **Visual Query Builder** click the **Open Query Builder** button in the [SQL Editor](SQL-Editor) tool bar. 
+The **Visual Query Builder** in DBeaver is a visual tool that helps you build and understand SQL queries in complex
+databases. It lets you work with your database in a visual way, making it easy to see how tables connect and how data
+flows between them. This tool is useful when you want to create queries without writing SQL code yourself. The Visual
+Query Builder in DBeaver automatically converts your visual selections into SQL scripts, making it easier to explore and
+work with your data.
 
-![](images/visual_query_builder/Open-Query-Builder.png)
+## Getting started
 
-The **Visual Query Builder** will appear on the right.
+To start using **Visual Query Builder**, click the **Builder** button in the SQL Editor for the desired database.
 
-![](images/visual_query_builder/query_builder_window1.png)
+![](images/visual_query_builder/vqb-getting-started.png)
 
-## Creating Visual Query
+> **Tip:** You can switch between the **SQL Editor** and the **Visual Query Builder** easily. If you write a valid SQL
+> query in the [SQL Editor](SQL-Editor), it will show up in the Visual Query Builder. The same way, any query you build
+> visually will appear in the SQL Editor.
 
-Start creating a query by selecting a query data source: drag-and-drop tables you want to work with from the **Database Navigator** pane into the **Visual Query Builder** area. All the connections existing between the tables will be shown automatically.
+## Visual Query Builder interface
 
-![](images/visual_query_builder/query_builder_tables0.png)
+The **Visual Query Builder** interface consists of the following sections:
 
-To create a new join between the tables, press the left mouse button when the cursor is over the column of one table, holding the right mouse button drag the cursor to the column of another table and release the right mouse button. The connection between the selected columns of the tables will be created visually and in the SQL script a new join will be added. 
+- **Workspace**: This area displays all the tables, columns, and their relationships that you have added to
+  your query.
 
-![](images/visual_query_builder/query_builder_join_selected.png)
+- **Palette**: The **Palette** shows tools to interact with tables, and the section below
+  displays the tables you have already selected and moved into the **Visual Query Builder** workspace.
 
-To remove a join between the tables, click on it. The connection will be highlighted. Then, press<kbd>Delete</kbd> or use the **Delete** option in the context menu. The visual connection will be removed and the corresponding join will be automatically removed from the SQL script area.  
+- **Query settings** window: This section displays the **Query** settings, where you can configure columns,
+  conditions, joins, sorting, and other settings related to your query.
 
-To build a SELECT query you need to select columns in the tables you added. To select a column, click the check-box next to its name - the column will be added to the **Columns** tab of the **Query Settings Editor** and SELECT query will be added to the SQL script area automatically.
+![](images/visual_query_builder/visual-query-builder-interface.png)
 
-## Adjusting Query Settings
+## Executing queries
 
-**Visual Query Builder** also allows you to set the query conditions and adjust the representation of query results by means of **Query Settings Editor**.
+The **Visual Query Builder** works in a similar way to the **SQL Editor** when you run queries.
 
-To open **Query Settings Editor** use **Visual builder query settings** button ![](images/visual_query_builder/query_builder_settings_icon.png) in the vertical tool bar on the left.
+- Click the **Execute SQL statement** button ![](images/visual_query_builder/query_builder_run_icon.png) to run your
+  query. You will see the results in the same tab.
+- You can also use the **Execute SQL statement in new tab**
+  button ![](images/visual_query_builder/query_builder_run1_icon.png) to run the query and open the results in a new
+  tab.
 
-**Query Settings** window contains five tabs described below.
+You will find both buttons on the vertical toolbar of the **Visual Query Builder**, giving you easy ways to run your
+queries and view the results.
+
+> **Note** The toolbar is customizable. For more information, see [Toolbar Customization](Toolbar-Customization).
+
+## Query configuration
+
+The **Visual Query Builder** allows you to easily add tables, set query conditions, and customize how your query results
+are displayed using the **Query settings** available at the bottom of the workspace. These settings provide options for
+filtering, sorting, selecting columns, and setting join conditions, giving you full control over your query results.
+
+To open/close the **Query settings** window, click the **QUERY**
+button ![](images/visual_query_builder/query-button.png).
+
+> **Tip:** You can toggle the visibility of the generated SQL query text by using the **Show/hide generated SQL query
+text** button ![](images/visual_query_builder/query_builder_run_icon.png) on the right side of the window or by
+> pressing <kbd>Ctrl+B</kbd> (<kbd>⌃B</kbd> for macOS).
+
+Below are the sections explaining how to work with the **Visual Query Builder** capabilities in more detail:
+
+### Tables
+
+You can add tables to the **Visual Query Builder** workspace using one of the following methods:
+
+1. **Drag-and-Drop**: Drag the tables from the [Database Navigator](Database-Navigator) into the **Visual Query
+   Builder** workspace.
+
+2. **Using the Palette**:
+    - In the **Pallete** menu, select **Add Table** from the **Tools** section.
+    - Click on the **Visual Query Builder** workspace and choose the necessary table.
 
 ### Columns
 
-![](images/visual_query_builder/query_settings_columns.png)
+By default, all columns (`*`) from the tables you add are selected. To customize use the following methods:
 
-**Columns** tab of the **Query Settings Editor** contains all the columns you added by selecting column names in **Visual Builder** main window. In this tab you can add and remove columns using **Add** and **Remove** buttons correspondingly.
- 
-To add a column, press **Add** button ![](images/visual_query_builder/query_builder_add_icon.png) and a new instance will be added to the table. Click on the first cell in **Column or Expression** column and select a column from the list of available columns displayed in the dropdown list appeared. 
+#### Selecting columns in the workspace
 
-![](images/visual_query_builder/query_settings_columns_dd.png)
+- Click the checkboxes next to the column names in the table within the **Visual Query Builder** workspace to include or
+  exclude columns from your query.
+- The SQL script will update automatically in the SQL script area, reflecting your selections.
 
-To remove a column, click on the row containing its name and press the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the right.
+![](images/visual_query_builder/selecting-columns-in-the-workspace.png)
 
-To change the display order of columns in the result table use **Move Up/Down** buttons ![](images/visual_query_builder/query_builder_move_icon.png).
+#### Using the Columns tab in the Query settings
 
-You can also define a user-friendly name of the column to be displayed in the result table. To set a user-friendly name, click on a cell in **Alias** column and insert the name. The change will be immediately displayed in the SQL script area. 
+- Select the **Columns** tab in the **Query settings**. In this tab, you can specify details related to the columns:
 
-![](images/visual_query_builder/query_settings_columns_al.png)
+    | Option          | Description                                                                                              |
+    |-----------------|----------------------------------------------------------------------------------------------------------|
+    | **Column** 	    | Select the desired column for your `SELECT` statement from the dropdown list.                            |
+    | **Alias**       | Provide a custom name for the column.                                                                    |
+    | **Grouping**    | Define grouping for aggregated data.                                                                     |
+    | **Aggregation** | Select an aggregation function (e.g., `COUNT`, `AVG`, `MAX`, `MIN`, `SUM`) to process the selected data. |
 
-If you want a **grouping** condition to be added to your expression, you can click on the checkbox in the column row. The expression will update automatically. The other previously selected columns will become aggregate. If there are no other columns, then the expression COUNT(*) will be automatically added.
+##### Adding and removing columns
 
-![](images/visual_query_builder/query_builder_grouping_checkbox.png)
+- **Adding a Column**: Press the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png). A new column
+  will be added to the query. Click on the first cell in the **Column or Expression** column and select a column from
+  the dropdown list that appears.
 
-You can select other aggregation functions from the drop-down list. Or enter your own version in the cell.
+  ![](images/visual_query_builder/using-the-columns-tab-in-the-query-settings.png)
 
-![](images/visual_query_builder/query_builder_grouping_functions.png)
+- **Removing a Column**: To remove a column, click on the row containing its name and press the **Remove**
+  button ![](images/visual_query_builder/query_builder_remove_icon.png).
 
-When removing columns from the list, they will be removed from the grouping expression as well. When adding new columns to the list, it is added to the grouping expression.
+##### Adjusting column order
+
+Use the **Move Up/Down** buttons ![](images/visual_query_builder/query_builder_move_icon.png) to change the display
+order of columns in the result table. This will adjust the sequence in which the columns appear in your query.
+
+##### Aliases
+
+You can set a user-friendly name for your columns by clicking on a cell in the **Alias** column and entering the
+desired name. This alias will be reflected in the SQL script area and the final query result.
+
+##### Grouping and aggregation
+
+- If you want to apply a grouping condition, click the checkbox in the **Grouping** column row. This action will update
+  your expression automatically. Other columns will become aggregated, and if there are no other columns, a `COUNT(*)`
+  expression will be added.
+
+- You can select different aggregation functions from the dropdown list or manually enter your preferred function in the
+  cell.
+
+> **Tip** When you remove columns, they are also removed from the grouping expression. Any newly added columns will be
+> automatically included in the grouping expression.
 
 ### Conditions
 
-The **Conditions** tab is used for managing query conditional expressions.
+You can add conditional expressions using the **Conditions** tab, which allows you to manage query conditions by 
+filtering your query results.
 
-![](images/visual_query_builder/query_settings_conditions.png)
+- Select the **Conditions** tab in the **Query settings**. In this tab, you can specify details related to the columns:
 
-To add a new conditional expression, use the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png) on the right - a new instance will be added and the default conditional expression WHERE will be added to the SQL script area automatically. This default conditional expression can then be adjusted to the one you need:
+  | Setting           | Description                                                                                          |
+  |-------------------|------------------------------------------------------------------------------------------------------|
+  | **Left Operand**  | Defines the left operand of the conditional expression. This can be a column or a numeric value.     |
+  | **Operation**     | Specifies the comparison rule (e.g., `=`, `>`, `LIKE`) to apply between the left and right operands. |
+  | **Right Operand** | Defines the right operand of the expression, which can be a column, numeric value, or string.        |
 
-* **Left Operand** setting defines the left operand of the conditional expression. To set the left operand, click the cell in the **Left Operand** column and a drop down list of all available  columns will be displayed. Select a column you want to use as the left operand in your conditional expression or insert a digit. 
+  ![](images/visual_query_builder/vqb-conditions.png)
 
-![](images/visual_query_builder/query_settings_conditions_lo.png)
+##### Adding and removing conditions
 
-* **Operation** setting defines the comparison rule between the left and the right operands of the conditional expression. To set a comparison rule, click the cell in the **Operation** column and select the rule you need from the drop down list which will appear.
+- **Adding a conditional expression**: Click the **Add**
+  button ![](images/visual_query_builder/query_builder_add_icon.png) on the right side of the tab. This action will
+  create a new condition row, and a default `WHERE` clause will be automatically added to the SQL script area.
 
-![](images/visual_query_builder/query_settings_conditions_op.png)
-
-* **Right Operand** setting defines the right operand of the conditional expression. To set the right operand, click the cell in the **Right Operand** column and a drop down list of all available columns will be displayed. Select a column you want to use as the left operand in your conditional expression or insert a digit. 
-
-![](images/visual_query_builder/query_settings_conditions_ro.png)
-
-To remove a conditional expression, click on the row containing the expression and press the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the right. 
+- **Removing a conditional expression**: To remove an existing condition, select the row containing the condition you
+  wish to delete and click the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the
+  right side of the tab.
 
 ### Joins
 
-All the joins existing between the tables in **Visual Query Builder** main window are displayed in the **Joins** tab of **Query Settings Editor**.
+When you add a table to the **Visual Query Builder** workspace, the joins are created automatically based on existing
+relationships:
 
-![](images/visual_query_builder/query_settings_joins.png)
+- **Automatic Joins**: If the table you add has an existing relationship with one or more tables already in the
+  workspace, the join will be displayed automatically.
 
-Joins cannot be  added or removed by means of **Query Settings Editor**, however, the following join settings can be adjusted here: 
+- **Inner join** behavior: If the table does not have any existing relationship with the tables already in the
+  workspace, the system will create a `SIMPLE JOIN` with the first table you added to the workspace.
 
-* **Type** - defines the type of the join. Click the cell in the **Type** column - a drop down with available join types will be displayed. Select the required option  from the list by clicking on it.
+> **Tip:** You can disable automatic joins based on foreign keys in the Miscellaneous tab by unchecking the
+**Auto-create joins according to foreign keys** option. For more information, see [Miscellaneous](#miscellaneous)
+> section.
 
-![](images/visual_query_builder/query_settings_joins_dd.png)
+#### Modifying joins
 
-* **Alias** - defines a user friendly name of the join. To define this setting click on the cell in the **Alias** column and input the name.
+To modify joins:
 
-![](images/visual_query_builder/query_settings_joins_al.png)
+- Right-click on the connection line between tables in the workspace to open a context menu. This menu allows you to
+  change join types but is limited to modifying `Left`, `Right`, and `Full` joins.
+
+- Open the **Joins** tab in the **Query settings** to manage and adjust join settings for all tables in the
+  workspace. In this tab, you can work with the following columns:
+  
+    | Setting              | Description                                                                                                  |
+    |----------------------|--------------------------------------------------------------------------------------------------------------|
+    | **Table/Conditions** | Displays the tables involved in the join along with the join conditions.                                     |
+    | **Type**             | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).   |
+    | **Alias**            | Lets you define a custom name for the join.                                                                  |
+
+  ![](images/visual_query_builder/vqb-joins.png)
 
 ### Sorting
 
-In the **Sorting** tab you can set the order of rows in the result table.
+You can set the order of rows in the result table.
 
-![](images/visual_query_builder/query_settings_sorting.png) 
+- Select the **Sorting** tab in the **Query settings**. In this tab, you can specify details related to the columns:
 
-To add a new sorting condition press  the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png) on the right and the default conditional expression ORDER BY will be added to the SQL script area automatically. This default conditional expression can then be adjusted to the one you need:
+  | Setting                         | Description                                                                                                                                              |
+  |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+  | **Conditions or Expressions**   | Click on the first cell in this column to display a drop-down list of all available columns. Select the column you want to sort by clicking on its name. |
+  | **Order**                       | Defines whether the selected column should be sorted in ascending or descending order.                                                                   |
 
-* Once a new condition is added, click the first cell in **Conditions or Expressions** column and a drop down list of all available columns will appear. Select the required column by clicking on its name. 
+  ![](images/visual_query_builder/vqb-sorting.png)
 
-![](images/visual_query_builder/query_settings_sorting_dd.png)
+#### Adding and removing sorting conditions
 
-* In the **Order** column you can define whether the rows of the selected column should be sorted in ascending or descending order in the result table. To set the order, click the cell in **Order** column and select the required option from.The order by command will be added to the script. 
+- **Adding a sorting condition**: Click the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png) on the
+  right side of the tab. This action will create a new sorting row, and a default `ORDER BY` expression will be
+  automatically added to the SQL script area.
 
-![](images/visual_query_builder/query_settings_sorting_or.png)
-
-To remove a condition use the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the right. 
+- **Removing a sorting condition**: To remove an existing sorting condition, select the row containing the condition you wish to
+  delete and click the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the right
+  side of the tab.
 
 ### Miscellaneous
 
-In the **Miscellaneous** tab it is possible to:
- 
-* Enable or disable the automatic generation of aliases for tables by selecting the **Add table aliases** check-box.
-* Disable auto-completion for table names by selecting the **Use fully qualified table names** check-box.
-* Enable Autosave on SQL-editor switch by selecting the **Autosave on SQL-editor switch** check-box. 
+You can configure additional settings in the **Miscellaneous** tab.
 
-![](images/visual_query_builder/query_settings_misc.png) 
+| Setting                                         | Description                                                                                                          |
+|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| **Add table aliases**                           | Enable or disable the automatic generation of aliases for tables by selecting this check-box.                        |
+| **Use fully qualified table names**             | Use full table names (including schema) by selecting this check-box, which disables auto-completion for table names. |
+| **Auto-create joins according to foreign keys** | Enable or disable the automatic creation of joins based on foreign key relationships.                                |
+| **Autosave on SQL-editor switch**               | Enable autosave when switching between SQL editors by selecting this check-box.                                      |
 
-## Executing Visual Query
-
-To execute a query, use the **Execute SQL statement** button ![](images/visual_query_builder/query_builder_run_icon.png)  to get the results in the same tab or **Execute SQL statement in new tab** button ![](images/visual_query_builder/query_builder_run1_icon.png) to get the results in a new tab. Both buttons are located in the **Visual Query Builder** vertical toolbar.
+![](images/visual_query_builder/vqb-miscellaneous.png)
