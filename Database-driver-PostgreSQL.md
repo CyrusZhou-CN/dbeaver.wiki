@@ -106,7 +106,7 @@ You can customize the PostgreSQL driver in DBeaver via the **Edit Driver** page,
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 PostgreSQL database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE, TE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing PostgreSQL database connections via ODBC/JDBC drivers. This
