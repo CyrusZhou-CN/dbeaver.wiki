@@ -95,6 +95,7 @@ Having usability as its main goal, DBeaver offers:
     * [Netezza](Database-driver-Netezza)
     * [Oracle](Oracle)
       * [Oracle authentication models](Connecting-to-Oracle-databases)
+      * [Oracle SQL Plus script execution](SQL-Plus-Script-Execution)
     * [PostgreSQL](Database-driver-PostgreSQL)
       * [Arrays](PostgreSQL-Arrays)
       * [Extensions](PostgreSQL-Extensions)
@@ -174,7 +175,7 @@ Having usability as its main goal, DBeaver offers:
       * [Spelling](Spelling) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [SQL Terminal](SQL-Terminal)
     * [AI Smart Assistance](AI-Smart-Assistance)
-    * [Client side scripting](Client-Side-Scripting)
+    * [Client Side Commands](Client-Side-Scripting)
       * [Export Command](Export-Command)
   * ### Entity Relation Diagrams 
     * [ER Diagrams overview](ER-Diagrams)
@@ -260,7 +261,7 @@ Having usability as its main goal, DBeaver offers:
     * [Troubleshooting system issues](Troubleshooting-system-issues)
     * [Making a thread dump](Making-a-thread-dump)
     * [Posting issues](Posting-issues)
-    * [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver.ini-is-read-only)
+    * [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver-ini-is-read-only)
     * #### License administration 
       * [License administration overview](License-Administration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [How to import license](How-to-Import-License)

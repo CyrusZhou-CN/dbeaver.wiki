@@ -51,7 +51,7 @@
   - [Query Execution Plan](Query-Execution-Plan)
   - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Script Management](Script-Management)
-  - Client Side Commands
+  - [Client Side Commands](Client-Side-Scripting)
     - [Export Command](Export-Command)
   - Debug
     - [PostgreSQL Debugger](PGDebugger) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -209,7 +209,7 @@
 - [Connecting to Oracle Database using JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver)
 - [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
 - [SSL configuration](SSL-Configuration)
-- [How to set a variable if dbeaver.ini is read-only](How-to-set-a-variable-if-dbeaver.ini-is-read-only)
+- [How to set a variable if dbeaver.ini is read-only](How-to-set-a-variable-if-dbeaver-ini-is-read-only)
 - [New Table Creation](New-Table-Creation)
   - [Creating columns](Creating-columns)
   - [Implementing Constraints](Implementing-Constraints)

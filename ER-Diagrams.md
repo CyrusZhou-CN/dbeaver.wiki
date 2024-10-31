@@ -97,7 +97,7 @@ structure representations to suit your needs.
 
 - **Crow's Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
   relationships between entities. More information is available
-  on [Crow's Foot Notation](https://www2.cs.uregina.ca/~bernatja/crowsfoot.html).
+  on [Crow's Foot Notation](https://miro.com/diagramming/crows-foot-notation-in-er-diagrams/).
 
   ![](images/ug/Crows-foot-notation-sample.png)
 

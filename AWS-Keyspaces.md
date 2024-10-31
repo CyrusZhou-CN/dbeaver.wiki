@@ -11,7 +11,7 @@
 **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 ### Overview 
 
-[[AWS Keyspaces|https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html]] is a key-value database based on [[Apache Cassandra|Cassandra]].  
+[AWS Keyspaces](https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html) is a key-value database based on [Apache Cassandra](Cassandra).  
 
 DBeaver EE supports the Keyspaces schema browser, data viewer and CQL queries execution.
 It also supports various administrative tools.
@@ -35,7 +35,7 @@ You should note that Cassandra has a very advanced (comparing to relational data
 
 ### Executing CQL
 
-CQL [[Cassandra Query Language|http://cassandra.apache.org/doc/4.0/cql/]] is a very simple kind of SQL language dialect.  
+CQL [Cassandra Query Language](http://cassandra.apache.org/doc/4.0/cql/) is a very simple kind of SQL language dialect.  
 It supports simple SELECT queries, DDL statements (like CREATE TABLE) and some other query types.
 
 You can use the standard DBeaver SQL editor to execute CQL queries.

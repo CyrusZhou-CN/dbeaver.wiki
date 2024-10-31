@@ -22,15 +22,15 @@
 
 ### Overview
 
+This article describes supported settings by the `@export` command, their purpose, and allowed values.
+Generally, this article contains every setting accessible in the data transfer wizard.
+Settings are written in the order they appear in the wizard, so you can always look at the wizard to quickly locate any
+of these settings.
+
 The `@export` command allows you to open the data transfer wizard with prefilled settings.
 
 It may be helpful in case you're editing several SQL queries and want to quickly perform the export
 of the produced results without creating any additional data transfer tasks.
-
-**Disclaimer**: This article describes supported settings by the `@export` command, their purpose, and allowed values.
-Generally, this article contains every setting accessible in the data transfer wizard.
-Settings are written in the order they appear in the wizard, so you can always look at the wizard to quickly locate any
-of these settings.
 
 ### Usage
 

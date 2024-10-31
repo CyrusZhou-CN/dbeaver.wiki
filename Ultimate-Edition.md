@@ -113,7 +113,7 @@ Edition, including:
 The DBeaver Ultimate Edition is offered as an annual subscription, which should be renewed to continue receiving updates and
 support.
 
-[Discover more about the DBeaver Ultimate Edition and subscribe](https://dbeaver.com/dbeaver-lite/).
+[Discover more about the DBeaver Ultimate Edition and subscribe](https://dbeaver.com/dbeaver-ultimate/).
 
 #### Integrated database drivers
 

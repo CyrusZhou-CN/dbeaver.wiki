@@ -182,18 +182,19 @@ various Oracle metadata types, allowing you to interact with a wide variety of d
 DBeaver isn't limited to typical SQL tasks. It also includes numerous unique features specifically for Oracle.
 Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capabilities, such as:
 
-| Category            | Feature                                                                                     |
-|---------------------|---------------------------------------------------------------------------------------------|
-| Data Types          | Oracle Nested Tables                                                                        |
-| PL/SQL Support      | PL/SQL Procedures                                                                           |
-|                     | PL/SQL Functions                                                                            |
-| Security            | Oracle Permissions                                                                          |
-|                     | Oracle Profiles                                                                             |
-|                     | Oracle Roles                                                                                |
-| Data Organization   | [Oracle Partitions](How-to-work-with-database-Partitions#creating-partitions-in-oracle)  |
-| Database Management | Oracle Dependencies                                                                         |
-| Performance Tuning  | Oracle Performance Reports                                                                  |
-|                     | Oracle Execution Plans                                                                      |
+| Category            | Feature                                                                                    |
+|---------------------|--------------------------------------------------------------------------------------------|
+| Data Types          | Oracle Nested Tables                                                                       |
+| PL/SQL Support      | PL/SQL Procedures                                                                          |
+|                     | PL/SQL Functions                                                                           |
+| Security            | Oracle Permissions                                                                         |
+|                     | Oracle Profiles                                                                            |
+|                     | Oracle Roles                                                                               |
+| Data Organization   | [Oracle Partitions](How-to-work-with-database-Partitions#creating-partitions-in-oracle) |
+| Database Management | Oracle Dependencies                                                                        |
+| Performance Tuning  | Oracle Performance Reports                                                                 |
+|                     | Oracle Execution Plans                                                                     |
+| Script execution    | [Execute scripts with **SQL*Plus**](SQL-Plus-Script-Execution)                          |
 
 Additional features compatible with Oracle, but not exclusive to it:
 
