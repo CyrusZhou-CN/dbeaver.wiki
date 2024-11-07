@@ -194,7 +194,7 @@ Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capab
 | Database Management | Oracle Dependencies                                                                        |
 | Performance Tuning  | Oracle Performance Reports                                                                 |
 |                     | Oracle Execution Plans                                                                     |
-| Script execution    | [Execute scripts with **SQL*Plus**](SQL-Plus-Script-Execution)                          |
+| Script execution    | [Execute scripts with **SQL Plus**](SQL-Plus-Script-Execution)                          |
 
 Additional features compatible with Oracle, but not exclusive to it:
 

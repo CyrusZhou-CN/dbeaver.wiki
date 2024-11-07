@@ -66,6 +66,7 @@ If you forget your Project password, you can reset it during the login process.
 > **Important**: Resetting your password when forgotten will delete all stored database credentials, requiring
 > reconfiguration.
 
+
 ### Master password
 
 It is possible to set a Master password for all Projects in a local workspace. The Master password provides an

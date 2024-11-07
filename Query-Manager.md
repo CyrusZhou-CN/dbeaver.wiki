@@ -3,6 +3,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Query Manager Properties](#query-manager-properties)
+  - [Cleanup old records](#cleanup-old-records)
 <!-- END doctoc -->
 
 
@@ -40,4 +41,15 @@ To manage the look of the Query Manager, filter the entries, and modify the stor
 * To change the max number of entries displayed, enter the new number in the **Max number of records to show** field.
 * To set DBeaver to save the query log in a file, select the **Save log to file(s)** checkbox and then specify the file location in the **Log files folder** field.
 
-After you make all necessary changes to the settings, click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window. To discard all changes and return to the previous state, click **Restore Defaults**. 
+#### Cleanup old records
+
+DBeaver provides an option to automatically remove old query history records. To enable this feature:
+
+1. Navigate to **Window -> Preferences -> General -> Query Manager -> SQL History Database**
+2. Select the **Cleanup old records** checkbox. 
+3. Specify the **Days to keep history**. It will retain only the records from the specified number of days and delete
+   older entries.
+4. Restart the DBeaver.
+
+> **Tip:** If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
+> everything older than that during cleanup.

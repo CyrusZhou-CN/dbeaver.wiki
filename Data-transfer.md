@@ -188,20 +188,20 @@ you to customize the export process according to the requirements of the data fo
 
 #### CSV
 
-| Setting name      | Description                                                                           | Available options                                               |
-|-------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------|
-| Characters escape | Bad characters escaping model (surrounded with quotes or escaped with '\' character). | `quotes`/`escape`                                               |
-| Delimiter         | Column delimiter.                                                                     | You can use special characters like ``\t``, ``\n``, and ``\r``. |
-| File extension    | The default file extension for the exported file.                                     | `csv`                                                           |
-| Format numbers    | Format numeric values using locale settings.                                          | `true`/`false`                                                  |
-| Header            | CSV header settings.                                                                  | `none`/`top`/`bottom`                                           |
-| Header case       | You can choose lower or upper case for column names or descriptions in the header.    | `as is`/`upper`/`lower`                                         |
-| Header format     | Defines the formatting of the header.                                                 | `label`/`description`/`both`                                    |
-| NULL string       | String which will be used instead of NULL values.                                     |                                                                 |
-| Quote always      | Quote all cell values. Cannot be used with "Quote Never".                             | `disabled`/`all`/`strings`/`all but numbers`/`all but nulls`    |
-| Quote character   | Character which will be used to quote strings (space means no quote).                 |                                                                 |
-| Quote never       | Do not quote cell values. Cannot be used with "Quote Always".                         | `true`/`false`                                                  |
-| Row delimiter     | Row delimiter. Default is system-specific line feed delimiter.                        | `default`/`\n`/`\r`/`\r\n`/`\n\r`                               |
+| Setting name      | Description                                                                           | Available options                                            |
+|-------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------|
+| Characters escape | Bad characters escaping model (surrounded with quotes or escaped with '\' character). | `quotes`/`escape`                                            |
+| Delimiter         | Column delimiter.                                                                     | You can use special characters like `\t`, `\n`, and `\r`.    |
+| File extension    | The default file extension for the exported file.                                     | `csv`                                                        |
+| Format numbers    | Format numeric values using locale settings.                                          | `true`/`false`                                               |
+| Header            | CSV header settings.                                                                  | `none`/`top`/`bottom`                                        |
+| Header case       | You can choose lower or upper case for column names or descriptions in the header.    | `as is`/`upper`/`lower`                                      |
+| Header format     | Defines the formatting of the header.                                                 | `label`/`description`/`both`                                 |
+| NULL string       | String which will be used instead of NULL values.                                     |                                                              |
+| Quote always      | Quote all cell values. Cannot be used with "Quote Never".                             | `disabled`/`all`/`strings`/`all but numbers`/`all but nulls` |
+| Quote character   | Character which will be used to quote strings (space means no quote).                 |                                                              |
+| Quote never       | Do not quote cell values. Cannot be used with "Quote Always".                         | `true`/`false`                                               |
+| Row delimiter     | Row delimiter. Default is system-specific line feed delimiter.                        | `default`/`\n`/`\r`/`\r\n`/`\n\r`                            |
 
 #### DBUnit
 
@@ -215,11 +215,12 @@ you to customize the export process according to the requirements of the data fo
 
 #### JSON
 
-| Setting name             | Description                                        | Available options |
-|--------------------------|----------------------------------------------------|-------------------|
-| File extension           | The default file extension for the exported file.  | `json`            |
-| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.        | `true`/`false`    |
-| Print table name         | Include the table name in the exported file.       | `true`/`false`    |
+| Setting name             | Description                                       | Available options |
+|--------------------------|---------------------------------------------------|-------------------|
+| File extension           | The default file extension for the exported file. | `json`            |
+| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.       | `true`/`false`    |
+| Print table name         | Include the table name in the exported file.      | `true`/`false`    |
+| Export JSON values as    | Export values as text or as JSON objects.         | `string`/`JSON`   |
 
 #### Markdown
 

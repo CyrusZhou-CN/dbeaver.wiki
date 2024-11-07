@@ -1,78 +1,37 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 <!-- START doctoc -->
-#### Table of contents
-- [Overview](#overview)
-- [Modifying the DBeaver configuration file](#modifying-the-dbeaver-configuration-file)
-- [Using Windows Registry](#using-windows-registry)
-  - [Configuration options](#configuration-options)
-    - [Registry and configuration file parameters](#registry-and-configuration-file-parameters)
-    - [Configuration file parameters](#configuration-file-parameters)
-    - [Master password policy settings](#master-password-policy-settings)
 <!-- END doctoc -->
+After purchasing a set of DBeaver licenses, you have to assign each license to an end user.
 
+If an employee subsequently is leaving the company or the team that is using DBeaver, the license admin may need to reassign the license to another employee.
 
-### Overview
+You can reassign the license to another user in your personal account.
 
-This guide outlines the steps for enhancing security and control in DBeaver by restricting specific functionalities. 
+Firstly, you need to [Sign in](https://dbeaver.com/signin/).
 
-For Windows, Mac, and Linux, restrictions in the `dbeaver.ini` file can be implemented, while Windows users can also leverage the Registry for additional control.
+Secondly, you should open the **Licenses tab**, where you can find all your licenses.
 
-> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+![](images/license/tab.png)
 
-Follow the appropriate steps based on your operating system and preference.
+Secondly, you click the Assignment subtab. Here you can manage the license end-users and track the license usage.
 
-### Modifying the DBeaver configuration file
+![](images/license/tab-assign.png)
 
-1. Navigate to the directory containing the `dbeaver.ini` file.
-2. Use a text editor to open the configuration file.
-3. Locate the `-vmargs` line within the file.
-4. Add the desired settings from the [Configuration options](#configuration-options), ensuring each setting is preceded
-   by `-D` (for instance `-Dpolicy.data.export.disabled = true`) and placed below the `-vmargs` line.
-5. Save the edited file.
-6. Restart DBeaver to apply changes.
+You select which license you need to reassign and press the icon in the right column.
 
-### Using Windows Registry
+A pop-up opens, and you can enter the new license end user's data: email; first and last name; and company. After filling in the form, you need to press the **SAVE** button and the license owner will be changed. The license key that contains the license end user’s name and company name will be changed too.
 
-1. Open the Registry Editor by typing `regedit` in the Run dialog (<kbd>Win + R</kbd>).
-2. Navigate to the following path in the Registry: `HKEY_CURRENT_USER\Software\DBeaver Corp\DBeaver\policy`
-3. Create a new value for each setting, from the [Configuration options](#configuration-options) based on desired
-   restrictions.
-4. Exit the Registry Editor and restart DBeaver to apply the changes.
+> **Note:** When the license manager reassigns a license to another user, the license is completely recreated. The new
+> user receives a new license, and the old license becomes invalid and is no longer visible in the customer's account.
 
-> **Important:** Editing the Windows Registry can significantly affect your system. Always make sure to back up the registry before making any changes. For more information on how to work with the Windows Registry, refer to the [Microsoft Documentation on Registry Editing](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry).
+![](images/license/reassign.png)
 
-#### Configuration options
+If you have a group or unlimited license, it is also possible to assign users. In addition, if you click the checkbox 'Allow User 1 to manage license users', this user will become a license manager and will be able to assign users.
 
-This section consolidates the configuration options, applicable through Windows Registry keys and as settings in the
-DBeaver configuration file.
+![](images/license/as-group.png)
 
-##### Registry and configuration file parameters
+The license will remain in your personal account. The end user's email will be in the end-user column on the Assignment tab.
 
-This section outlines the parameters that can be configured either through the Windows Registry or directly in the
-`dbeaver.ini`.
-
-| Registry key/Variable Name               | Type              | Default value | Allowed values           | Description                                                                 |
-|------------------------------------------|-------------------|---------------|--------------------------|-----------------------------------------------------------------------------|
-| `policy.data.export.disabled`            | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Restricts ability to export data from databases.                            |
-| `policy.software.install.disabled`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Blocks ability to install new software and access the Eclipse marketplace.  |
-| `policy.software.update.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Prevents ability to check for DBeaver updates.                              |
-| `connection.credentials.save.restricted` | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true`  | Disables the ability to save database credentials across all user profiles. |
-
-##### Configuration file parameters
-
-This section details the parameters that can be set only in the `dbeaver.ini`.
-
-| Variable Name                    | Default Value | Allowed Values  | Description                                                 |
-|----------------------------------|---------------|-----------------|-------------------------------------------------------------|
-| `dbeaver.disable.secure.masking` | `false`       | `false`, `true` | Disables the masking of sensitive information in log files. |
-
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-##### Master password policy settings
-
-| Registry key/Variable Name       | Type              | Default value                                                                                               | Allowed values                                                                                                         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|----------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `policy.master.password.disable` | `DWORD`/`Boolean` | `1`/`true`                                                                                                  | `0`/`false`, `1`/`true`                                                                                                | Disables the requirement for a master password.                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| `policy.master.password.policy`  | `REG_SZ`/`String` | `{"minLength": 8, "minLetterCount": 1, "minNumberCount": 1, "minSymbolCount": 0, "requireMixedCase": true}` | `{"minLength": int, "minLetterCount": int, "minNumberCount": int, "minSymbolCount": int, "requireMixedCase": boolean}` | Specifies the master password policy configuration. This is an optional setting, applicable only when the `policy.master.password.disable` policy is enabled. <br/><br/> `minLength` sets the minimum length,<br> `minLetterCount` determines the minimum number of letters,<br> `minNumberCount` establishes the minimum number of digits,<br> `minSymbolCount` sets the minimum number of symbols,<br> `requireMixedCase` sets if mixed case letters are required. |
-
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+Also, the new license end user will be able to find the license in the personal account and [import it](How-to-Import-License) but the end user cannot change the license data. If the new license end-user has not been signed up on our website, the account will be created automatically. The new user will receive a welcome email with a link to set up a password while the previous user will receive an email that the license has been withdrawn.
