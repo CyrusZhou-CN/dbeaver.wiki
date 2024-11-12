@@ -1,64 +1,230 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [EE, UE, TE] -->
+**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 <!-- START doctoc -->
 #### Table of contents
-- [Saving Scripts](#saving-scripts)
-- [Loading Scripts](#loading-scripts)
-- [Renaming Scripts](#renaming-scripts)
-- [Reverting Changes](#reverting-changes)
-- [Changing default scripts directory](#changing-default-scripts-directory)
-- [Adding external directory](#adding-external-directory)
-- [SQL Console](#sql-console)
+- [Overview](#overview)
+- [Task Scheduling from the Tasks View](#task-scheduling-from-the-tasks-view)
+  - [For Windows Users](#for-windows-users)
+  - [For macOS or GNU and Linux Users](#for-macos-or-gnu-and-linux-users)
+- [Viewing Schedule Details](#viewing-schedule-details)
+  - [Windows](#windows)
+  - [macOS or Linux](#macos-or-linux)
+- [Monitoring Task Execution](#monitoring-task-execution)
+- [Running tasks from the command line](#running-tasks-from-the-command-line)
+- [Troubleshooting](#troubleshooting)
+  - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
+  - [Overview of Windows Scheduler](#overview-of-windows-scheduler)
+    - [Windows Task Scheduler](#windows-task-scheduler)
+      - [Excluding Legacy Scheduler](#excluding-legacy-scheduler)
+    - [Windows Task Scheduler - Incorrect Date Format](#windows-task-scheduler---incorrect-date-format)
+      - [Applicable to Legacy Scheduler](#applicable-to-legacy-scheduler)
+  - [macOS - Unable to read or write to crontab](#macos---unable-to-read-or-write-to-crontab)
+  - [Tasks from password-protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
+  - [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
 
+## Overview
 
-## Saving Scripts
-You can save scripts to a predefined space in the currently active project or somewhere in the file system.
+DBeaver allows you to schedule the execution of regular tasks. It supports `Windows Task Scheduler` on Windows
+and `cron` on macOS and GNU/Linux. Additionally, you can manually configure task
+scheduling [via the command line](#running-tasks-from-the-command-line).
 
-To save a script to the current project space, just press <kbd>Ctrl+S</kbd> or right-click the script and click **Save** on the context menu:
+## Task Scheduling from the Tasks View
+### For Windows Users
+You can open the tasks view from the main toolbar:
 
-![](images/ug/Save-Script.png)
+![](images/ug/tools/task-main-toolbar.png)
 
-You can find the script saved this way in the [Project Explorer](Project-Explorer) view in the **Scripts** folder.
+or from the main menu Window.
+Select a task that you want to schedule in the tasks view and open the context menu:
 
-To save a script to the file system, right-click the script, click **File -> Export SQL script** on the context menu and then select the folder in the file system.
-You can also click **SQL Editor -> Export SQL script** on the main menu:
+![](images/ug/tools/task-schedule-menu.png)
 
-![](images/ug/Save-script-to-file.png)
+DBeaver will open the scheduler configuration dialog. You can configure task frequency,
+recurrence period and start time there:
 
-Unsaved data is highlighted in color on the left side of the editor, in addition to having an asterisk in the name of the script.
+![](images/ug/tools/task-schedule-settings.png)
+![](images/ug/tools/task-schedule-settings-monthly.png)
 
-![](images/ug/Script-changes.png)
+To schedule the task, click on the Schedule button. If everything is OK,
+you will see the confirmation dialog:
 
-## Loading Scripts
-To load a script stored in the file system to the SQL Editor, press <kbd>CTRL+SHIFT+O</kbd>, or click **SQL Editor -> Import SQL script** on the main menu, or right-click the script panel and click **File -> Import SQL script** on the context menu:
+![](images/ug/tools/task-schedule-success.png)
 
-![](images/ug/Load-script.png)
+If anything goes wrong, you will see an error message dialog.
+You can view error details in the [Error Log](Log-files) view.
 
-## Renaming Scripts
-To rename a script, right-click anywhere in the script panel, click **File -> Rename SQL Script** on the context menu or press <kbd>CTRL+F2</kbd>:
+You can change the scheduler settings at any moment by choosing Edit scheduled task command
+from the context menu. You can also cancel the schedule by clicking on Remove schedule.
 
-![](images/ug/Rename-script.png)
+### For macOS or GNU and Linux Users
+You first need to open the tasks view. There are three ways to do that:
 
-Then enter the new name in the Rename SQL script dialog box and click **OK**:
+1. Database -> Tasks -> Database Tasks  
+   ![](images/ug/tools/task-schedule-macos-tasks_view-1.png)
 
-![](images/ug/Rename-script-dialog.png)
+1. Window -> Database Tasks  
+   ![](images/ug/tools/task-schedule-macos-tasks_view-2.png)
 
-## Reverting Changes
-If you want to revert all changes made to the current SQL script and return it to its initial state (reload from disk), right-click anywhere in the script panel and click **File -> Revert** on the context menu. 
+1. Click on 'Show View (Database Tasks)' icon  
+   ![](images/ug/tools/task-schedule-macos-tasks_view-3.png)
 
-## Changing default scripts directory
-By default all of the scripts are saved to a "Scripts" folder located in your project inside the workspace directory. This can be changed by clicking the **Configure** button in [Project Explorer](Project-Explorer) view. There you can click on a folder's name an pick any other folder inside the Project.  
-  
+Select a task you want to schedule in the tasks view. To open the scheduler dialog, either:
+
+1. Open the context menu with right-click -> Scheduler -> Schedule task  
+   ![](images/ug/tools/task-schedule-macos-open_dialog-1.png)
+
+1. or click on the 'Schedule task' icon  
+   ![](images/ug/tools/task-schedule-macos-open_dialog-2.png)
+
+DBeaver will open the scheduler dialog. It has a lot of similarities with the corresponding dialog in Windows, but
+unfortunately, there are fewer settings on macOS and GNU/Linux due to the limitations of `cron`.
+For instance, when configuring an hourly task, you can only choose the minute at which the scheduler executes the task.
+In the example below, the task executes at 1:42 PM, 2:42 PM, 3:42 PM, and so on:
+
+![](images/ug/tools/task-schedule-macos-minutely_task.png)
+
+There is also no start date option and, in the case of minutely tasks, no start time either. The scheduler will execute the task at the specified time, but there are no guarantees when the execution starts.
+It is also worth pointing out that even though you can specify the seconds in the start time selector,
+the scheduler will ignore them. Even though we try to be compliant with as many cron implementations as possible, most cron implementations do not support this type of granularity.
+
+On macOS 10.15 or newer versions, when scheduling a task for the first time, you will be prompted with
+something like this:
+
+![](images/ug/tools/task-schedule-macos-permissions.png)
+
+Click 'Yes' to proceed. The reason for that prompt is that macOS considers the `cron` settings (crontabs)
+to be system settings, and DBeaver will not be able to change them without your permission.
+
+After that, you will see the confirmation message.
+Just like in Windows, you can change the scheduler settings at any moment by choosing the
+'Edit scheduled task' command from the context menu, or cancel the schedule by clicking on 'Remove schedule'.
+
+## Viewing Schedule Details
+### Windows
+You can see and change the scheduled task details in the Windows Task Scheduler.
+Click on the Open scheduler settings command in the task view context menu:
+
+![](images/ug/tools/task-schedule-windows-task-manager.png)
+
+DBeaver stores all tasks in a folder called `DBeaver`.
+
+### macOS or Linux
+You can take a look at the crontab DBeaver uses to schedule tasks in `cron`
+by clicking the 'Open scheduler settings' command in the task view context menu.
+You can also do it in the terminal by using the command `crontab -l`.
+Although you can also edit the crontab by using `crontab -e`, we strongly do not recommend it.
+
+## Monitoring Task Execution
+You can look through the task execution logs on the right side of the tasks view.
+By double-clicking on a task run item, you can see the full log with all details, errors, and warnings:
+
+![](images/ug/tools/task-run-logs.png)
+
+DBeaver keeps the task run logs in the [workspace](Workspace-Location) directory,
+subfolder .metadata/task-stats.
+
+## Running tasks from the command line
+The task scheduler uses the DBeaver [command line](Command-Line) interface to perform task executions.
+Command-line parameter `-runTask TASK_ID` launches saved task executions (immediately).
+TASK_ID has the form `@projectName:taskName`.
+You can omit the project name part if you have only one project in your workspace.
+In Windows, you can use the `dbeaver-cli` executable to run tasks.
+Please note that if you use `dbeaver` executable (for any reason),
+you will need to add the command line parameter `-nosplash` to avoid a splash screen appearance.
+
+
+## Troubleshooting
+
+### User Authentication and Corporate Security
+
+When you 
+- Enable enterprise security for database credentials
+- Use Mail server authentication to send data transfer results over email
+
+Then these settings won't be accessible in scheduled tasks by default. But you can use default OS-specific encryption for that. Master password won't be used, so it is a bit less secure configuration (credentials are still encrypted, but they may be stolen if hacker will gain access to your computer).  
  
-![](images/ug/Configure-button-in-project-explorer.png)
-  
-![scripts](https://user-images.githubusercontent.com/49681450/234314001-d3965c2c-30c1-4e0d-a3d1-763242273f9c.png)
+![](images/secure-storage-OS.png)
+
+To enable this you need to:
+
+- Go to Preferences->General->Security->Secure Storage
+- Disable "DBeaver Enterprise Password provider" and "UI prompt"
+- Update credentials you want to use for scheduled task:
+   - For Mail profile you can open mail settings and click Ok
+   - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** -> **Enterprise security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
+
+### Overview of Windows Scheduler
+There are two implementations of the Windows scheduler present:
+1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
+2. COM-based (**New**): uses COM API to communicate with the scheduler; more flexible and provides more features than the CLI version.
+
+COM-based implementation is used by default, starting from the 21.1 version of DBeaver EE.
+
+#### Windows Task Scheduler
+##### Excluding Legacy Scheduler
+If you encounter an error in Windows which contains the following text: `com.sun.jna.platform.win32.COM.COMException`,
+
+do the following:
+1. Open the file `dbeaver.ini`.
+
+   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+
+2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
+
+#### Windows Task Scheduler - Incorrect Date Format
+##### Applicable to Legacy Scheduler
+If you encounter an error in Windows which looks like this: 
+`ERROR: Invalid Start Date (Date should be in %some_format% format).`,
+
+do the following:
+
+1. Open the file `dbeaver.ini` in the directory with your DBeaver installation
+1. Place the line `-Ddbeaver.scheduler.windows.dateFormat=%some_format%` (where %some_format% is a format from the error message) below the `-vmargs` line.
+
+This flag is available starting from the 7.3.4 EA version of DBeaverEnterprise and might be removed in the future.
+
+### macOS - Unable to read or write to crontab
+
+When scheduling tasks on macOS 10.15 or newer versions, the OS will prompt you to elevate DBeaver's permissions to administer your computer.
+If you do not grant these permissions, DBeaver will fail to schedule your tasks with an error `Unable to read or write to crontab`.
+To bypass this, simply restart DBeaver and try to schedule the task again. The operating system will prompt you to elevate the permissions again.
+If macOS never prompted to do that in the first place, you could grant `Full disk access` permissions in the macOS settings. Here is how to do that:
+
+1. Open `System Preferences`.
+1. Click on `Security & Privacy`.
+1. Choose the `Privacy` tab.
+1. Choose the `Full Disk Access` folder.
+1. Unlock the preferences lock to the bottom if it is locked.
+1. Click the + button.
+1. Select DBeaverEE in the file picker that opens.
+1. Click `Open`.
+1. Close the lock.
+
+### Tasks from password-protected projects cannot be run
+
+You need to pass a password for one or more projects via the command-line interface.
+
+To do so, you need to set the `dbeaver.project.password` parameter in [the external configuration file](Admin-Variables#declare-external-variables-in-a-file) like so:
+```
+# You can specify a single password for all projects:
+dbeaver.project.password=p4$$w0rd
+
+# Otherwise, you can specify a list of passwords for given projects:
+dbeaver.project.password=@General:p4$$w0rd,@Other:12345
+```
+
+The syntax for a single entry is `@ <name of the project> : <password of the project>`; others are separated by the `,` symbol.
+
+Please note that `@` and `:` symbols are mandatory.
+
+### Console task execution without password interruptions
+
+For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)
+setting. This setting allows for uninterrupted task performance, preventing continuous password prompts during
+operation. Only enable this on machines where task execution is critical and security can be controlled.
 
 
-## Adding external directory
-You can also link an external directory to your project to either save your scripts into it, or to access scripts that were created outside of DBeaver.  
-To link an External directory right-click anywhere in the Project Explorer and pick **Create -> Link Folder**. There you can link any directory on your drive to a project. This will allow you to open any externally created scripts through Project explorer and to set this folder as default to save new scripts into.
-
-## SQL Console
-In some cases you might want to execute a query and not save it in a script. For example, when you read table data using "Read data in SQL console" or open procedure/function source from DDL editor.
-SQL console does not have an associated .sql file. Its contents will be lost when you close it.
+> **Tip**: For setup and management details, see [Managing Master Password](Managing-Master-Password).
