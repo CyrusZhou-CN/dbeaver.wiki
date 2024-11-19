@@ -7,6 +7,7 @@
 - [Create pull request](#create-pull-request)
   - [Pull request guidelines](#pull-request-guidelines)
   - [Code guidelines](#code-guidelines)
+    - [Copyright notice](#copyright-notice)
 - [Contribution rewards](#contribution-rewards)
 <!-- END doctoc -->
 
@@ -88,6 +89,31 @@ The main rule is to use the same code style that is already applied in a particu
   will be checked, and you will be able to see the report of the checklist.
 
 > IntelliJ IDEA code style can be found at: https://github.com/dbeaver/idea-rcp-launch-config-generator.
+
+##### Copyright notice
+
+Every file you add or modify must include the following copyright header at the top:
+
+```java
+/*
+ * DBeaver - Universal Database Manager
+ * Copyright (C) 2010-2024 DBeaver Corp and others
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+```
+
+> **Tip:** Ensure the copyright header is present and up to date for each file in your pull request.
 
 ### Contribution rewards
 

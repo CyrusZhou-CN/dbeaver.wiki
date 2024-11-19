@@ -19,7 +19,8 @@ Having usability as its main goal, DBeaver offers:
 
 # Table of contents
 
-* [Getting started](Getting-started)
+* ## Getting started 
+  * [First steps and basics](Getting-started)
   * [Installation guide](Installation)
   * [How to import license](How-to-Import-License)
   * [Application window overview](Application-Window-Overview)
