@@ -10,7 +10,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering MariaDB with DBeaver](#powering-mariadb-with-dbeaver)
   - [MariaDB database objects](#mariadb-database-objects)
-  - [MariaDB Features in DBeaver](#mariadb-features-in-dbeaver)
+  - [MariaDB features in DBeaver](#mariadb-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -135,7 +135,7 @@ various MariaDB metadata types, allowing you to interact with a wide variety of 
 - Administer
   - Session Manager
 
-### MariaDB Features in DBeaver
+### MariaDB features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for MariaDB.
 Beyond regular SQL operations, DBeaver provides a range of MariaDB-specific capabilities, such as:

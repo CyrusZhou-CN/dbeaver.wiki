@@ -83,11 +83,9 @@ When encountering an issue with DBeaver, providing log files is essential for di
 
 1. Navigate to **Help -> Collect Diagnostic info**.
 2. Select the folder to save the collected log information.
-
 > **Important**: Diagnostic info may contain sensitive information. You can disable sensitive data in the
 > logs by following the guidelines in [our guide](Admin-Preference-Restrictions#configuration-file-parameters). Be
 > cautious when sharing logs with third parties.
-
 ### Java fatal logs
 
 On the rare occasion that the DBeaver process dies, it does not leave any valuable logs. This is caused by a Java VM crash.  

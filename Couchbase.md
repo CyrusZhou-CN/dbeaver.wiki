@@ -14,7 +14,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering Couchbase with DBeaver](#powering-couchbase-with-dbeaver)
   - [Couchbase database objects](#couchbase-database-objects)
-  - [Couchbase Features in DBeaver](#couchbase-features-in-dbeaver)
+  - [Couchbase features in DBeaver](#couchbase-features-in-dbeaver)
   - [Executing Couchbase queries](#executing-couchbase-queries)
 <!-- END doctoc -->
 
@@ -39,7 +39,6 @@ known as databases in traditional systems is represented as Buckets. Unlike rela
 some common features, such as triggers, stored procedures, views, complex joins, and the constructs of primary and foreign keys.
 For a more comprehensive understanding of Couchbase, please refer to the [official documentation](https://docs.couchbase.com/home/index.html).
 
-The section [Powering Couchbase with DBeaver](#powering-couchbase-with-dbeaver) details the features supported by
 DBeaver that are compatible with Couchbase.
 
 ### Setting Up
@@ -150,7 +149,7 @@ various Couchbase metadata types, allowing you to interact with:
 - Cluster
   - Users
 
-#### Couchbase Features in DBeaver
+#### Couchbase features in DBeaver
 
 DBeaver also includes additional features compatible with Couchbase, but not exclusive to it:
 

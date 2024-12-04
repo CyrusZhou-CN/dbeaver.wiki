@@ -30,4 +30,4 @@ Within the **Security** section of the connection configuration, the following o
 | **Restrict data import**    | Blocks the import of data from external sources into the database.               |
 
 > **Tip**: For additional settings and restrictions, especially for administrative purposes, refer to documentation
-> on [admin preference restrictions](https://github.com/dbeaver/dbeaver/wiki/Admin-Preference-Restrictions).
+> on [admin preference restrictions](Admin-Preference-Restrictions).

@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites](#prerequisites)
@@ -33,10 +33,12 @@ license to use DBeaver.
 
     On Windows, run:
       ```sh
+      cd tools
       build.cmd
       ```    
     On Linux or macOS, run:
       ```sh
+      cd tools
       ./build.sh
       ```
 

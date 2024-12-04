@@ -1,4 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [LE, EE, UE] -->
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->
@@ -24,7 +24,6 @@ The level of security is one of the key questions for enterprises, and the DBeav
 
 This article briefly describes the most important security options available in DBeaver PRO.
 
-
 ### Master password
 
 You can enhance security in DBeaver with the Master Password, which encrypts credentials and sensitive data
@@ -32,7 +31,6 @@ using a secure storage system. This feature ensures that each user's credentials
 Master Password, tying the encryption specifically to their local environment. 
 
 > For more details, refer to the [Managing Master Password](Managing-Master-Password) article.
-
 
 ### Changing database password
 
@@ -54,7 +52,6 @@ Users can change the current database password directly in DBeaver in the follow
 
 ### Password protection for Projects
 
-
 #### Master password for all your Projects
 
 You can protect all [Projects](Projects-View) in your local workspace with a Master password.
@@ -63,7 +60,6 @@ You can set this password and store it in DBeaver password provider or use a gen
 provider (for instance, OS X Keystore Integration or Windows integration provider).
 
 [Learn more about the Master password for Projects](Project-security#master-password)
-
 
 #### Password for one project
 
@@ -95,7 +91,6 @@ DBeaver supports the following SSO authentication services:
 - [Azure](Azure-Cloud-Explorer)
 
 ### Predefined connections
-
 #### Connections import
 
 You can describe all available database connections in [configuration files](Admin-Manage-Connections#provide-predefined-connections) (in JSON format) or [import from CSV or XML](Admin-Manage-Connections#importing-connections-from-csv-or-xml) DBeaver.
@@ -119,9 +114,6 @@ The best way to manage user access, restrictions, and permissions is to use  [Te
 Team Edition allows you to create users and assign them appropriate roles with predefined capabilities.
 
 You can add Viewers and Editors to work with prepared data, Managers to prepare data for them, Developers to work with scripts and connections, and administrators to manage everything.
-
-[Learn more about Team Edition](https://dbeaver.com/dbeaver-team-edition/)
-
 
 ### Centralized automatic updates
 

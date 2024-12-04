@@ -2,12 +2,12 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Reset settings](#reset-settings)
-  - [Manual reset](#manual-reset)
+- [Manual reset](#manual-reset)
 - [Clear History](#clear-history)
 <!-- END doctoc -->
 
 
-## Reset settings
+### Reset settings
 
 You might want to reset settings in the following cases:
 - Shortcuts suddenly stop working
@@ -43,17 +43,17 @@ To do so, do the following:
 1. First, you can try deleting the file `workbench.xmi` located in the `org.eclipse.e4.workbench` directory
 1. If it didn't help, try deleting all files in the `.plugins` directory or that directory itself
 
-## Clear History
+### Clear History
 
 You can clean up the workspace by deleting redundant files that accumulate as you use DBeaver.
 
-You do so, use the <kbd>Help</kbd> &rArr; <kbd>Clear History...</kbd> action.
+1) Navigate to **Help -> Clear History...** action.
 
-You will need to choose one or more options provided below:
+2) Choose one or more options provided below:
 
-|Name|Description|
-|---|---|
-|Task run history|Contains information about previously run tasks along with logs collected during their execution|
-|Query log history <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>|Contains information about previously run (user and meta) SQL queries|
+| Name                                | Description                                                                                      |
+|-------------------------------------|--------------------------------------------------------------------------------------------------|
+| Task run history                    | Contains information about previously run tasks along with logs collected during their execution |
+| Query log history <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Contains information about previously run (user and meta) SQL queries                            |
 
-When you're happy with the options, click the `Apply and Restart` button to continue.
+3) Click the **Apply and Restart** button to continue.

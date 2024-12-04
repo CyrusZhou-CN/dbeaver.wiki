@@ -11,7 +11,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering MongoDB with DBeaver](#powering-mongodb-with-dbeaver)
   - [MongoDB database objects](#mongodb-database-objects)
-  - [MongoDB Features in DBeaver](#mongodb-features-in-dbeaver)
+  - [MongoDB features in DBeaver](#mongodb-features-in-dbeaver)
     - [Browsing MongoDB collections](#browsing-mongodb-collections)
   - [Database operations](#database-operations)
     - [Executing JavaScript](#executing-javascript)
@@ -132,7 +132,7 @@ various MongoDB metadata types, allowing you to interact with a wide variety of 
 - Administration
   - Active Operations
 
-### MongoDB Features in DBeaver
+### MongoDB features in DBeaver
 
 DBeaver is not confined to handling typical SQL tasks. It also embraces the NoSQL database spectrum, offering numerous
 unique features specifically designed for MongoDB. Beyond standard SQL operations, DBeaver facilitates a plethora of
@@ -182,8 +182,9 @@ This example returns all documents in the collection 'test_col':
 db.test_col.find()
 ```
 
-**Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
-The current database can be changed on the SQL Editor toolbar or on the [Database Navigator](Database-Navigator).  
+> **Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
+> The current database can be changed on the SQL Editor toolbar or on the [Database Navigator](Database-Navigator).  
+
 #### Executing SQL
 
 You can use standard SQL statements (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) to manipulate data in MongoDB.

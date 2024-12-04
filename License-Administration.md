@@ -1,4 +1,4 @@
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [LE, EE, UE] -->
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 
 <!-- START doctoc -->

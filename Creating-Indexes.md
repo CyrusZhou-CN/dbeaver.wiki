@@ -51,7 +51,8 @@ storage considerations, and restrictions related to null values and certain data
  **Unique**  | If set to unique, the index ensures that all entries in the indexed column(s) are distinct. This can limit data entry if values must be unique. 
  **Columns** | This setting allows you to select one or more columns for the index.                                                                            
 
-**Note**: In addition to creating a simple index on a single column, DBeaver also provides the option to create a composite index.
+> **Note**: In addition to creating a simple index on a single column, DBeaver also provides the option to create a composite index.
+
 A composite index is an index that is built on several table columns. This type of index can significantly boost query
 execution speed when dealing with multiple-column conditions. It's recommended to put unique fields at the end of the
 composite index to maximize its efficiency.

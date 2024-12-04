@@ -11,7 +11,7 @@
 <!-- END doctoc -->
 ### Overview 
 
-DBeaver EE supports Cassandra schema browser, data viewer and CQL queries execution.
+DBeaver supports Cassandra schema browser, data viewer and CQL queries execution.
 It also supports various administrative tools.
 
 ### Connecting to Cassandra cluster

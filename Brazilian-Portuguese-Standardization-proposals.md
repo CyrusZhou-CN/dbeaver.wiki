@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [dbeaver Portuguese and Brazilian guidelines](#dbeaver-portuguese-and-brazilian-guidelines)

@@ -224,7 +224,6 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **Apache Phoenix**                                     |                                -                                |
 | **Apache Spark**                                       |                                -                                |
 | [**Athena**](Database-driver-Amazon-Athena)         |                                ✓                                |
-| **CSV**                                                |                                -                                |
 | [**Cassandra**](Cassandra)                          |               Not available in Community Edition                |
 | **Cloudera Impala**                                    |                                -                                |
 | **CosmosDB (Cassandra)**                               |               Not available in Community Edition                |
@@ -232,6 +231,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **CouchDB**                                            |               Not available in Community Edition                |
 | [**Couchbase**](Couchbase)                          |               Not available in Community Edition                |
 | [**Couchbase 5+**](Couchbase)                       |               Not available in Community Edition                |
+| [**CSV**](Database-driver-CSV)                      |                                +                                |
 | **DBF**                                                |                                -                                |
 | [**DocumentDB**](AWS-DocumentDB)                    |               Not available in Community Edition                |
 | [**DynamoDB**](AWS-DynamoDB)                        |               Not available in Community Edition                |
@@ -250,6 +250,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **Neptune**                                            |               Not available in Community Edition                |
 | **Open Distro Elasticsearch**                          |                                ✓                                |
 | **OrientDB**                                           |                                -                                |
+| [**Parquet**](Database-driver-Parquet)              |               Not available in Community Edition                |
 | [**Redis**](Redis)                                  |               Not available in Community Edition                |
 | **ScyllaDB**                                           |               Not available in Community Edition                |
 | **SnappyData**                                         |                                -                                |
@@ -258,4 +259,5 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **TDengine Cloud**                                     |                                ✓                                |
 | **TimescaleDB**                                        |                                -                                |
 | [**Timestream**](Database-driver-Amazon-Timestream) |               Not available in Community Edition                |
+| [**XLSX**](Database-driver-XLSX)                    |               Not available in Community Edition                |
 | **Yugabyte CQL**                                       |               Not available in Community Edition                |

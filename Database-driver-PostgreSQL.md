@@ -10,7 +10,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering PostgreSQL with DBeaver](#powering-postgresql-with-dbeaver)
   - [PostgreSQL database objects](#postgresql-database-objects)
-  - [PostgreSQL Features in DBeaver](#postgresql-features-in-dbeaver)
+  - [PostgreSQL features in DBeaver](#postgresql-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -20,9 +20,8 @@ This guide provides instructions on how to set up and use PostgreSQL with DBeave
 
 DBeaver offers extensive support for PostgreSQL, but it might not cover all possible functionalities. If DBeaver is
 missing a feature you need, please submit a request through our [GitHub page](https://github.com/dbeaver/dbeaver/issues/new/choose).
-If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. For
-guidelines on how to do this, check out our [Contribution Guide](Contribute-your-code).
-
+If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. 
+For guidelines on how to do this, check out our [Contribution Guide](Contribute-your-code).
 Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
 our [Database Connection](Create-Connection) article.
 
@@ -176,7 +175,7 @@ various PostgreSQL metadata types, allowing you to interact with a wide variety 
 For a practical guide on creating new tables and working with various database objects in PostgreSQL, check out our
 [tutorial](New-Table-Creation).
 
-### PostgreSQL Features in DBeaver
+### PostgreSQL features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
 Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific capabilities, such as:

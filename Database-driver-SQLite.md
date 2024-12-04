@@ -28,10 +28,8 @@ our [Database Connection](Create-Connection) article.
 
 DBeaver interacts with the SQLite server using a specific driver, supporting all versions of SQLite. DBeaver also supports
 SQLite extensions such as SQLite Crypt (Cipher).
-
 You can also create a sample database in DBeaver. See our [Creating a Sample Database article](Sample-Database) for
 more information.
-
 ![](images/database/sqlite/sqlite-drivers.png)
 
 ## Setting Up
@@ -96,7 +94,6 @@ To import an SQLite extension, do the following:
 > compatibility.
 
 <!-- PRO versions: [LE, EE, UE, TE] end -->
-
 ##### Extensions in Community Edition
 
 To enable and load SQLite extensions in the Community Edition, follow these steps:
@@ -107,7 +104,6 @@ To enable and load SQLite extensions in the Community Edition, follow these step
    the [SQL editor](SQL-Editor).
 
 > **Note**: You need to have a 64-bit version of the extension library. 
-
 #### Remote database connection
 
 When connecting to a remote SQLite database in DBeaver:

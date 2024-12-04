@@ -24,8 +24,10 @@ the complexity and increases the efficiency of managing database connections.
     ![](images/auth_methods/DBeaver_profile/dbeaver-profile-creation.png)
 
 5) Select the type of authentication from the available options and fill out the required fields.
-   <br><br>**Tip**: If you check the **Save credentials locally** option, you will not be asked to input your credentials every
-   time you connect.
+
+> **Tip**: If you check the **Save credentials locally** option, you will not be asked to input your credentials every
+> time you connect.
+
 6) After filling in all the necessary fields, click **OK** to save your profile settings.
 7) Back in the main connection settings window, click on the **Test Connection** button to verify if your settings are
    correct.

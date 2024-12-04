@@ -129,8 +129,6 @@
 - [Lite Edition](Lite-Edition)
 - [Enterprise Edition](Enterprise-Edition)
 - [Ultimate Edition](Ultimate-Edition)
-- [Team Edition](https://dbeaver.com/dbeaver-team-edition/) <!--CMD:SKIP-->
-   - [Migrating to Team Edition from single-user products](Team-Edition-Migration) <!--CMD:SKIP--> <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Databases support
 - Classic
@@ -150,7 +148,6 @@
   - [PostgreSQL](Database-driver-PostgreSQL)
   - [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [SQLite](Database-driver-SQLite)
   - [Teradata](Database-driver-Teradata)
 - Cloud
   - AWS
@@ -174,7 +171,11 @@
     - [Firestore](Database-driver-Firestore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     - [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Snowflake](Snowflake)
-
+- Embedded
+  - [CSV](Database-driver-CSV)
+  - [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [SQLite](Database-driver-SQLite)
+  - [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 #### Customizing DBeaver
 - [Changing interface language](UI-Language)
 - [DBeaver extensions - Office, Debugger, SVG](Optional-extensions) <!--CMD:SKIP-->

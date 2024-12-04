@@ -40,9 +40,6 @@ system, ensuring precise synchronization across all nodes. This advanced timekee
 and offers a robust solution for strong consistency on a global scale. For a more comprehensive understanding of Google Spanner, please refer to the
 [official documentation](https://cloud.google.com/spanner/docs).
 
-DBeaver supports the features compatible with Google Spanner. For detailed information on these supported features,
-refer to the section [Powering Google Spanner with DBeaver](#powering-google-spanner-with-dbeaver).
-
 ## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

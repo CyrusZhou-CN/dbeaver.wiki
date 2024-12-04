@@ -11,7 +11,7 @@
 - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering Db2 with DBeaver](#powering-db2-with-dbeaver)
   - [Db2 database objects](#db2-database-objects)
-  - [Db2 Features in DBeaver](#db2-features-in-dbeaver)
+  - [Db2 features in DBeaver](#db2-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -189,7 +189,7 @@ various Db2 metadata types, allowing you to interact with a wide variety of data
   - Groups
   - Users
 
-### Db2 Features in DBeaver
+### Db2 features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for DB2.
 Beyond regular SQL operations, DBeaver provides a range of Db2-specific capabilities, such as:

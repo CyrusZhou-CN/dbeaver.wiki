@@ -1,4 +1,4 @@
-<!-- META products: [EE, UE, TE] -->
+<!-- META products: [EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites for Debugging](#prerequisites-for-debugging)

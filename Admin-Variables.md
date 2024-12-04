@@ -56,6 +56,7 @@ The resolution is performed in the following order (from the highest to the lowe
 
 If you have an environment variable called `home`, it will be resolved in the application-specific variable because it has higher priority.
 
+
 ### Declare external variables in a file
 
 You can create a file and fill it with pairs of named values and pass it to DBeaver using the `-vars` [command-line](Command-Line) argument.

@@ -44,7 +44,7 @@ specific needs. Below is a table summarizing the sections available for customiz
 | **Launch**                   | Execute, debug, and profile code.                                                                                                               |
 | **Debug**                    | Manage debug sessions and control execution.                                                                                                    |
 | **Git**                      | Perform Git-related activities.                                                                                                                 |
-| **Search**                   | Enable quick search functionalities in code. Further reading is available in our [Search](Search) article.                                      |
+| **Search**                   | Enable quick search functionalities in code. Further reading is available in our [Search](Search) article.                                   |
 | **Version Control (Team)**   | Manage and synchronize with version control system. Learn more in our article about [Project Team Work](Project-team-work).                  |
 | **Working Set Manipulation** | Manage working sets for organization.                                                                                                           |
 | **Editor Navigation**        | Navigate through editor locations.                                                                                                              |

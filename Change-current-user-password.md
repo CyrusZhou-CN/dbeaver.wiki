@@ -1,10 +1,13 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Changing expired user password](#changing-expired-user-password)
 - [How to change the user password](#how-to-change-the-user-password)
 <!-- END doctoc -->
 
+
+### Overview
 
 DBeaver can change credentials for the current database user. 
 

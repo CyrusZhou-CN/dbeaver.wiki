@@ -34,12 +34,12 @@ Drivers are usually downloaded from maven.org web site. You may also ask your ne
 
 You need to configure a global proxy server.  
 If you cannot activate your subscription license then you first need to use a trial version to start DBeaver and configure a proxy.  
-
 Go to Preferences->General->Network Connections:
 ![](images/ug/network/global-proxy.png)
 
 Switch to Manual or Native proxy (native proxy settings will use an active web browser proxy configuration).  
-Note: in order to activate/update a license DBeaver only needs to access the website `dbeaver.com`. You may ask your network administrator to add `dbeaver.com` to the white list.  
+> **Note:** in order to activate/update a license DBeaver only needs to access the website `dbeaver.com`. You
+> may ask your network administrator to add `dbeaver.com` to the white list.
 
 ## How to configure a proxy for external databases access
 
@@ -52,5 +52,4 @@ You can configure proxy settings for an individual connection.
    settings manually or use the active OS/web browser settings from this tab.
 
    ![](images/ug/network/connection-proxy.png)
-
-**Note**: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.

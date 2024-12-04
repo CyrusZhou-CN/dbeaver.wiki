@@ -32,6 +32,7 @@ following path:
 
 You might not find a preference file you are interested in, if it has not been created yet. In this case, you will need to create one yourself. See the examples below to figure out which preference file you need.
 
+
 ### Importing and Exporting workspace configuration
 
 You can easily import and export your workspace configuration. Follow the steps below to perform these actions:
@@ -62,25 +63,24 @@ You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` fi
 
 ### Default navigator view for new connections
 
-
-Name|Type|Default Value|Allowed Values|Description
-----|----|-------------|--------------|-----------
-navigator.settings.default.preset|string|`simple`|`simple`, `advanced`|Sets the default view mode for a new connections.<br>Do not specify this preference if you want to configure a custom preset.
-navigator.settings.default.showSystemObjects|boolean|`false`|`true`, `false`|Controls whether system objects must be shown.<br>Used if preset is not specified.
-navigator.settings.default.showUtilityObjects|boolean|`false`|`true`, `false`|Controls whether utility objects must be shown.<br>Used if preset is not specified.
-navigator.settings.default.showOnlyEntities|boolean|`false`|`true`, `false`|Controls whether only schemas and tables must be shown.<br>Used if preset is not specified.
-navigator.settings.default.mergeEntities|boolean|`false`|`true`, `false`|Controls whether all tables must be shown in a single list (without any catalog or database).<br>Used if preset is not specified.
+| Name                                          | Type    | Default Value | Allowed Values       | Description                                                                                                                       |
+|-----------------------------------------------|---------|---------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| navigator.settings.default.preset             | string  | `simple`      | `simple`, `advanced` | Sets the default view mode for a new connections.<br>Do not specify this preference if you want to configure a custom preset.     |
+| navigator.settings.default.showSystemObjects  | boolean | `false`       | `true`, `false`      | Controls whether system objects must be shown.<br>Used if preset is not specified.                                                |
+| navigator.settings.default.showUtilityObjects | boolean | `false`       | `true`, `false`      | Controls whether utility objects must be shown.<br>Used if preset is not specified.                                               |
+| navigator.settings.default.showOnlyEntities   | boolean | `false`       | `true`, `false`      | Controls whether only schemas and tables must be shown.<br>Used if preset is not specified.                                       |
+| navigator.settings.default.mergeEntities      | boolean | `false`       | `true`, `false`      | Controls whether all tables must be shown in a single list (without any catalog or database).<br>Used if preset is not specified. |
 
 For more information, please see [Simple and Advanced View](Simple-and-Advanced-View).
 
 ### Miscellaneous navigator settings
 
-Name|Type|Default Value|Allowed Values|Description
-----|----|-------------|--------------|-----------
-navigator.settings.default.connectionPattern | string | `host_or_database` | expression with variables | Pattern for new connections title.
-navigator.show.folder.placeholders | boolean | `true` | `true`, `false` | Displays placeholders for special folders. Show special folders (e.g. Scripts) even if they were not created yet.
-navigator.sort.case.insensitive | boolean | `true` | `true`, `false` | Sorts items in case-insensitive mode.
-navigator.sort.forlers.first | boolean | `true` | `true`, `false` | Shows folders first.
+| Name                                         | Type    | Default Value      | Allowed Values            | Description                                                                                                       |
+|----------------------------------------------|---------|--------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| navigator.settings.default.connectionPattern | string  | `host_or_database` | expression with variables | Pattern for new connections title.                                                                                |
+| navigator.show.folder.placeholders           | boolean | `true`             | `true`, `false`           | Displays placeholders for special folders. Show special folders (e.g. Scripts) even if they were not created yet. |
+| navigator.sort.case.insensitive              | boolean | `true`             | `true`, `false`           | Sorts items in case-insensitive mode.                                                                             |
+| navigator.sort.forlers.first                 | boolean | `true`             | `true`, `false`           | Shows folders first.                                                                                              |
 
 ### Default transaction settings
 

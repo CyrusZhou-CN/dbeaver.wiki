@@ -40,9 +40,6 @@ the [AWS Neptune database documentation](https://docs.aws.amazon.com/neptune/).
 
 > **Important:** In DBeaver, AWS Neptune is read-only.
 
-For a detailed overview of the supported features and capabilities of AWS Neptune within DBeaver, please see the section
-on [Powering Neptune with DBeaver](#powering-neptune-with-dbeaver).
-
 ### Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

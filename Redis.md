@@ -9,7 +9,7 @@
   - [Redis connection settings](#redis-connection-settings)
     - [Connection details](#connection-details)
     - [Secure Connection Configurations](#secure-connection-configurations)
-- [Redis Features in DBeaver](#redis-features-in-dbeaver)
+- [Redis features in DBeaver](#redis-features-in-dbeaver)
   - [Browsing keys](#browsing-keys)
   - [Executing commands](#executing-commands)
 <!-- END doctoc -->
@@ -113,7 +113,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Redis Features in DBeaver
+### Redis features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Redis,
 but not exclusive to it:

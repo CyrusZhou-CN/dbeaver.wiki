@@ -10,7 +10,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering Teradata with DBeaver](#powering-teradata-with-dbeaver)
   - [Teradata database objects](#teradata-database-objects)
-  - [Teradata Features in DBeaver](#teradata-features-in-dbeaver)
+  - [Teradata features in DBeaver](#teradata-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -138,7 +138,7 @@ various Teradata metadata types, allowing you to interact with a wide variety of
   - Roles
   - Profiles
 
-### Teradata Features in DBeaver
+### Teradata features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for Teradata.
 Beyond regular SQL operations, DBeaver provides a range of Teradata-specific capabilities, such as:

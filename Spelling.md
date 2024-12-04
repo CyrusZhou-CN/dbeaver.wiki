@@ -27,12 +27,10 @@ The context menu offers several options:
 * Ignore the word during the current session.
 * Disable the spell checking entirely.
 
-
 To apply any of these changes, you need to double-click on the chosen option with the left mouse button or press the
 <kbd>Tab</kbd> key.
 
 ## Settings
-
 
 To open the settings for the spelling page, navigate through the following steps: **Window** -> **Preferences** -> **Editors** ->
 **Text Editors** -> **Spelling**.
@@ -45,19 +43,17 @@ The spelling function is enabled by default but can be customized to your requir
 
 You can disable the spelling function by unchecking the box next to **Enable spell checking** in Preferences.
 
-
-
 ### Options
 
 DBeaver's spelling settings provide specific options for this feature that can be tailored to your needs.
 
- Option name                             | Description                                                          
------------------------------------------|----------------------------------------------------------------------
- **Ignore words with digits**            | Skips words containing numbers.                                      
- **Ignore mix case words**               | Skips words with combined upper and lower case letters.              
- **Ignore sentence capitalization**      | Skips words starting with a lowercase letter at sentence beginnings. 
- **Ignore URLs**                         | Excludes web addresses from spell checking.                          
- **Ignore words shorter than 4 letters** | Disregards shorter words from spell checking.                        
+|  Option name                            | Description                                                          |
+|-----------------------------------------|----------------------------------------------------------------------|
+| **Ignore words with digits**            | Skips words containing numbers.                                      |
+| **Ignore mix case words**               | Skips words with combined upper and lower case letters.              |
+| **Ignore sentence capitalization**      | Skips words starting with a lowercase letter at sentence beginnings. |
+| **Ignore URLs**                         | Excludes web addresses from spell checking.                          |
+| **Ignore words shorter than 4 letters** | Disregards shorter words from spell checking.                        |
 
 ### Custom Dictionaries
 

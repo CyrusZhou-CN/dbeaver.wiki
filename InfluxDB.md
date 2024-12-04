@@ -13,7 +13,7 @@
 
 ### Overview
 
-DBeaver EE supports InfluxDB schema browser, data viewer and InfluxQL queries execution.  
+DBeaver supports InfluxDB schema browser, data viewer and InfluxQL queries execution.  
 DBeaver uses InfluxDB Java driver 2.12 to operate with the server over HTTP/HTTPS (standard InfluxDB protocol).  
 It supports InfluxDB servers of any version (in the moment of writing).  
 

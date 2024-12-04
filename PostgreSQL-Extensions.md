@@ -20,9 +20,9 @@ experience, making it simpler for you to leverage the full potential of your Pos
 With DBeaver, you have two ways to install PostgreSQL Extensions - through the [Database Navigator](Database-Navigator)
 and using the [SQL Editor](SQL-Editor).
 
-**Note**: Be sure to have the appropriate permissions to perform the installation. The ability to add extensions
-typically requires database administrative privileges. Without these, you may encounter errors during the installation
-process.
+> **Note**: Be sure to have the appropriate permissions to perform the installation. The ability to add extensions
+> typically requires database administrative privileges. Without these, you may encounter errors during the installation
+> process.
 
 #### Database Navigator
 

@@ -204,16 +204,28 @@ icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hov
 
 The SQL Editor offers a variety of advanced features to enhance your scripting experience. 
 
-| Feature                          | Description                                               | More Info                                                                                          |
-|----------------------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| **SQL Templates**                | Pre-defined SQL code snippets for quick insertion.        | [SQL Templates](SQL-Templates)                                                                  |
-| **SQL Assist and Auto-Complete** | Helps complete SQL queries by suggesting options.         | [SQL Assist and Auto-Complete](SQL-Assist-and-Auto-Complete)                                    |
-| **AI SQL Assistance**            | Uses AI to suggest optimizations and best practices.      | [AI SQL Assistance (ChatGPT)](AI-Smart-Assistance)                                              |
-| **SQL Formatting**               | Automatically formats SQL queries to improve readability. | [SQL Formatting](SQL-Formatting)                                                                |
-| **SQL Execution**                | Provides various options to execute SQL queries.          | [SQL Execution](SQL-Execution)                                                                  |
-| **SQL Terminal**                 | A terminal interface for executing SQL commands.          | [SQL Terminal](SQL-Terminal)                                                                    |
-| **Variables**                    | Manage variables within your SQL queries.                 | [Variables Panel](Variables-panel)<br> [Pre-configured variables](Pre-configured-Variables)  |
-| **Query Execution Plan**         | Visualize the execution plan of your SQL queries.         | [Query Execution Plan](Query-Execution-Plan)                                                    |
-| **Visual Query Builder**         | A graphical interface for building SQL queries.           | [Visual Query Builder](Visual-Query-Builder)                                                    |
-| **Script Management**            | Manage multiple SQL scripts within a single editor.       | [Script Management](Script-Management)                                                          |
-| **Client-Side Commands**         | Execute client-side commands within the editor.           | [Client-Side Commands](Client-Side-Scripting)                                                   |
+- **[SQL templates](SQL-Templates)**: Insert pre-defined SQL code snippets for quick access.
+
+- **[SQL assist and auto-complete](SQL-Assist-and-Auto-Complete)**: Complete SQL queries with suggested options as
+  you type.
+
+- **[AI SQL assistance](AI-Smart-Assistance)**: Get AI-powered suggestions for optimizations and best practices.
+
+- **[SQL formatting](SQL-Formatting)**: Automatically format SQL queries to enhance readability.
+
+- **[SQL execution](SQL-Execution)**: Choose from various options to execute SQL queries.
+
+- **[SQL terminal](SQL-Terminal)**: Use a terminal interface for executing SQL commands directly.
+
+- **[Variables](Variables-panel)**: Manage variables within SQL queries.  
+  *For information on this feature, see also [Pre-configured Variables](Pre-configured-Variables).*
+
+
+- **[Query execution plan](Query-Execution-Plan)**: Visualize the execution plan of SQL queries for better insight.
+
+
+- **[Visual query builder](Visual-Query-Builder)**: Use a graphical interface to build SQL queries.
+
+- **[Script management](Script-Management)**: Manage multiple SQL scripts within a single editor interface.
+
+- **[Client-side commands](Client-Side-Scripting)**: Execute client-side commands directly within the editor.

@@ -15,10 +15,12 @@ NOTE: Once you apply the global filter, you cannot revert back to the local file
    the name or combination of symbols to search.
    For objects that you want to hide, click **Add** next to the **Exclude** field and then, in the field itself, enter
    the name or combination of symbols to search.
-   **NOTE**: In your search pattern, you can use wildcard characters. The `%` symbol is used to replace any number of
-   characters, while `_` is used to replace a single character. In some database and search systems, the `*` character
-   is also used as a wildcard to replace any number of characters. Always check the system's documentation to ensure
-   you're using the correct symbols.
+
+> **NOTE**: In your search pattern, you can use wildcard characters. The `%` symbol is used to replace any number of
+> characters, while `_` is used to replace a single character. In some database and search systems, the `*` character
+> is also used as a wildcard to replace any number of characters. Always check the system's documentation to ensure
+> you're using the correct symbols.
+
 5. To remove one filtering combination, click the combination in the field and then click **Remove**. To remove all combinations from either of the fields, click **Clear** next to the field.
 6. Once you set all filtering criteria, you can save a filter to use for other objects. To save the filter, in the Saved filter area, in the **Name** field, enter the filter`s name and click **Save**.
 7. You can also remove any of the saved filters. To remove a filter, in the **Name** drop-down list, click the filter name and then click **Remove**.

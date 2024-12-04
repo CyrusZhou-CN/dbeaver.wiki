@@ -13,7 +13,7 @@
 
 [AWS Keyspaces](https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html) is a key-value database based on [Apache Cassandra](Cassandra).  
 
-DBeaver EE supports the Keyspaces schema browser, data viewer and CQL queries execution.
+DBeaver supports the Keyspaces schema browser, data viewer and CQL queries execution.
 It also supports various administrative tools.
 
 ### Connecting to Keyspaces

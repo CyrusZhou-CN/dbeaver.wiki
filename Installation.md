@@ -24,7 +24,6 @@ For downloading the product, please visit the appropriate links below:
 
 - [DBeaver PRO Products](https://dbeaver.com/download/).
 - [DBeaver Community Edition](https://dbeaver.io/download/#requirements).
-
 ### Windows and MacOS installer
 
 The installer distribution is the recommended method for installing DBeaver on Windows and MacOS. It includes all
@@ -66,7 +65,6 @@ To install DBeaver using an RPM package:
 
 > **Note:** To upgrade DBeaver to a newer version, use the `-Uvh` parameter. For
 > instance: `sudo rpm -Uvh dbeaver-<version>.rpm`.
-
 ### Automatic updates
 
 This feature is available only on Windows and macOS.

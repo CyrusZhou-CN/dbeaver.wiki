@@ -13,7 +13,7 @@
   - [Working with Collections and Subcollections](#working-with-collections-and-subcollections)
     - [Creating a Subcollection](#creating-a-subcollection)
     - [Viewing Subcollections](#viewing-subcollections)
-  - [Firestore Features in DBeaver](#firestore-features-in-dbeaver)
+  - [Firestore features in DBeaver](#firestore-features-in-dbeaver)
 <!-- END doctoc -->
 
 ## Overview
@@ -132,7 +132,7 @@ To view subcollections:
 
 > **Tip**: To view data in `JSON` format, click the corresponding button in the [left sidebar](Data-Editor#left-side-bar).
 
-### Firestore Features in DBeaver
+### Firestore features in DBeaver
 
 In addition to facilitating the management of collections and subcollections, DBeaver's integration with Firestore
 includes a range of features designed to enhance the user experience and efficiency when working with Firestore

@@ -10,7 +10,7 @@
   - [Secure connection configurations](#secure-connection-configurations)
 - [Powering Databricks with DBeaver](#powering-databricks-with-dbeaver)
   - [Databricks database objects](#databricks-database-objects)
-- [Databricks Features in DBeaver](#databricks-features-in-dbeaver)
+- [Databricks features in DBeaver](#databricks-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -32,9 +32,6 @@ analytics tasks. Azure Databricks integrates with MLlib in Apache Spark, offerin
 for machine learning tasks. It also facilitates collaborative work through its notebooks, allowing teams to share
 code, visualizations, and insights effectively. For more detailed information and a comprehensive understanding of
 Azure Databricks, please refer to the [official documentation](https://learn.microsoft.com/en-us/azure/databricks/).
-
-In the section [Powering Databricks with DBeaver](#powering-databricks-with-dbeaver) you can find features supported by
-DBeaver that are compatible with Azure Databricks.
 
 ### Setting up
 
@@ -118,7 +115,7 @@ various Databricks metadata types, allowing you to interact with a wide variety 
   - Views
   - Procedures
 
-### Databricks Features in DBeaver
+### Databricks features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Databricks,
 but not exclusive to it:

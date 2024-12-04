@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE] -->
 
 <!-- START doctoc -->
 #### Table of contents
@@ -10,7 +10,6 @@
 - [License Manager](#license-manager)
 <!-- END doctoc -->
 To start using commercial versions of DBeaver you can
-
 * request a [Trial license](https://dbeaver.com/trial/) for 2 weeks;
 * request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher;
 * [buy](https://dbeaver.com/buy/) a monthly or annual subscription.

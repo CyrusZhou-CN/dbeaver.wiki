@@ -105,7 +105,6 @@ Having usability as its main goal, DBeaver offers:
     * [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Salesforce authentication](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    * [SQLite](Database-driver-SQLite)
     * [Teradata](Database-driver-Teradata)
   * ### Cloud 
     * AWS 
@@ -129,6 +128,11 @@ Having usability as its main goal, DBeaver offers:
       * [Firestore](Database-driver-Firestore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Snowflake](Snowflake)
+  * ### Embedded 
+    * [CSV](Database-driver-CSV)
+    * [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [SQLite](Database-driver-SQLite)
+    * [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * ## Database Navigator panel 
   * [Database Navigator overview](Database-Navigator)
   * [Simple and advanced View](Simple-and-Advanced-View)
@@ -234,8 +238,6 @@ Having usability as its main goal, DBeaver offers:
   * [Enterprise edition](Enterprise-Edition)
   * [Lite edition](Lite-Edition)
   * [Ultimate edition](Ultimate-Edition)
-  * [Team edition](https://dbeaver.com/dbeaver-team-edition/)
-    * [How to migrate to Team edition](Team-Edition-Migration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * ## Tutorials 
   * [New table creation](New-Table-Creation)
     * [Incorporating triggers](Incorporating-Triggers)

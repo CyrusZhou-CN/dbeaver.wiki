@@ -21,7 +21,7 @@ components. By default, DBeaver is configured to use the **Light** theme.
    * **Dark**
    * **Classic**
 
-   </br>**Note**: To fully apply the selected theme, you must restart DBeaver.
+> **Note**: To fully apply the selected theme, you must restart DBeaver.
 
 ## Managing the High Contrast theme in Windows
 

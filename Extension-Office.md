@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Installation in the CE version](#installation-in-the-ce-version)

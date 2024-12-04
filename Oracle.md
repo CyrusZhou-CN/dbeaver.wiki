@@ -9,7 +9,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering Oracle with DBeaver](#powering-oracle-with-dbeaver)
   - [Oracle database objects](#oracle-database-objects)
-  - [Oracle Features in DBeaver](#oracle-features-in-dbeaver)
+  - [Oracle features in DBeaver](#oracle-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -177,7 +177,7 @@ various Oracle metadata types, allowing you to interact with a wide variety of d
   - Session Manager
   - Locks Manager
 
-### Oracle Features in DBeaver
+### Oracle features in DBeaver
 
 DBeaver isn't limited to typical SQL tasks. It also includes numerous unique features specifically for Oracle.
 Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capabilities, such as:

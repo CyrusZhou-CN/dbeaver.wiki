@@ -7,7 +7,8 @@
 
 
 The [Projects view](Projects-View) allows the creation of new projects as well as renaming and deleting projects that are not active.
-NOTE: You cannot rename or delete a project that is set as active. 
+
+> **Note**: You cannot rename or delete a project that is set as active. 
 
 ## Creating Project
 To create a project, in the Projects view, in the toolbar, click **Create Project** (![](images/ug/Create-project-icon.png)). The Project Create Wizard opens.

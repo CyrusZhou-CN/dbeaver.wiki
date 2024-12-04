@@ -1,6 +1,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Top toolbar](#top-toolbar)
 - [Left side bar](#left-side-bar)
 - [Right side bar](#right-side-bar)
@@ -12,6 +13,8 @@
   - [Disabling metadata queries](#disabling-metadata-queries)
 <!-- END doctoc -->
 
+
+### Overview
 
 The Data editor appears:
 * as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;

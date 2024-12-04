@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Localization](#localization)
@@ -74,7 +74,7 @@ If you want to add a new language that was not previously supported, you need to
 Non-ASCII symbols are encoded to uppercase and lowercase hex sequences (for example, \u00E3 and \u00e3). By default, only uppercase sequences are enabled in IntelliJ IDEA. Before starting your work, Please set the `idea.native2ascii.lowercase` property in the `idea.properties` file to `true` to avoid unintended changes.
 
 ### Contribution
-Please note that according to the [Contribution guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code), it's required to add the issue number to the commit message. If there is no such issue, then you should create one.
+Please note that according to the [Contribution guide](Contribute-your-code), it's required to add the issue number to the commit message. If there is no such issue, then you should create one.
 
 ### Push your changes
 

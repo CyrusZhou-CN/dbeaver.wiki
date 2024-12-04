@@ -3,7 +3,7 @@
 #### Table of contents
 - [Connection](#connection)
 - [Result Set](#result-set)
-- [Result Set (Additional shortcuts for _DBeaver Keyboard Only_ key scheme)](#result-set-(additional-shortcuts-for-_dbeaver-keyboard-only_-key-scheme))
+- [Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)](#result-set-(additional-shortcuts-for-dbeaver-keyboard-only-key-scheme))
 - [Data Editor](#data-editor)
 - [Text Editor](#text-editor)
 - [SQL Editor](#sql-editor)
@@ -92,7 +92,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+G                     |                    | Go to row                                                |
 | Ctrl+Shift+G               |                    | Go to column                                             |
 
-### Result Set (Additional shortcuts for _DBeaver Keyboard Only_ key scheme)
+### Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Alt+Shift+Right||Move column(s) right|

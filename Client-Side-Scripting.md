@@ -1,7 +1,17 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Supported commands](#supported-commands)
+<!-- END doctoc -->
+
+
+### Overview
 
 You can use special commands in the SQL scripts.  
 These commands are executed on DBeaver's side, not on the server-side.
+
+### Supported commands
 
 DBeaver supports the following commands:
 

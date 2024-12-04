@@ -88,8 +88,8 @@ settings. Right-click the column and select **View Column**.
 * Via the **Bottom Menu**: In the bottom menu of the **Properties Editor** interface, there is a **View Column** button ![](images/tutorial_images/View_column_button.png).
   Clicking this button will open the properties of the currently selected column in the **Editor panel**, allowing you to modify its settings.
 
-**Note:** Not all databases support all types of column modifications, so always check the specific capabilities of
-your database system.
+> **Note:** Not all databases support all types of column modifications, so always check the specific capabilities of
+> your database system.
 
 ### Delete
 

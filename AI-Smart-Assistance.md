@@ -1,8 +1,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only. For users of the Community edition to access **AI smart completion** feature,
 first [install the required extension](#installing-the-gpt-extension).
-
 <!-- START doctoc -->
 #### Table of contents
 - [Understanding the AI integration in DBeaver](#understanding-the-ai-integration-in-dbeaver)
@@ -331,8 +329,10 @@ your questions:
 - **Explicit details**: If you know certain tables or columns that should be part of the query, include them in your
   request for better accuracy.
 
+
 For instance, if you're using the [DBeaver sample SQLite database](Sample-Database), you might phrase your request
 as:
+
 
 Example 1: "List all customers from Italy"
 
@@ -376,6 +376,7 @@ FROM Customer c
          JOIN Genre g ON t.GenreId = g.GenreId
 WHERE g.Name = 'Blues';
 ```
+
 
 ### Installing the GPT extension
 

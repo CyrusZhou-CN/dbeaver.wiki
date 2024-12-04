@@ -9,7 +9,6 @@
     - [Location of the other configuration files](#location-of-the-other-configuration-files)
 <!-- END doctoc -->
 
-
 ### Overview
 
 DBeaver utilizes several configuration files to tailor the application to user needs. These files include:
@@ -21,6 +20,7 @@ DBeaver utilizes several configuration files to tailor the application to user n
 ### Configuration files
 
 Each of the listed files serves a specific purpose, from storing data sources and tasks to overall application settings.
+
 
 #### dbeaver.ini
 
@@ -58,6 +58,7 @@ Here are the common locations based on the operating system and installation met
 > Replace `[DBeaver Edition]` with your specific installation, such as `Dbeaver` for Community
 > Edition, `DBeaverLite` for Lite Edition, `DBeaverEE` for Enterprise Edition, `DBeaverUltimate`, and `DBeaverTeam` for
 > Ultimate and Team Editions respectively.
+
 
 #### Other configuration files
 

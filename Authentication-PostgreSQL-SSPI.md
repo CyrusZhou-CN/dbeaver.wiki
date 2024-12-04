@@ -22,7 +22,9 @@ To configure SSPI authentication in DBeaver, follow these steps:
 2) For the authentication process, your system will utilize the relevant credentials automatically. On Windows systems,
    your current login credentials are used, and on non-Windows platforms that support GSSAPI, the integrated
    authentication system will apply.
-   <br><br>**Note**: Your system (whether it's Windows or a non-Windows platform with GSSAPI support), and PostgreSQL
-   server must be correctly configured for SSPI authentication. If you encounter any issues during this process, please
-   follow the official [PostgreSQL documentation](https://www.postgresql.org/docs/current/sspi-auth.html).
+
+> **Note**: Your system (whether it's Windows or a non-Windows platform with GSSAPI support), and PostgreSQL
+> server must be correctly configured for SSPI authentication. If you encounter any issues during this process, please
+> follow the official [PostgreSQL documentation](https://www.postgresql.org/docs/current/sspi-auth.html).
+
 3) Click **Test Connection** to confirm your settings. If the test is successful, your setup is complete.

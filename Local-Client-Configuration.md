@@ -17,7 +17,6 @@ A local client refers to the database client software installed on your machine,
 databases. This local installation is necessary for specific features like native [backup and restore](Backup-Restore) operations.
 
 Key points to consider:
-
 * In the **Community Edition** of DBeaver on Windows, local clients are downloaded from the internet when a remote client is selected in the       **Local Client** options, typically during the first usage of database-specific tools such as backup, or restore functions.
 * Windows users with the [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition),
   or [Team](https://dbeaver.com/dbeaver-team-edition) editions enjoy a simplified process, as many local clients come

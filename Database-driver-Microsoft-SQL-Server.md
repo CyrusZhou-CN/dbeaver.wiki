@@ -10,7 +10,7 @@
   - [Secure Connection Configurations](#secure-connection-configurations)
 - [Powering SQL Server with DBeaver](#powering-sql-server-with-dbeaver)
   - [SQL Server database objects](#sql-server-database-objects)
-  - [SQL Server Features in DBeaver](#sql-server-features-in-dbeaver)
+  - [SQL Server features in DBeaver](#sql-server-features-in-dbeaver)
 <!-- END doctoc -->
 
 
@@ -143,7 +143,7 @@ various SQL Server metadata types, allowing you to interact with a wide variety 
 - Agent
   - Jobs
 
-### SQL Server Features in DBeaver
+### SQL Server features in DBeaver
 
 DBeaver includes many features that go beyond basic SQL operations like querying, updating, inserting, and deleting data. It also includes numerous unique
 features specifically for SQL Server. Beyond regular SQL operations, DBeaver offers a range of SQL Server-specific

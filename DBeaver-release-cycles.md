@@ -21,5 +21,5 @@ DBeaver releases updates on a structured schedule, providing users with regular 
 > **Important**: The EA version may not be as stable as the regular releases. Please use EA versions with caution.
  
 For release notes and to download the current release, EA version, or archive releases, please
-visit [DBeaver's Download page](https://dbeaver.com/download/). The GitHub repository also hosts all release notes,
-accessible at [GitHub](https://github.com/dbeaver/dbeaver/releases).
+visit [DBeaver's Download page](https://dbeaver.com/download/). 
+The GitHub repository also hosts all release notes, accessible at [GitHub](https://github.com/dbeaver/dbeaver/releases).

@@ -20,19 +20,20 @@
   - [Object types being compared by LiquibasePRO](#object-types-being-compared-by-liquibasepro)
 <!-- END doctoc -->
 ### Databases supporting schema comparison
-|-----------------------|-----------------------|
-|-----------------------|-----------------------|
-|	Cockroach	|	Oracle		|
-|	Databricks	|	PostgreSQL	|
-|	DB2		|	Redshift	|
-|	Derby	|		SAP HANA	|
-|	EnterpriseDB	|	Snowflake	|
-|	Firebird	|	SQLite		|
-|	Greenplum	|	SQLServer	|
-|	Informix	|	Teradata	|
-|	MySQL/MariaDB	|	Vertica		|	
-|	Netezza		|	YugabyteDB	|
-|	DB2i		|	         	|
+
+| ----------------------- | ----------------------- |
+|-------------------------|-------------------------|
+| 	Cockroach	             | 	Oracle		               |
+| 	Databricks	            | 	PostgreSQL	            |
+| 	DB2		                  | 	Redshift	              |
+| 	Derby	                 | 		SAP HANA	             |
+| 	EnterpriseDB	          | 	Snowflake	             |
+| 	Firebird	              | 	SQLite		               |
+| 	Greenplum	             | 	SQLServer	             |
+| 	Informix	              | 	Teradata	              |
+| 	MySQL/MariaDB	         | 	Vertica		              |	
+| 	Netezza		              | 	YugabyteDB	            |
+| 	DB2i		                 | 	         	             |
 
 ### How it works
 
@@ -166,13 +167,13 @@ Also, generating a changelog or schema comparison can be part of the [composite 
 
 If you have a Liquibase PRO key, then you can use it with DBeaver.
 Steps you need:
-- Find and open your dbeaver.ini file.
+- Find and open your `dbeaver.ini` file.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 - Find -vmargs command
-- Add a new line after this command: -Dliquibase.license.key=yourKey (example: -Dliquibase.license.key=ABwwGgQU...)
+- Add a new line after this command: -Dliquibase.license.key=yourKey (example: `-Dliquibase.license.key=ABwwGgQU...`)
 - Open DBeaver and the "Schema compare" window. The key will be checked at this step.
 
 You can also add the Liquibase Pro key via UI in Preferences->Editors->Schema Compare preference page.
@@ -187,7 +188,7 @@ You can check the license state with the `Check Key State` button. After pressin
 
 ![](images/ug/tools/schema_compare_import_LB_dialog_valid_state.png)
 
-We suggest you restart the program after adding a key for the correct program work. Settings changes will not be applied to the comparison wizard if it is already open in another window. The key will be saved in the DBeaver settings. If you specify the key in the .ini file and install another key through the Import Key dialog, the key from the .ini file will be in priority.
+We suggest you restart the DBeaver after adding a key for the correct program work. Settings changes will not be applied to the comparison wizard if it is already open in another window. The key will be saved in the DBeaver settings. If you specify the key in the .ini file and install another key through the Import Key dialog, the key from the .ini file will be in priority.
 
 If the license key is valid, the `Object types` dialog will be extended to PRO objects.
 (If PRO objects didn't appear in the schema compare changelog - check your logs. Maybe the license expired, or the key is invalid)

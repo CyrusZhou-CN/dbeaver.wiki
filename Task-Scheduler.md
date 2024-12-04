@@ -20,7 +20,7 @@
     - [Windows Task Scheduler - Incorrect Date Format](#windows-task-scheduler---incorrect-date-format)
       - [Applicable to Legacy Scheduler](#applicable-to-legacy-scheduler)
   - [macOS - Unable to read or write to crontab](#macos---unable-to-read-or-write-to-crontab)
-  - [Tasks from password-protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
+  - [Tasks from password protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
   - [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
 
@@ -136,7 +136,6 @@ you will need to add the command line parameter `-nosplash` to avoid a splash sc
 
 
 ## Troubleshooting
-
 ### User Authentication and Corporate Security
 
 When you 
@@ -149,12 +148,11 @@ Then these settings won't be accessible in scheduled tasks by default. But you c
 
 To enable this you need to:
 
-- Go to Preferences->General->Security->Secure Storage
+- Go to Preferences->General->Security->Secure
 - Disable "DBeaver Enterprise Password provider" and "UI prompt"
 - Update credentials you want to use for scheduled task:
    - For Mail profile you can open mail settings and click Ok
-   - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** -> **Enterprise security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
-
+   - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
 ### Overview of Windows Scheduler
 There are two implementations of the Windows scheduler present:
 1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
@@ -199,11 +197,11 @@ If macOS never prompted to do that in the first place, you could grant `Full dis
 1. Choose the `Full Disk Access` folder.
 1. Unlock the preferences lock to the bottom if it is locked.
 1. Click the + button.
-1. Select DBeaverEE in the file picker that opens.
+1. Select DBeaver in the file picker that opens.
 1. Click `Open`.
 1. Close the lock.
 
-### Tasks from password-protected projects cannot be run
+### Tasks from password protected projects cannot be run
 
 You need to pass a password for one or more projects via the command-line interface.
 
