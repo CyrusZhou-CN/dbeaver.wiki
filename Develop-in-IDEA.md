@@ -8,6 +8,7 @@
 - [Troubleshooting](#troubleshooting)
 <!-- END doctoc -->
 
+
 ### Overview
 
 DBeaver is built on the [Eclipse Platform](https://projects.eclipse.org/projects/eclipse.platform), making
@@ -33,16 +34,17 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
 5. Clone the common components with: `git clone https://github.com/dbeaver/dbeaver-common.git`.
    > **Tip**: Optionally, for documentation purposes, clone the WIKI repository
    with: `git clone https://github.com/dbeaver/dbeaver.wiki.git` (skip this step if you do not need the WIKI).
-6. Open the `dbeaver-common` folder in the console and run `mvn clean install`.
-7. Execute the `generate_workspace` script in either the DBeaver or CloudBeaver repository, depending on the workspace
+6. Clone the LibSQL JDBC driver with: `git clone https://github.com/dbeaver/dbeaver-jdbc-libsql.git`.
+7. Open the `dbeaver-common` folder in the console and run `mvn clean install`.
+8. Execute the `generate_workspace` script in either the DBeaver or CloudBeaver repository, depending on the workspace
    you need. Once dependencies are downloaded and IDEA configurations are created, the `dbeaver-workspace` folder will
    appear. The IDEA configuration, by default, will be generated in `dbeaver-workspace/dbeaver-ce`
    or `dbeaver-workspace/cloudbeaver-ce`, which can be opened in IntelliJ IDEA.
-8. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
-9. If you see a popup about importing Maven projects, **press Skip**. Otherwise, IDEA might add all existing modules as Maven projects, breaking the project build. 
-10. Before compiling, you need to build the parser grammar files. To do this, then you need to build DBeaver using
+9. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
+10. If you see a popup about importing Maven projects, **press Skip**. Otherwise, IDEA might add all existing modules as Maven projects, breaking the project build. 
+11. Before compiling, you need to build the parser grammar files. To do this, then you need to build DBeaver using
    Maven. Open the Terminal and execute `mvn clean install` in the `dbeaver` folder.
-11. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the following
+12. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> and wait. CloudBeaver requires the following
     additional steps to launch properly:
 
 #### Additional steps for Cloudbeaver

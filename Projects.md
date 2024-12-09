@@ -1,30 +1,50 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Creating Project](#creating-project)
-- [Deleting Project](#deleting-project)
+- [Overview](#overview)
+- [Projects benefits](#projects-benefits)
+- [Creating a project](#creating-a-project)
+- [Deleting a project](#deleting-a-project)
 <!-- END doctoc -->
 
 
-The [Projects view](Projects-View) allows the creation of new projects as well as renaming and deleting projects that are not active.
+### Overview
 
-> **Note**: You cannot rename or delete a project that is set as active. 
+Projects in DBeaver offer a flexible way to organize and manage your database connections, scripts, diagrams, and other
+resources.
 
-## Creating Project
-To create a project, in the Projects view, in the toolbar, click **Create Project** (![](images/ug/Create-project-icon.png)). The Project Create Wizard opens.
+### Projects benefits
+
+Projects help you organize connections, resources, and workflows. Here are some scenarios where you might want to use
+them:
+
+- Separate different environments, like production, staging, and development, to avoid making accidental changes.
+- Streamline collaboration by organizing shared resources when using version control systems like Git.
+- Manage different credentials for the same database, such as switching between read-only and admin access easily.
+- Group multiple connections, scripts, and diagrams by context, making your workspace simpler to navigate.
+
+### Creating a project
+
+1. To create a project, go to the [Projects view](Projects-View), and click **Create Project**
+button ![](images/ug/Create-project-icon.png) in the toolbar. This opens the Project Create Wizard.
 
 ![](images/ug/Create-project-wizard.png)
 
-1. In the Project screen, in the **Project name** field, specify the name of the project.
-2. To keep the default location to store the project, leave the **Use default location** checkbox selected. If you want to change the location, clear the checkbox and enter the name of the new directory into the **Location** field or click **Browse** and select the directory in the folder tree. 
-3. Click **Finish**. The new project appears in the projects tree.
+2. Enter a name for your project in the **Project name** field.
+3. To use the default storage location, keep **Use default location** selected. To choose a different directory, uncheck
+   the box, enter a new path, or click **Browse** to select a folder.
+4. Click **Finish**. The new project appears in the Projects tree.
 
-## Deleting Project
-To delete a project, in the Projects view, right-click its name in the tree and click **Delete** on the context menu. Two confirmation dialog boxes will appear one after another:
-1. **Delete object** dialog box is to confirm the deletion of the project itself. Click **Yes** if you are sure you want to delete it. Otherwise, click **No**.
+> **Note:** You can’t rename or delete an active project.
 
-   ![](images/ug/Delete-object-dialog.png)
+### Deleting a project
 
-2. **Delete project** dialog box is to confirm the deletion of the project's contents. These are the project configuration files and scripts stored in the file system. Click **Yes** if you want the contents to be deleted as well. To keep the contents, click **No**.
+To delete a project, right-click its name in the Projects view and select **Delete** from the context menu. You’ll see a
+confirmation dialog:
 
-NOTE: If you have deleted a project and then re-create it with the same name, the new project picks up all the database connections of the deleted project.
+- Confirm the deletion by clicking **Yes** or cancel by clicking **Cancel**.
+- To delete the project’s files (e.g., configurations, scripts) from disk, check the **Delete project contents on disk**
+  box before confirming.
+
+> **Note:** If you delete a project and later create a new one with the same name, it will automatically include any
+> database connections from the deleted project.

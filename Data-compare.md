@@ -7,6 +7,7 @@
 - [Steps for comparing data](#steps-for-comparing-data)
   - [Choose a comparison type](#choose-a-comparison-type)
   - [Keys configuration](#keys-configuration)
+    - [Composite keys](#composite-keys)
   - [Column mapping](#column-mapping)
   - [Compare settings](#compare-settings)
   - [Execution log](#execution-log)
@@ -58,13 +59,21 @@ Select what you will compare by choosing the appropriate tab in the **Source** /
 
 #### Keys configuration
 
-Select one column that will serve as the **unique key** for the comparison. Choosing the wrong **keys** may result in
-invalid comparison results.
+Select one or more columns that will serve as the **unique key** for the comparison. Choosing the wrong **keys** may
+result in invalid comparison results.
 
 ![](images/ug/tools/data-compare/keys-configuration.png)
 
 > **Note**: By default, if the table has a unique key, it will be selected automatically during the initial setup.
-> Without unique keys, rows cannot be properly compared as there is no way to distinguish between individual rows.
+> If the table doesn’t have a primary key, you can manually select one or more columns to define a unique key.
+
+##### Composite keys
+
+When you select multiple columns, they form a **composite key**. Composite keys uniquely identify rows based on a
+combination of values across the selected columns.
+
+> **Tip**: Select columns for composite keys that, together, uniquely identify each row. Avoid columns with duplicate or
+> null values, as they may impact comparison accuracy.
 
 #### Column mapping
 
