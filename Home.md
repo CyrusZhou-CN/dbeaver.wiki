@@ -277,20 +277,20 @@ Having usability as its main goal, DBeaver offers:
   * [Statistics collection](Statistics-Collection)
   * [Release cycles](DBeaver-release-cycles) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Technical support information](Customer-technical-support-information) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  * ### Developer tools 
-    * [Debug options](Debug-options)
-    * [Build from sources](Build-from-sources)
-    * [How to manage DBeaver snap package](How-to-manage-DBeaver-snap-package)
-    * [Developing in Eclipse](Develop-in-Eclipse)
-    * [3rd party dependencies](3rd-party-dependencies)
-    * [Developing in IDEA](Develop-in-IDEA)
-    * [Eclipse extensions](Eclipse-extensions)
-      * [Extension office for Data Transfer](Extension-Office)
-    * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
-    * [Contribute your code](Contribute-your-code)
-    * [Localization](Localization)
-      * [Brazilian Portuguese standardization proposals](Brazilian-Portuguese-Standardization-proposals)
-    * [Unit tests](Unit-Tests)
+  * ### Developer tools <!--CMD:SKIP-->
+    * [Debug options](Debug-options) <!--CMD:SKIP-->
+    * [Build from sources](Build-from-sources) <!--CMD:SKIP-->
+    * [How to manage DBeaver snap package](How-to-manage-DBeaver-snap-package) <!--CMD:SKIP-->
+    * [Developing in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
+    * [3rd party dependencies](3rd-party-dependencies) <!--CMD:SKIP-->
+    * [Developing in IDEA](Develop-in-IDEA) <!--CMD:SKIP-->
+    * [Eclipse extensions](Eclipse-extensions) <!--CMD:SKIP-->
+      * [Extension office for Data Transfer](Extension-Office) <!--CMD:SKIP-->
+    * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver) <!--CMD:SKIP-->
+    * [Contribute your code](Contribute-your-code) <!--CMD:SKIP-->
+    * [Localization](Localization) <!--CMD:SKIP-->
+      * [Brazilian Portuguese standardization proposals](Brazilian-Portuguese-Standardization-proposals) <!--CMD:SKIP-->
+    * [Unit tests](Unit-Tests) <!--CMD:SKIP-->
 
 
 # Contacts
