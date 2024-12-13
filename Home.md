@@ -219,7 +219,7 @@ Having usability as its main goal, DBeaver offers:
   * [Task Scheduler](Task-Scheduler) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Composite Tasks](Composite-Tasks) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * ## Integrated tools 
-  * [GIT integration](Project-team-work)
+  * [GIT integration](Project-team-work) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Tableau integration](Tableau-integration-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Database debugger (PostgreSQL)](PGDebugger) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Optional extensions](Optional-extensions)
