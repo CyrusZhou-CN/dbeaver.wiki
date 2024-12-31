@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Command line parameters](#command-line-parameters)

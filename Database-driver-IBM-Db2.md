@@ -212,10 +212,10 @@ Additional features compatible with Db2, but not exclusive to it:
 
 | Category           | Feature                                         |
 |--------------------|-------------------------------------------------|
-| Data Transfer      | [Data Import](Data-transfer#import-data)     |
-|                    | [Data Export](Data-transfer#export-data)     |
+| Data Transfer      | [Data Import](Data-import)     |
+|                    | [Data Export](Data-export)     |
 | Session Management | [Session Manager](Session-Manager-Guide)     |
-| Lock Management    | Lock Manager                                    |
+| Lock Management    | [Lock Manager](Lock-Manager)                                    |
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |

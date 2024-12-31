@@ -138,21 +138,23 @@ you will need to add the command line parameter `-nosplash` to avoid a splash sc
 ## Troubleshooting
 ### User Authentication and Corporate Security
 
-When you 
-- Enable enterprise security for database credentials
-- Use Mail server authentication to send data transfer results over email
+When you:
 
-Then these settings won't be accessible in scheduled tasks by default. But you can use default OS-specific encryption for that. Master password won't be used, so it is a bit less secure configuration (credentials are still encrypted, but they may be stolen if hacker will gain access to your computer).  
- 
-![](images/secure-storage-OS.png)
+- Enable enterprise security for database credentials.
+- Use mail server authentication to send data transfer results.
 
-To enable this you need to:
+These settings won’t work in scheduled tasks by default. You can switch to OS-specific encryption to fix this. This
+method doesn’t use the Master password, so it’s slightly less secure. Credentials are still encrypted but could be at
+risk if someone gets access to your computer.
 
-- Go to Preferences->General->Security->Secure
-- Disable "DBeaver Enterprise Password provider" and "UI prompt"
-- Update credentials you want to use for scheduled task:
-   - For Mail profile you can open mail settings and click Ok
-   - For database credentials got to **Window** -> **Preferences** -> **General** -> **Security** and toggle  "Use secure password storage" on and off to trigger stored credentials re-encryption
+![](images/ug/Security-preferences.png)
+
+To enable OS-specific encryption:
+
+1. Go to **Preferences -> General -> Security**.
+2. Switch from **Master password** to **Integrated security**.
+
+> For more details on configuring security, see [Managing Master Password](Managing-Master-Password).
 ### Overview of Windows Scheduler
 There are two implementations of the Windows scheduler present:
 1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.

@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE] -->
+<!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Install and Update](#install-and-update)

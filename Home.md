@@ -199,10 +199,12 @@ Having usability as its main goal, DBeaver offers:
   * [Query Manager](Query-Manager)
 * ## Data import/export and operations 
   * [Data transfer](Data-transfer)
-  * [Data import and replace](Data-Import-and-Replace)
-  * [Data migration](Data-migration)
-  * [Data transfer via email](Data-transfer-email) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  * [Data transfer external storage](Data-transfer-external-storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Data import](Data-import)
+      * [Data import and replace](Data-Import-and-Replace)
+    * [Data export](Data-export)
+      * [Data transfer external storage](Data-transfer-external-storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Data migration](Data-migration)
+    * [Data transfer via email](Data-transfer-email) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Data compare](Data-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Backup and restore](Backup-Restore)
 * ## Schema compare 
@@ -223,6 +225,8 @@ Having usability as its main goal, DBeaver offers:
   * [Tableau integration](Tableau-integration-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Database debugger (PostgreSQL)](PGDebugger) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Optional extensions](Optional-extensions)
+  * [Eclipse extensions](Eclipse-extensions)
+  * [Extension office for Data Transfer](Extension-Office)
 * ## DBeaver configuration 
   * ### User interface in DBeaver 
     * [Accessibility](Accessibility-Guide)
@@ -235,6 +239,7 @@ Having usability as its main goal, DBeaver offers:
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
   * [Certificate management](Managing-Truststore-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
   * [Configuration files](Configuration-files-in-DBeaver)
 * ## DBeaver editions 
   * [Enterprise edition](Enterprise-Edition)
@@ -284,9 +289,6 @@ Having usability as its main goal, DBeaver offers:
     * [Developing in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
     * [3rd party dependencies](3rd-party-dependencies) <!--CMD:SKIP-->
     * [Developing in IDEA](Develop-in-IDEA) <!--CMD:SKIP-->
-    * [Eclipse extensions](Eclipse-extensions) <!--CMD:SKIP-->
-      * [Extension office for Data Transfer](Extension-Office) <!--CMD:SKIP-->
-    * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver) <!--CMD:SKIP-->
     * [Contribute your code](Contribute-your-code) <!--CMD:SKIP-->
     * [Localization](Localization) <!--CMD:SKIP-->
       * [Brazilian Portuguese standardization proposals](Brazilian-Portuguese-Standardization-proposals) <!--CMD:SKIP-->

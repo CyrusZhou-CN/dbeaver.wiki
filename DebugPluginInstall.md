@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE] -->
+<!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Installing Debug plugin in DBeaver CE](#installing-debug-plugin-in-dbeaver-ce)

@@ -1,6 +1,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Selection of Elements in Diagrams](#selection-of-elements-in-diagrams)
 - [Structure Adjustment](#structure-adjustment)
 - [View Adjustment](#view-adjustment)
@@ -22,14 +23,20 @@
 <!-- END doctoc -->
 
 
-ER diagrams appear on the rightmost tab of the [Database Object Editor](Database-Object-Editor):
+### Overview
 
-![](images/ug/ER-Diagrams-Editor.png)
+When you open the **ER diagrams** tab of the [Database Object Editor](Database-Object-Editor), you can visually
+explore, analyze, and customize your database structure. The interface includes:
 
-Entity Relation Diagrams (ERD) are graphic presentations of database entities and the relations between them. DBeaver allows you to view the diagrams of existing tables and whole database schemas, see [Database Structure Diagrams](Database-Structure-Diagrams). DB also allows the creation of custom diagrams, see
-[Custom Diagrams](Custom-Diagrams).
+- **Diagrams editor**: View and rearrange entities and their relationships.
+- **Palette panel**: Access tools for adding connections, notes, and more.
+- **Toolbar**: Manage diagrams with options for saving, exporting, zooming, and configuration.
 
-Both types of diagrams provide the same tools to adjust their view and structure. They can be printed and exported to image file formats.
+DBeaver supports diagrams for existing tables, schemas, and custom visualizations. You can select, modify,
+and customize elements or export diagrams for further use. Advanced notations, routing types, and certain features may
+depend on your product edition. For more, see [Database Structure Diagrams](Database-Structure-Diagrams).
+
+> **Tip:** Create custom diagrams to tailor visualizations. See [Custom Diagrams](Custom-Diagrams).
 
 ### Selection of Elements in Diagrams
 You can use one of the two tools to select elements in diagrams:

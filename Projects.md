@@ -4,7 +4,10 @@
 - [Overview](#overview)
 - [Projects benefits](#projects-benefits)
 - [Creating a project](#creating-a-project)
-- [Deleting a project](#deleting-a-project)
+- [Deleting Project](#deleting-project)
+- [Exporting and importing projects](#exporting-and-importing-projects)
+- [Export](#export)
+- [Import](#import)
 <!-- END doctoc -->
 
 
@@ -37,7 +40,9 @@ button ![](images/ug/Create-project-icon.png) in the toolbar. This opens the Pro
 
 > **Note:** You can’t rename or delete an active project.
 
-### Deleting a project
+### Deleting Project
+To delete a project, in the Projects view, right-click its name in the tree and click **Delete** on the context menu. Two confirmation dialog boxes will appear one after another:
+1. **Delete object** dialog box is to confirm the deletion of the project itself. Click **Yes** if you are sure you want to delete it. Otherwise, click **No**.
 
 To delete a project, right-click its name in the Projects view and select **Delete** from the context menu. You’ll see a
 confirmation dialog:
@@ -46,5 +51,22 @@ confirmation dialog:
 - To delete the project’s files (e.g., configurations, scripts) from disk, check the **Delete project contents on disk**
   box before confirming.
 
-> **Note:** If you delete a project and later create a new one with the same name, it will automatically include any
-> database connections from the deleted project.
+> **Note:** If you have deleted a project and then re-create it with the same name, the new project picks up all the database connections of the deleted project.
+### Exporting and importing projects
+
+To transfer projects between environments, you can use export and import functionality.
+
+### Export
+
+1. Go to **File -> Export -> DBeaver**.
+2. Select the **Projects**.
+3. Follow the steps in the export wizard to save the Project.
+
+### Import
+
+1. On the target machine, go to **File -> Import -> DBeaver**.
+2. Choose the **Projects**.
+3. Follow the steps in the import wizard.
+
+> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without migrating the
+> entire workspace.

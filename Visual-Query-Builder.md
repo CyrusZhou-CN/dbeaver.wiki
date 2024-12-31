@@ -20,6 +20,8 @@
       - [Adding and removing conditions](#adding-and-removing-conditions)
   - [Joins](#joins)
     - [Modifying joins](#modifying-joins)
+      - [Context menu](#context-menu)
+      - [Joins tab](#joins-tab)
   - [Sorting](#sorting)
     - [Adding and removing sorting conditions](#adding-and-removing-sorting-conditions)
   - [Miscellaneous](#miscellaneous)
@@ -197,21 +199,29 @@ relationships:
 
 #### Modifying joins
 
-To modify joins:
+To modify joins in the **Visual Query Builder**, use either the **context menu** or the **Joins tab**.
 
-- Right-click on the connection line between tables in the workspace to open a context menu. This menu allows you to
-  change join types but is limited to modifying `Left`, `Right`, and `Full` joins.
+##### Context menu
 
-- Open the **Joins** tab in the **Query settings** to manage and adjust join settings for all tables in the
-  workspace. In this tab, you can work with the following columns:
+Right-click on the connection line between tables in the workspace to open a context menu. The first two options let
+you choose rows from one or both tables to include in the join. The join type is then configured automatically. In the
+context menu, join types are limited to `Left`, `Right`, `Inner`, and `Full outer` joins. For more join options, use
+the [Joins tab](#joins-tab).
+
+![](images/visual_query_builder/vqb-joins-in-context-menu.png)
+
+##### Joins tab
+
+Open the **Joins** tab in the **Query settings** to manage and adjust join settings for all tables in the
+workspace. In this tab, you can work with the following columns:
   
-    | Setting              | Description                                                                                                  |
-    |----------------------|--------------------------------------------------------------------------------------------------------------|
-    | **Table/Conditions** | Displays the tables involved in the join along with the join conditions.                                     |
-    | **Type**             | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).   |
-    | **Alias**            | Lets you define a custom name for the join.                                                                  |
+| Setting              | Description                                                                                                  |
+|----------------------|--------------------------------------------------------------------------------------------------------------|
+| **Table/Conditions** | Displays the tables involved in the join along with the join conditions.                                     |
+| **Type**             | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).   |
+| **Alias**            | Lets you define a custom name for the join.                                                                  |
 
-  ![](images/visual_query_builder/vqb-joins.png)
+![](images/visual_query_builder/vqb-joins.png)
 
 ### Sorting
 

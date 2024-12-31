@@ -10,8 +10,8 @@
 
 ## Overview
 
-When you open the **Properties** tab of the [Database Object Editor](Database-Object-Editor), you'll encounter the following
-interface elements:
+When you open the **Properties** tab of the [Database Object Editor](Database-Object-Editor), you'll see the
+following interface elements:
 
 ![](images/ug/Properties-Editor-markup.png)
 
@@ -32,17 +32,17 @@ from [context menu](#context-menu) associated with sub-entities, and utilize rel
 The toolbar at the bottom of the editor provides the following tools for the majority of sub-entities, except for some
 specific ones like SQL-based views ([**DDL** and **Source**](SQL-Editor#script-panel)):
 
- Button                                               | Name                           | Description                                                                                                                                                                                                                        
-------------------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
- ![](images/ug/Search-icon.png)                       | Search items                   | Displays a search field next to the button:<br/>- Type in the search combination - the content updates dynamically<br/>- To remove the filter, click the cross icon next to the search field.                                      
- ![](images/ug/Filter-button.png)                     | Filter settings                | Opens the Filtering window, which allows setting a custom filter, see [Configure Filters](Configure-Filters).                                                                                                                       
- ![](images/ug/Configure-columns-visibility-icon.png) | Configure columns              | Opens the Configure columns dialog box to select the columns to display or hide in the current view.                                                                                                                 
- ![](images/ug/Properties-refresh-button.png)         | Refresh the selected items     | Depending on the database type, refreshes either the current item or its parent or the whole database object – reloading data from the database.                                                                                   
- ![](images/ug/View-Triggers-icon.png)                | View                           | Opens an editor/viewer for the item currently in focus.                                                                                                                                                                            
- ![](images/ug/Create-DB-Object-button.png)           | Create new [items]             | Creates a new item of the same type as currently displayed in the open view, for example, a [column](Creating-columns).                                                           
- ![](images/ug/Delete-DB-object.png)                  | Delete database object         | Deletes the item currently in focus.                                                                                                                                                                                               
- ![](images/ug/Save-button.png)                       | Save the current contents      | - Same as the **Save** button on the main application toolbar<br/>- Same as <kbd>Ctrl+S</kbd>(or <kbd>⌘S</kbd> for MacOS)<br><br>Opens the **Persist Changes** window that allows saving changes in the currently open sub-entity. 
- ![](images/ug/Revert-button.png)                     | Revert to the last saved state | Reverts all changes made to the database object to the previous saved state.                                                                                                                                                     
+| Button                                               | Name                           | Description                                                                                                                                                                                                                        |
+|------------------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/ug/Search-icon.png)                       | Search items                   | Displays a search field next to the button:<br/>- Type in the search combination - the content updates dynamically<br/>- To remove the filter, click the cross icon next to the search field.                                      |
+| ![](images/ug/Filter-button.png)                     | Filter settings                | Opens the Filtering window, which allows setting a custom filter, see [Configure Filters](Configure-Filters).                                                                                                                   |
+| ![](images/ug/Configure-columns-visibility-icon.png) | Configure columns              | Opens the Configure columns dialog box to select the columns to display or hide in the current view.                                                                                                                               |
+| ![](images/ug/Properties-refresh-button.png)         | Refresh the selected items     | Depending on the database type, refreshes either the current item or its parent or the whole database object – reloading data from the database.                                                                                   |
+| ![](images/ug/View-Triggers-icon.png)                | View                           | Opens an editor/viewer for the item currently in focus.                                                                                                                                                                            |
+| ![](images/ug/Create-DB-Object-button.png)           | Create new [items]             | Creates a new item of the same type as currently displayed in the open view, for example, a [column](Creating-columns).                                                                                                         |
+| ![](images/ug/Delete-DB-object.png)                  | Delete database object         | Deletes the item currently in focus.                                                                                                                                                                                               |
+| ![](images/ug/Save-button.png)                       | Save the current contents      | - Same as the **Save** button on the main application toolbar<br/>- Same as <kbd>Ctrl+S</kbd>(or <kbd>⌘S</kbd> for MacOS)<br><br>Opens the **Persist Changes** window that allows saving changes in the currently open sub-entity. |
+| ![](images/ug/Revert-button.png)                     | Revert to the last saved state | Reverts all changes made to the database object to the previous saved state.                                                                                                                                                       |
 
 ### Context menu
 

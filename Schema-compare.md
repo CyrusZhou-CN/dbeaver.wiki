@@ -17,7 +17,6 @@
 - [Liquibase Changelog generation](#liquibase-changelog-generation)
 - [Save operation as a task](#save-operation-as-a-task)
 - [Using schema compare with Liquibase PRO key](#using-schema-compare-with-liquibase-pro-key)
-  - [Object types being compared by LiquibasePRO](#object-types-being-compared-by-liquibasepro)
 <!-- END doctoc -->
 ### Databases supporting schema comparison
 
@@ -47,7 +46,7 @@ You can compare two schema/database structures and generate a report in the foll
 
 In most cases, you can compare **schemas, databases, or tables**. However, some databases (such as SQLite and Firebird) do not have catalogs and schemes that can be compared. In this case (and only for these databases), it is possible to compare the entire **datasources**.
 
-Usually, you can compare the following database objects: **columns, primary keys, foreign keys, indexes**, and so on (it depends on your database). If you want to compare [more objects](#object-types-being-compared-by-liquibasepro), such as **check constraints, procedures, functions, triggers**, you need to enable [Liquibase PRO](#using-schema-compare-with-liquibase-pro-key).
+Usually, you can compare the following database objects: **columns, primary keys, foreign keys, indexes**, and so on (it depends on your database). If you want to compare more objects, such as **check constraints, procedures, functions, triggers**, you need to enable [Liquibase PRO](#using-schema-compare-with-liquibase-pro-key).
 
 ### How to use schema compare
 
@@ -165,41 +164,7 @@ Also, generating a changelog or schema comparison can be part of the [composite 
 
 ### Using schema compare with Liquibase PRO key
 
-If you have a Liquibase PRO key, then you can use it with DBeaver.
-Steps you need:
-- Find and open your `dbeaver.ini` file.
+With a Liquibase Pro key, you can unlock advanced schema comparison features in DBeaver, including support for
+functions, procedures, and extended [Pro objects](Using-Liquibase-in-DBeaver#object-types-being-compared-by-liquibasepro).
 
-> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
-
-- Find -vmargs command
-- Add a new line after this command: -Dliquibase.license.key=yourKey (example: `-Dliquibase.license.key=ABwwGgQU...`)
-- Open DBeaver and the "Schema compare" window. The key will be checked at this step.
-
-You can also add the Liquibase Pro key via UI in Preferences->Editors->Schema Compare preference page.
-Use the `Import Liquibase Pro Key` button to open the Import key dialog.
-
-![](images/ug/tools/schema_compare_import_LB_key_button.png)
-
-You can manually add your key in the Liquibase Key text field, throw the `Paste` button, or use the `Load` button to download a file.
-You can check the license state with the `Check Key State` button. After pressing the button, you can see the result of the checking in the `Messages` field.
-
-![](images/ug/tools/schema_compare_import_LB_dialog_invalid_state.png)
-
-![](images/ug/tools/schema_compare_import_LB_dialog_valid_state.png)
-
-We suggest you restart the DBeaver after adding a key for the correct program work. Settings changes will not be applied to the comparison wizard if it is already open in another window. The key will be saved in the DBeaver settings. If you specify the key in the .ini file and install another key through the Import Key dialog, the key from the .ini file will be in priority.
-
-If the license key is valid, the `Object types` dialog will be extended to PRO objects.
-(If PRO objects didn't appear in the schema compare changelog - check your logs. Maybe the license expired, or the key is invalid)
-
-![](images/ug/tools/schema_compare_settings_PRO_types.png)
-
-#### Object types being compared by LiquibasePRO
-
-- Check Constraints
-- Procedures
-- Functions
-- Triggers
-- Synonyms (Oracle)
-- Package with the body (Oracle)
+> For steps to set up Liquibase, see the [Liquibase setup guide](Using-Liquibase-in-DBeaver).

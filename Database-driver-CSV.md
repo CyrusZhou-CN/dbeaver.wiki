@@ -145,6 +145,6 @@ DBeaver provides additional features compatible with **CSV Pro** driver, but not
 
 | Category           | Feature                                         |
 |--------------------|-------------------------------------------------|
-| Data Transfer      | [Data Export](Data-transfer#export-data)     |
+| Data Transfer      | [Data Export](Data-export)     |
 | Data Visualization | [Visual Query Builder](Visual-Query-Builder) |
 |                    | [Charts](Managing-Charts)                    |

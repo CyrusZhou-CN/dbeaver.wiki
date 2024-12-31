@@ -6,7 +6,7 @@
 - [Exporting files to Google Drive](#exporting-files-to-google-drive)
 - [Exporting automatically](#exporting-automatically)
 <!-- END doctoc -->
-Using [Data Transfer](Data-transfer), you can export files to external storage, such as Google Drive.
+Using [Data export](Data-export), you can export files to external storage, such as Google Drive.
 
 ### Exporting files to Google Drive
 

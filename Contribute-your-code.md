@@ -1,13 +1,14 @@
-<!-- META products: [CE, LE, EE, UE] -->
+<!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
 - [Can I fix a bug by myself](#can-i-fix-a-bug-by-myself)
-- [Create pull request](#create-pull-request)
-  - [Pull request guidelines](#pull-request-guidelines)
   - [Code guidelines](#code-guidelines)
     - [Copyright notice](#copyright-notice)
+  - [Include changes in the product](#include-changes-in-the-product)
+- [Create pull request](#create-pull-request)
+  - [Pull request guidelines](#pull-request-guidelines)
 - [Contribution rewards](#contribution-rewards)
 <!-- END doctoc -->
 
@@ -50,33 +51,6 @@ the DBeaver Community Edition.
 
 > For more information in releases, see [DBeaver Release Cycles](DBeaver-release-cycles)
 
-### Create pull request
-
-Before creating a pull request, you should first create a ticket in our issue tracker. Leave a comment indicating that
-you intend to implement the feature or fix the bug yourself. Once the DBeaver development or QA team has responded to
-your comment, you may begin your work.
-
-You can follow
-the [standard GitHub instructions](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
-for this process. Generally, you will need to:
-
-- Create a fork of the `dbeaver/dbeaver` repository.
-- Create a new branch in your fork.
-- Commit your changes to this branch.
-- Create a pull request to the upstream repository.
-
-> **Important**: When committing changes in your branch, include the ticket number in the commit message like
-> this: `dbeaver/dbeaver#issue-number Initial commit for my super-duper feature`.
-> You may make any number of commits. We typically perform a squash merge before integrating changes into the main
-> repository.
-
-#### Pull request guidelines
-
-- Please avoid creating multiple pull requests for a single issue.
-- Provide a detailed description of the affected functionality.
-- Avoid force-pushing commits in the PR branch, as this makes reading the commit history more difficult.
-- If the UI is affected, it is recommended to provide screenshots or a video demonstrating the changes made.
-
 #### Code guidelines
 
 The main rule is to use the same code style that is already applied in a particular source file.
@@ -114,6 +88,44 @@ Every file you add or modify must include the following copyright header at the 
 ```
 
 > **Tip:** Ensure the copyright header is present and up to date for each file in your pull request.
+
+#### Include changes in the product
+
+When adding new plugins or making significant changes, ensure they are included in the product build. To do this, list
+your plugin in the following files:
+
+* `features/org.jkiss.dbeaver.db.feature/feature.xml`  
+* `plugins/pom.xml`  
+
+> **Note:** If your changes aren’t listed in these files, they’ll be excluded from the final product, even if the code
+> is functional.
+
+### Create pull request
+
+Before creating a pull request, you should first create a ticket in our issue tracker. Leave a comment indicating that
+you intend to implement the feature or fix the bug yourself. Once the DBeaver development or QA team has responded to
+your comment, you may begin your work.
+
+You can follow
+the [standard GitHub instructions](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
+for this process. Generally, you will need to:
+
+- Create a fork of the `dbeaver/dbeaver` repository.
+- Create a new branch in your fork.
+- Commit your changes to this branch.
+- Create a pull request to the upstream repository.
+
+> **Important**: When committing changes in your branch, include the ticket number in the commit message like
+> this: `dbeaver/dbeaver#issue-number Initial commit for my super-duper feature`.
+> You may make any number of commits. We typically perform a squash merge before integrating changes into the main
+> repository.
+
+#### Pull request guidelines
+
+- Please avoid creating multiple pull requests for a single issue.
+- Provide a detailed description of the affected functionality.
+- Avoid force-pushing commits in the PR branch, as this makes reading the commit history more difficult.
+- If the UI is affected, it is recommended to provide screenshots or a video demonstrating the changes made.
 
 ### Contribution rewards
 

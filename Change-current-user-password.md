@@ -2,6 +2,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+- [Supported databases](#supported-databases)
 - [Changing expired user password](#changing-expired-user-password)
 - [How to change the user password](#how-to-change-the-user-password)
 <!-- END doctoc -->
@@ -11,16 +12,18 @@
 
 DBeaver can change credentials for the current database user. 
 
-Databases that support this feature:
-- PostgreSQL
-- Greenplum
+### Supported databases
+
 - Cockroach
-- Redshift <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- SQL Server
-- Oracle
 - Exasol
-- Snowflake <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Greenplum](Database-driver-Greenplum)  
+- [MySQL](Database-driver-MySQL)
+- [Netezza](Database-driver-Netezza) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Oracle](Oracle)
+- [PostgreSQL](Database-driver-PostgreSQL)
+- [Redshift](Database-driver-Amazon-Redshift) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Snowflake](Snowflake) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [SQL Server](Database-driver-Microsoft-SQL-Server)
 - Vertica
 
 ### Changing expired user password

@@ -34,6 +34,7 @@
     - [Working with XML and JSON](Working-with-XML-and-JSON)
     - [Managing Data Formats](Managing-Data-Formats)
     - [Virtual column expressions](Virtual-column-expressions)
+    - [Backup and restore](Backup-Restore)
   - [Properties Editor](Properties-Editor)
   - [ER Diagrams](ER-Diagrams)
     - [Database Structure Diagrams](Database-Structure-Diagrams)
@@ -110,15 +111,9 @@
   - [Database drivers](Database-drivers)
   - [JDBC-ODBC bridge](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Tasks
-  - [Data export/import](Data-transfer)
-  - [Data migration](Data-migration)
-  - [Data Import and Replace](Data-Import-and-Replace)
-  - [Database backup/restore](Backup-Restore)
   - [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Composite tasks](Composite-Tasks) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Sending results by e-mail](Data-transfer-email) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Uploading result to external storage](Data-transfer-external-storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [AWS](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Azure](Azure-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

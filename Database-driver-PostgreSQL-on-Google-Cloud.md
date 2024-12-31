@@ -78,7 +78,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Host/Instance**         | For a direct connection to a Google Cloud SQL instance, use the format `project:region:instance`. Here, `project` refers to your Google Cloud project ID, `region` denotes the geographical location of your instance, and `instance` is the unique ID of your Google Cloud SQL instance.                                                                                             |
 | **Database**              | Enter the name of the Google Cloud PostgreSQL database you want to connect to.                                                                                                                                                                                                                                                                                                        |
 | **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                        |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Google Cloud IAM](GCP-Credentials)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO). |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Google Cloud IAM](GCP-Credentials)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Local Client**          | Specify the local client, see our article about [local client configuration](Local-Client-Configuration).                                                                                                                                                                                                                                                                          |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                            |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                    |
@@ -202,10 +202,10 @@ DBeaver provides additional features compatible with Google Cloud PostgreSQL, bu
 
 | Category           | Feature                                         |
 |--------------------|-------------------------------------------------|
-| Data Transfer      | [Data Import](Data-transfer#import-data)     |
-|                    | [Data Export](Data-transfer#export-data)     |
+| Data Transfer      | [Data Import](Data-import)     |
+|                    | [Data Export](Data-export)     |
 | Session Management | [Session Manager](Session-Manager-Guide)     |
-| Lock Management    | Lock Manager                                    |
+| Lock Management    | [Lock Manager](Lock-Manager)                 |
 | Backup and Restore | [How to Backup/Restore data](Backup-Restore) |
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |

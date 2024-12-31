@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE] -->
 
 Besides the base [Eclipse](https://www.eclipse.org/) platform DBeaver uses the following components:
 

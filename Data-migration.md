@@ -44,8 +44,8 @@ To initiate the data migration, you need to select your data source. Follow the 
 
 ![](images/dt/dt_migration/database-navigator-export_menu.png)
 
-**Tip**: You can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
-context menu.
+> **Tip**: You can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
+> context menu.
 
 ### Step 2 Define data transfer target type
 
@@ -125,8 +125,8 @@ To change the mapping type, click a cell in the **Mapping** column of **Table ma
 | **Existing**    | Transfers source data to an existing table in the target container.                                                                |
 | **Recreate**    | Recreate the table, which means that the available data, keys, indexes, and other possible entities of the existing table will be lost. |
 
-**Tip**: If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table, there are no
-columns with matching names, otherwise the names will be filled in automatically.
+> **Tip**: If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table, there are no
+> columns with matching names, otherwise the names will be filled in automatically.
 
 ##### Transform column values
 
@@ -161,8 +161,8 @@ By navigating to the **Column mapping**, you can explore detailed mapping betwee
 | **Mapping**       | Contains the list of actions to be applied to the data on data transfer.                                 |
 | **Transform**     | Displays transformations for the data in a column during the transfer.                                   |
 
-**Important**: Data types that are supported in the source database may not be supported in the target, and vice versa.
-To set a data type for a target column, click the cell in the **Target Type** column and choose from the dropdown list.
+> **Important**: Data types that are supported in the source database may not be supported in the target, and vice versa.
+> To set a data type for a target column, click the cell in the **Target Type** column and choose from the dropdown list.
 
 ###### Table properties
 
@@ -174,7 +174,7 @@ By selecting the **Table properties** tab, you can modify properties of the targ
 | **Partition By** | Sets the partitioning for the target table.     |
 | **Comment**      | Allows you to add comments to the target table. |
 
-**Note**: The availability of these settings may vary depending on the database you are using.
+> **Note**: The availability of these settings may vary depending on the database you are using.
 
 ###### Target DDL
 
@@ -202,8 +202,8 @@ In the window, the following settings are available:
 
 In addition to using the Global settings button, you can also access these settings by navigating to **Window** -> **Preferences** -> **Connections** -> **Data Transfer**.
 
-**Important**: After modifying the **Mapping Rules** settings, you will be prompted to confirm your changes. Modifying the
-**Mapping Rules** may result in the loss of names that were already changed.
+> **Important**: After modifying the **Mapping Rules** settings, you will be prompted to confirm your changes. Modifying the
+> **Mapping Rules** may result in the loss of names that were already changed.
 
 #### Keyboard Shortcuts
 
@@ -284,8 +284,8 @@ Here is a table summarizing the configurations:
 These settings are final and cannot be changed at this stage. If all configurations are correct, click **Finish** to
 start the data transfer. 
 
-**Tip**: You can save these configurations for future use and create a task related to the data transfer operation by
-selecting  **Save [task](Task-Management)**. This option consolidates your settings into a reusable task.
+> **Tip**: You can save these configurations for future use and create a task related to the data transfer operation by
+> selecting  **Save [task](Task-Management)**. This option consolidates your settings into a reusable task.
 
 Upon clicking **Proceed**, the data transfer process will initiate.
 

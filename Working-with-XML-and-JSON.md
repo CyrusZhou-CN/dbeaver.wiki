@@ -1,39 +1,59 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Editing XML and JSON data](#editing-xml-and-json-data)
+  - [Editing JSON data](#editing-json-data)
+  - [Editing XML data](#editing-xml-data)
+- [Working with XML and JSON data in the Value panel](#working-with-xml-and-json-data-in-the-value-panel)
+  - [Formatting options](#formatting-options)
+<!-- END doctoc -->
+
+
+### Overview
 
 DBeaver supports XML and JSON column types (in relational databases) by using standard JDBC interfaces. This feature was added in JDBC4 so you will need JDBC4 compliant driver for your database.
 
-In the Data Editor, you can edit XML/JSON data right in the table cells/ However, a huge amount of data may require a larger editor so you might want to save XML/JSON scripts to a local file or upload this type of data from a local file.
+### Editing XML and JSON data
 
-To open the full-size XML/JSON editor click the cell containing data in XML/JSON format and press <kbd>Shift</kbd>+<kbd>Enter</kbd>. 
+You can interact with XML/JSON data directly in the **Data Editor**.
 
-By default the editor opens on JSON tab, open XML tab to modify XML data.
+#### Editing JSON data
+
+You can edit JSON data directly in the cell. For more complex or large JSON datasets, use the full-size editor:
+
+1. Click a cell containing JSON data.
+2. Press <kbd>Shift+Enter</kbd> to open the full-size editor in a new tab.
 
 ![](images/ug/JSON_editor.png)
 
-To auto-format XML/JSON script press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> keyboard buttons.
+> **Tip:** Use **Auto Format** to adjust spacing and indentation for better readability. Shortcut: <kbd>
+> Ctrl+Shift+F</kbd>.
 
-![](images/ug/JSON_editor_format.png)
+#### Editing XML data
 
-Use <kbd>Ctrl</kbd>+<kbd>S</kbd> keyboard shortcut to save the changes made.
+To work with XML data, switch to the **XML** tab available on the left side of the **Data Editor**. You can edit XML
+content directly within this tab.
 
-You can also edit XML/JSON content, save it locally and upload it from a local file with the help of **Value** panel toolbar. 
+![](images/ug/XML-tab-in-Data-Editor.png)
 
-![](images/ug/Value_Viewer_Editor_Toolbar.png)
+### Working with XML and JSON data in the Value panel
 
-To upload data from a local file, press the **Load from file...** button ![](images/ug/XML_editor_load_from_file_icon.png).
+You can also interact with XML/JSON data using the **Value panel**, which provides tools for formatting, uploading,
+saving, and switching formats.
 
-To save the content to a local file, press the **Save to file...** button ![](images/ug/XML_editor_save_to_file_icon.png).
+![](images/ug/XML-in-Value-panel.png)
 
-To switch between the formats, press the **Content viewer settings** button ![](images/ug/XML_editor_icon.png) and select the format.
+> **Note:** The Value panel isn't available when working in the **XML** tab.
 
-![](images/ug/XML_editor_menu.png)
+> For more details, see [Panels](Panels#value-viewer).
 
-Use **Word Wrap** feature that wraps the text within a screen.
+#### Formatting options
 
-![](images/ug/JSON_editor_word_wrap.png)
+Through the context menu (right-click within the Value panel), you can access the following features to improve
+readability and manage text display:
 
-Use **Auto Format** feature to automatically change the appearance of XML/JSON script (fix spaces around operators / commas, fix indentation, etc) and make it more readable.
-
-![](images/ug/JSON_editor_auto_format.png)
-
-To learn more about **Value** panel, see [Panels](Panels#value-viewer).
+| Action               | Description                                             | Shortcut                                           |
+|----------------------|---------------------------------------------------------|----------------------------------------------------|
+| **Auto Format**      | Adjust spacing and indentation for better readability.  | <kbd>Ctrl+Shift+F</kbd> (<kbd>⌃⇧F</kbd> for macOS) |
+| **Toggle Word Wrap** | Enable or disable word wrapping within the editor.      |                                                    |

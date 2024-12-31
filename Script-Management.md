@@ -8,6 +8,9 @@
 - [Changing default scripts directory](#changing-default-scripts-directory)
 - [Adding external directory](#adding-external-directory)
 - [SQL Console](#sql-console)
+- [Exporting and importing scripts](#exporting-and-importing-scripts)
+  - [Export](#export)
+  - [Import](#import)
 <!-- END doctoc -->
 
 
@@ -54,7 +57,6 @@ By default all of the scripts are saved to a "Scripts" folder located in your pr
   
 ![scripts](https://user-images.githubusercontent.com/49681450/234314001-d3965c2c-30c1-4e0d-a3d1-763242273f9c.png)
 
-
 ## Adding external directory
 You can also link an external directory to your project to either save your scripts into it, or to access scripts that were created outside of DBeaver.  
 To link an External directory right-click anywhere in the Project Explorer and pick **Create -> Link Folder**. There you can link any directory on your drive to a project. This will allow you to open any externally created scripts through Project explorer and to set this folder as default to save new scripts into.
@@ -62,3 +64,21 @@ To link an External directory right-click anywhere in the Project Explorer and p
 ## SQL Console
 In some cases you might want to execute a query and not save it in a script. For example, when you read table data using "Read data in SQL console" or open procedure/function source from DDL editor.
 SQL console does not have an associated .sql file. Its contents will be lost when you close it.
+## Exporting and importing scripts
+
+To transfer scripts between environments, you can use export and import functionality.
+
+### Export
+
+1. Go to **File -> Export -> DBeaver**.
+2. Select the **Scripts**.
+3. Follow the steps in the export wizard to save the Scripts.
+
+### Import
+
+1. On the target machine, go to **File -> Import -> DBeaver**.
+2. Choose the **Scripts**.
+3. Follow the steps in the import wizard.
+
+> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without migrating the
+> entire workspace.

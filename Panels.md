@@ -51,14 +51,20 @@ You can also show and hide panels by clicking the **Configure** button (![](imag
 The  **Value Viewer** panel displays the value currently in focus and allows editing. The toolbar of the **Value Viewer**
 contains the following common buttons for all data types:
 
-| Button                                      | Name                   | Description                                                                                                                                                                                                     |
-|---------------------------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/ug/Apply-cell-value-button.png)  | **Apply cell changes** | Displays the data table changes in the Value viewer.                                                                                                                                                            |
-| ![](images/ug/Auto-apply-value-button.png)  | **Auto-apply value**   | Enables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer. |
+| Button                                            | Name                        | Description                                                                                                                                                                                                     |
+|---------------------------------------------------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/ug/Apply-cell-value-button.png)        | **Apply cell changes**      | Displays the data table changes in the Value viewer.                                                                                                                                                            |
+| ![](images/ug/Auto-apply-value-button.png)        | **Auto-apply value**        | Enables the automatic display of changes made in the Value viewer in the data table. When auto-saving is enabled, the changes appear in the data table at the same time when they are made in the Value viewer. |
+| ![](images/ug/XML_editor_load_from_file_icon.png) | **Load from file**          | Upload data from a local file.                                                                                                                                                                                  |
+| ![](images/ug/XML_editor_save_to_file_icon.png)   | **Save to file**            | Save the content as a file to the local folder.                                                                                                                                                                 |
+| ![](images/ug/XML_editor_icon.png)                | **Content viewer settings** | Switch between Binary, XML, Text and JSON formats.                                                                                                                                                              |
+| ![](images/ug/Open-in-external-editor-button.png) | **Open in external editor** | Open the data in an external editor for advanced modifications.                                                                                                                                                 |
 
-**Note**: This buttons does not save changes made to the database. To save the changes in the database, you need to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor).   
+> **Note**: **Save** buttons does not save changes made to the database. To save the changes in the database, you need
+> to use the **Save** button on the bottom toolbar of the [Data Editor](Data-Editor).
 
-Additional buttons may appear depending on the specific data type being viewed (e.g., `Arrays`, `JSON`, `datetime`, Binary content).
+Additional buttons and contextual menu functions are available for different data types, such as `Arrays`, `JSON`,
+`datetime`, and Binary content.
 
 ### Dictionary handling in Value Viewer
 
