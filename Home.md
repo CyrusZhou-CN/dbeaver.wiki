@@ -26,7 +26,7 @@ Having usability as its main goal, DBeaver offers:
   * [Installation guide](Installation)
   * [How to import license](How-to-Import-License)
   * [Application window overview](Application-Window-Overview)
-  * [Basic operations](Basic-operations-with-DBeaver)
+  * [Basic operations](Basic-operations)
 
 * ## Configure connection 
   * [Guide to creating database connections](Create-Connection)

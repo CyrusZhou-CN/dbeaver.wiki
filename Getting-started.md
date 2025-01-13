@@ -34,7 +34,7 @@ powerful features.
 - **[Interface overview](Application-Window-Overview)**
   <br>Get familiar with DBeaver's user interface to navigate through the tool efficiently.
 
-- **[Basic operations](Basic-operations-with-DBeaver)**
+- **[Basic operations](Basic-operations)**
   <br>Walk through the basic steps for your first use of DBeaver.
 
 ### DBeaver essentials

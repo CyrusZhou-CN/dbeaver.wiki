@@ -7,7 +7,7 @@
   - [Installation](Installation)
   - [How to import license](How-to-Import-License)
   - [Application window overview](Application-Window-Overview)
-  - [Basic operations in DBeaver](Basic-operations-with-DBeaver)
+  - [Basic operations in DBeaver](Basic-operations)
 
 - Views
   - [Database Navigator](Database-Navigator)
