@@ -29,7 +29,7 @@ settings, and more.
 
 | Configuration                                                              | Description                                                                                        | 
 |----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| [License Management](License-Administration)                            | Configure DBeaver Enterprise Edition with a specific license.                                      |
+| [License Management](License-Administration)                            | Configure Enterprise Edition with a specific license.                                       |
 | [Driver Management](Admin-Manage-Drivers)                               | Manage and automate the provisioning of database drivers.                                          |
 | [Administrative Preference Restrictions](Admin-Preference-Restrictions) | Implement restrictions to enhance application security and control over available functionalities. |
 | [AI-Smart Assistance](AI-Smart-Assistance)                              | Control the AI-Smart Assistance feature, including the option to disable it.                       |

@@ -4,7 +4,7 @@
 - [Overview](#overview)
 - [Usage](#usage)
 - [Settings](#settings)
-- [Producer Settings](#producer-settings)
+- [Producer settings](#producer-settings)
 - [Consumer Settings](#consumer-settings)
 - [Processor Settings](#processor-settings)
   - [CSV processor](#csv-processor)
@@ -74,11 +74,11 @@ Here's the description of each attribute:
 | Attribute   | Description                                                                                                                                                                                                                                                                  |
 |-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `type`      | Type of the processor.                                                                                                                                                                                                                                                       |
-| `producer`  | Settings that affect how the data is extracted.<br>See the full table of supported settings in [the main section](#producer-Settings).                                                                                                                                       |
+| `producer`  | Settings that affect how the data is extracted.<br>See the full table of supported settings in [the main section](#producer-settings).                                                                                                                                       |
 | `consumer`  | Settings that affect how the data is transformed before processing.<br>See the full table of supported settings in [the main section](#consumer-settings).                                                                                                                   |
 | `processor` | Settings that affect how the data is processed. This includes formatting, transformations, etc.<br>These settings are specific to the processor specified by the `type` attribute.<br>See the full table of supported processors in [the main section](#processor-settings). |
 
-### Producer Settings
+### Producer settings
 
 | Id                   | Name                   | Description                                                                                                                                            | Type    | Default Value  | Allowed Values             |
 |----------------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------|----------------------------|

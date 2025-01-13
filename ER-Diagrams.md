@@ -98,10 +98,8 @@ structure representations to suit your needs.
   to [Bachman Notation](https://www.conceptdraw.com/examples/bachman-notation).
 
   ![](images/ug/Bachman-notation-sample.png)
-
   > **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 - **Crow's Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
   relationships between entities. More information is available
   on [Crow's Foot Notation](https://miro.com/diagramming/crows-foot-notation-in-er-diagrams/).
@@ -121,10 +119,8 @@ structure representations to suit your needs.
   tables and columns.
 
   ![](images/ug/Orthogonal-paths-router-sample.png)
-
   > **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 #### Setting Notation and Routing type
 
 To set notation or routing type in an ER Diagram:

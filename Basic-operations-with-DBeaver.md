@@ -26,18 +26,16 @@ When you launch DBeaver for the first time, you will encounter several initial s
 experience. This section will guide you through what to expect and how to interact with these prompts.
 
 ![](images/tutorial_images/getting_started/Create-sample-database.png)
-
-1. **Create Sample Database**: The first window you may see is the **Create Sample Database** prompt. For those new to
+* **Create Sample Database**: The first window you may see is the **Create Sample Database** prompt. For those new to
    database management, or if you simply want to explore DBeaver's functionalities without starting from zero, this
    option is beneficial. It provides a pre-populated database with various data and objects, allowing you to practice
    and experiment without the need to populate a new database from scratch. For more detailed information, refer to our
    article on [Sample Database](Sample-Database).
-
-2. **Tip of the Day**: Another feature you will come across is the **Tip of the Day**. This is a helpful tool for learning
+* **Tip of the Day**: Another feature you will come across is the **Tip of the Day**. This is a helpful tool for learning
    new tips and tricks about using DBeaver. If you prefer not to see these tips at startup, you can disable this feature
    by unchecking the **Show tips on startup** checkbox.
 
-3. **Statistics Collection window**: Lastly, you may see a window related to Statistics Collection. This feature helps
+* **Statistics Collection window**: Lastly, you may see a window related to Statistics Collection. This feature helps
    you understand how you use DBeaver, which can enhance your user experience. For a more detailed exploration of this
    feature, please see our article on [Statistics Collection](Statistics-Collection).
 

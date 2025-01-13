@@ -31,8 +31,7 @@ this process.
 ![](images/database/redshift/redshift-drivers.png)
 
 <!-- PRO versions: [UE, TE] start -->
-> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
-> editions of DBeaver can connect to their AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+> **Tip**: DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 <!-- PRO versions: [UE, TE] end -->
 
 #### Redshift specialty

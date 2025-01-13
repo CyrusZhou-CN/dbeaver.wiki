@@ -1,4 +1,4 @@
-<!-- META products: [CE, LE, EE, UE] -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
 
 <!-- START doctoc -->
 #### Table of contents

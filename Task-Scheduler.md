@@ -219,7 +219,6 @@ dbeaver.project.password=@General:p4$$w0rd,@Other:12345
 The syntax for a single entry is `@ <name of the project> : <password of the project>`; others are separated by the `,` symbol.
 
 Please note that `@` and `:` symbols are mandatory.
-
 ### Console task execution without password interruptions
 
 For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)

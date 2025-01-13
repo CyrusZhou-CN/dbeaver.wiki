@@ -186,10 +186,8 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 
 #### PRO version exclusive settings
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-
 For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, additional
 configurations are available:
-
 ![](images/ai/ai_smart_assistance_7.png)
 
 | Setting                                      | Description                                            |
