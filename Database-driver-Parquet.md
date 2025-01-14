@@ -1,4 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -9,7 +10,6 @@
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
 <!-- END doctoc -->
-
 
 ### Overview
 
