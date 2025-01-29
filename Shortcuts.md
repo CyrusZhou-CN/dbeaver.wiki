@@ -91,6 +91,8 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Shift+F11                  |                    | Show context menu for column                             |
 | Ctrl+G                     |                    | Go to row                                                |
 | Ctrl+Shift+G               |                    | Go to column                                             |
+| Ctrl+Alt+9                 | ⌘+⌥+9              | Zoom out (decrease default font size)                    |
+| Ctrl+Alt+0                 | ⌘+⌥+0              | Zoom in (increase default font size)                     |
 
 ### Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

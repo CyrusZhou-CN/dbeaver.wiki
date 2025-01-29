@@ -161,7 +161,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**SQLite Crypt**](Database-driver-SQLite)                                        |               Not available in Community Edition                |
 | **SQream DB**                                                                        |                                -                                |
 | [**Salesforce**](Database-driver-Salesforce)                                      |               Not available in Community Edition                |
-| **Salesforce Data Cloud**                                                            |                                -                                |
+| **Salesforce Data Cloud**                                                            |                                ✓                                |
 | **SingleStore**                                                                      |                                ✓                                |
 | [**Snowflake**](Snowflake)                                                        |                                ✓                                |
 | **StarRocks**                                                                        |                                -                                |
