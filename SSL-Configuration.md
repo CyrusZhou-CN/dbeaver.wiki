@@ -4,6 +4,7 @@
 - [Overview](#overview)
   - [Setting up SSL configuration](#setting-up-ssl-configuration)
   - [Setting up SSL configuration via Driver properties](#setting-up-ssl-configuration-via-driver-properties)
+  - [Import SSL certificates on startup](#import-ssl-certificates-on-startup)
   - [Setting up SSL configuration for Oracle connections](#setting-up-ssl-configuration-for-oracle-connections)
   - [Troubleshooting SSL issues](#troubleshooting-ssl-issues)
 <!-- END doctoc -->
@@ -65,6 +66,16 @@ This approach allows access to additional or driver-specific SSL options that ma
 
 3. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
    configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
+
+#### Import SSL certificates on startup
+
+DBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
+
+To add a certificate, place the file in the `{DBeaverData}/secure/custom-certs` folder. DBeaver
+will detect and import it on startup. For more details on `DBeaverData` location,
+see [Workspace location](Workspace-Location)
+
+> **Note**: Only certificates are imported, not private keys.
 
 #### Setting up SSL configuration for Oracle connections
 
