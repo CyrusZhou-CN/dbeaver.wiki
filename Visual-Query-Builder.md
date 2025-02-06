@@ -203,9 +203,8 @@ To modify joins in the **Visual Query Builder**, use either the **context menu**
 
 ##### Context menu
 
-Right-click on the connection line between tables in the workspace to open a context menu. The first two options let
-you choose rows from one or both tables to include in the join. The join type is then configured automatically. In the
-context menu, join types are limited to `Left`, `Right`, `Inner`, and `Full outer` joins. For more join options, use
+Right-click on the connection line between tables in the workspace to open a context menu. You’ll see join options
+labeled with their types (`Left Join`, `Right Join`, `Inner Join`, or `Full outer Join`). For more join options, use
 the [Joins tab](#joins-tab).
 
 ![](images/visual_query_builder/vqb-joins-in-context-menu.png)

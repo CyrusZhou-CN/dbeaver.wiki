@@ -5,6 +5,7 @@
 - [Instructions](#instructions)
   - [Opening DBeaver in IDEA](#opening-dbeaver-in-idea)
   - [Additional steps for Cloudbeaver](#additional-steps-for-cloudbeaver)
+  - [Configure code style](#configure-code-style)
 - [Troubleshooting](#troubleshooting)
 <!-- END doctoc -->
 
@@ -53,6 +54,14 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
 2. After the script execution `cloudbeaver` folder will appear. Create the `opt` folder in the root directory and copy it there.
    
    ![](images/development/idea/project-structure.png)
+
+#### Configure code style
+
+1. Install the [CheckStyle plugin](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea).
+2. Use the configuration file [`dbeaver-common/.github/dbeaver-checkstyle-config.xml`](https://github.com/dbeaver/dbeaver-common/blob/devel/.github/dbeaver-checkstyle-config.xml) to set up the CheckStyle plugin.
+   ![](images/development/idea/check-style-plugin-import-config.png)
+3. Import the CheckStyle plugin configuration file into the Code style scheme.
+   ![](images/development/idea/code-style-from-check-style-config.png)
 
 ### Troubleshooting
 

@@ -97,15 +97,14 @@ Cloud configuration is different for each cloud service provider.
 
 #### Microsoft Azure
 
-| Name                       | Description                                                                                                          |
-|----------------------------|----------------------------------------------------------------------------------------------------------------------|
-| **Default credentials**    | Utilizes Azure identity to authenticate using the identity assigned to the service or local development environment. |
-| **Enterprise application** | Represents a service principal identity in Azure Active Directory.                                                   |
-| **Client secret**          | A confidential string created in the Azure portal to authenticate your application to Azure services.                |
-| **Client certificate**     | Uses a certificate to authenticate an application with Azure Active Directory.                                       |
+| Name                       | Description                                                                                                                                                                                                                                                    |
+|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Default credentials**    | Utilizes Azure identity to authenticate using the identity assigned to the service or local development environment. <br> [Read more](Azure-Cloud-Explorer#authentication-types-in-azure-cloud-explorer) about available Microsoft Azure credentials types. |
+| **Enterprise application** | Represents a service principal identity in Azure Active Directory.                                                                                                                                                                                             |
+| **Client secret**          | A confidential string created in the Azure portal to authenticate your application to Azure services.                                                                                                                                                          |
+| **Client certificate**     | Uses a certificate to authenticate an application with Azure Active Directory.                                                                                                                                                                                 |
 
-> [Read more](Azure-Cloud-Explorer#authentication-types-in-azure-cloud-explorer) about available Microsoft Azure credentials types.
-
+> For more details on permissions, see [Azure permissions](Azure-Permissions).
 
 #### Configuring SSH Tunnels
 
