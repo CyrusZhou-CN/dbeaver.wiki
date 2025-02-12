@@ -110,6 +110,7 @@
   - [Pending transactions](Pending-Transactions)
 - Drivers
   - [Database drivers](Database-drivers)
+  - [File-based driver properties](File-based-driver-properties) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [JDBC-ODBC bridge](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Tasks
   - [Task management](Task-Management)
@@ -168,10 +169,14 @@
     - [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Snowflake](Snowflake)
 - Embedded
-  - [CSV](Database-driver-CSV)
-  - [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [SQLite](Database-driver-SQLite)
+- File drivers
+  - [Multi Source](Database-driver-Files-MultiSource) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [CSV](Database-driver-CSV)
+  - [JSON](Database-driver-JSON) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [XML](Database-driver-XML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 #### Customizing DBeaver
 - [Changing interface language](UI-Language)
 - [DBeaver extensions - Office, Debugger, SVG](Optional-extensions) <!--CMD:SKIP-->

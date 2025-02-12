@@ -127,7 +127,6 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **InterSystems IRIS**                                                                |                                -                                |
 | **JDBCX**                                                                            |                                -                                |
 | **Jennifer**                                                                         |                                -                                |
-| **Kognitio**                                                                         |                                -                                |
 | **MS Access (UCanAccess)**                                                           |                                -                                |
 | [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |
 | **Materialize**                                                                      |                                -                                |

@@ -75,7 +75,8 @@ Having usability as its main goal, DBeaver offers:
       * [AWS credentials](AWS-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Google Cloud Explorer credentials](GCP-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * ### Driver settings 
-    * [Database drivers](Database-drivers) 
+    * [Database drivers](Database-drivers)
+    * [File-based driver properties](File-based-driver-properties) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver)
     * [ODBC JDBC driver](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver)
@@ -132,10 +133,14 @@ Having usability as its main goal, DBeaver offers:
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Snowflake](Snowflake)
   * ### Embedded 
-    * [CSV](Database-driver-CSV)
-    * [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [SQLite](Database-driver-SQLite)
+  * ### File drivers 
+    * [Multi Source](Database-driver-Files-MultiSource) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [CSV](Database-driver-CSV)
+    * [JSON](Database-driver-JSON) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [XML](Database-driver-XML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * ## Database Navigator panel 
   * [Database Navigator overview](Database-Navigator)
   * [Simple and advanced View](Simple-and-Advanced-View)
@@ -182,7 +187,13 @@ Having usability as its main goal, DBeaver offers:
       * [Variables panel](Variables-panel)
       * [Spelling](Spelling) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [SQL Terminal](SQL-Terminal)
-    * [AI Smart Assistance](AI-Smart-Assistance)
+    * ##### AI Assistance 
+      * [AI Smart Assistance](AI-Smart-Assistance)
+      * [AI Smart-completion](AI-smart-completion)
+      * [AI Chat](AI-chat) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      * [AI Commands](AI-command) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      * [AI Assistance settings](AI-Assistance-settings)
+      * [Disable AI assistance](Disable-AI-assistance)
     * [Client Side Commands](Client-Side-Scripting)
       * [Export Command](Export-Command)
   * ### Entity Relation Diagrams 

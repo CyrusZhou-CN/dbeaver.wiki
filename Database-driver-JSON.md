@@ -1,0 +1,115 @@
+<!-- META products: [LE, EE, UE, TE] -->
+**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [JSON Files driver connection settings](#json-files-driver-connection-settings)
+- [Features and capabilities](#features-and-capabilities)
+  - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
+  - [Folder structure](#folder-structure)
+  - [Internal database](#internal-database)
+  - [Additional features](#additional-features)
+<!-- END doctoc -->
+
+### Overview
+
+This guide provides instructions on how to set up and use JSON files with DBeaver. The **JSON** driver supports
+standard JSON files and allows you to work with JSON data as if it were in a database. You can retrieve data and apply
+filters, sorting, and other operations, even combining data from multiple files.
+
+> **Important:** When using the **JSON** driver, all connected JSON files are read-only. To make changes,
+> you need to update the original files outside DBeaver.
+
+Before you start, you need to create a connection in DBeaver and select the appropriate **JSON** driver. If you
+haven’t done this, see our [Database Connection](Create-Connection) article.
+
+![](images/database/json/json-driver.png)
+<!-- PRO versions: [UE, TE] start -->
+You can open and work with JSON files stored in your cloud storage directly in DBeaver. For setup
+instructions, see [Cloud Storage](Cloud-Storage).
+
+<!-- PRO versions: [UE, TE] end -->
+
+### JSON Files driver connection settings
+
+This section describes how to set up a connection using the **JSON** driver. The connection settings page
+requires the following fields:
+
+![](images/database/json/json-connection-page.png)
+
+| **Field**                 | **Description**                                                    | **Options**                                                                                                                                |
+|---------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connect by (Path/URL)** | Choose whether to connect using a local host path or a URL.        |                                                                                                                                            |
+| **File paths**            | Specify the location of the JSON file(s). Choose an action:        | When Editing or Adding, choose from:                                                                                                       |
+|                           | - **Edit**: Modify an existing file or folder selection.           | - **File**: Select a single JSON file.                                                                                                     |
+|                           |                                                                    | - **Folder**: Choose a directory containing multiple JSON files.                                                                           |
+|                           | - **Add**: Add a new file or folder.                               | - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate and Team Editions.  |
+|                           | - **Remove**: Delete a selected file or folder.                    |                                                                                                                                            |
+| **Driver name**           | This field will be auto-filled based on your selected driver type. |                                                                                                                                            |
+| **Driver settings**       | If there are any specific driver settings, configure them here.    |                                                                                                                                            |
+
+> **Tip**: When using the **Folder** option, DBeaver scans the directory up to two levels deep for JSON files. For
+> more information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in
+> schemas based on their directory structure.
+
+### Features and capabilities
+
+#### Advanced SQL query capabilities
+
+The **JSON** driver supports the full range of SQL queries:
+
+- **Simple queries** (e.g., `SELECT * FROM table`): Data is read directly from the JSON file.
+- **Complex queries** (e.g., using `WHERE`, `JOIN`, `ORDER BY`, `GROUP BY`): When a complex query is executed for the
+  first time, the driver imports the entire JSON file into an [internal database](#internal-database) to enable advanced SQL
+  functions. Subsequent queries run faster because the data is already imported into an internal database.
+
+#### Folder structure
+
+When working with a folder containing multiple JSON files, DBeaver organizes them as follows:
+
+| Folder structure        | Schema in DBeaver       |
+|-------------------------|----------------------------------|
+| Root files              | `Default` schema                 |
+| Subfolder files         | Schema named after the subfolder |
+| Files in deeper folders | Ignored                          |
+
+If your folder looks like this:
+
+```
+Data/
+├── employees.json
+├── sales.json
+└── Reports/
+    └── monthly.json
+    └── yearly.json
+```
+
+DBeaver will create:
+
+- `Default` schema: `employees`, `sales`
+- `Reports` schema: `monthly`, `yearly`
+
+> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+
+#### Internal database
+
+When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on a **JSON** file for the first
+time, the **JSON** driver processes the data by importing it into a temporary internal SQLite database.
+
+By default, this internal database stores data temporarily on the disk during your session and is cleared when DBeaver
+restarts. To speed up queries on the same file in future sessions, you can specify the `internalDbFilePath` option in
+the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the processed data.
+
+![](images/database/json/internal-database-settings.png)
+
+> For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
+
+#### Additional features
+
+DBeaver provides additional features compatible with **JSON** driver, but not exclusive to it:
+
+| Category           | Feature                                         |
+|--------------------|-------------------------------------------------|
+| Data Transfer      | [Data Export](Data-export)                   |
+| Data Visualization | [Visual Query Builder](Visual-Query-Builder) |
+|                    | [Charts](Managing-Charts)                    |

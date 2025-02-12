@@ -17,13 +17,18 @@ This guide provides instructions on how to set up and use Parquet files with DBe
 allows you to work with Parquet data as if it were in a database. You can retrieve data and apply filters, sorting, and
 other operations, even combining data from multiple files.
 
+> **Important:** When using the **Parquet** driver, all connected Parquet files are read-only. To make changes,
+> you need to update the original files outside DBeaver.
+
 Before you start, you need to create a connection in DBeaver and select the appropriate **Parquet** driver. If you
 haven’t done this, see our [Database Connection](Create-Connection) article.
 
 ![](images/database/parquet/parquet-driver.png)
+<!-- PRO versions: [UE, TE] start -->
+You can open and work with Parquet files stored in your cloud storage directly in DBeaver. For setup
+instructions, see [Cloud Storage](Cloud-Storage).
 
-> **Important:** When using the **Parquet** driver, all connected Parquet files are read-only. To make changes,
-> you need to update the original files outside DBeaver.
+<!-- PRO versions: [UE, TE] end -->
 
 ### Parquet Files driver connection settings
 
@@ -32,14 +37,16 @@ requires the following fields:
 
 ![](images/database/parquet/parquet-connection-page.png)
 
-| Field                     | Description                                                                                                                                                 |
-|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connect by (Host/URL)** | Choose whether to connect using a local host path or a URL.                                                                                                 |
-| **File paths**            | Specify the location of the Parquet file(s). You can:                                                                                                       |
-|                           | - **File**: Select a single Parquet file.                                                                                                                   |
-|                           | - **Folder**: Choose a directory containing multiple Parquet files.                                                                                         |
-| **Driver name**           | This field will be auto-filled based on your selected driver type.                                                                                          |
-| **Driver Settings**       | If there are any specific driver settings, configure them here.                                                                                             |
+| **Field**                 | **Description**                                                    | **Options**                                                                                                                                |
+|---------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connect by (Path/URL)** | Choose whether to connect using a local host path or a URL.        |                                                                                                                                            |
+| **File paths**            | Specify the location of the Parquet file(s). Choose an action:     | When Editing or Adding, choose from:                                                                                                       |
+|                           | - **Edit**: Modify an existing file or folder selection.           | - **File**: Select a single Parquet file.                                                                                                  |
+|                           |                                                                    | - **Folder**: Choose a directory containing multiple Parquet files.                                                                        |
+|                           | - **Add**: Add a new file or folder.                               | - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate and Team Editions.  |
+|                           | - **Remove**: Delete a selected file or folder.                    |                                                                                                                                            |
+| **Driver name**           | This field will be auto-filled based on your selected driver type. |                                                                                                                                            |
+| **Driver settings**       | If there are any specific driver settings, configure them here.    |                                                                                                                                            |
 
 > **Tip**: When using the **Folder** option, DBeaver scans the directory up to two levels deep for Parquet files. For
 > more information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in
@@ -86,7 +93,7 @@ DBeaver will create:
 
 #### Internal database
 
-When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on a Parquet file for the first
+When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on a **Parquet** file for the first
 time, the **Parquet** driver processes the data by importing it into a temporary internal SQLite database.
 
 By default, this internal database stores data temporarily on the disk during your session and is cleared when DBeaver
@@ -94,6 +101,8 @@ restarts. To speed up queries on the same file in future sessions, you can speci
 the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the processed data.
 
 ![](images/database/parquet/internal-database-settings.png)
+
+> For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
 #### Additional features
 

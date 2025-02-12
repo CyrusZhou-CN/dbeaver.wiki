@@ -165,7 +165,6 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **InterSystems IRIS**                                                                |                                -                                |
 | **JDBCX**                                                                            |                                -                                |
 | **Jennifer**                                                                         |                                -                                |
-| **Kognitio**                                                                         |                                -                                |
 | **MS Access (UCanAccess)**                                                           |                                -                                |
 | [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |
 | **Materialize**                                                                      |                                -                                |

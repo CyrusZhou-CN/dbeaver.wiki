@@ -4,7 +4,7 @@
 - [Overview](#overview)
 - [Configuration files](#configuration-files)
   - [dbeaver.ini](#dbeaver.ini)
-    - [How to Locate the dbeaver.ini](#how-to-locate-the-dbeaver.ini)
+    - [How to Locate the dbeaver ini](#how-to-locate-the-dbeaver-ini)
   - [Other configuration files](#other-configuration-files)
     - [Location of the other configuration files](#location-of-the-other-configuration-files)
 <!-- END doctoc -->
@@ -41,7 +41,7 @@ settings, and more.
 > needs.<br>
 > For detailed information, refer to the [Admin manage preferences](Admin-Manage-Preferences) article.
 
-##### How to Locate the dbeaver.ini
+##### How to Locate the dbeaver ini
 
 The `dbeaver.ini` file's location varies depending on the operating system and the method of installation. As a general
 rule, you can find `dbeaver.ini` in the directory where DBeaver is installed. For macOS, specifically, it is located in

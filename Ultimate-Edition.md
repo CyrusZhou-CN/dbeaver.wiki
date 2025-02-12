@@ -195,7 +195,6 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **InterSystems IRIS**                                                                |                                -                                |                -                 |
 | **JDBCX**                                                                            |                                -                                |                -                 |
 | **Jennifer**                                                                         |                                -                                |                -                 |
-| **Kognitio**                                                                         |                                -                                |                -                 |
 | **MS Access (UCanAccess)**                                                           |                                -                                |                -                 |
 | [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |                -                 |
 | **Materialize**                                                                      |                                -                                |                -                 |

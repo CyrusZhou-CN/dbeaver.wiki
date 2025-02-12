@@ -7,6 +7,7 @@
 - [Insert the License key into the License Manager](#insert-the-license-key-into-the-license-manager)
 - [Import of Monthly Subscription license](#import-of-monthly-subscription-license)
 - [License extension](#license-extension)
+- [Update license information](#update-license-information)
 - [License Manager](#license-manager)
 <!-- END doctoc -->
 To start using commercial versions of DBeaver you can
@@ -103,10 +104,20 @@ In this case, you need to check that DBeaver has internet access, or you will ne
 
 ### License extension
 
+> **Note**: The perpetual license is no longer available for new purchases after version `23.3`.
+
 After the perpetual license expires, customers can purchase a license extension on the website.
 
 If the customer buys the DBeaver license extension and DBeaver has internet access, the license in DBeaver will be
 updated automatically. Otherwise, the customer must again import the license key from the personal account.
+
+### Update license information  
+
+If your license has been updated, you can refresh it in DBeaver without re-importing the license file.
+
+1. Open **Help**.  
+2. Go to **DBeaver license info -> License Manager**.  
+3. Click **Refresh from server**.
 
 ### License Manager
 
