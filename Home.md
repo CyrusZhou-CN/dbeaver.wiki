@@ -2,22 +2,25 @@
 <!-- DOCTOC SKIP -->
 # About DBeaver
 
-DBeaver is a universal database management tool for everyone who needs to work with data in a professional way. 
+DBeaver is a universal database management tool for anyone who needs to work with data professionally.
 
 <div align="center"><img src="images/dbeaver-head.png" width="300"/></div>
 
-With DBeaver you are able to manipulate your data, for example, in a regular spreadsheet, create analytical reports based on records from different data storages, and export information in an appropriate format. For advanced database users, DBeaver suggests a powerful SQL-editor, plenty of administration features, abilities of data and schema migration, monitoring database connection sessions, and a lot more.
+With DBeaver, you can manipulate your data as if working in a regular spreadsheet, create analytical reports from
+records across various data storages, and export information in the desired format. For advanced database users, DBeaver
+offers a powerful SQL editor, extensive administration features, tools for data and schema migration, database
+connection session monitoring, and much more.
 
-Out-of-the box DBeaver supports more than 80 databases.
+Focused on usability, DBeaver offers:
 
-Having usability as its main goal, DBeaver offers:
-
-- Carefully designed and implemented User Interface
-- Support of Cloud data sources
-- Support for Enterprise security standard
-- Capability to work with various extensions for integration with Excel, Git, and others.
-- Great number of features 
-- Multiplatform support
+* Intuitive and modern user interface
+* Enterprise-grade security features
+* Support for a wide range of databases
+* Seamless integration with cloud data sources
+* Compatibility with extensions for Excel, Git, and more
+* AI-powered assistance
+* Rich set of tools for database management and analytics
+* Multiplatform support for Windows, macOS, and Linux
 
 # Table of contents
 

@@ -135,7 +135,6 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **CrateDB**                                                                          |                                -                                |
 | **CrateDB (Legacy)**                                                                 |                                -                                |
 | **Dameng**                                                                           |                                -                                |
-| **Data Virtuality**                                                                  |                                -                                |
 | [**Db2 for IBM i**](Database-driver-IBM-Db2)                                      |                                ✓                                |
 | [**Db2 for LUW**](Database-driver-IBM-Db2)                                        |                                -                                |
 | [**Db2 for z/OS**](Database-driver-IBM-Db2)                                       |                                ✓                                |
