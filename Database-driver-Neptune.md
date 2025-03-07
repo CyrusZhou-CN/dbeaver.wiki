@@ -8,6 +8,7 @@
 - [Neptune connection settings](#neptune-connection-settings)
   - [Connection details](#connection-details)
 - [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Neptune with DBeaver](#powering-neptune-with-dbeaver)
   - [Neptune database objects](#neptune-database-objects)
   - [Neptune additional features in DBeaver](#neptune-additional-features-in-dbeaver)
@@ -90,6 +91,10 @@ For a comprehensive understanding, please refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering Neptune with DBeaver
 

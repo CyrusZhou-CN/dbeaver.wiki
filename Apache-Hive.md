@@ -31,4 +31,4 @@ DBeaver uses a so-called Hive JDBC Uber Jar driver (https://github.com/timveil/h
 ### Limitations
 
 Hive does not support referential integrity so you will not see primary keys or foreign keys.
-ER diagrams also do no make much sense.
+[Diagrams](ER-Diagrams) also do no make much sense.

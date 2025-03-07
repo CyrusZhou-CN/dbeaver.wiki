@@ -7,7 +7,7 @@
 - [Data Editor](#data-editor)
 - [Text Editor](#text-editor)
 - [SQL Editor](#sql-editor)
-- [ER Diagrams](#er-diagrams)
+- [Diagrams](#diagrams)
 - [Visual Query Builder](#visual-query-builder)
 - [Search](#search)
 - [Data viewer](#data-viewer)
@@ -214,9 +214,9 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Alt+Shift+W           | ⌃⌥⇧W               | Toggles text editor soft word wrap                      |
 | Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                        |
 
-### ER Diagrams
+### Diagrams
 
-See [ER Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
+See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
 ### Visual Query Builder
 

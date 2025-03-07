@@ -41,6 +41,7 @@ Focused on usability, DBeaver offers:
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
   * [Managing Master password](Managing-Master-Password)
+  * [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * ### Network configuration settings 
     * [SSH configuration](SSH-Configuration)
@@ -51,7 +52,7 @@ Focused on usability, DBeaver offers:
     * #### System operations and security 
       * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
       * [Changing current user password](Change-current-user-password)
-  * ### Databases authentication models 
+  * ### Database authentication models 
     * [Authentication models overview](Database-authentication-models)
     * [Database native](Authentication-Database-Native)
     * [DBeaver profile](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -200,10 +201,10 @@ Focused on usability, DBeaver offers:
     * [Client Side Commands](Client-Side-Scripting)
       * [Export Command](Export-Command)
   * ### Entity Relation Diagrams 
-    * [ER Diagrams overview](ER-Diagrams)
-    * [Database Structure ER Diagrams](Database-Structure-Diagrams)
-    * [Custom ER diagrams](Custom-Diagrams)
-    * [Edit mode for ER Diagrams](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Diagrams overview](ER-Diagrams)
+    * [Database Structure Diagrams](Database-Structure-Diagrams)
+    * [Custom Diagrams](Custom-Diagrams)
+    * [Edit mode for Diagrams](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Properties Editor](Properties-Editor)
   * [SQL Code Editor](SQL-Code-Editor)
   * [Dashboards](Dashboards)

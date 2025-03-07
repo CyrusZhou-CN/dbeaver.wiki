@@ -28,15 +28,17 @@
     - [Panels](Panels)
     - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     - [Data Search](Data-Search)
-    - [Data transfer](Data-transfer)
     - [SQL Generation](SQL-Generation)
     - [Working with spatial/GIS data](Working-with-Spatial-GIS-data)
     - [Working with XML and JSON](Working-with-XML-and-JSON)
     - [Managing Data Formats](Managing-Data-Formats)
     - [Virtual column expressions](Virtual-column-expressions)
     - [Backup and restore](Backup-Restore)
+  - [Data Transfer](Data-transfer)
+    - [Data Export](Data-export)
+    - [Data Import](Data-import)
   - [Properties Editor](Properties-Editor)
-  - [ER Diagrams](ER-Diagrams)
+  - [Diagrams](ER-Diagrams)
     - [Database Structure Diagrams](Database-Structure-Diagrams)
     - [Custom Diagrams](Custom-Diagrams)
     - [Edit mode](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -73,6 +75,7 @@
   - [Bookmarks](Bookmarks)
 - Security
   - [Managing Master password](Managing-Master-Password)
+  - [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Security in PRO products](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Projects
   - [Project security](Project-security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

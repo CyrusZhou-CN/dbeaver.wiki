@@ -11,6 +11,7 @@
     - [Driver properties](#driver-properties)
   - [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure connection configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering AlloyDB with DBeaver](#powering-alloydb-with-dbeaver)
   - [AlloyDB database objects](#alloydb-database-objects)
   - [AlloyDB additional features in DBeaver](#alloydb-additional-features-in-dbeaver)
@@ -74,16 +75,16 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
    ![](images/database/alloydb/alloydb-connection-settings.png)
 
-| Field                                         | Description                                                                                                                                                                |
-|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Show template databases**                   | Displays template databases. This option is available when **Show all databases** is checked.                                                                              |
-| **Show databases unavailable for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                             |
-| **Show databases statistics**                 | Displays statistics for databases.                                                                                                                                         |
-| **Read all data types**                       | Reads all data types from the server (including arrays).                                                                                                                   |
-| **Read table keys with columns**              | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance. |
-| **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                            |
-| **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                     |
-| **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                |
+| Field                                         | Description                                                                                                                                                                         |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Show template databases**                   | Displays template databases. This option is available when **Show all databases** is checked.                                                                                       |
+| **Show databases unavailable for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                                      |
+| **Show databases statistics**                 | Displays statistics for databases.                                                                                                                                                  |
+| **Read all data types**                       | Reads all data types from the server (including arrays).                                                                                                                            |
+| **Read table keys with columns**              | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance.          |
+| **Replace legacy timezone**                   | Replaces legacy timezone settings. Enable only if you need to connect with legacy timezones like **Europe/Kyiv** or **Asia/Calcutta**. Only these two timezones are affected.       |
+| **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                                     |
+| **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                              |
 
 #### Connection details
 
@@ -139,6 +140,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering AlloyDB with DBeaver
 

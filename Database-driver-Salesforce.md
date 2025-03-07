@@ -9,6 +9,7 @@
     - [Connection details](#connection-details)
   - [Salesforce driver properties](#salesforce-driver-properties)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Salesforce with DBeaver](#powering-salesforce-with-dbeaver)
   - [Salesforce database objects](#salesforce-database-objects)
 - [Salesforce Object Query Language](#salesforce-object-query-language)
@@ -91,11 +92,15 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+
 ## Powering Salesforce with DBeaver
 
 At the current version of DBeaver, the Salesforce database driver allows read-only access to its data, enabling
 you to execute `SELECT` queries to view data. This includes the ability to use [filters](Data-Filters), [groupings](Panels#grouping-panel),
-[data export](Data-export), [ER diagrams](ER-Diagrams) and other functionalities of DBeaver for viewing and analyzing the data.
+[data export](Data-export), [Diagrams](ER-Diagrams) and other functionalities of DBeaver for viewing and analyzing the data.
 
 ### Salesforce database objects
 

@@ -9,6 +9,7 @@
   - [Firestore connection settings](#firestore-connection-settings)
     - [Connection details](#connection-details)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Firestore with DBeaver](#powering-firestore-with-dbeaver)
   - [Working with Collections and Subcollections](#working-with-collections-and-subcollections)
     - [Creating a Subcollection](#creating-a-subcollection)
@@ -92,6 +93,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering Firestore with DBeaver
 

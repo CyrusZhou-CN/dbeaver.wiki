@@ -112,7 +112,7 @@ define and enforce relationships between tables virtually, ensuring data integri
 
 4. Click **OK** to create the foreign key.
 
-> **Tip**: You can also create virtual foreign keys in the [ER Diagrams](ER-Diagrams) by dragging and dropping
+> **Tip**: You can also create virtual foreign keys in the [Diagrams](ER-Diagrams) by dragging and dropping
 > columns. This shows the foreign key connections between tables visually, making it easier to see how your database is
 > structured.
 

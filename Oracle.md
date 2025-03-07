@@ -7,6 +7,7 @@
     - [Connection details](#connection-details)
   - [Oracle driver properties](#oracle-driver-properties)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Oracle with DBeaver](#powering-oracle-with-dbeaver)
   - [Oracle database objects](#oracle-database-objects)
   - [Oracle features in DBeaver](#oracle-features-in-dbeaver)
@@ -121,6 +122,10 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+
 ## Powering Oracle with DBeaver
 
 DBeaver provides a host of features designed for Oracle databases. This includes the ability to view and manage
@@ -190,6 +195,8 @@ Beyond regular SQL operations, DBeaver provides a range of Oracle-specific capab
 | Security            | Oracle Permissions                                                                         |
 |                     | Oracle Profiles                                                                            |
 |                     | Oracle Roles                                                                               |
+|                     | Changing Password <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                                                        |
+| User Management     | Create/Clone Users <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                                                       |
 | Data Organization   | [Oracle Partitions](How-to-work-with-database-Partitions#creating-partitions-in-oracle) |
 | Database Management | Oracle Dependencies                                                                        |
 | Performance Tuning  | Oracle Performance Reports                                                                 |

@@ -51,7 +51,7 @@ The Enterprise Edition provides specialized tools and features that cater to the
     - **Reverse engineering (ERD)**: Provides capabilities for reverse engineering databases into entity-relationship
       diagrams. [Learn more](ER-Diagrams).
     - **Forward engineering**:
-        - **Metadata editor**: Enables the management and editing of database metadata.
+        - **Metadata editor**: Enables the management and editing of database metadata. [Learn more](Database-Object-Editor).
         - **Edit mode for ER-Diagrams**: Offers functionalities for editing entity-relationship diagrams to aid in
           database design. [Learn more](Edit-mode).
     - **Administrative tools**:

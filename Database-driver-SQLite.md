@@ -14,6 +14,7 @@
   - [SQLite driver properties](#sqlite-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering SQLite with DBeaver](#powering-sqlite-with-dbeaver)
   - [SQLite database objects](#sqlite-database-objects)
 <!-- END doctoc -->
@@ -184,6 +185,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering SQLite with DBeaver
 

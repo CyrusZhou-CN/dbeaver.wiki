@@ -9,6 +9,7 @@
 - [Db2 driver properties](#db2-driver-properties)
 - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
 - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Db2 with DBeaver](#powering-db2-with-dbeaver)
   - [Db2 database objects](#db2-database-objects)
   - [Db2 features in DBeaver](#db2-features-in-dbeaver)
@@ -133,6 +134,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering Db2 with DBeaver
 

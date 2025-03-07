@@ -9,6 +9,7 @@
   - [ClickHouse driver properties](#clickhouse-driver-properties)
   - [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering ClickHouse with DBeaver](#powering-clickhouse-with-dbeaver)
   - [ClickHouse database objects](#clickhouse-database-objects)
   - [ClickHouse features in DBeaver](#clickhouse-features-in-dbeaver)
@@ -108,6 +109,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering ClickHouse with DBeaver
 

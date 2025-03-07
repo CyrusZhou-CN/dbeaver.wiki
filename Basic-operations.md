@@ -72,11 +72,11 @@ object.
 The Object Editor presents a structured environment where you can access different aspects of your database
 objects through specialized tabs:
 
-| Tab                | Description                                                                                  | Reference Article                         |
-|--------------------|----------------------------------------------------------------------------------------------|-------------------------------------------|
-| **Properties**     | Displays the properties of the database object and its sub-entities.                         | [Properties Editor](Properties-Editor) |
-| **Data**           | Opens the Data Editor for tables and views, facilitating data management.                    | [Data Editor](Data-Editor)             |
-| **ER Diagram**     | Shows Entity-Relationship Diagrams for tables and schemas, visualizing object relationships. | [ER Diagrams](ER-Diagrams)             |
+| Tab             | Description                                                                                  | Reference Article                         |
+|-----------------|----------------------------------------------------------------------------------------------|-------------------------------------------|
+| **Properties**  | Displays the properties of the database object and its sub-entities.                         | [Properties Editor](Properties-Editor) |
+| **Data**        | Opens the Data Editor for tables and views, facilitating data management.                    | [Data Editor](Data-Editor)             |
+| **Diagram**     | Shows Entity-Relationship Diagrams for tables and schemas, visualizing object relationships. | [Diagrams](ER-Diagrams)                |
 
 ### Basic operations
 

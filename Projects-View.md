@@ -31,7 +31,7 @@ Projects in the system are displayed in a tree format and all have the same high
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Connections** | Repeat the content of the Database Navigator view for this project. Perform the same actions over the objects of the databases as in the Database Navigator. |
 | **Bookmarks**   | Contains [bookmarks](Bookmarks) – shortcuts to database objects.                                                                                          |
-| **Diagrams**    | Contains [ER diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                                   |
+| **Diagrams**    | Contains [Diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                                      |
 | **Scripts**     | Contains [scripts](SQL-Editor) that you can drag-and-drop here from other folders.                                                                        |
 
 ### Toolbar and View Menu

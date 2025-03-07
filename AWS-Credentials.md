@@ -9,6 +9,7 @@
   - [AWS Profiles](#aws-profiles)
   - [SSO](#sso)
 - [AWS Secrets Manager](#aws-secrets-manager)
+    - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 <!-- END doctoc -->
 
 **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
@@ -103,4 +104,9 @@ Remember, you'll need to fill in the **Password** field.
 
 To use this feature, check the **Use AWS Secrets Manager** box and then fill in the **Secret Name** field.
 
-**Note**: Make sure that the secret in the same region as the database.
+> **Note**: Make sure that the secret in the same region as the database.
+
+#### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup
+instructions, see [Secret Providers](Secret-Providers).

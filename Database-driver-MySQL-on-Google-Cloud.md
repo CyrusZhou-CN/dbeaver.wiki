@@ -11,6 +11,7 @@
   - [Driver properties](#driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Google Cloud MySQL with DBeaver](#powering-google-cloud-mysql-with-dbeaver)
   - [Google Cloud MySQL database objects](#google-cloud-mysql-database-objects)
 - [MySQL additional features in DBeaver](#mysql-additional-features-in-dbeaver)
@@ -139,6 +140,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering Google Cloud MySQL with DBeaver
 

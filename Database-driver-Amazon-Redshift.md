@@ -10,6 +10,7 @@
   - [Redshift driver properties](#redshift-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Redshift with DBeaver](#powering-redshift-with-dbeaver)
   - [Redshift database objects](#redshift-database-objects)
   - [Redshift additional features in DBeaver](#redshift-additional-features-in-dbeaver)
@@ -81,15 +82,16 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
 ![](images/database/redshift/redshift-connection-second-page.png)
 
-| Field                                           | Description                                                                                                                                                                |
-|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Show template databases**                     | Displays template databases. This option is available when **Show all databases** is checked.                                                                              |
-| **Show databases not available for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                             |
-| **Show databases statistics**                   | Displays statistics for databases.                                                                                                                                         |
-| **Read all data types**                         | Reads all data types from the server (including arrays).                                                                                                                   |
-| **Read table keys with columns**                | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance. |
-| **Show `$$` quote as**                          | Displays `$$` quotes as code blocks or strings.                                                                                                                            |
-| **Show `$tagName$` quote as**                   | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                     |
+| Field                                           | Description                                                                                                                                                                        |
+|-------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Show template databases**                     | Displays template databases. This option is available when **Show all databases** is checked.                                                                                      |
+| **Show databases not available for connection** | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                                     |
+| **Show databases statistics**                   | Displays statistics for databases.                                                                                                                                                 |
+| **Read all data types**                         | Reads all data types from the server (including arrays).                                                                                                                           |
+| **Read table keys with columns**                | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance.         |
+| **Replace legacy timezone**                     | Replaces legacy timezone settings. Enable only if you need to connect with legacy timezones like **Europe/Kyiv** or **Asia/Calcutta**. Only these two timezones are affected.      |
+| **Show `$$` quote as**                          | Displays `$$` quotes as code blocks or strings.                                                                                                                                    |
+| **Show `$tagName$` quote as**                   | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                             |
 
 #### Connection details
 
@@ -145,6 +147,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering Redshift with DBeaver
 

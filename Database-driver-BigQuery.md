@@ -8,6 +8,7 @@
   - [BigQuery connection settings](#bigquery-connection-settings)
     - [Connection details](#connection-details)
   - [Secure connection configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering BigQuery with DBeaver](#powering-bigquery-with-dbeaver)
   - [BigQuery database objects](#bigquery-database-objects)
   - [BigQuery additional features in DBeaver](#bigquery-additional-features-in-dbeaver)
@@ -90,6 +91,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering BigQuery with DBeaver
 

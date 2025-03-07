@@ -10,6 +10,7 @@
   - [Connection details](#connection-details)
 - [Timestream driver properties](#timestream-driver-properties)
 - [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Timestream with DBeaver](#powering-timestream-with-dbeaver)
   - [Timestream database objects](#timestream-database-objects)
   - [Timestream features in DBeaver](#timestream-features-in-dbeaver)
@@ -105,6 +106,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering Timestream with DBeaver
 

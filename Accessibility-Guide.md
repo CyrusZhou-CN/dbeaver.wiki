@@ -17,7 +17,7 @@ DBeaver offers you the ability to use most of its features with a keyboard and s
   - [Object Properties](#object-properties)
   - [SQL Editor](#sql-editor)
   - [Result Set](#result-set)
-  - [ER Diagrams](#er-diagrams)
+  - [Diagrams](#diagrams)
 <!-- END doctoc -->
 
 ### General
@@ -108,8 +108,8 @@ If you need to work with columns using the keyboard, you can select an entire co
 
 [See Result Set shortcuts](Shortcuts#result-set)
 
-#### ER Diagrams
+#### Diagrams
 
-[**ER Diagrams**](ER-Diagrams) are fully accessible with the keyboard and the NVDA screen reader. You can move inside the table, move or resize it, and listen to the screen reader pronounce the table name and column names inside that table.
+[**Diagrams**](ER-Diagrams) are fully accessible with the keyboard and the NVDA screen reader. You can move inside the table, move or resize it, and listen to the screen reader pronounce the table name and column names inside that table.
 
-[Learn more about ER Diagram shortcuts](ER-Diagrams#bindings)
+[Learn more about Diagram shortcuts](ER-Diagrams#bindings)

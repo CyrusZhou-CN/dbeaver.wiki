@@ -38,7 +38,7 @@
 
 You can compare two schema/database structures and generate a report in the following formats:
 - DDL script (series of create/alter/drop statements)
-- Diff diagram (sort of ER diagram)
+- Diff diagram (sort of [Diagram](ER-Diagrams))
 - Liquibase changelog
 - Liquibase change report (JSON, YAML, or plaintext)
 

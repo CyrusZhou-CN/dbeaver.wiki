@@ -4,6 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Master password](#master-password)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Changing database password](#changing-database-password)
 - [Password protection for Projects](#password-protection-for-projects)
   - [Master password for all your Projects](#master-password-for-all-your-projects)
@@ -31,6 +32,11 @@ using a secure storage system. This feature ensures that each user's credentials
 Master Password, tying the encryption specifically to their local environment. 
 
 > For more details, refer to the [Managing Master Password](Managing-Master-Password) article.
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions,
+see [Secret Providers](Secret-Providers).
 
 ### Changing database password
 

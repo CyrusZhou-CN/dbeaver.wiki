@@ -71,9 +71,7 @@ This approach allows access to additional or driver-specific SSL options that ma
 
 DBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
 
-To add a certificate, place the file in the `{DBeaverData}/secure/custom-certs` folder. DBeaver
-will detect and import it on startup. For more details on `DBeaverData` location,
-see [Workspace location](Workspace-Location)
+To add a certificate, place the file in the `{DBeaverData}/secure/custom` or in `{DBeaverData}/secure/custom-certs` folder. DBeaver will detect and import it on startup. For more details on `DBeaverData` location, see [Workspace location](Workspace-Location)
 
 > **Note**: Only certificates are imported, not private keys.
 

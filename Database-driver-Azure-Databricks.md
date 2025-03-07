@@ -8,6 +8,7 @@
   - [Connection details](#connection-details)
   - [Databricks driver properties](#databricks-driver-properties)
   - [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Databricks with DBeaver](#powering-databricks-with-dbeaver)
   - [Databricks database objects](#databricks-database-objects)
 - [Databricks features in DBeaver](#databricks-features-in-dbeaver)
@@ -95,6 +96,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering Databricks with DBeaver
 

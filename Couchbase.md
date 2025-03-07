@@ -12,6 +12,7 @@
   - [Connection details](#connection-details)
   - [Couchbase driver properties](#couchbase-driver-properties)
   - [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Couchbase with DBeaver](#powering-couchbase-with-dbeaver)
   - [Couchbase database objects](#couchbase-database-objects)
   - [Couchbase features in DBeaver](#couchbase-features-in-dbeaver)
@@ -129,6 +130,10 @@ refer to these articles:
 
 > **Note**: For SSL configuration, the required properties are set within the
 > DBeaver [Driver settings](#couchbase-driver-properties).
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Powering Couchbase with DBeaver
 

@@ -8,7 +8,7 @@ For information on how to change the view layout, please see the [Application Wi
 
 The title of the **Project Explorer** includes the name of the project: Project – [Project name]. **General** is a project that initially exists in the system by default.
 
-The **Project Explorer** displays the content of a project with metadata. The content includes: [**Bookmarks**](Bookmarks), [**ER Diagrams**](ER-Diagrams), and [**Scripts**](Script-Management). The metadata appears in columns which you can hide or show.
+The **Project Explorer** displays the content of a project with metadata. The content includes: [**Bookmarks**](Bookmarks), [**Diagrams**](ER-Diagrams), and [**Scripts**](Script-Management). The metadata appears in columns which you can hide or show.
 
 The **Project Explorer** view provides a toolbar that contains the following buttons:
 

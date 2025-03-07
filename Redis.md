@@ -9,6 +9,7 @@
   - [Redis connection settings](#redis-connection-settings)
     - [Connection details](#connection-details)
     - [Secure Connection Configurations](#secure-connection-configurations)
+    - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Redis features in DBeaver](#redis-features-in-dbeaver)
   - [Browsing keys](#browsing-keys)
   - [Executing commands](#executing-commands)
@@ -112,6 +113,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+##### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### Redis features in DBeaver
 

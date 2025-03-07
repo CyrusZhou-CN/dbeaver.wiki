@@ -10,6 +10,7 @@
     - [Connection details](#connection-details)
 - [Google Spanner driver properties](#google-spanner-driver-properties)
 - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Google Spanner with DBeaver](#powering-google-spanner-with-dbeaver)
   - [Google Spanner database objects](#google-spanner-database-objects)
   - [Google Spanner additional features in DBeaver](#google-spanner-additional-features-in-dbeaver)
@@ -103,6 +104,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering Google Spanner with DBeaver
 

@@ -25,7 +25,7 @@
 
 ### Overview
 
-When you open the **ER diagrams** tab of the [Database Object Editor](Database-Object-Editor), you can visually
+When you open the **Diagrams** tab of the [Database Object Editor](Database-Object-Editor), you can visually
 explore, analyze, and customize your database structure. The interface includes:
 
 - **Diagrams editor**: View and rearrange entities and their relationships.
@@ -83,7 +83,7 @@ To see changes made by others to the database schema, you might need to refresh 
 
 ### Diagram Notations and Routing types
 
-DBeaver offers a variety of notations and routing types for ER Diagrams, allowing you to customize database
+DBeaver offers a variety of notations and routing types for Diagrams, allowing you to customize database
 structure representations to suit your needs.
 
 #### Notations
@@ -123,13 +123,13 @@ structure representations to suit your needs.
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 #### Setting Notation and Routing type
 
-To set notation or routing type in an ER Diagram:
+To set notation or routing type in an Diagram:
 
-1. Right-click on an empty space within the ER Diagram area.
+1. Right-click on an empty space within the Diagram area.
 2. From the context menu, hover over **Notation** or **Routing** for the respective settings.
 3. Select your preferred option from the submenu.
 
-Alternatively, adjust these settings through the ER Diagram toolbar:
+Alternatively, adjust these settings through the Diagram toolbar:
 
 1. Click the **Settings** button ![](images/ug/Configure-columns-visibility-icon.png).
 2. In the **Advanced** section, find the **Notation type** or **Routing type** dropdown menu.

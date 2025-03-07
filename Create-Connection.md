@@ -13,6 +13,7 @@
   - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
 - [Advanced Settings](#advanced-settings)
   - [Network Settings](#network-settings)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Connection Details](#connection-details)
   - [Additional options](#additional-options)
 - [Driver Properties](#driver-properties)
@@ -125,13 +126,19 @@ connection. Here's what you can configure:
 
 #### Network Settings
 
-| Setting               | Description                                                                                                         |
-|-----------------------|---------------------------------------------------------------------------------------------------------------------|
-| **SSH Tunnel**        | Configure an [SSH tunnel](SSH-Configuration) if your database requires a secure connection.                      |
-| **SOCKS Proxy**       | [Set up a SOCKS proxy](Proxy-configuration) if you need to route the connection through a specific proxy server. |
-| **SSL Configuration** | Enable and [configure SSL](SSL-Configuration) if your connection requires encryption.                            |
-| **Kubernetes**        | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster.|
+| Setting                          | Description                                                                                                          |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| **SSH Tunnel**                   | Configure an [SSH tunnel](SSH-Configuration) if your database requires a secure connection.                       |
+| **SOCKS Proxy**                  | [Set up a SOCKS proxy](Proxy-configuration) if you need to route the connection through a specific proxy server.  |
+| **SSL Configuration**            | Enable and [configure SSL](SSL-Configuration) if your connection requires encryption.                             |
+| **Kubernetes** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster. |
+| **AWS SSM** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+#### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 #### Connection Details
 

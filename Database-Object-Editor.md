@@ -33,7 +33,7 @@ the [Projects](Projects) view:
 |----------------------------------------|----------------------------------------------------------------------------------------------|
 | [**Properties**](Properties-Editor) | Available for all objects, shows the properties of the database object and its sub-entities. |
 | [**Data**](Data-Editor)             | Appears for tables and views, represents the Data Editor.                                    |
-| [**ER Diagram**](ER-Diagrams)       | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
+| [**Diagram**](ER-Diagrams)          | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
 
 ### Database object path
 

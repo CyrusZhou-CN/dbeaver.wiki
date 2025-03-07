@@ -6,6 +6,7 @@
 - [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Differences between CosmosDB and MongoDB in DBeaver](#differences-between-cosmosdb-and-mongodb-in-dbeaver)
   - [Session Manager](#session-manager)
   - [Azure Connection](#azure-connection)
@@ -37,6 +38,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration)
 
 - [**AWS SSM**](AWS-SSM-Configuration)
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Differences between CosmosDB and MongoDB in DBeaver
 

@@ -9,6 +9,7 @@
   - [Netezza driver properties](#netezza-driver-properties)
   - [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Netezza with DBeaver](#powering-netezza-with-dbeaver)
   - [Netezza database objects](#netezza-database-objects)
   - [Netezza features in DBeaver](#netezza-features-in-dbeaver)
@@ -115,6 +116,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering Netezza with DBeaver
 

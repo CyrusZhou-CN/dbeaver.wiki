@@ -8,6 +8,7 @@
   - [PostgreSQL driver properties](#postgresql-driver-properties)
   - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering PostgreSQL with DBeaver](#powering-postgresql-with-dbeaver)
   - [PostgreSQL database objects](#postgresql-database-objects)
   - [PostgreSQL features in DBeaver](#postgresql-features-in-dbeaver)
@@ -74,6 +75,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Show databases statistics**                 | Displays statistics for databases.                                                                                                                                                                              |
 | **Read all data types**                       | Reads all data types from the server (including arrays).                                                                                                                                                        |
 | **Read table keys with columns**              | Enable reading table constraints during the column reading stage to ensure accurate recognition of keys. Note that this setting may decrease metadata loading performance.                                      |
+| **Replace legacy timezone**                   | Replaces legacy timezone settings. Enable only if you need to connect with legacy timezones like **Europe/Kyiv** or **Asia/Calcutta**. Only these two timezones are affected.                                   |
 | **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                                                                 |
 | **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                                                          |
 | **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                                                     |
@@ -131,6 +133,10 @@ refer to these articles:
 - [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ## Powering PostgreSQL with DBeaver
 

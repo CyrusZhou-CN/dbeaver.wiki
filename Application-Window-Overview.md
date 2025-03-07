@@ -19,7 +19,7 @@ The DBeaver window contains a menu bar, a toolbar, a workspace with one or more 
 By default, the menu bar contains the following menus:
 
 * The **File** menu contains menu items for creating files, folders, [projects](Projects), [database connections](Create-Connection), database projects,
-  [ER diagrams](ER-Diagrams), and Import and Export items.
+  [Diagrams](ER-Diagrams), and Import and Export items.
 * The **Edit** menu contains global commands like Cut, Copy, Paste, Delete and [Add Bookmark](Bookmarks) targeted at the active element.
 * The **Navigate** menu allows navigation through scripts and database objects.
 * The **Search** menu provides options to [search](Search) among files database objects and across data.
