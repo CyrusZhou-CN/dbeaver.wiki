@@ -154,7 +154,7 @@ To enable OS-specific encryption:
 1. Go to **Preferences -> General -> Security**.
 2. Switch from **Master password** to **Integrated security**.
 
-> For more details on configuring security, see [Managing Master Password](Managing-Master-Password).
+> For more details on configuring security, see [Security](Security).
 ### Overview of Windows Scheduler
 There are two implementations of the Windows scheduler present:
 1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
@@ -226,4 +226,4 @@ setting. This setting allows for uninterrupted task performance, preventing cont
 operation. Only enable this on machines where task execution is critical and security can be controlled.
 
 
-> **Tip**: For setup and management details, see [Managing Master Password](Managing-Master-Password).
+> **Tip**: For setup and management details, see [Automation security](Automation-Security).

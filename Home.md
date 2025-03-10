@@ -40,9 +40,6 @@ Focused on usability, DBeaver offers:
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
-  * [Managing Master password](Managing-Master-Password)
-  * [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * ### Network configuration settings 
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
@@ -86,6 +83,14 @@ Focused on usability, DBeaver offers:
     * [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver)
     * [JDBC time zones](JDBC-Time-Zones)
     * [JDBC tracing](JDBC-Tracing)
+  * ### Security in DBeaver 
+    * [Security in DBeaver PRO](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * #### Password secure storage 
+      * [Password secure storage overview](Security)
+      * [Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      * [Automation (console) security](Automation-Security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      * [Integrated security](Integrated-Security)
+    * [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 * ## Databases support
   * ### Classic 

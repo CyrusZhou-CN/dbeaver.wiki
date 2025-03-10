@@ -1,131 +1,262 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Grid vs Plain Text Views](#grid-vs-plain-text-views)
-- [Table vs Record Views](#table-vs-record-views)
-- [Rows Coloring](#rows-coloring)
-  - [Value range and gradient](#value-range-and-gradient)
-  - [Using regex](#using-regex)
-- [Coloring by Data Types](#coloring-by-data-types)
-- [Transforming Data Presentation](#transforming-data-presentation)
-- [Structuring Complex Data Types](#structuring-complex-data-types)
-- [Configuring Numeric and Time Data Formats](#configuring-numeric-and-time-data-formats)
-- [Configuring Boolean presentation](#configuring-boolean-presentation)
-  - [Text-based presentation](#text-based-presentation)
-  - [Icon-based presentation](#icon-based-presentation)
+- [Overview](#overview)
+- [Data presentation](#data-presentation)
+  - [Table and Record views](#table-and-record-views)
+  - [Hints](#hints)
+- [Formatting data](#formatting-data)
+  - [Value display formats](#value-display-formats)
+  - [Data transform](#data-transform)
+  - [Complex data types](#complex-data-types)
+  - [Customizing numeric and date formats](#customizing-numeric-and-date-formats)
+  - [Customizing boolean values](#customizing-boolean-values)
+    - [Text based mode](#text-based-mode)
+    - [Icon based mode](#icon-based-mode)
+- [Row coloring](#row-coloring)
+  - [Coloring rows by value](#coloring-rows-by-value)
+  - [Coloring rows by data types](#coloring-rows-by-data-types)
+  - [Advanced coloring options](#advanced-coloring-options)
+    - [Gradient coloring](#gradient-coloring)
+    - [Regular expression](#regular-expression)
+  - [Reset coloring](#reset-coloring)
 <!-- END doctoc -->
 
 
-## Grid vs Plain Text Views
+### Overview
 
-You can switch between two data presentations in SE version and four presentations in EE version. Pressing <kbd>CTRL+~</kbd> switches available presentations in turn.
-* To see the data in a grid view, similar to an Excel spreadsheet, click the **Grid** button (![](images/ug/Grid-button.png)) on the bottom toolbar of the editor.
-* To switch to the plain text view, click **Text** (![](images/ug/Text-button.png)) on the bottom toolbar.
-* To switch to JSON view (available in EE version only for MongoDB documents and JSON tables), click **JSON** on the toolbar.
-* To switch to XML view (available in EE version only for XML tables), click **XML** on the toolbar.
+In DBeaver you can customize how your data is displayed to suit your needs.
 
-## Table vs Record Views
+### Data presentation
 
-The table view is a standard table (Excel-like) in which columns are vertical and rows are horizontal. This view is the default one. If you click the **Record** button in the bottom toolbar of the editor (![](images/ug/Record-button.png)), or press <kbd>Tab</kbd>, or right-click a cell and then click **Layout -> Record** on the context menu, the rows and columns switch positions. The columns will appear as rows, and the rows will be hidden in one **Value** column which will show only one row of data. The column headers will shift from the top of the table to its left side:    
-![](images/ug/Record-view.png)  
-The Record view is useful if the table contains a big number of columns. To navigate from row to row of data, use the navigation buttons on the bottom toolbar of the editor: ![](images/ug/Navigation-buttons.png)
+You can switch between data presentations based on your needs.
 
-To return back to the standard table view, click the **Record** button again.
+| **Button**                                 | **View**                  | **Description**                            |
+|--------------------------------------------|---------------------------|--------------------------------------------|
+| ![Grid button](images/ug/Grid-button.png)  | **Grid**                  | Displays data in a grid, similar to Excel. |
+| ![Text button](images/ug/Text-button.png)  | **Text**                  | Shows data in plain text format.           |
+| ![XML button](images/ug/xml-button.png)    | **XML** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Shows XML data (for XML tables only).      |  
 
-## Rows Coloring
-In the data editor, you can color all rows that have the same value as a particular cell of a certain column. To do so, right-click the cell and click <kbd>View/Format</kbd> &rArr; <kbd>Set the row color for {column name = value}</kbd> on the context menu:
+> **Tip:** Use <kbd>CTRL+~</kbd> to toggle between views.
 
-![](images/ug/Color_rows.png)
+#### Table and Record views
 
-Then choose the color in the palette window that appears and click **OK**. The current row and all other rows that contain the same value change their color to the one you have selected:
-
-![](images/ug/Colored_rows.png)
-
-To remove the coloring by a particular column, right-click the cell again and click <kbd>View/Format</kbd> &rArr; <kbd>Clear color for {column name = value}</kbd> on the context menu.
-
-By choosing <kbd>View/Format</kbd> &rArr; <kbd>Row colors ...</kbd> from the context menu, you can gain more precise control of coloring conditions:
-
-![](images/ug/Row-coloring-customization.png)
-
-Here, you can define multiple conditions for single column using rich set of predefined operators, change background color and define a range between two values.
-
-Operators work as you may expect. Note that they're executed on the client-side, that means no extra queries are made in order to apply colors.
-
-### Value range and gradient
-
-Value range allows you to paint your rows with gradient that fades from first value to second value:
-
-![](images/ug/Row-coloring-gradient.png)
-
-In this example we defined a range for column `AlbumId` that fades from `#80c6ff` to `#8000ff` between values `1` and `10`.
-
-### Using regex
-
-You can use regular expressions for matching complex values. Otherwise, you can be artistic and, for example, paint rows with odd values in your favorite color:
-
-![](images/ug/Row-coloring-gradient-regex.png)
-
-_Snippet for coloring odd rows: `^\d*[13579]$`; even rows: `^\d*[02468]$`_
-
-## Coloring by Data Types
-Besides coloring rows by a value, you can color the values in the columns by data types. To do so, right-click any cell in the table and, on the context menu, click **View/Format -> Colorize Data Types**. The values in the cells will be colored in different Colors according to the current color preferences:
-
-![](images/ug/Colored-Data-Types.png)
-
-You can change the color preferences in the Preferences window by: clicking **Window -> Preferences** on the main menu. In the window of the navigation pane on the left, expand **User Interface** and then **Appearance**, and then click **Colors and Fonts**:
-
-![](images/ug/Color-Preferences.png)
-
-To remove the coloring by data types, on the context menu, click **View/Format -> Colorize Data Types** again.
-
-## Transforming Data Presentation
-For string and numeric data types, DBeaver provides tools to transform the data presentation into a number of formats, such as URL and Binary for strings and Epoch Time, Number Radix, etc. for numbers. To change the data presentation in a certain column, right-click a cell in the column. Then, on the context menu, click **View/Format -> Set {column name} format** and click the presentation type name:
-
-![](images/ug/View-as.png)
-
-The Transformer settings window opens showing the value in the chosen format. Click **OK** to apply the change:
-
-![](images/ug/Transformer-settings-window.png)
-
-The values in the column appear in the new format.  
-NOTE: For URL format, the resulting cell provides a link to the URL in a browser window. 
-
-To roll back the changes to the default format, right-click any cell in the column, and on the context menu, click **View/Format -> View as -> Default**.
-
-## Structuring Complex Data Types
-For complex data types (that themselves represent a structure), such as objects, structures and arrays, DBeaver provides a tool for breaking them into columns:
+By default, data appears in the **Table view**, where rows and columns are organized like a spreadsheet.
 
 ![](images/ug/Structurize.png)
 
-To do so, right-click a cell in the column and, on the context menu, click **View/Format -> Visualize complex columns**.
+To switch to **Record view**, which displays columns as rows and hides extra rows in a single **Value** column:
 
-## Configuring Numeric and Time Data Formats
-You can specify the exact format of Time, Timestamp, Date, and Number data used in the currently open database or globally. To specify a format, right-click any cell in the table and, on the context menu, click **View/Format -> Data formats**. The Properties window opens displaying the **Data Formats** page:
+- Select a cell and click **Record** ![Record button](images/ug/Record-button.png) on the bottom toolbar.
+- Select a cell and press <kbd>Tab</kbd>.
+- Or, right-click a cell and select **Layout -> Record**.
 
-![](images/ug/Data-format-properties.png)
+You can also transform all columns into rows. To do this, select all rows (for example, with <kbd>Cmd</kbd>+<kbd>
+A</kbd>), right-click a cell and select **Layout -> Record**.
 
-To configure only the format for the current database, select the **Datasource "[Connection name]" settings** checkbox. To configure the settings globally, to all databases that you have in DBeaver, click **Global settings**.  
-You can specify the locale for the data format in the **Locale** area. In the **Type** dropdown list, click the name of the data type and in the **Settings** table, click the required format.  
-To apply the changes and make them visible in the table, click **Apply and Close** and then refresh the window (<kbd>F5</kbd>).
+![](images/ug/Record-view.png)
 
-## Configuring Boolean presentation
+> **Tip:** You can navigate through rows using the navigation
+> buttons ![Navigation buttons](images/ug/Navigation-buttons.png) at the bottom or the arrow keys on your keyboard. For
+> more details on navigating through rows, see [Navigation](Navigation).
+
+#### Hints
+
+You can use hints to get additional context for data and understand relationships without opening additional panels.
+Hints are available for both **cells** and **column headers**:
+
+- **Column header hints** display metadata about the entire column, like key constraints or read-only status.  
+- **Cell hints** provide information about individual values, such as foreign key references or array sizes.
+
+![](images/ug/data-editor-hints.png)
+
+To toggle hints:
+
+1. Right-click any cell.
+2. Go to **Hints**.
+3. Select the specific hints you want to display.
+
+> **Tip**: You can configure where hints apply — globally, for a specific datasource, or for an individual entity. Use the
+**Configure for** menu to select the desired level.
+
+| **Cell hint**                      | **Displayed information**                                                           |
+|------------------------------------|-------------------------------------------------------------------------------------|
+| **Foreign keys** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Shows linked table information.                                                     |
+| **Table references**               | Adds a button in the cell to navigate to related table.                             |
+| **Arrays**                         | Displays the number of elements in the array.                                       |
+| **Binary data**                    | Shows the size of the binary block in bytes.                                        |
+| **Timezone**                       | Indicates the timezone for date or time values.                                     |
+| **SRID**                           | Displays the Spatial Reference System Identifier for geometric or geographic data.  |
+
+| **Column hint**      | **Displayed information**                                                                                                                               |
+|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Keys information** | Displays information about imported and exported keys in column headers.                                                                                |
+| **Column status**    | Highlights read-only columns in column headers. For more details on table status indicators, see [Data Editor](Data-Editor#Table-status-indicators). |  
+
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+For foreign key hints, you can customize what is displayed. Right-click a cell with primary key, go to **Hints ->
+Dictionary title for {column name} referenced row ...**, where you can:
+- Select specific columns to show in the hint.
+- Set a custom expression for descriptions.
+- Define a delimiter to separate values.
+<!-- PRO versions: [LE, EE, UE, TE] end -->
+
+> **Note:** Hints perform additional queries to display detailed information. For databases where minimizing
+> resource usage is important, you can disable metadata reading. For more details,
+> see [Disabling metadata queries](Data-Editor#disabling-metadata-queries).
+
+### Formatting data
+
+You can transform how data is presented in DBeaver.
+
+#### Value display formats
+
+| **Format**            | **Description**                                                                                       |
+|-----------------------|-------------------------------------------------------------------------------------------------------|
+| **Display (default)** | Shows data with standard formatting applied for clarity.                                              |
+| **Editable**          | Displays data in a plain, editable text format, useful for quick changes.                             |
+| **Database native**   | Presents data as it appears in the database without additional formatting, reflecting the raw values. |
+
+To switch between these formats:
+
+1. Right-click a cell.
+2. Go to **View/Formats -> Value display format**.
+3. Select format.
+
+#### Data transform
+
+1. Right-click a cell and choose **View/Format -> Set {column name} transform**.
+2. Select a format (e.g., URL, Binary, Numeric, Geometry) and click **OK**.
+3. The settings window opens where you can adjust additional options based on the data type:  
+
+    | **Format**   | **Description**                              | **Settings**                                                                                         |
+    |--------------|----------------------------------------------|------------------------------------------------------------------------------------------------------|
+    | **URL**      | Displays the value as a clickable URL.       | - **URL pattern**: Set a URL template using `${value}` as a placeholder.                             |
+    | **Numeric**  | Converts a string value into a numeric type. | - **Type**: Choose a numeric type.                                                                   |
+    |              |                                              | - **Lenient**: Ignore conversion errors and display the original value instead of showing an error.  |
+    | **Binary**   | Displays the value as binary data.           | - **Binary format**: Choose a format.                                                                |
+    |              |                                              | - **Character encoding**: Set encoding.                                                              |
+    | **Geometry** | Shows data as spatial geometry.              | - **SRID**: Set the spatial reference system ID.                                                     |
+    |              |                                              | - **Invert coordinates**: Switch the order of coordinates.                                           |
+    |              |                                              | - **MySQL-compatible format**: Enable compatibility with MySQL geometry.                             |
+
+4. To reset the format to default, right-click any cell and select **View/Format -> Set {column name} transform -> Default**.
+
+> **Tip:** To format multiple columns at once, open the **Transforms** window:  
+> 1. Right-click any cell and select **View/Format -> Columns transforms...**.  
+> 2. In the window that opens, adjust the formatting settings for multiple columns at the same time.
+
+#### Complex data types
+
+For structured data (like objects, structures or arrays), you can expand them into columns.
+
+- Right-click a cell and choose **View/Format -> Show complex columns structure**.
+
+![](images/ug/Structurize.png)
+
+#### Customizing numeric and date formats
+
+You can specify how numeric and time-based data is formatted globally or for a specific database:
+
+1. Right-click a cell, then select **View/Format -> Data formats**.
+2. In the Properties window, adjust settings:
+    - To apply changes to the current database, check **Datasource "[Connection name]" settings**.
+    - To apply globally, choose **Global settings**.
+
+> For more details, see [Managing data formats](Managing-Data-Formats).
+
+#### Customizing boolean values
+
+You can choose between text-based or icon-based presentations for boolean values.
+
+Go to **Window -> Preferences -> User Interface -> Miscellaneous**.
+
+To toggle between **text-based** and **icon-based** modes, select the desired **Display mode**.
+
+##### Text based mode
+
+You can customize the following options:
+
+1. Update labels under the **Label** column or use presets.
+2. Align text to the left, center, or right.
+3. Change colors using the **Color** column or reset to the theme’s default.
+4. Adjust the font style (normal, **bold**, or _italic_).
 
 ![](images/ug/Data-boolean-presentation-preferences.png)
 
-You can choose between two presentation modes<sup>1</sup>:
- - Text-based
- - Icon-based
+##### Icon based mode
 
-### Text-based presentation
-This is the most customizable mode. You can:
-1. Change **labels** under <kbd>Label</kbd> column.<br>
-Otherwise, you can use presets available in <kbd>Drop-down Menu</kbd><sup>2</sup>
-2. Change **alignment** of value inside grid cell.<sup>3</sup><br>
-Following variants are available: **left**, **center**, and **right**
-3. Change **color** of value using color picker under <kbd>Color</kbd> column<sup>4</sup>.<br>
-You can reset color to match current theme's contrast color in <kbd>Drop-down Menu</kbd><sup>2</sup> &rArr; <kbd>Colors</kbd> &rArr; <kbd>Use theme default color</kbd> 
-4. Change font **style** in <kbd>Drop-down Menu</kbd><sup>2</sup> &rArr; <kbd>Styles</kbd>.<br> 
-Following variants are available: normal, **bold**, and _italic_
+In this mode, you can only adjust alignment.
 
-### Icon-based presentation
-This presentation only supports alignment changing.
+### Row coloring
+
+#### Coloring rows by value
+
+You can highlight rows with the same value in a specific column:
+
+1. Right-click a cell, then select **View/Format -> Set row color for {column name = value}**.
+2. Choose a color in the palette window and exit the window.
+
+![](images/ug/Colored_rows.png)
+
+#### Coloring rows by data types
+
+You can color values based on their data type.
+
+1. To enable or disable data tyoe colorizing, right-click any cell, select **View/Format**, and check or uncheck 
+   **Colorize Data Types**.
+2. To customize colors for each data type, go to **Window -> Preferences -> User Interface -> Appearance -> Colors and
+   Fonts**.
+
+> **Note**: Primary key and foreign key columns aren’t colorized.
+
+#### Advanced coloring options
+
+For advanced options, choose **View/Format -> Row colors...**. In this window you can set multiple conditions, define
+ranges, or even use regular expressions.
+
+![](images/ug/Row-coloring-customization.png)
+
+| Section                               | Description                                                                                                                                                          |
+|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Fields list (left panel)**          | A large list that shows all the available fields (e.g., `id`, `city`, `name`, etc.) that you can customize.                                                          |
+| **Configuration panel (right panel)** | The area where you configure settings for the selected field. It contains:                                                                                           |
+| **Settings (top-right field)**        | Displays current rules or conditions applied to the selected column. Use the buttons on the right to:                                                                |
+|                                       | - **Add** a new condition ![Add Row Button](images/ug/Add-new-row-button.png).                                                                                       |
+|                                       | - **Delete** an existing condition ![Delete Row Button](images/ug/Delete-connection-type-button.png).                                                                |
+| **Range/gradient**                    | Enables gradient coloring for a value range.                                                                                                                         |
+| **Apply colors to this column only**  | Restricts the color rule to the selected column.                                                                                                                     |
+| **Operator**                          | Defines the comparison operator for conditions. Options include: `=`, `<>`, `>`, `>=`, `<`, `<=`, `ILIKE`, `LIKE`, `NOT LIKE`, and `REGEX`.                          |
+| **Value(s)**                          | Sets the value or range for the condition. To define a range, enable the **Range/Gradient** checkbox and specify the minimum and maximum values (e.g., `1` to `10`). |
+| **Background**                        | Allows you to choose colors for the cell/s background.                                                                                                               |
+| **Foreground**                        | Sets the text color inside the cells.                                                                                                                                |
+
+##### Gradient coloring
+
+You can use gradients to highlight data within a range. For example, you can highlight `Id` values from `1` to `10` with
+a gradient transitioning.
+
+1. Right-click on the cell and go to **View/Format -> Row colors...**.
+2. Select the column containing `Id`.
+3. In the **Values** section, set the range (e.g., from `1` to `10`).
+4. Choose a **Background** color for the start and end of the range.
+5. Use **Foreground** to set the text color inside the cells, if needed.
+6. Press **OK** to save your settings.
+
+##### Regular expression  
+
+You can use regular expressions to highlight specific rows.  
+
+1. Right-click on the cell and go to **View/Format -> Row colors...**.
+2. Set the **Operator** to **REGEX**.  
+3. In the **Value** field, enter the desired regular expression.
+4. Choose a **Background** color.
+5. Use **Foreground** to set the text color inside the cells, if needed.
+6. Press **OK** to save your settings.
+
+#### Reset coloring
+
+If you want to remove a specific highlight:
+
+- Right-click the cell again and select **View/Format -> Clear color for {column name = value}**.
+- Or right-click the cell again and select **View/Format -> Reset all row coloring**.

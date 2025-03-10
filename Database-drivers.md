@@ -153,33 +153,33 @@ settings for performance optimization or to correct structural issues.
 
 ##### Main parameters
 
-| Parameter                                  | Description                                                                                        |
-|--------------------------------------------|----------------------------------------------------------------------------------------------------|
-| **Driver supports indexes**                | Indicates if the driver can utilize table indexes.                                                 |
-| **Driver supports stored code**            | Supports stored database objects like procedures, functions, and packages.                         |
-| **Driver supports references**             | Allows the driver to handle table references such as foreign keys.                                 |
-| **Driver supports SELECT count(*) clause** | Supports the use of the `SELECT count(*)` SQL clause.                                              |
-| **Driver supports views**                  | Enables the driver to manage table views.                                                          |
-| **Split procedures and functions**         | Displays procedures and functions in separate folders in the UI.                                   |
-| **Script delimiter**                       | Character or string used to separate SQL statements in scripts.                                    |
-| **Script delimiter redefiner**             | SQL clause that changes the script delimiter during execution.                                     |
-| **Use script delimiter after query**       | Retains the delimiter after each SQL query within scripts.                                         |
-| **Use script delimiter after SQL block**   | Maintains the delimiter after SQL blocks like `BEGIN/END`.                                         |
-| **String escape character**                | Character used to escape special characters in SQL strings.                                        |
-| **Meta model type**                        | Defines the metadata model type, either standard or indexed.                                       |
-| **All Objects Pattern**                    | SQL pattern to match all metadata objects.                                                         |
-| **Omit catalog(s)**                        | Skips catalog (database) information in metadata operations.                                       |
-| **Omit single catalog**                    | Hides catalog in the UI if only one exists on the server.                                          |
-| **Omit schema(s)**                         | Omits reading schema information from metadata.                                                    |
-| **Omit single schema**                     | Hides schema in the UI if only one exists.                                                         |
-| **Use schema filters**                     | Applies JDBC schema filters for databases not supporting catalogs, or filters schemas client-side. |
-| **Omit type cache**                        | Avoids using the driver's internal cache for data types.                                           |
-| **Shutdown parameter**                     | Parameter for shutting down the database through URL.                                              |
-| **Create database parameter**              | URL parameter used to create a new database.                                                       |
-| **Driver supports multiple results**       | Supports multiple result sets per query.                                                           |
-| **Driver supports result set limit**       | Allows setting limits on the number of rows in a result set.                                       |
-| **Driver supports structure cache**        | Uses cache for database structure such as columns and keys.                                        |
-| **Driver supports TRUNCATE operation**     | Enables use of the `TRUNCATE` command, faster than using `DELETE`.                                 |
+| Parameter                                      | Description                                                                                      |
+|------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| **Driver supports indexes**                    | Indicates if the driver can utilize table indexes.                                               |
+| **Driver supports stored code**                | Supports stored database objects like procedures, functions, and packages.                       |
+| **Driver supports references**                 | Allows the driver to handle table references such as foreign keys.                               |
+| **Driver supports SELECT count(&#42;) clause** | Supports the use of the SELECT count(&#42;) SQL clause.                                          |
+| **Driver supports views**                      | Enables the driver to manage table views.                                                        |
+| **Split procedures and functions**             | Displays procedures and functions in separate folders in the UI.                                 |
+| **Script delimiter**                           | Character or string used to separate SQL statements in scripts.                                  |
+| **Script delimiter redefiner**                 | SQL clause that changes the script delimiter during execution.                                   |
+| **Use script delimiter after query**           | Retains the delimiter after each SQL query within scripts.                                       |
+| **Use script delimiter after SQL block**       | Maintains the delimiter after SQL blocks like `BEGIN/END`.                                       |
+| **String escape character**                    | Character used to escape special characters in SQL strings.                                      |
+| **Meta model type**                            | Defines the metadata model type, either standard or indexed.                                     |
+| **All Objects Pattern**                        | SQL pattern to match all metadata objects.                                                       |
+| **Omit catalog(s)**                            | Skips catalog (database) information in metadata operations.                                     |
+| **Omit single catalog**                        | Hides catalog in the UI if only one exists on the server.                                        |
+| **Omit schema(s)**                             | Omits reading schema information from metadata.                                                  |
+| **Omit single schema**                         | Hides schema in the UI if only one exists.                                                       |
+| **Use schema filters**                         | Applies JDBC schema filters for databases not supporting catalogs, or filters schemas client-side. |
+| **Omit type cache**                            | Avoids using the driver's internal cache for data types.                                         |
+| **Shutdown parameter**                         | Parameter for shutting down the database through URL.                                            |
+| **Create database parameter**                  | URL parameter used to create a new database.                                                     |
+| **Driver supports multiple results**           | Supports multiple result sets per query.                                                         |
+| **Driver supports result set limit**           | Allows setting limits on the number of rows in a result set.                                     |
+| **Driver supports structure cache**            | Uses cache for database structure such as columns and keys.                                      |
+| **Driver supports TRUNCATE operation**         | Enables use of the `TRUNCATE` command, faster than using `DELETE`.                               |
 
 ##### Queries
 

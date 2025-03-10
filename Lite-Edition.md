@@ -151,6 +151,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **PrestoSQL**                                                                        |                                -                                |
 | **Raima**                                                                            |               Not available in Community Edition                |
 | [**Redshift**](Database-driver-Amazon-Redshift)                                   |                                ✓                                |
+| [**Redshift Serverless**](Database-driver-Amazon-Redshift)                        |                                ✓                                |
 | **RisingWave**                                                                       |                                -                                |
 | **SAP ASE jConnect**                                                                 |                                -                                |
 | [**SQL Server**](Database-driver-Microsoft-SQL-Server)                            |                                ✓                                |

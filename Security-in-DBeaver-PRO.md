@@ -71,7 +71,7 @@ provider (for instance, OS X Keystore Integration or Windows integration provide
 
 You can specify a password for any project to protect all the project's configurations.
 
-[Learn more about project password](Project-security#project-password)
+[Learn more about project password](Project-security#project-password-management)
 
 ### Secure authentication
 

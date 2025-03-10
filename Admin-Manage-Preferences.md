@@ -112,6 +112,8 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  qm.logDirectory | string  | [workspace directory](Workspace-Location)           | string value                                                       | Folder location for saving logs.          
  qm.historyDays  | integer | `90`           | integer value                                                      | Number of days for storing logs.          
 
+> For more details on Query Manager, see [our article](Query-Manager).
+
 ### Database Navigator settings
 
  Name                                  | Type    | Default Value   | Allowed Values                                                                                                                       | Description                                                    

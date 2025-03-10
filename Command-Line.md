@@ -81,7 +81,7 @@ at the beginning of the file, with each parameter on its own line.
 ##### VM arguments
 
 You can pass any advanced Java parameters supported by your local JVM.
-Parameters supported by HotSpot JVM (17): `https://docs.oracle.com/en/java/javase/17/docs/specs/man/java.html`
+Parameters supported by HotSpot JVM (21): `https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html`
 
 Parameters supported by all JVMs:
 

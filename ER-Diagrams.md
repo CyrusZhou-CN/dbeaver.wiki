@@ -3,6 +3,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Selection of Elements in Diagrams](#selection-of-elements-in-diagrams)
+- [Generate SQL](#generate-sql)
 - [Structure Adjustment](#structure-adjustment)
 - [View Adjustment](#view-adjustment)
 - [Refresh](#refresh)
@@ -43,7 +44,19 @@ You can use one of the two tools to select elements in diagrams:
 * Select – supports both, single and multi-select modes. To select a single element (table, connection, entity inside a table) in a diagram, just click that element. To select multiple elements, similar to using the Marquee tool, click outside the first element and draw until all elements you need are in focus:  
 
   ![](images/ug/ERD-Select-tool.png)
-  
+
+### Generate SQL
+
+Diagrams in DBeaver support generating SQL for various commands, including `SELECT`, `INSERT`, `UPDATE`,
+`DELETE`, `MERGE`, `JOIN`, and some database-specific commands such as `INSERT ON CONFLICT`, `UPDATE FROM`, and
+`DELETE USING`.
+
+> **Tip**: `INSERT ON CONFLICT`, `UPDATE FROM`, and `DELETE USING` are specific to PostgreSQL.
+
+
+- Right-click the selected tables and choose **Generate SQL** to create the query automatically.
+- To generate a **JOIN** statement, [select multiple tables](#selection-of-elements-in-diagrams) in the diagram. 
+
 ### Structure Adjustment
 NOTE: All changes to existing database schemas cannot be saved and are intended for exploration purposes only.  
 You can do the following structural changes in the diagrams.

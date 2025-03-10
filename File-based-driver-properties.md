@@ -48,11 +48,14 @@ and processed.
 
 ### XLSX driver properties
 
-| Property     | Description                              | Default value |
-|--------------|------------------------------------------|---------------|
-| `header`     | Indicates if the file has a header.      | `true`        |
-| `sampleRows` | Number of rows to extract metadata from. | `5`           |
-| `wildcard`   | Wildcard for file names.                 | `**.{xlsx}`   |
+| Property         | Description                                                                                                                        | Default value       |
+|------------------|------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| `header`         | Indicates if the file has a header.                                                                                                | `true`              |
+| `sampleRows`     | Number of rows to extract metadata from.                                                                                           | `5`                 |
+| `wildcard`       | Wildcard for file names.                                                                                                           | `**.{xlsx}`         |
+| `schemaNameMode` | Defines how the schema name is formed:                                                                                             | `RELATIVE_DIR_PATH` |
+|                  | - `RELATIVE_DIR_PATH`: Uses the concatenated relative path of the directory, and the table name is `$file_name + _ + $sheet_name`. |                     |
+|                  | - `RELATIVE_FILE_PATH`: Uses the relative file path to generate the schema name. Each sheet in the file becomes a table.           |                     |
 
 ### JSON driver properties
 

@@ -10,8 +10,8 @@
 
 Before proceeding with building DBeaver, ensure that your system meets the following prerequisites:
 
-* **JDK 17 or higher**: DBeaver currently uses [OpenJDK 17](https://adoptium.net/) as the default Java Development Kit.
-   Make sure you have JDK 17 or a newer version installed.
+* **JDK 21 or higher**: DBeaver currently uses [OpenJDK 21](https://adoptium.net/) as the default Java Development Kit.
+   Make sure you have JDK 21 or a newer version installed.
 
 > **Important:** OpenJDK is an open-source version of Java. This means you do not need to purchase a separate Java
 license to use DBeaver.
