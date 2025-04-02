@@ -157,6 +157,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **CUBRID**                                                                           |                                ✓                                |                -                 |
 | **Cache**                                                                            |                                -                                |                -                 |
 | [**ClickHouse**](Clickhouse)                                                      |                                -                                |                -                 |
+| **CloudberryDB**                                                                     |                                -                                |                -                 |
 | [**ClickHouse (Legacy)**](Clickhouse)                                             |                                ✓                                |                -                 |
 | [**CloudSQL - MySQL**](Database-driver-MySQL-on-Google-Cloud)                     |               Not available in Community Edition                |                ✓                 |
 | [**CloudSQL - PostgreSQL**](Database-driver-PostgreSQL-on-Google-Cloud)           |               Not available in Community Edition                |                ✓                 |

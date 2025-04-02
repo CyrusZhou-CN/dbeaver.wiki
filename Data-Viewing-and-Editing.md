@@ -141,6 +141,9 @@ opens a configuration window where you can set the specific copying behavior for
 quoting options, and more, ensuring the copied data meets the requirements of different use cases and target
 applications.
 
+> **Tip**: Admin can disable the ability to copy data using the registry or configuration file. For details, 
+> see [Admin preference restrictions](Admin-Preference-Restrictions#registry-and-configuration-file-parameters).
+
 #### Basic paste
 
 To paste copied content, press <kbd>Ctrl+V</kbd> when focusing on a cell. DBeaver intelligently handles the

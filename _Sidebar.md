@@ -8,6 +8,7 @@
   - [How to import license](How-to-Import-License)
   - [Application window overview](Application-Window-Overview)
   - [Basic operations in DBeaver](Basic-operations)
+  - [FAQ](FAQ)
 
 - Views
   - [Database Navigator](Database-Navigator)
@@ -33,7 +34,6 @@
     - [Working with XML and JSON](Working-with-XML-and-JSON)
     - [Managing Data Formats](Managing-Data-Formats)
     - [Virtual column expressions](Virtual-column-expressions)
-    - [Backup and restore](Backup-Restore)
   - [Data Transfer](Data-transfer)
     - [Data Export](Data-export)
     - [Data Import](Data-import)
@@ -42,6 +42,7 @@
     - [Database Structure Diagrams](Database-Structure-Diagrams)
     - [Custom Diagrams](Custom-Diagrams)
     - [Edit mode](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Backup and restore](Backup-Restore)
 - [SQL Editor](SQL-Editor)
   - [Toolbar Customization](Toolbar-Customization)
   - [SQL Templates](SQL-Templates)

@@ -30,6 +30,7 @@ Focused on usability, DBeaver offers:
   * [How to import license](How-to-Import-License)
   * [Application window overview](Application-Window-Overview)
   * [Basic operations](Basic-operations)
+  * [FAQ](FAQ)
 
 * ## Configure connection 
   * [Guide to creating database connections](Create-Connection)
