@@ -146,7 +146,7 @@ If you want to improve performance and save money in databases where you pay for
 metadata queries in the Data Editor. This means the editor would not automatically ask for information about tables and 
 columns.
 
-To enable, navigate to **Window -> Properties -> Connections -> Metadata** and check the option **Do not read tables
+To enable, navigate to **Window -> Preferences -> Connections -> Metadata** and check the option **Do not read tables
 information in SQL and data editors**.
 
 - **Benefits**:

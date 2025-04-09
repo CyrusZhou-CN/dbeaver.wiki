@@ -142,6 +142,7 @@ Focused on usability, DBeaver offers:
       * [Firestore](Database-driver-Firestore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Snowflake](Snowflake)
+      * [Snowflake authentication](Authentication-Snowflake)
   * ### Embedded 
     * [SQLite](Database-driver-SQLite)
   * ### File drivers 

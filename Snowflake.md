@@ -1,97 +1,149 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Connecting to the Snowflake database.](#connecting-to-the-snowflake-database.)
-- [Authentication](#authentication)
-  - [Database](#database)
-  - [Private key](#private-key)
-  - [SSO Browser](#sso-browser)
-  - [DBeaver Profile](#dbeaver-profile)
-- [Metadata](#metadata)
+- [Overview](#overview)
+- [Snowflake specialty](#snowflake-specialty)
+- [Setting Up](#setting-up)
+  - [Snowflake connection settings](#snowflake-connection-settings)
+  - [Connection details](#connection-details)
+  - [Secure Connection Configurations](#secure-connection-configurations)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Powering Snowflake](#powering-snowflake)
+  - [Snowflake database objects](#snowflake-database-objects)
+  - [Snowflake features](#snowflake-features)
 <!-- END doctoc -->
 
 
-You can read more about the Snowflake database in the Snowflake [documentation](https://docs.snowflake.com/).
+> **Important**: If your Snowflake connection stopped working after updating to version `25.0`, check the driver version.  
+> If it’s `3.13.30` or older, please [update it](FAQ#how-to-update-driver-version) to the latest stable release manually.
 
-## Connecting to the Snowflake database.
+### Overview
 
-There are several ways to configure a database connection.
+This guide provides instructions on how to set up and use Snowflake with DBeaver.
 
-![](images/database/snowflake/connection-page.png)
+Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
+selecting the `Snowflake` option to connect to the Snowflake database. If you have not yet created a
+connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
 
-Connection parameters
+![](images/database/snowflake/snowflake-drivers.png)
 
-| Parameter   | Description                                                                                                                                       | Example                                       |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| Host        | Server host name                                                                                                                                  | https://account.region.snowflakecomputing.com |
-| Post number | Server listener port                                                                                                                              | `443` (default)                               |
-| Database*   | Database name                                                                                                                                     | `SNOWFLAKE_SAMPLE_DATA`                       |
-| Warehouse*  | Cluster of compute resources in Snowflake. Warehouses are required for queries, as well as all DML operations, including loading data into tables | `SNOWFLAKE`                                   |
-| Schema*     | Schema name                                                                                                                                       | `SAMPLE_DATA`                                 |
+### Snowflake specialty
 
-*Click on the "Test Connection" button to load the warehouse/database/schema list from the server.
+Snowflake is a cloud-native data platform designed for fast, scalable analytics on large datasets. Its architecture
+separates storage and compute, so you can scale each independently. Snowflake handles structured and semi-structured
+data, supports concurrent workloads, and automatically manages performance, availability, and maintenance. Snowflake
+stores data in a compressed columnar format and runs queries using MPP (massively parallel processing) for high
+performance.
 
-## Authentication
+> For details, see the [Snowflake documentation](https://docs.snowflake.com/).
 
-### Database
+### Setting Up
 
-| Parameter     | Description                                                                     | Example                              |
-|---------------|---------------------------------------------------------------------------------|--------------------------------------|
-| Username      | Database user name                                                              | ADMIN                                |
-| Password      | Database user password                                                          | *****                                |
-| Save password | Saves the user/password information in the local DBeaver configuration |
-| Role          | Role for connection                                                             | `SYS`                                |
-| Authenticator | Authenticator parameter/option                                                  | https://<okta_account_name>.okta.com |
+This section provides an overview of DBeaver's settings for establishing a direct connection and the
+configuration of secure connections using SSH, proxies, AWS SSM and Kubernetes.
 
-<!-- PRO versions: [LE, EE, UE] start -->
+#### Snowflake connection settings
 
-### Private key
+In this subsection, we will outline the settings for establishing a direct connection to a Snowflake database using DBeaver.
+Correctly configuring your connection ensures seamless interaction between DBeaver and your Snowflake database.
 
-| Parameter     | Description                                                            | Example                             |
-|---------------|------------------------------------------------------------------------|-------------------------------------|
-| Username      | Database user name                                                     | ADMIN                               |
-| Private key   | Path to encrypted or unencrypted private key                           | C:/Users/admin/Downloads/rsa_key.p8 |
-| Key Password  | Private key password                                                   | *****                               |
-| Save password | Saves the user/password information in the local DBeaver configuration |
-| Role          | Role for connection                                                    | `SYS`                               |
+The page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
-### SSO Browser
+![](images/database/snowflake/snowflake-connection-main.png)
 
-Connection with the help of an external browser will be used.
+| Field         | Description                                                                  |
+|---------------|------------------------------------------------------------------------------|
+| **Host**      | Enter the Snowflake account URL (e.g., `abcde12345.snowflakecomputing.com`). |
+| **Port**      | Use port `443` for HTTPS connections.                                        |
+| **Database**  | Enter the name of the database you want to connect to.                       |
+| **Warehouse** | Enter the name of the virtual warehouse to use for query execution.          |
+| **Schema**    | Enter the name of the schema that contains your tables and views.            |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>       - [Native Database Authentication](Authentication-Snowflake#database-native-authentication)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br>  - [Private key](Authentication-Snowflake#private-key-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br>  - [SSO (Browser)](Authentication-Snowflake#sso-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).|  
+| **Connection Details**    | Provide [additional connection details](#connection-details) if necessary. |
+| **Driver Name**           | This field will be autofilled based on your selected driver type. |                    
 
-| Parameter | Description         | Example |
-|-----------|---------------------|---------|
-| Username  | Database user name  | ADMIN   |
-| Role      | Role for connection | SYS     |
+> **Tip**: Click the **Test Connection** button to load the list of available warehouses/schemas from the server.
 
-<!-- PRO versions: [LE, EE, UE] end -->
+#### Connection details
 
-### DBeaver Profile
+The **Connection Details** section in DBeaver allows you to customize your experience while working with Snowflake database. This includes
+options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
+operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
-You can use preconfigured connection profile here.
+- [Connection Details Configuration](Create-Connection#connection-details)
+- [Database Navigator](Database-Navigator)
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
+- [Filters Settings Guide](Configure-Filters)
+- [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
+- [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-## Metadata
+#### Secure Connection Configurations
 
-DBeaver provides an opportunity to view and manipulate such types of metadata:
+DBeaver supports secure connections to your Snowflake database. Guidance on configuring such connections, specifically
+**SSH**, **Proxy**, **Kubernetes**, and **AWS SSM** connections, can be found in various referenced articles. For a
+comprehensive understanding, please refer to these articles:
+
+- [**SSH Configuration**](SSH-Configuration)
+
+- [**Proxy Configuration**](Proxy-configuration)
+
+- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+#### Secure Storage with Secret Providers  
+
+DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+
+### Powering Snowflake
+
+DBeaver provides a host of features designed for Snowflake databases. This includes the ability to view and manage
+databases, along with numerous unique capabilities aimed at optimizing database operations.
+
+#### Snowflake database objects
+
+DBeaver lets you view and manipulate a wide range of Snowflake database objects. DBeaver has extensive support for
+various Snowflake metadata types, allowing you to interact with a wide variety of database objects, such as:
 
 - Databases
-- Schemas
-- Data types
-- Tables
-- Views
-- Procedures and functions
-- Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - Schemas
+    - Tables
+      - Columns
+      - Primary Keys
+      - Unique Keys
+      - Foreign Keys
+      - References
+    - Views
+    - Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Procedures
+    - Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - Data types
+
+#### Snowflake features
+
+DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for Snowflake.
+Beyond regular SQL operations, DBeaver provides a range of Snowflake-specific capabilities, such as:
+
+| Category         | Feature                                              |
+|------------------|------------------------------------------------------|
+| Task management  | Automate workflows with **Tasks** and **Streams**.   |
+| Access control   | Role-based Access Control (RBAC).                    |
+| Authentication   | Support for **SSO** and **key pair authentication**. |
+
+Additional features compatible with Snowflake, but not exclusive to it:
+
+| Category           | Feature                              |
+|--------------------|--------------------------------------|
+| Data Transfer      | [Data Import](Data-import).       |
+|                    | [Data Export](Data-export).       |
+| Data Visualization | [ERD Guide](ER-Diagrams).         |
 
 > **Tip:** You can improve the performance in Snowflake by disabling metadata queries. For more information,
 > see [Disabling Metadata Queries](Data-Editor#disabling-metadata-queries).
 
 ![](images/database/snowflake/metadata-types.png)
-
-Table statistics are also available only in PRO DBeaver versions. As well as expanded metadata about tables and schemes.
-
-![](images/database/snowflake/schema-metadata.png)
