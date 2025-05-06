@@ -27,7 +27,7 @@ You can edit JSON data directly in the cell. For more complex or large JSON data
 
 ![](images/ug/JSON_editor.png)
 
-> **Tip:** Use **Auto Format** to adjust spacing and indentation for better readability. Shortcut: <kbd>
+> **Tip**: Use **Auto Format** to adjust spacing and indentation for better readability. Shortcut: <kbd>
 > Ctrl+Shift+F</kbd>.
 
 #### Editing XML data
@@ -44,7 +44,7 @@ saving, and switching formats.
 
 ![](images/ug/XML-in-Value-panel.png)
 
-> **Note:** The Value panel isn't available when working in the **XML** tab.
+> **Note**: The Value panel isn't available when working in the **XML** tab.
 
 > For more details, see [Panels](Panels#value-viewer).
 

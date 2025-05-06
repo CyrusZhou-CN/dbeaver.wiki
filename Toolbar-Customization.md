@@ -12,7 +12,7 @@ DBeaver offers highly customizable toolbars to enhance your workflow:
 1. **Top toolbar**: This toolbar is the primary control panel located at the top of the DBeaver interface. It provides
    quick access to various database actions, transactions, and utilities.
 
-![](images/ug/app-toolbar.png)
+    ![](images/ug/app-toolbar.png)
 
 2. **SQL Editor toolbar**: Specifically designed for SQL editing, this toolbar appears when you are working within the
    SQL editor. It provides functionalities for executing SQL queries, navigating through your code, and other
@@ -44,7 +44,7 @@ specific needs. Below is a table summarizing the sections available for customiz
 | **Launch**                   | Execute, debug, and profile code.                                                                                                               |
 | **Debug**                    | Manage debug sessions and control execution.                                                                                                    |
 | **Git**                      | Perform Git-related activities.                                                                                                                 |
-| **Search**                   | Enable quick search functionalities in code. Further reading is available in our [Search](Search) article.                                   |
+| **Search**                   | Enable quick search functionalities in code. Further reading is available in our [Search](Search-Tool) article.                                   |
 | **Version Control (Team)**   | Manage and synchronize with version control system. Learn more in our article about [Project Team Work](Project-team-work).                  |
 | **Working Set Manipulation** | Manage working sets for organization.                                                                                                           |
 | **Editor Navigation**        | Navigate through editor locations.                                                                                                              |

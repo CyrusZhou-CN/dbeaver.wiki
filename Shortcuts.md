@@ -36,23 +36,23 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 
 ### Connection
 
-| Shortcut for Windows/Linux      | Shortcut for macOS | Action                                                                       |
-|---------------------------------|--------------------|------------------------------------------------------------------------------|
-| F4                              | F4                 | Open object editor                                                           |
-| Ctrl+Shift+N                    | Ctrl+Shift+N       | Open **Connect to a database** window                                        |
-| Ctrl+Shift+D                    | ⌃⇧D                | Open database meta-object                                                    |
-| Ctrl+Alt+Enter                  | ⌃⌥↩                | Open a new SQL console. No script file will be created.                      |
-| Ctrl+]                          | ⌃]                 | Create a new SQL script([***](#cur_connection))                              |
-| F3                              | F3                 | Open existing SQL script ([***](#cur_connection))                            |
-| Ctrl+Enter                      | ⌘↩                 | Open most recent SQL script([***](#cur_connection)) for an active connection |
-| Ctrl+Alt+Shift+K                | ⌃4                 | Commit changes in current session                                            |
-| Alt+`                           | ⌃V                 | Shows context menu with database tools                                       |
-| Ctrl+Alt+Shift+U                | ⌃⌥⇧U               | Generates UUID/GUID and inserts into an active text editor or data editor    |
-| Ctrl+Alt+Shift+B                | ⌃⌥⇧B               | Open database dashboard                                                      |
-| Ctrl+Alt+Shift+R                | ⌃8                 | Rollback changes in current session                                          |
-| Ctrl+0                          | ⌃0                 | Select active schema for current database                                    |
-| Ctrl+9                          | ⌃9                 | Select connection for current editor                                         |
-| Alt+Shift+Down/Up               | Alt+⌥+Down/Up      | Switch vertical tabs                                                         |
+| Shortcut for Windows/Linux      | Shortcut for macOS | Action                                                                    |
+|---------------------------------|--------------------|---------------------------------------------------------------------------|
+| F4                              | F4                 | Open object editor                                                        |
+| Ctrl+Shift+N                    | Ctrl+Shift+N       | Open **Connect to a database** window                                     |
+| Ctrl+Shift+D                    | ⌃⇧D                | Open database meta-object                                                 |
+| Ctrl+Alt+Enter                  | ⌃⌥↩                | Open a new SQL console. No script file will be created.                   |
+| Ctrl+]                          | ⌃]                 | Create a new SQL script                                                   |
+| F3                              | F3                 | Open existing SQL script                                                  |
+| Ctrl+Enter                      | ⌘↩                 | Open most recent SQL script for an active connection                      |
+| Ctrl+Alt+Shift+K                | ⌃4                 | Commit changes in current session                                         |
+| Alt+`                           | ⌃V                 | Shows context menu with database tools                                    |
+| Ctrl+Alt+Shift+U                | ⌃⌥⇧U               | Generates UUID/GUID and inserts into an active text editor or data editor |
+| Ctrl+Alt+Shift+B                | ⌃⌥⇧B               | Open database dashboard                                                   |
+| Ctrl+Alt+Shift+R                | ⌃8                 | Rollback changes in current session                                       |
+| Ctrl+0                          | ⌃0                 | Select active schema for current database                                 |
+| Ctrl+9                          | ⌃9                 | Select connection for current editor                                      |
+| Alt+Shift+Down/Up               | Alt+⌥+Down/Up      | Switch vertical tabs                                                      |
 
 ### Result Set
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                   |
@@ -186,9 +186,9 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 ### SQL Editor
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                  |
 |----------------------------|--------------------|---------------------------------------------------------|
-| Alt+X                      | ⌥X                 | Execute SQL script([**](#cur_script))                   |
+| Alt+X                      | ⌥X                 | Execute SQL script                                      |
 | Alt+N                      | ⌥N                 | Execute SQL script natively                             |
-| Ctrl+Enter                 | ⌘↩                 | Execute SQL statement([*](#cur_query))                  |
+| Ctrl+Enter                 | ⌘↩                 | Execute SQL statement                                   |
 | Ctrl+                      | ⌃                  | Execute SQL statement in a new tab                      |
 | Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs    |
 | Ctrl+/                     | ⌃/                 | Add or remove single line comment                       |

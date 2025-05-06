@@ -30,11 +30,12 @@ To activate the AI assistance in DBeaver, configure the API token:
 2. Ensure the **Enable smart completion** option is activated.
 
     > This option is enabled by default in the PRO versions. For users of the Community edition, [install the AI extension](#install-ai-assistant-in-community-edition).
+
 3. In the **API token** field, input your AI secret key.
 
 4. Save the changes.
 
-    ![](images/ai/ai_smart_assistance_5.png)
+   ![](images/ai/ai_smart_assistance_5.png)
 
    > For more info on configuration settings, see [AI assistant settings](AI-Assistance-settings).
 
@@ -64,9 +65,9 @@ At this point, [AI smart completion](AI-smart-completion) will be available in t
 
 - [**AI smart completion**](AI-smart-completion). Type plain-language queries, and AI converts them into SQL.
 
-- [**AI Chat**](AI-chat). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> Chat naturally with AI to get your queries.
+- [**AI Chat**](AI-chat). ![](images/commercial.png) Chat naturally with AI to get your queries.
 
-- [**AI command**](AI-command). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> Use AI command directly in the SQL Editor. Type commands like
+- [**AI command**](AI-command). ![](images/commercial.png) Use AI command directly in the SQL Editor. Type commands like
   `@ai show films in which Grace Mostel starred`, and AI wll generate the SQL for you.
 
 > **Best practices for prompt formulation**:
@@ -90,7 +91,7 @@ data privacy are as follows:
 - **User Consent**: On the first use of AI completion for a specific connection, DBeaver will prompt for your
   confirmation to send metadata. This confirmation is mandatory to use the feature.
 
-    ![](images/ai/ai_smart_assistance_9.png)
+   ![](images/ai/ai_smart_assistance_9.png)
 
 - **Log Transparency**: The entire request can be logged for your review. To enable this, navigate to **Preferences**
   and check the **Write GPT queries to debug log** option.
@@ -98,9 +99,9 @@ data privacy are as follows:
   scope using the **Scope** field.
 - **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its
   own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended
-  to review their terms before using. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  to review their terms before using. ![](images/commercial.png)
 - **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific
-  data [privacy measures](https://www.gemini.com/legal/privacy-policy). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  data [privacy measures](https://www.gemini.com/legal/privacy-policy). ![](images/commercial.png)
 
 ### Disable AI assistance  
 

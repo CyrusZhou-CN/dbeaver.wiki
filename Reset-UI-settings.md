@@ -10,12 +10,14 @@
 ### Reset settings
 
 You might want to reset settings in the following cases:
+
 - Shortcuts suddenly stop working
 - Theme colors are messed up
 - Broken or invalid localization
 - Other UI elements aren't shown anymore
 
 This can happen due to the following reasons:
+
 - After multiple version upgrades
 - After switching between newer and older versions
 - After an incorrect shutdown
@@ -37,23 +39,25 @@ If you cannot launch DBeaver, you can reset the workspace manually.
 > **Be careful**: only delete any other files if you know what you're doing, and follow the steps below. 
 
 To do so, do the following:
-1. - On **Windows**, open Explorer and navigate to `%APPDATA%\DBeaverData\workspace6\.metadata\.plugins`
-   - On **macOS**, open Finder and navigate to `~/Library/DBeaverData/workspace6/.metadata/.plugins`
-   - On **Linux**, open file explorer and navigate to `$XDG_DATA_HOME/DBeaverData/workspace6/.metadata/.plugins`
-1. First, you can try deleting the file `workbench.xmi` located in the `org.eclipse.e4.workbench` directory
-1. If it didn't help, try deleting all files in the `.plugins` directory or that directory itself
+
+- On **Windows**, open Explorer and navigate to `%APPDATA%\DBeaverData\workspace6\.metadata\.plugins`
+- On **macOS**, open Finder and navigate to `~/Library/DBeaverData/workspace6/.metadata/.plugins`
+- On **Linux**, open file explorer and navigate to `$XDG_DATA_HOME/DBeaverData/workspace6/.metadata/.plugins`
+
+You can try deleting the file `workbench.xmi` located in the `org.eclipse.e4.workbench` directory.
+If it didn't help, try deleting all files in the `.plugins` directory or that directory itself.
 
 ### Clear History
 
 You can clean up the workspace by deleting redundant files that accumulate as you use DBeaver.
 
-1) Navigate to **Help -> Clear History...** action.
+1. Navigate to **Help -> Clear History...** action.
 
-2) Choose one or more options provided below:
+2. Choose one or more options provided below.
 
-| Name                                | Description                                                                                      |
-|-------------------------------------|--------------------------------------------------------------------------------------------------|
-| Task run history                    | Contains information about previously run tasks along with logs collected during their execution |
-| Query log history <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Contains information about previously run (user and meta) SQL queries                            |
+    | Name                                | Description                                                                                      |
+    |-------------------------------------|--------------------------------------------------------------------------------------------------|
+    | Task run history                    | Contains information about previously run tasks along with logs collected during their execution |
+    | Query log history ![](images/commercial.png) | Contains information about previously run (user and meta) SQL queries                            |
 
-3) Click the **Apply and Restart** button to continue.
+3. Click the **Apply and Restart** button to continue.

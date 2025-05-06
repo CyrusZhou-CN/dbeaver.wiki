@@ -101,12 +101,14 @@ To use the Multiple results feature in the SQL Editor, follow these steps:
 1. **Add Toolbar Item**: Add the **Toggle execution result orientation** ![](images/ug/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar.
 
     **Alternatively**:
+
     - Right-click in the SQL Editor window and navigate to **Execute** -> **Toggle execution result orientation**.
     - Navigate to **SQL Editor** -> **Toggle execution result orientation**.
 
 2. **Toggle**: Click the toolbar item to activate multiple query results view.
 
 3. **View results**:
+
     - To view multiple results in a single tab, execute queries using the **Execute SQL Script** button ![](images/ug/execute-button.png).
     - You can collapse some result sets according to your preference by clicking the arrow button ![](images/ug/toggle-button.png).
 
@@ -194,7 +196,7 @@ icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hov
 - **Error list**: Moving the mouse over an error in the list will highlight it directly in the query.
 - **Error types**: The SQL Editor detects and displays server issues, semantic errors, and spelling mistakes.
 
-> **Note:** Semantic errors are displayed only when the **Enable semantic analysis** setting is activated and the
+> **Note**: Semantic errors are displayed only when the **Enable semantic analysis** setting is activated and the
 > database in use is relational. For more information,
 > see [Query analysis settings](SQL-Code-Editor#query-analysis-settings).
 

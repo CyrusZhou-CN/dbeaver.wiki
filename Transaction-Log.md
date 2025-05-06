@@ -5,6 +5,7 @@ The Transaction Log shows all transactions (queries of ‘transaction’ type su
 ![](images/ug/Transaction-Log.png)
 
 The Transaction Log window shows transactions that are:
+
 * In progress or pending - shown without any special color
 * Successfully committed – in green: ![](images/ug/Transaction-status-green.png)
 * Rolled back – in orange or red: ![](images/ug/Transaction-status-red.png)

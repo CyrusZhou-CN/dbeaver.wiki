@@ -21,79 +21,75 @@
 
 DBeaver allows you to export query results or tables. This guide explains the export process using `CSV` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats). 
 
-> **Note:** Each format may have [specific configuration settings](#export-parameters) that can be
+> **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 
 ### Steps to export data
 
 1. Select the table or tables you want to export. In the context menu, choose **Export Data**.  
 
-   ![](images/dt/dt-export_menu.png)   
+    ![](images/dt/dt-export_menu.png)   
 
-   > **Note:** you can also export data from custom SQL query results. To do that, choose **Export data** in the results
-   > context menu.
+    > **Note**: you can also export data from custom SQL query results. To do that, choose **Export data** in the results
+    > context menu.
 
-2. In the window that appears, choose `CSV` and click **Next**.
+2. In the window that appears, choose `CSV` and click **Next**.  
 
-   ![](images/dt/dt-export-format.png)
+    ![](images/dt/dt-export-format.png)
 
 3. Set your data extraction options (how the data will be read from the tables). This may affect the extraction's
    performance. And set the export format option. They are specific to the data format you chose in step 2:
 
-   ![](images/dt/dt-options-extract.png)
+    ![](images/dt/dt-options-extract.png)
 
-   | Setting name               | Description                                                                                                                                |
-   |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
-   | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
-   | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
-   | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
-   | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
-   | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
+    | Setting name               | Description                                                                                                                                |
+    |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
+    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
+    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
+    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
+    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
+    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
 
-   > **Tip:** The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
-   the number of threads to match the number of cores in your computer for optimal performance.
+    > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
+    the number of threads to match the number of cores in your computer for optimal performance.
    
 4. Configure the format settings.
 
-   At this stage, you configure the format settings for the output file. These settings determine how the data will
-   be presented and encoded in the exported file. For more details on exporter settings,
-   see [Export parameters](#export-parameters).
+    At this stage, you configure the format settings for the output file. These settings determine how the data will
+    be presented and encoded in the exported file. For more details on exporter settings,
+    see [Export parameters](#export-parameters).
 
-   ![](images/dt/dt-format-settings.png)
+    ![](images/dt/dt-format-settings.png)
 
-   | Setting name             | Description                                                                                                                                                                                                                                                             |
-   |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
-   | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
-   | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
-   | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
-   | **Configure columns**    | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
+    | Setting name             | Description                                                                                                                                                                                                                                                             |
+    |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
+    | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
+    | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
+    | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
+    | **Configure columns**    | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
 
-   > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
-   > format selected for export.
+    > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
+    > format selected for export.
 
 5. Set options for output files or clipboards.
 
-   ![](images/dt/dt-options-output.png)
+    ![](images/dt/dt-options-output.png)
 
-<!-- PRO versions: [UE, TE] start -->
-
-> **Tip**: You can export files to a remote file system via [Cloud Storage](Cloud-Storage) using the **Browser
-remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively
-> available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
-
-<!-- PRO versions: [UE, TE] end -->
+    > **Tip**: You can export files to a remote file system via [Cloud Storage](Cloud-Storage) using the **Browser
+    > remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively
+    > available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
 
 6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
 
-   ![](images/dt/dt-export-final.png)
+    ![](images/dt/dt-export-final.png)
 
 7. Press finish. See extraction progress. You can keep working with your database during the export process as the
    extraction will be performed in the background.
 
-   ![](images/dt/dt_message-success.png)
+    ![](images/dt/dt_message-success.png)
 
 ### Export parameters
 

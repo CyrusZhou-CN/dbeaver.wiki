@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -44,7 +44,7 @@ To enable a Project password:
 2. In the Project Security page, click the **Set password** button to initiate password setting. You will be prompted to
    enter and confirm the password.
 
-   ![Set Project Password](images/ug/project-security-preferences.png)
+    ![Set Project Password](images/ug/project-security-preferences.png)
 
 3. After setting the password, be sure to click on **Apply** or **Apply and Close** to save the changes.
 

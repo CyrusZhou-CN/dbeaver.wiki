@@ -1,40 +1,81 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Filter by object type](#filter-by-object-type)
+- [Filter by connection status](#filter-by-connection-status)
+- [Filter using the context menu](#filter-using-the-context-menu)
+- [Filter multiple objects at once](#filter-multiple-objects-at-once)
+<!-- END doctoc -->
 
-In the [Database Navigator](Database-Navigator) and [Database Object Editor](Database-Object-Editor) you can filter database objects to include or exclude some of them from the view. You can filter connections, schemas, tables, views, and procedures. A dots sign `(...)` next to the node`s name indicates that a filter is applied to its sub-nodes:
-![](images/ug/Filtered-object.png)
 
-There are several ways in which you can filter objects.
-One of the ways is to filter objects by the names of tables and views using the filter field above the tree of objects:
+### Overview
 
-![](images/ug/DB-Nav-filter.png)
+In the [Database Navigator](Database-Navigator) and [Database Object Editor](Database-Object-Editor), you can
+filter database objects to simplify the tree view. Filters apply to connections, schemas, tables, views, and other objects.
 
-To filter objects by name, type the object name in the field. The tree dynamically updates to show connections/containers/tables/views with that name. To reset the filter, click the Clear icon  (![](images/ug/Clear-filter-icon.png)) on the right end of the field.
+> A dots icon `(...)` next to a node name means that a filter is active on its subnodes.
+> 
+> ![](images/ug/Filtered-object.png)
 
-You can select the types of filtering objects in the drop-down list on the right. And also use the filter only for active connections.
+#### Filter by object type
+
+Use the dropdown next to the filter mode button ![](images/ug/filter-mode-button.png) to choose what types of objects to
+filter in the navigator tree:
+
+| Icon                                                   | Filter option                       | Description                                                     |
+|--------------------------------------------------------|-------------------------------------|-----------------------------------------------------------------|
+| ![](images/ug/filter-connections-button.png)           | **Filter connections**              | Filters connection nodes in the navigator tree.                 |
+| ![](images/ug/filter-catalogs-and-schemas-button.png)  | **Filter catalogs and schemas**     | Filters catalogs and schemas.                                   |
+| ![](images/ug/filter-tables-procedures-button.png)     | **Filter tables, procedures, etc.** | Filters leaf-level objects like tables, views, procedures, etc. |
 
 ![](images/ug/DB-filter-object-types.png)
 
-For multiple filtering use special symbols in the filter field - pipe ("|"), comma (","), or space between object names. You can also use an asterisk symbol to replace the part of the name.
+Start typing in the field to filter by name within the selected object type.  
+Results update instantly.
+
+You can use:
+
+- Exact names — for example, `order`
+- Wildcards (`*`) — for example, `user*`
+- Multiple values separated by `|`, `,`, or space — for example, `user*, order report|log`
 
 ![](images/ug/DB-multiple-filter.png)
 
-Another way to filter objects is to use the **Filter** item on the context menu of a single object. To filter objects using the **Filter** menu, right-click the object, then click **Filter** on the context menu, and then click one of the items on the submenu:
+> **Tip**: When filtering catalogs/schemas or tables/procedures, only expanded parts of the tree are included. Collapse
+> unused sections to improve performance.
 
-Filter submenu item|Description
--------------------|-----------
-**Hide ‘[object name]’**|Hides the current object while displaying the other ones
-**Show only ‘[object name]’**|Shows the current object while hiding the other ones
-**Toggle filter**|Inverts the filtering – shows hidden objects and vice versa
-**Clear filter**|Removes the filtering to display all objects
-**Configure [objects] filter**|Appears only to the folder or parent nodes of database objects - like ‘Tables’, ‘Indexes’, etc. Allows the creation of a complex filter with multiple filtering criteria, see [Configure Filters](Configure-Filters).
+### Filter by connection status
 
-The third way of filtering is to use the **Filter** item on the context menu on several objects:
-1. Select several objects of the same type using Ctrl or Shift keys.
-2. Right-click the selection, then click **Filter**, and then choose one of the options on the submenu:
+Use the toolbar in the **Database Navigator** to control which connections are shown:
 
-Filter submenu item|Description
--------------------|-----------
-**Hide N objects**|Hides the selected objects while displaying the rest
-**Show only selected objects**|Shows the selected objects while hiding the rest
+| Icon                                           | Filter option            | Description                                  |
+|------------------------------------------------|--------------------------|----------------------------------------------|
+| ![](images/ug/show-all-connections-button.png) | **Show all connections** | Displays all saved connections.              |
+| ![](images/ug/show-connected-only-button.png)  | **Show connected only**  | Displays only currently active connections.  |
 
-To reset such filters, right-click the parent (folder) node displaying the dots sign `(...)`, and then click **Filter -> Clear filter**.
+You can switch between these modes by clicking the icon.
+
+### Filter using the context menu
+
+Right-click any object and use the **Filter** submenu:
+
+| Filter option                    | Description                                                                                                                           |
+|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| **Hide `[object name]`**         | Hides this object, shows all others.                                                                                                  |
+| **Show only `[object name]`**    | Shows only this object, hides others.                                                                                                 |
+| **Toggle filter**                | Inverts the current filter (hides visible, shows hidden).                                                                             |
+| **Clear filter**                 | Removes the filter entirely.                                                                                                          |
+| **Configure `[objects]` filter** | Available on folders like **Tables** or **Indexes**. Opens advanced filtering options. See [Configure Filters](Configure-Filters). |
+
+### Filter multiple objects at once
+
+1. Select several objects of the same type (use <kbd>Ctrl</kbd> or <kbd>Shift</kbd>).
+2. Right-click -> **Filter** -> Choose an option:
+
+| Filter option                  | Description                                  |
+|--------------------------------|----------------------------------------------|
+| **Hide N objects**             | Hides selected objects.                      |
+| **Show only selected objects** | Shows only selected objects, hides the rest. |
+
+To reset this filter, right-click the parent folder (with `(...)`), then click **Filter -> Clear filter**.

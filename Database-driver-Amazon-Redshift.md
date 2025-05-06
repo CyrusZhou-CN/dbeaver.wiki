@@ -75,7 +75,7 @@ configuration of secure connections using SSH, SSL, Proxies, Kubernetes, and the
 In this subsection, we will outline the settings for establishing a direct connection to a Redshift database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Redshift database.
 
-1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
+1. The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
 ![](images/database/redshift/redshift-connection-main.png)
 
@@ -88,12 +88,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Database**              | Enter the name of the Redshift database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Port**                  | Enter the port number for your Redshift database. The default Redshift port is `5439`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br> - [PostgreSQL PgPass](Authentication-PostgreSQL-Pgpass)<br> - [AWS Redshift IAM](AWS-Credentials)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br> - [DBeaver Profile Authentication](Authentication-DBeaver-profile)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br>  - [PostgreSQL Kerberos](Kerberos-Authentication)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br> - [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).   |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br> - [PostgreSQL PgPass](Authentication-PostgreSQL-Pgpass)<br> - [AWS Redshift IAM](AWS-Credentials)  ![](images/commercial.png)<br> - [DBeaver Profile Authentication](Authentication-DBeaver-profile)  ![](images/commercial.png)<br>  - [PostgreSQL Kerberos](Kerberos-Authentication)  ![](images/commercial.png)<br> - [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI)  ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).   |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Driver Settings**       | If there are any [specific driver settings](#redshift-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-2) The second page of the connection settings offers additional options that allow you to customize your further
+2. The second page of the connection settings offers additional options that allow you to customize your further
    connection to the Redshift database.
 
 ![](images/database/redshift/redshift-connection-second-page.png)
@@ -160,9 +160,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 ### Secure Storage with Secret Providers  
 
@@ -190,15 +190,15 @@ various Redshift metadata types, allowing you to interact with a wide variety of
         - Functions
         - Data types
         - Aggregate functions
-    - Users <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Groups <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Roles <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Users ![](images/commercial.png)
+    - Groups ![](images/commercial.png)
+    - Roles ![](images/commercial.png)
 - Administer
   - Jobs
   - Session Manager
-- Datashares <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - Objects <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - Consumers <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Datashares ![](images/commercial.png)
+  - Objects ![](images/commercial.png)
+  - Consumers ![](images/commercial.png)
 
 ### Redshift additional features in DBeaver
 
@@ -211,5 +211,5 @@ DBeaver provides additional features compatible with Redshift, but not exclusive
 | Data Visualization | [ERD Guide](ER-Diagrams)                                                  |
 |                    | [Query Execution plan](Query-Execution-Plan)                              |
 | Session Management | [Session Manager](Session-Manager-Guide)                                  | 
-| Schema Management  | [Schema Compare](Schema-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                        |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> |
+| Schema Management  | [Schema Compare](Schema-compare) ![](images/commercial.png)                        |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png) |

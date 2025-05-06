@@ -14,7 +14,7 @@
 Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data
 between tables in the same or to different databases.
 
-> **Note:** The data transfer operation runs in the background, allowing you to continue working with your database
+> **Note**: The data transfer operation runs in the background, allowing you to continue working with your database
 > during the export or import process. However, try to avoid changing data in the tables that have been selected for
 > export or import until the process is complete.
 
@@ -23,8 +23,8 @@ between tables in the same or to different databases.
 | **Export**                           | **Import**               |
 |--------------------------------------|--------------------------|
 | `Database` (table-to-table transfer) | `CSV`                    |
-| `CSV`                                | `XLSX` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> |
-| `DbUnit`                             | `XML` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  |
+| `CSV`                                | `XLSX` ![](images/commercial.png) |
+| `DbUnit`                             | `XML` ![](images/commercial.png)  |
 | `HTML`                               | `Table`                  |
 | `JSON`                               |                          |
 | `Markdown`                           |                          |
@@ -32,8 +32,8 @@ between tables in the same or to different databases.
 | `Source code`                        |                          |
 | `TXT`                                |                          |
 | `XML`                                |                          |
-| `Parquet` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>          |                          |
-| `XLSX` <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>             |                          |
+| `Parquet` ![](images/commercial.png)          |                          |
+| `XLSX` ![](images/commercial.png)             |                          |
 
 ### Export data
 

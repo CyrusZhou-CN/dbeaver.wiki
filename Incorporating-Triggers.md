@@ -26,7 +26,7 @@ triggers can vary based on the database system in use, so always refer to the sp
 
 #### Function
 
-1) To create a trigger, start by creating a function. Here are three ways you can do it:
+1. To create a trigger, start by creating a function. Here are three ways you can do it:
 
 - Open the **[Properties editor](Properties-Editor)** of the database and navigate to the **Functions**
    tab of the corresponding database.
@@ -37,7 +37,7 @@ triggers can vary based on the database system in use, so always refer to the sp
 - Additionally, to create a new function, you can utilize the **Create New Function** button
    ![](images/tutorial_images/Create_New_Function_Button.png) located at the bottom of the **Properties editor**.
 
-2) Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
+2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Functions** folder (in the **Database Navigator**), and select **Create New Function**. If you're using 
    the third method, simply click the **Create New Function** button. This will open a new window where you'll be able
    to customize the function's settings to suit your needs. 
@@ -54,7 +54,7 @@ triggers can vary based on the database system in use, so always refer to the sp
 **Note**: These settings can vary depending on the specific database system you're using. Always refer to the
 documentation for your database system for the most accurate information.
 
-3) After you've chosen the needed settings for your function, you'll need to write the actual code for the function.
+3. After you've chosen the needed settings for your function, you'll need to write the actual code for the function.
    This is done in the **Source** section.  
 
    ![](images/tutorial_images/15b_Function_Source.png)
@@ -78,7 +78,7 @@ $function$ language plpqsql
 
 #### Trigger
 
-1) Creating a trigger is a process that mirrors the creation of a function. Once your function is defined, you can move on
+1. Creating a trigger is a process that mirrors the creation of a function. Once your function is defined, you can move on
 to create the trigger. This can be done through the **Properties Editor** or the **Database Navigator**.
 
 - In the **Properties Editor**, you can navigate to the **Triggers** section associated with the table for which you want to
@@ -90,12 +90,12 @@ from the **Bottom menu**.
 - Similarly, in the **Database Navigator**, you can right-click on the relevant table, select **Triggers**, and then
 choose **Create New Trigger**.
 
-2) Next, you need to provide a name for the trigger and specify the function that it should call when it's activated. The
+2. Next, you need to provide a name for the trigger and specify the function that it should call when it's activated. The
 trigger's function is typically written to perform a specific task when certain conditions are met. For example, if
 you've written a function to check if a new salary value is negative, you can create a trigger that calls this function
 before any `INSERT` operations on the salary table.
 
-3) Finally, describe the code for the trigger.
+3. Finally, describe the code for the trigger.
 
    ![](images/tutorial_images/16b_Trigger_Source.png)
 
@@ -145,7 +145,7 @@ The DBeaver interface provides multiple pathways to access and modify functions 
   database or table, you'll find a folder named **Triggers** or **Functions**. Right-click the trigger or function and select
   **View Index** or **View Function**.
 
-    ![](images/tutorial_images/17_View_Function_Trigger.png)
+   ![](images/tutorial_images/17_View_Function_Trigger.png)
 
 ### Delete
 
@@ -159,12 +159,12 @@ You can delete an index either through the **Properties Editor** or the **Databa
 
    ![](images/tutorial_images/18_Delete_Function_Trigger.png)
 
-2) To delete the trigger or function, right-click on the trigger's or function's name and select **Delete**, or you can select the necessary trigger or function and
+2. To delete the trigger or function, right-click on the trigger's or function's name and select **Delete**, or you can select the necessary trigger or function and
    press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the
    **Bottom Menu** of the **Properties Editor**).
-3) A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
+3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct trigger or function for deletion.
-4) After confirming the deletion, you'll need to persist the changes to apply them to the database.
+4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
 ### Restrictions
 

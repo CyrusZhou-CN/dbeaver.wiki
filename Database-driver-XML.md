@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -17,7 +17,7 @@ This guide provides instructions on how to set up and use XML files with DBeaver
 standard XML files, including both attribute-based and nested element-based structures. You can retrieve data and apply
 filters, sorting, and other operations, even combining data from multiple files.
 
-> **Important:** When using the **XML** driver, all connected **XML** files are read-only. To make changes,
+> **Important**: When using the **XML** driver, all connected **XML** files are read-only. To make changes,
 > you need to update the original files outside DBeaver.
 
 Before you start, you need to create a connection in DBeaver and select the appropriate **XML** driver. If you
@@ -90,7 +90,7 @@ DBeaver will create:
 - `Default` schema: `employees`, `sales`
 - `Reports` schema: `monthly`, `yearly`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

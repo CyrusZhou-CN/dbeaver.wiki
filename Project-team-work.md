@@ -1,5 +1,6 @@
-<!-- META products: [LE, EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only. For Git functionality specific to the Team Edition, please refer to
+<!-- META products: [EE, UE] -->
+
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only. For Git functionality specific to the Team Edition, please refer to
 [Team Edition Git documentation](https://dbeaver.com/docs/team-edition/Version-control/). For users of the Community
 edition to access **Git** feature, first [install the required extension](#installing-the-git-extension).
 
@@ -25,8 +26,6 @@ committing changes, and pulling updates.
 DBeaver's Git support is built on the Eclipse platform. For advanced Git functionalities like branching, and merging
 conflicts, refer to the [Eclipse EGit documentation](https://github.com/eclipse-egit/egit/wiki/User-Guide).
 
->  **Important**: DBeaver's Git integration is designed to work only with GitHub.
-
 ### Create and share a Project repository
 
 To share an existing project, follow these steps:
@@ -34,31 +33,31 @@ To share an existing project, follow these steps:
 1. Navigate to the **Projects tab**, select the project you want to share, and choose **Team -> Share project** from the
    context menu.
 
-   ![](images/ug/git/share-project.png)
+    ![](images/ug/git/share-project.png)
 
 2. Create a new local repository.
 
 3. On the repository page on GitHub copy the repository URL/SSH.
 
-   > **Tip**: For more details on creating GitHub repository you can refer to the
-   > official [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+    > **Tip**: For more details on creating GitHub repository you can refer to the
+    > official [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 4. Generate a GitHub **access token** in **Settings -> Developer Settings -> Personal access tokens -> Tokens
    (classic) -> Generate new token (classic)**. Select all options in the `‘repo’` section and `‘read:org’`
    under `admin:org`.
 
-   > **Important**: DBeaver supports all types of Git tokens, including fine-grained and Personal access tokens (classic).
+    > **Important**: DBeaver supports all types of Git tokens, including fine-grained and Personal access tokens (classic).
 
 5. In DBeaver, right-click the project node and choose **Team -> Commit…** or use the shortcut <kbd>Ctrl+#</kbd>. Stage
    the files you wish to include in the commit by clicking **Add**. Enter a clear and concise commit message, then click
    **Commit** to finalize your changes.
 
-   ![](images/ug/git/commit-changes.png)
+    ![](images/ug/git/commit-changes.png)
 
 6. Use the **Push HEAD** button and paste the GitHub repository URL/SSH and provide your GitHub **User** and **access
    token** as the **Password**.
 
-   ![](images/ug/git/push-master.png)
+    ![](images/ug/git/push-master.png)
 
 7. Push changes to the remote repository by using the **Push** button.
 
@@ -92,7 +91,7 @@ these steps to update your remote repository:
 
 1. Right-click on the project in the **Projects** tab and select **Team -> Commit** to open the commit interface.
 
-   ![](images/ug/git/commit-changes.png)
+    ![](images/ug/git/commit-changes.png)
 
 2. In the **Git Staging** tab at the bottom, you will see **Unstaged Changes**. Use the **Add Selected files to the
    index** ![](images/ug/git/add-selected-files-to-the-index-button.png) or **Add all files to the index ** ![](images/ug/git/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
@@ -124,14 +123,16 @@ collaboration and avoiding potential merge conflicts.
 Community Edition users can manually install the Git extension by following these steps:
 
 1. **Via Eclipse Marketplace:**
-   - Visit the Eclipse Marketplace [URL](https://marketplace.eclipse.org/content/dbeaver-git-support)
-   - Follow the instructions to install the Git support extension directly through your DBeaver installation.
+
+    - Visit the Eclipse Marketplace [URL](https://marketplace.eclipse.org/content/dbeaver-git-support)
+    - Follow the instructions to install the Git support extension directly through your DBeaver installation.
 
 2. **Via P2 Repository:**
-   - Open DBeaver, and navigate to **Help -> Install New Software**.
-   - Enter the P2 repository [URL](https://dbeaver.io/update/git/latest/) in the **Work with** field.
-   - Select the Git extension from the list of available software and follow the on-screen instructions to complete the
-     installation.
+
+    - Open DBeaver, and navigate to **Help -> Install New Software**.
+    - Enter the P2 repository [URL](https://dbeaver.io/update/git/latest/) in the **Work with** field.
+    - Select the Git extension from the list of available software and follow the on-screen instructions to complete the
+      installation.
 
 After installation, restart DBeaver for the changes to take effect, and you will have access to Git functionality within
 your DBeaver environment.

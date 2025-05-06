@@ -1,5 +1,5 @@
 <!-- META products: [UE, TE] -->
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -26,6 +26,7 @@ First `gcloud auth print-access-token` request to your CLI will be used. If toke
 ## Connection configuration
 
 In the DBeaver database connection dialog, you need to:
+
 - Set Authentication to `Google Cloud IAM`.
 - Set Credentials to `Web Browser`.
 - Add user and password info if they needed

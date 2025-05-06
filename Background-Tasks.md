@@ -23,7 +23,7 @@ window, click **Background Tasks**, and then click **Open**:
 
 ![](images/ug/Background-tasks-open.png)
 
-> **Tip**: You can also open the Background Tasks view from other views or editors. For example, in the [Search](Search) view,
+> **Tip**: You can also open the Background Tasks view from other views or editors. For example, in the [Search](Search-Tool) view,
 > when a search takes time, a button ![](images/ug/Show-progress-button.png) appears in the bottom-right corner. Click it
 > to open the Background Tasks view.
 

@@ -68,6 +68,7 @@ To transfer specific items like **Projects**, **Scripts**, or **Preferences**, u
 functionality.
 
 For detailed steps, see:
+
 - Exporting and importing [projects](Projects#exporting-and-importing-projects) and [scripts](Script-Management#exporting-and-importing-scripts). 
 - [Importing and Exporting workspace configuration](Admin-Manage-Preferences#importing-and-exporting-workspace-configuration).
 

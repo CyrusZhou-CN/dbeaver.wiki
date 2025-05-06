@@ -10,10 +10,11 @@
 - [Update license information](#update-license-information)
 - [License Manager](#license-manager)
 <!-- END doctoc -->
-To start using commercial versions of DBeaver you can
-* request a [Trial license](https://dbeaver.com/trial/) for 2 weeks;
-* request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher;
-* [buy](https://dbeaver.com/buy/) a monthly or annual subscription.
+To start using commercial versions of DBeaver you can:
+
+- request a [Trial license](https://dbeaver.com/trial/) for 2 weeks;
+- request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher;
+- [buy](https://dbeaver.com/buy/) a monthly or annual subscription.
 
 After purchasing the DBeaver license or getting the Trial/Academic license, you will receive a License text by email. 
 It will also be available in your personal account on our [site](https://dbeaver.com/).

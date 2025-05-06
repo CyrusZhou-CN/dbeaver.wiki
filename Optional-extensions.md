@@ -23,7 +23,7 @@ You can install optional extensions (plugins) in DBeaver.
 3. Check items you wish to install
 4. Click Next->Finish. Restart DBeaver.
 
-**IMPORTANT:** The installation will not work if DBeaver is installed in a write-protected folder (like `Program Files`, `/Applications`, `/usr/`). To proceed you need to run DBeaver from some non write-protected folder or run it as the Administrator/root.
+> **Important**: The installation will not work if DBeaver is installed in a write-protected folder (like `Program Files`, `/Applications`, `/usr/`). To proceed you need to run DBeaver from some non write-protected folder or run it as the Administrator/root.
 
 ### Extension installation in EE
 

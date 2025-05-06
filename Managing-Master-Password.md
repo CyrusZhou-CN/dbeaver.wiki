@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -76,11 +76,11 @@ recover your password.
 
 1. When prompted, select **Yes** to provide a password hint after creating a Master password.
 
-   ![](images/ug/Password-hint-needed.png)
+    ![](images/ug/Password-hint-needed.png)
 
 2. Enter a hint that will help you remember the password without revealing it directly.
 
-   ![](images/ug/Password-recovery.png)
+    ![](images/ug/Password-recovery.png)
 
 ### Changing the Master password
 
@@ -99,10 +99,10 @@ If you've forgotten your Master Password, you can attempt to recover it by follo
 1. In the **Security** settings, click **Recover password**.
 2. Answer the security questions that were set up during the [hint setup](#setting-a-password-hint) (if available).
 
-   > **Note**:
-   > 
-   > - The questions and answers are case-sensitive.
-   > - Treat the answers as secondary passwords; they should be kept confidential and secure.
+    > **Note**:
+    > 
+    > - The questions and answers are case-sensitive.
+    > - Treat the answers as secondary passwords; they should be kept confidential and secure.
 
 3. After successfully answering the questions, you’ll see a confirmation message: *"The 'master' password has been
    successfully recovered and is cached in memory."*.

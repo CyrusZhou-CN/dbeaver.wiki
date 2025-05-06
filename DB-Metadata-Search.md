@@ -12,7 +12,7 @@ Now you need to choose the database connection against which to run the search. 
 In the **Object Types** field, you can select the database objects among which DBeaver will run the metadata search – select or clear the checkboxes.  
 You can specify that the object name starts with, contains or is similar to the search combination (**Name match** field). You can also set the maximum number of results to display (**Max results** field) and apply **Case-sensitive** search.
 
-After you click **Search**, the results will open in a [Search](Search) view:
+After you click **Search**, the results will open in a [Search](Search-Tool) view:
 
 ![](images/ug/Metadata-search-results-view.png)
 

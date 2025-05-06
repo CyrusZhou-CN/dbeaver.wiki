@@ -34,7 +34,7 @@ To see the processes causing the blocks and their queries:
 3. Review the list of active locks to identify blocking and waiting sessions.
 4. Analyze the **Wait Statement** and **Hold Statement** columns to understand the conflicting queries.
 
-> **Tip:** Fields in the Lock Manager vary by database. Refer to your database's documentation for specifics.  
+> **Tip**: Fields in the Lock Manager vary by database. Refer to your database's documentation for specifics.  
 
 ### Managing locks
 
@@ -46,4 +46,4 @@ To manage locks and resolve conflicts, use the options available bottom toolbar 
 | ![](images/ug/tools/session_manager/configure-auto-refresh-button.png) | **Configure auto-refresh** | Sets up automatic refresh intervals to keep lock data updated without manual input.             |
 | ![](images/ug/Refresh-projects-icon.png)                               | **Refresh locks**          | Manually refreshes lock data to show the most recent information about active locks.            |
 
-> **Tip:** You can right-click on a specific lock in the list and use the context menu to perform the same actions.
+> **Tip**: You can right-click on a specific lock in the list and use the context menu to perform the same actions.

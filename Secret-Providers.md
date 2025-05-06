@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -28,11 +28,11 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 1. Fill in the required fields.
 
-   | Field        | Description                                                                                                                                 |
-   |--------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Name**     | Identifier for the secret configuration in DBeaver.                                                                                |
-   | **Cloud**    | AWS configuration settings. For more details on configuring AWS Cloud in DBeaver, see [AWS Cloud Explorer](AWS-Cloud-Explorer). |
-   | **Region**   | AWS region where secrets are stored.                                                                                                        |
+    | Field        | Description                                                                                                                                 |
+    |--------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Name**     | Identifier for the secret configuration in DBeaver.                                                                                |
+    | **Cloud**    | AWS configuration settings. For more details on configuring AWS Cloud in DBeaver, see [AWS Cloud Explorer](AWS-Cloud-Explorer). |
+    | **Region**   | AWS region where secrets are stored.                                                                                                        |
 
 2. Click **OK** and **Apply and Close** to save the configuration.
 
@@ -40,11 +40,11 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 1. Fill in the required fields.
 
-   | Field        | Description                                                                 |
-   |--------------|-----------------------------------------------------------------------------|
-   | **Name**     | Identifier for the secret configuration in DBeaver.                |
-   | **Server**   | URL of the Vault server used to retrieve secrets.                           |
-   | **Token**    | Authentication token required to access the Vault server.                   |
+    | Field        | Description                                                                 |
+    |--------------|-----------------------------------------------------------------------------|
+    | **Name**     | Identifier for the secret configuration in DBeaver.                |
+    | **Server**   | URL of the Vault server used to retrieve secrets.                           |
+    | **Token**    | Authentication token required to access the Vault server.                   |
 
 2. Click **OK** and **Apply and Close** to save the configuration.
 3. [Import certificate](Managing-Truststore-Settings#import-certificates) if required.
@@ -55,10 +55,10 @@ Before configuring a secret provider in DBeaver, ensure that:
 2. In the **Create Connection** wizard, go to the **Main** tab, choose secret provider configuration and enter the
    secret name in the **Secret parameters** field.
 
-   > The secret name must match the name stored in **AWS Secrets Manager** or **HashiCorp Vault**:
-   > 
-   > - For **Vault**, use the following format `secret/your_secret_name`.
-   > - For **AWS**, use `your_secret_name`.
+    > The secret name must match the name stored in **AWS Secrets Manager** or **HashiCorp Vault**:
+    > 
+    > - For **Vault**, use the following format `secret/your_secret_name`.
+    > - For **AWS**, use `your_secret_name`.
 
 3. If the secret doesn’t include all required details (such as the `host` or `port`), enter them manually in the
    connection settings.

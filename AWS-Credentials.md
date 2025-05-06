@@ -12,7 +12,7 @@
     - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 ## Overview
 
 DBeaver is integrated with AWS RDS IAM authentication, providing you with the ability to authenticate in AWS to access
@@ -23,6 +23,7 @@ The instructions provided here are intended for the client machine where DBeaver
 necessary configuration on the server side, including the setup of AWS RDS IAM, has already been completed.
 
 ![](images/auth_methods/AWS_RDS_IAM/aws-rds-authentication-configuration.png)
+
 ## Settings
 
 To use IAM authentication in DBeaver, you need to select **AWS RDS IAM** as your authentication method in the connection

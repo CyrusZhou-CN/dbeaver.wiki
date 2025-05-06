@@ -78,7 +78,7 @@ see [Disable multiple connections opening for MFA authentication](Separate-Conne
   * For more details on IPv6 support in Java, consult
     the [Java IPv6 Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/net/ipv6_guide/).
 
-> **Important:** DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
+> **Important**: DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
 purchase a separate Java license to use DBeaver.
 
 ### Connection management
@@ -131,8 +131,8 @@ connection. Here's what you can configure:
 | **SSH Tunnel**                   | Configure an [SSH tunnel](SSH-Configuration) if your database requires a secure connection.                       |
 | **SOCKS Proxy**                  | [Set up a SOCKS proxy](Proxy-configuration) if you need to route the connection through a specific proxy server.  |
 | **SSL Configuration**            | Enable and [configure SSL](SSL-Configuration) if your connection requires encryption.                             |
-| **Kubernetes** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster. |
-| **AWS SSM** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
+| **Kubernetes** ![](images/commercial.png) | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster. |
+| **AWS SSM** ![](images/commercial.png)    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 #### Secure Storage with Secret Providers  

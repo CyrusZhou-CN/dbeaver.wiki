@@ -24,8 +24,8 @@ To configure LDAP Mechanism authentication in DBeaver, follow these steps:
    parameters required by your LDAP server. Consult with your system administrator or refer to [Teradata's LDAP documentation](https://docs.teradata.com/r/Teradata-Warehouse-Miner-Model-Manager-User-Guide/November-2017/Software-Requirements/Database-Connections-Using-LDAP)
    for the exact details.
 
-> **Tip**: Selecting the **Save credentials locally** option means you will not have to input your credentials every
-> time you connect.
+    > **Tip**: Selecting the **Save credentials locally** option means you will not have to input your credentials every
+    > time you connect.
 
 4. After entering your credentials and extra data, click the **Test Connection** button. If all settings are correctly
    configured, DBeaver will connect to your database using the LDAP Mechanism authentication method.

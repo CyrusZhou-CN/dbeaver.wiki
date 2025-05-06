@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -216,7 +216,7 @@ SELECT queries with `WHERE` clauses support `AND`, `OR`, `<`, `<=`, `>`, `>=`, `
 SELECT * FROM Employees
 WHERE (Country = 'CA' OR Country = 'RU') AND Age > 20;
 ```
-**TIP**: Be aware that `AND` has a higher precedence than `OR` and will be evaluated first; enclose it with parentheses
+> **Tip**: Be aware that `AND` has a higher precedence than `OR` and will be evaluated first; enclose it with parentheses
 to maintain the correct order.
 
 ###### Nested fields

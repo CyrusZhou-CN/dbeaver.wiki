@@ -6,13 +6,14 @@ However, even custom diagrams may contain only real existing database entities (
 ![](images/ug/Custom-diagram.png)
 
 You can create a custom diagram in one of the ways:
+
 1. On the DBeaver main menu, click **File -> New**. Then in the new diagram wizard, click **DBeaver -> ER Diagram**, and then **Next**:  
 
-   ![](images/ug/ERD-Wizard.png)  
+    ![](images/ug/ERD-Wizard.png)  
    
 2. In the [Project Explorer](Project-Explorer) view, right-click the **Diagrams** node and then click **Create New Diagram** on the context menu.
 
-   ![](images/ug/ERD-Create-from-Project-Explorer.png)
+    ![](images/ug/ERD-Create-from-Project-Explorer.png)
 
 In both cases, in the Diagram Create Wizard, specify the diagram name and (optional) choose the initial diagram contents (set of tables):  
 

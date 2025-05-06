@@ -27,7 +27,7 @@
     - [Data Refresh](Data-Refresh)
     - [Data Viewing and Editing](Data-Viewing-and-Editing)
     - [Panels](Panels)
-    - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Managing Charts](Managing-Charts) ![](images/commercial.png)
     - [Data Search](Data-Search)
     - [SQL Generation](SQL-Generation)
     - [Working with spatial/GIS data](Working-with-Spatial-GIS-data)
@@ -41,7 +41,7 @@
   - [Diagrams](ER-Diagrams)
     - [Database Structure Diagrams](Database-Structure-Diagrams)
     - [Custom Diagrams](Custom-Diagrams)
-    - [Edit mode](Edit-mode) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Edit mode](Edit-mode) ![](images/commercial.png)
   - [Backup and restore](Backup-Restore)
 - [SQL Editor](SQL-Editor)
   - [Toolbar Customization](Toolbar-Customization)
@@ -53,37 +53,37 @@
   - [SQL Terminal](SQL-Terminal)
   - [Variables panel](Variables-panel)
   - [Query Execution Plan](Query-Execution-Plan)
-  - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
   - [Script Management](Script-Management)
   - [Client Side Commands](Client-Side-Scripting)
     - [Export Command](Export-Command)
   - Debug
-    - [PostgreSQL Debugger](PGDebugger) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [PostgreSQL Debugger](PGDebugger) ![](images/commercial.png)
 - Search
   - [File Search](File-Search)
   - [DB Full-Text Search](DB-Full-Text-Search)
   - [DB Metadata Search](DB-Metadata-Search)
 - Data management
-  - [Schema compare](Schema-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Data compare](Data-compare) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [MockData generation](Mock-Data-Generation-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Schema compare](Schema-compare) ![](images/commercial.png)
+  - [Data compare](Data-compare) ![](images/commercial.png)
+  - [MockData generation](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png)
+  - [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) ![](images/commercial.png)
 - Usability enhancements
-  - [Spelling](Spelling) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Spelling](Spelling) ![](images/commercial.png)
   - [Dashboards, DB monitoring](Dashboards)
   - [Shortcuts](Shortcuts)
   - [Accessibility](Accessibility-Guide)
   - [Bookmarks](Bookmarks)
 - Security
-  - [Security in PRO products](Security-in-DBeaver-PRO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Security in PRO products](Security-in-DBeaver-PRO) ![](images/commercial.png)
   - [Password secure storage](Security)
-    - [Master password](Managing-Master-Password) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Automation (console) security](Automation-Security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Master password](Managing-Master-Password) ![](images/commercial.png)
+    - [Automation (console) security](Automation-Security) ![](images/commercial.png)
     - [Integrated security](Integrated-Security)
-  - [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Secret Providers](Secret-Providers) ![](images/commercial.png)
 - Projects
-  - [Project security](Project-security) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Team work (Git)](Project-team-work) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Project security](Project-security) ![](images/commercial.png)
+  - [Team work (Git)](Project-team-work) ![](images/commercial.png)
 
 #### Database Management
 - [Sample Database](Sample-Database)
@@ -95,39 +95,39 @@
   - Advanced settings
     - [SSH Configuration](SSH-Configuration)
     - [Proxy configuration](Proxy-configuration)
-    - [Kubernetes configuration](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [AWS SSM configuration](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Certificate Management](Managing-Truststore-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
+    - [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png)
+    - [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
+    - [Certificate Management](Managing-Truststore-Settings) ![](images/commercial.png)
     - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
   - Cloud configuration settings
-    - [AWS Credentials](AWS-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [AWS SSO](AWS-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [AWS Permissions](AWS-Permissions) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Azure Permissions](Azure-Permissions) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [GCP Credentials](GCP-Credentials) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [GCP SSO](GCP-SSO) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [AWS Credentials](AWS-Credentials) ![](images/commercial.png)
+    - [AWS SSO](AWS-SSO) ![](images/commercial.png)
+    - [AWS Permissions](AWS-Permissions) ![](images/commercial.png)
+    - [Azure Permissions](Azure-Permissions) ![](images/commercial.png)
+    - [GCP Credentials](GCP-Credentials) ![](images/commercial.png)
+    - [GCP SSO](GCP-SSO) ![](images/commercial.png)
 - [Local Client Configuration](Local-Client-Configuration)
 - [Connection Types](Connection-Types)
 - [Configure Connection Initialization Settings](Configure-Connection-Initialization-Settings)
-- [Tableau integration](Tableau-integration-in-DBeaver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Tableau integration](Tableau-integration-in-DBeaver) ![](images/commercial.png)
 - Transactions
   - [Auto and Manual Commit Modes](Auto-and-Manual-Commit-Modes)
   - [Transaction Log](Transaction-Log)
   - [Pending transactions](Pending-Transactions)
 - Drivers
   - [Database drivers](Database-drivers)
-  - [File-based driver properties](File-based-driver-properties) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [JDBC-ODBC bridge](ODBC-JDBC-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [File-based driver properties](File-based-driver-properties) ![](images/commercial.png)
+  - [JDBC-ODBC bridge](ODBC-JDBC-Driver) ![](images/commercial.png)
 - Tasks
   - [Task management](Task-Management)
-  - [Task scheduler](Task-Scheduler) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Composite tasks](Composite-Tasks) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [AWS](AWS-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Azure](Azure-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Google](Google-Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Cloud Storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Task scheduler](Task-Scheduler) ![](images/commercial.png)
+  - [Composite tasks](Composite-Tasks) ![](images/commercial.png)
+- [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png)
+  - [AWS](AWS-Cloud-Explorer) ![](images/commercial.png)
+  - [Azure](Azure-Cloud-Explorer) ![](images/commercial.png)
+  - [Google](Google-Cloud-Explorer) ![](images/commercial.png)
+- [Cloud Storage](Cloud-Storage) ![](images/commercial.png)
 
 #### DBeaver PRO
 - [Lite Edition](Lite-Edition)
@@ -137,53 +137,53 @@
 #### Databases support
 - Classic
   - [Apache Hive/Spark/Impala](Apache-Hive)
-  - [Cassandra](Cassandra) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Cassandra](Cassandra) ![](images/commercial.png)
   - [ClickHouse](Clickhouse)
-  - [Couchbase](Couchbase) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Couchbase](Couchbase) ![](images/commercial.png)
   - [Greenplum](Database-driver-Greenplum)
   - [IBM Db2](Database-driver-IBM-Db2)
-  - [InfluxDB](InfluxDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [InfluxDB](InfluxDB) ![](images/commercial.png)
   - [MariaDB](Database-driver-MariaDB)
   - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
-  - [MongoDB](MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [MongoDB](MongoDB) ![](images/commercial.png)
   - [MySQL](Database-driver-MySQL)
   - [Netezza](Database-driver-Netezza)
   - [Oracle](Oracle)
   - [PostgreSQL](Database-driver-PostgreSQL)
-  - [Redis](Redis) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Salesforce](Database-driver-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Redis](Redis) ![](images/commercial.png)
+  - [Salesforce](Database-driver-Salesforce) ![](images/commercial.png)
   - [Teradata](Database-driver-Teradata)
 - Cloud
   - AWS
     - [Athena](Database-driver-Amazon-Athena)
-    - [DocumentDB](AWS-DocumentDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [DynamoDB](AWS-DynamoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Keyspaces](AWS-Keyspaces) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Neptune](Database-driver-Neptune) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [DocumentDB](AWS-DocumentDB) ![](images/commercial.png)
+    - [DynamoDB](AWS-DynamoDB) ![](images/commercial.png)
+    - [Keyspaces](AWS-Keyspaces) ![](images/commercial.png)
+    - [Neptune](Database-driver-Neptune) ![](images/commercial.png)
     - [Redshift](Database-driver-Amazon-Redshift)
-    - [Timestream](Database-driver-Amazon-Timestream) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Timestream](Database-driver-Amazon-Timestream) ![](images/commercial.png)
   - Azure
-    - [CosmosDB](Database-driver-CosmosDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [CosmosDB](Database-driver-CosmosDB) ![](images/commercial.png)
     - [Databricks](Database-driver-Azure-Databricks)
   - Google
-    - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png)
     - [BigQuery](Database-driver-BigQuery)
-    - [Bigtable](Google-Bigtable) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Firestore](Database-driver-Firestore) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - [Spanner](Database-driver-Google-Cloud-Spanner) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Bigtable](Google-Bigtable) ![](images/commercial.png)
+    - [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud) ![](images/commercial.png)
+    - [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) ![](images/commercial.png)
+    - [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) ![](images/commercial.png)
+    - [Firestore](Database-driver-Firestore) ![](images/commercial.png)
+    - [Spanner](Database-driver-Google-Cloud-Spanner) ![](images/commercial.png)
   - [Snowflake](Snowflake)
 - Embedded
   - [SQLite](Database-driver-SQLite)
 - File drivers
-  - [Multi Source](Database-driver-Files-MultiSource) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Multi Source](Database-driver-Files-MultiSource) ![](images/commercial.png)
   - [CSV](Database-driver-CSV)
-  - [JSON](Database-driver-JSON) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [XML](Database-driver-XML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [JSON](Database-driver-JSON) ![](images/commercial.png)
+  - [Parquet](Database-driver-Parquet) ![](images/commercial.png)
+  - [XLSX](Database-driver-XLSX) ![](images/commercial.png)
+  - [XML](Database-driver-XML) ![](images/commercial.png)
 #### Customizing DBeaver
 - [Changing interface language](UI-Language)
 - [DBeaver extensions - Office, Debugger, SVG](Optional-extensions) <!--CMD:SKIP-->
@@ -210,9 +210,9 @@
 - [Snap installation](Snap-installation) <!--CMD:SKIP-->
 
 #### License management
-- [License Administration](License-Administration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [License Administration](License-Administration) ![](images/commercial.png)
 - [How to Import License](How-to-Import-License)
-- [How to Reassign License](How-to-Reassign-License) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [How to Reassign License](How-to-Reassign-License) ![](images/commercial.png)
 
 #### Tutorials
 - [Connecting to Oracle Database using JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver)

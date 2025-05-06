@@ -145,7 +145,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **OmniSci (formerly MapD)**                                                          |                                -                                |
 | **OpenEdge**                                                                         |                                -                                |
 | **OpenSearch**                                                                       |                                ✓                                |
-| [**Oracle**](Database-driver-Oracle)                                              |                                ✓                                |
+| [**Oracle**](Oracle)                                                              |                                ✓                                |
 | **Pervasive SQL**                                                                    |                                -                                |
 | [**PostgreSQL**](Database-driver-PostgreSQL)                                      |                                ✓                                |
 | **PrestoDB**                                                                         |                                -                                |

@@ -10,7 +10,7 @@
 
 ### Overview
 
-DBeaver supports Snowflake's password, SSO <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>, and private key <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> authentication methods, giving you secure access to your [Snowflake](Snowflake) databases.
+DBeaver supports Snowflake's password, SSO ![](images/commercial.png), and private key ![](images/commercial.png) authentication methods, giving you secure access to your [Snowflake](Snowflake) databases.
 
 > For more details on Snowflake authentication, see [Snowflake documentation](https://docs.snowflake.com/en/user-guide).
 
@@ -23,13 +23,13 @@ To connect using your Snowflake username and password:
 3. (Optional) Enter a **Role** if you use role-based access control (RBAC).
 4. (Optional) In **Authenticator**, choose the authenticator name (default is `snowflake`).
 
-   > **Tip**: Use `externalbrowser` for SSO-based login.
+    > **Tip**: Use `externalbrowser` for SSO-based login.
 
 5. Click the **Test Connection** button to verify your settings.
 
 ### SSO authentication
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 To connect using Snowflake SSO:
 
@@ -40,7 +40,7 @@ To connect using Snowflake SSO:
 
 ### Private key authentication
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 To connect using a private key:
 

@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -154,6 +154,7 @@ along with numerous unique capabilities aimed at optimizing database operations.
 
 DBeaver lets you view and manipulate a wide range of Google Cloud SQL Server database objects. DBeaver has extensive support for
 various SQL Server metadata types, allowing you to interact with a wide variety of database objects, such as:
+
 - Databases
     - Schemas
       - Tables

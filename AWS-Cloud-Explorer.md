@@ -7,7 +7,7 @@
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 ### Overview
 
 DBeaver facilitates advanced functionalities for efficiently managing and connecting to Amazon Web Services (AWS) databases
@@ -50,13 +50,13 @@ the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/
 
 2. Navigate to the Amazon Web Services section.  
 
-   ![](images/ug/cloud-explorer/aws-cloud-configuration.png)  
+    ![](images/ug/cloud-explorer/aws-cloud-configuration.png)  
 
 3. Select one of the available authentication methods in DBeaver.
 
-   > **Tip**: For detailed information about the authentication methods supported by DBeaver for AWS connections, see
-   > the [Cloud Explorer documentation](Cloud-Explorer#amazon-web-services). If your connection requires SSH, fill in
-   > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
+    > **Tip**: For detailed information about the authentication methods supported by DBeaver for AWS connections, see
+    > the [Cloud Explorer documentation](Cloud-Explorer#amazon-web-services). If your connection requires SSH, fill in
+    > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
 
 4. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
    Close** to save your settings and close the settings window.
@@ -65,4 +65,4 @@ the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/
 
 6. Select the desired database from the drop-down menu to connect via DBeaver.
 
-   ![](images/ug/cloud-explorer/aws-cloud-services.png)
+    ![](images/ug/cloud-explorer/aws-cloud-services.png)

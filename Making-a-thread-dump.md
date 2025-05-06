@@ -43,7 +43,7 @@ The location of `jstack` varies depending on your operating system:
 - Within this directory, go to `jre/bin/jstack.exe`. 
   This is the standard path to find `jstack` in DBeaver installations on Windows systems.
 
-> **Note:** If you did not install Java during the DBeaver installation (by unchecking the `Install Java`
+> **Note**: If you did not install Java during the DBeaver installation (by unchecking the `Install Java`
 > checkbox), `jstack.exe` will not be present. In this case, you need to install Java separately and locate `jstack.exe`
 > within the Java installation directory.
 

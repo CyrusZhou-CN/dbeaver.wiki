@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -24,14 +24,14 @@ Manager Plugin. Follow these steps to configure the paths:
 
 2. You will see fields for the AWS CLI executable and the AWS SSM plugin path.
 
-   ![](images/ug/network/ssm/AWS-CLI-SSM-plugin-paths.png)
+    ![](images/ug/network/ssm/AWS-CLI-SSM-plugin-paths.png)
 
 3. Enter the appropriate paths based on your operating system.
 
-| **Path**                | **Windows**                                                                   | **MacOS/Unix**                            |
-|-------------------------|-------------------------------------------------------------------------------|-------------------------------------------|
-| **AWS CLI executable**  | `C:\Program Files\Amazon\AWSCLI\bin\aws.exe`                                  | `/usr/local/bin/aws`                      |
-| **AWS SSM plugin path** | `C:\Program Files\Amazon\SessionManagerPlugin\bin\session-manager-plugin.exe` | `/usr/local/bin/sessionmanagerplugin/bin` |
+    | **Path**                | **Windows**                                                                   | **MacOS/Unix**                            |
+    |-------------------------|-------------------------------------------------------------------------------|-------------------------------------------|
+    | **AWS CLI executable**  | `C:\Program Files\Amazon\AWSCLI\bin\aws.exe`                                  | `/usr/local/bin/aws`                      |
+    | **AWS SSM plugin path** | `C:\Program Files\Amazon\SessionManagerPlugin\bin\session-manager-plugin.exe` | `/usr/local/bin/sessionmanagerplugin/bin` |
 
 4. After entering the paths, click the **Apply and Close** to apply the changes.
 
@@ -39,17 +39,17 @@ Manager Plugin. Follow these steps to configure the paths:
 
 To configure AWS SSM, follow these steps:
 
-1) Start setting up a [database connection](Create-Connection).
+1. Start setting up a [database connection](Create-Connection).
 
-2) Add a Network Handler for **AWS SSM**. To do this, click on the **Network configurations...**
+2. Add a Network Handler for **AWS SSM**. To do this, click on the **Network configurations...**
    button and select **AWS SSM** tab.
 
-   ![](images/ug/network/ssm/add-aws-ssm.png)
+    ![](images/ug/network/ssm/add-aws-ssm.png)
 
-3) After making your selection, a new tab will appear in the menu at the top, where you can proceed to configure the
+3. After making your selection, a new tab will appear in the menu at the top, where you can proceed to configure the
    various settings.
 
-   ![](images/ug/network/ssm/connection-aws-ssm.png)
+    ![](images/ug/network/ssm/connection-aws-ssm.png)
 
 Here you need to fill out the following fields:
 

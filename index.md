@@ -1,0 +1,85 @@
+---
+hide:
+  - toc
+  - feedback
+---
+<!-- DOCTOC SKIP -->
+# Welcome to DBeaver Docs
+
+![](images/dbeaver-head.png){ align=left }
+
+This is the documentation for [DBeaver](https://dbeaver.com/), a universal database management tool for anyone who needs
+to work with data professionally.
+
+With DBeaver, you can manipulate your data as if working in a regular spreadsheet, create analytical reports from
+records across various data storages, and export information in the desired format. For advanced database users, DBeaver
+offers a powerful SQL editor, extensive administration features, tools for data and schema migration, database
+connection session monitoring, and much more.
+
+DBeaver comes in different editions, each tailored to different users and workflows. Find the one that best fits your workflow.
+
+=== "DBeaver Lite"
+
+    <div class="result" markdown>
+
+    DBeaver Lite is designed for users who need essential database tools. It offers a simplified interface for data viewing and query execution, making it perfect for business users seeking an easy-to-use solution.
+
+    [Learn more](Lite-Edition)
+
+    </div>
+
+=== "DBeaver Enterprise"
+
+    <div class="result" markdown>
+
+    DBeaver Enterprise is tailored for professionals handling complex data environments. It includes advanced data visualization, SQL development tools, enhanced security, and administrative capabilities.
+
+    [Learn more](Enterprise-Edition)
+
+    </div>
+
+=== "DBeaver Ultimate"
+
+    <div class="result" markdown>
+
+    DBeaver Ultimate offers comprehensive database management with additional cloud integration. It includes all Enterprise features plus tools for managing cloud databases and services like AWS, Google Cloud, and Azure.
+
+    [Learn more](Ultimate-Edition)
+
+    </div>
+
+## Where to start
+
+<div class="grid cards" markdown>
+
+  - **Overview**
+
+    Get a high-level understanding of DBeaver's features and capabilities.
+
+    [DBeaver overview](Getting-started)
+
+  - **Install DBeaver**
+
+    Learn how to install DBeaver on your system.
+
+    [Installation guide](Installation)
+
+  - **Import your license**
+
+    Steps to activate your DBeaver license.
+
+    [Activate license](How-to-Import-License)
+
+  - **Application overview**
+
+    Navigate the DBeaver interface with ease.
+
+    [Interface basics](Application-Window-Overview)
+
+  - **First steps**
+
+    Start exploring databases and performing basic operations.
+
+    [Getting started](Basic-operations)
+
+</div>

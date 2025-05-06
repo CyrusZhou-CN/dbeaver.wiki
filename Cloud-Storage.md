@@ -1,5 +1,5 @@
 <!-- META products: [UE, TE] -->
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://stage.dbeaver.com/docs/dbeaver/AWS-Cloud-Explorer">CloudBeaver Enterprise</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href=/docs/cloudbeaver">CloudBeaver Enterprise</a>.
 
 <!-- START doctoc -->
 #### Table of contents

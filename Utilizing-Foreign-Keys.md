@@ -25,7 +25,8 @@ consideration due to their significant impact on data relationships.
 
 Creating a new foreign key in DBeaver involves a series of steps that guide you through the process. 
 
-1) You can start the process of creating a new foreign key in three ways:
+1. You can start the process of creating a new foreign key in three ways:
+
 - Using the **[Properties editor](Properties-Editor)**: Open the Properties Editor and navigate to the **Foreign Keys**
    tab of the corresponding table.
 
@@ -37,7 +38,7 @@ Creating a new foreign key in DBeaver involves a series of steps that guide you 
 - Additionally, to create a new foreign key, you can utilize the **Create New Foreign Key**
   button ![](images/tutorial_images/11e_FK_Button.png) located at the bottom of the **Properties editor**.
 
-2) Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
+2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Foreign Keys** folder (in the **Database Navigator**), and select **Create New Foreign Key**. If you're using 
    the third method, simply click the **Create New Foreign Key** button. This will open a new window where you'll be able
    to customize the foreign key's settings to suit your needs.  
@@ -59,7 +60,7 @@ Creating a new foreign key in DBeaver involves a series of steps that guide you 
 | **- Set Default**        | If the referenced data is deleted or updated, all foreign keys that reference it will be set to their default values. If no default value is specified, this option behaves the same as **No Action**.                                                                                      |
 | **Column options...**    | Active only for new column. Opens a window where you can configure the new column.                                                                                                                                                                                                          |
 
-3) After hitting **OK**, a window displaying the newly created foreign key will appear.  
+3. After hitting **OK**, a window displaying the newly created foreign key will appear.  
 
    ![](images/tutorial_images/11b_FK_After_Saving.png)
 
@@ -94,7 +95,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
 
 ### Delete
 
-1) You can delete a foreign key either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a foreign key either through the **Properties Editor** or the **Database Navigator**:
 
 - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Foreign Keys** tab of the corresponding table,
   and find the foreign key you want to delete.
@@ -104,12 +105,12 @@ DBeaver allows you to make these modifications as needed. Here's how:
 - Using the **Database Navigator**: Navigate to the database where the table with the foreign key is located. 
   Open the **Foreign Keys** folder, and find the foreign key you want to delete.
 
-2) To delete a foreign key, right-click on the key's name and select **Delete**, or you can select the necessary foreign
+2. To delete a foreign key, right-click on the key's name and select **Delete**, or you can select the necessary foreign
    key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the
    **Bottom Menu** of the **Properties Editor**).
-3) A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
+3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct foreign key for deletion.
-4) After confirming the deletion, you'll need to persist the changes to apply them to the database.
+4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
 ### Restrictions
 

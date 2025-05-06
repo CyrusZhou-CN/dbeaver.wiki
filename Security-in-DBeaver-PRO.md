@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -40,7 +40,8 @@ see [Secret Providers](Secret-Providers).
 
 ### Changing database password
 
-Users can change the current database password directly in DBeaver in the following databases: 
+Users can change the current database password directly in DBeaver in the following databases:
+
 - Cockroach
 - Exasol
 - Greenplum
@@ -92,6 +93,7 @@ Users can connect to all company services using only one login and password. Thi
 You do not need to manage, store, and transfer user credentials. When a user connects to the database, DBeaver opens a web browser with SSO authentication.
 
 DBeaver supports the following SSO authentication services:
+
 - [AWS SSO](AWS-SSO)
 - [GCP SSO](GCP-SSO)
 - [Azure](Azure-Cloud-Explorer)

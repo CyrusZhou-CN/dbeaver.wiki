@@ -9,11 +9,11 @@ Alternatively, you can click the **Search** button on the main menu and then cli
 ![](images/ug/Full-Text-Search-window.png)
 
 Now you need to choose the database connection or database objects against which to run the search – expand the tree in the **Databases** field to the database connections level or further down and select the checkboxes next to the required connections or database objects.  
-NOTE: The **Search** button is enabled only when you select the right level of checkboxes – database connections or lower nodes.
+> **Note**: The **Search** button is enabled only when you select the right level of checkboxes – database connections or lower nodes.
 
 You can apply a case-sensitive search, fast search and search in numbers and LOBs.
 
-After you click **Search**, the results will open in [Search](Search) view:
+After you click **Search**, the results will open in [Search](Search-Tool) view:
 
 ![](images/ug/Search-results-view.png)
 

@@ -190,7 +190,7 @@ To add a column:
 
 3. To complete the process, click **OK**.
 
-**Tip**: You can add a column with an expression for MySQL/MariaDB databases. The expression will be calculated in the
+> **Tip**: You can add a column with an expression for MySQL/MariaDB databases. The expression will be calculated in the
 resulting column:
 
 ![](images/ug/Grouping-column-expression.png)

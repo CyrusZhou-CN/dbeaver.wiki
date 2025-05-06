@@ -12,21 +12,21 @@ This feature is supported for the following data sources:
 
 * MySQL
 * PostgreSQL
-* Microsoft SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Microsoft SQL Server ![](images/commercial.png)
 * Oracle
 * DB2 LUW
 * SAP HANA
-* Google Cloud SQL for PostgreSQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google Cloud SQL for SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google Cloud SQL for MySQL <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Couchbase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Google Cloud SQL for PostgreSQL ![](images/commercial.png)
+* Google Cloud SQL for SQL Server ![](images/commercial.png)
+* Google Cloud SQL for MySQL ![](images/commercial.png)
+* Couchbase ![](images/commercial.png)
 * Firebird
 * Exasol
 * HSQLDB
-* Vertica <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* ClickHouse <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Netezza <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+* Vertica ![](images/commercial.png)
+* ClickHouse ![](images/commercial.png)
+* AlloyDB ![](images/commercial.png)
+* Netezza ![](images/commercial.png)
 * OceanBase
 * Ocient
 

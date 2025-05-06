@@ -1,5 +1,5 @@
 <!-- META products: [UE, TE] -->
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions, as well as in <a href="https://stage.dbeaver.com/docs/dbeaver/AWS-Cloud-Explorer">CloudBeaver Enterprise</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href=/docs/cloudbeaver">CloudBeaver Enterprise</a>.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -97,14 +97,8 @@ Cloud configuration is different for each cloud service provider.
 
 #### Microsoft Azure
 
-| Name                       | Description                                                                                                                                                                                                                                                    |
-|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Default credentials**    | Utilizes Azure identity to authenticate using the identity assigned to the service or local development environment. <br> [Read more](Azure-Cloud-Explorer#authentication-types-in-azure-cloud-explorer) about available Microsoft Azure credentials types. |
-| **Enterprise application** | Represents a service principal identity in Azure Active Directory.                                                                                                                                                                                             |
-| **Client secret**          | A confidential string created in the Azure portal to authenticate your application to Azure services.                                                                                                                                                          |
-| **Client certificate**     | Uses a certificate to authenticate an application with Azure Active Directory.                                                                                                                                                                                 |
-
-> For more details on permissions, see [Azure permissions](Azure-Permissions).
+There are several environment variables available for Microsoft Entra ID. For detailed information on Entra ID
+authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
 
 #### Configuring SSH Tunnels
 

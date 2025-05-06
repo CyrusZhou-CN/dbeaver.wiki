@@ -10,7 +10,9 @@
 To interact with databases using the **AI Smart completion**:
 
 1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistance.
+
     > For users of the Community edition to access **AI smart completion**, [install the AI extension](AI-Smart-Assistance#install-ai-assistant-in-community-edition).
+
 2. Launch the **SQL Editor**.
 3. Click on the **GPT Chat smart completion** icon ![](images/ai/ai_smart_assistance_10.png) located in the left toolbar
    of the **SQL Editor**.

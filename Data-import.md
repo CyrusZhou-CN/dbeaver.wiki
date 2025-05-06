@@ -12,7 +12,7 @@
 
 DBeaver enables you to import data into tables. This guide explains the import process using `XLSX` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats).
 
-> **Note:** Each format may have [specific configuration settings](#import-parameters) that can be
+> **Note**: Each format may have [specific configuration settings](#import-parameters) that can be
 > adjusted to meet your needs.
 
 ### Steps to import data
@@ -20,46 +20,42 @@ DBeaver enables you to import data into tables. This guide explains the import p
 1. Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.
 
-   ![](images/dt/xlsx/dt-xlsx-import-files.png)
+    ![](images/dt/xlsx/dt-xlsx-import-files.png)
 
 2. In the window that appears, choose `XLSX` and click **Next**.
 
-   ![](images/dt/xlsx/dt-xlsx-import-source.png)
+    ![](images/dt/xlsx/dt-xlsx-import-source.png)
 
 3. In the following window, choose the file that contains the data you wish to import into the table, select the
    appropriate settings, then click **Next**. For more details on importer settings,
    see [Import parameters](#import-parameters).
 
-   ![](images/dt/xlsx/dt-xlsx-input-files.png)
+    ![](images/dt/xlsx/dt-xlsx-input-files.png)
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-
-> **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
-> clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This
-> feature is exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
-
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+    > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
+    > clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This
+    > feature is exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
 
 4. In the next window, set XLSX-to-table mappings. Please refer to
    our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
-   ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
+    ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
 
 5. Select your data load settings in the subsequent window, and then click **Next**. For more information, please refer
    to our article's section [**Data load settings**](Data-migration#step-5-data-load-settings) article.
 
-   ![](images/dt/xlsx/dt-xlsx-data-load-settings.png)
+    ![](images/dt/xlsx/dt-xlsx-data-load-settings.png)
 
 6. In the final window, you can review all the settings you selected earlier. If you missed something, you could go 
    **Back** and fix it. When you are ready, finish the import by clicking **Proceed**.
 
-   ![](images/dt/xlsx/dt-xlsx-confirm.png)
+    ![](images/dt/xlsx/dt-xlsx-confirm.png)
 
 7. If the `XLSX` file is valid and there are no errors, you will see a notification window with information about the
    completion of the task. You can keep working with your database during export, as the data
    loading will be performed in the background.
 
-   ![](images/dt/xml/dt-xml-complete.png)
+    ![](images/dt/xml/dt-xml-complete.png)
 
 ### Import parameters
 

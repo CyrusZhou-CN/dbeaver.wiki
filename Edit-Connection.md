@@ -1,7 +1,5 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 To edit the configuration settings of a database connection, in the [Database Navigator](Database-Navigator) or in the [Projects](Projects) view, right-click the connection and click **Edit Connection** on the context menu. The Connection configuration window will open:
-
 
 ![SQLite2](https://github.com/dbeaver/dbeaver/assets/49681450/c903a47f-fa00-4d9b-8f17-68cbe11948a1)
 

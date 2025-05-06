@@ -149,7 +149,7 @@ Depending on the authentication method selected, DBeaver also compares:
 - Select **Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) for an existing connection or **New** button ![](images/ug/cloud-explorer/new-configuration-button.png) to create a new connection.
 - In the opened window, go to the **Tunnels** tab.
 
-    ![](images/ug/cloud-explorer/ssh-cloud-tunnel-configuration.png)
+   ![](images/ug/cloud-explorer/ssh-cloud-tunnel-configuration.png)
 
 - This tab allows you to set up SSH tunnels specifically for cloud connections.
 - The configuration here is similar to the standard SSH setup, but it's integrated within your cloud service provider's

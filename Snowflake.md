@@ -13,10 +13,8 @@
   - [Snowflake features](#snowflake-features)
 <!-- END doctoc -->
 
-
 > **Important**: If your Snowflake connection stopped working after updating to version `25.0`, check the driver version.  
 > If it’s `3.13.30` or older, please [update it](FAQ#how-to-update-driver-version) to the latest stable release manually.
-
 ### Overview
 
 This guide provides instructions on how to set up and use Snowflake with DBeaver.
@@ -58,7 +56,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Database**  | Enter the name of the database you want to connect to.                       |
 | **Warehouse** | Enter the name of the virtual warehouse to use for query execution.          |
 | **Schema**    | Enter the name of the schema that contains your tables and views.            |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>       - [Native Database Authentication](Authentication-Snowflake#database-native-authentication)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br>  - [Private key](Authentication-Snowflake#private-key-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br>  - [SSO (Browser)](Authentication-Snowflake#sso-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).|  
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>       - [Native Database Authentication](Authentication-Snowflake#database-native-authentication)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png) <br>  - [Private key](Authentication-Snowflake#private-key-authentication) ![](images/commercial.png) <br>  - [SSO (Browser)](Authentication-Snowflake#sso-authentication) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).|  
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary. |
 | **Driver Name**           | This field will be autofilled based on your selected driver type. |                    
 
@@ -88,9 +86,9 @@ comprehensive understanding, please refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 #### Secure Storage with Secret Providers  
 
@@ -115,13 +113,13 @@ various Snowflake metadata types, allowing you to interact with a wide variety o
       - Foreign Keys
       - References
     - Views
-    - Materialized Views <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Materialized Views ![](images/commercial.png)
     - Procedures
-    - Sequences <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Stages <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Pipes <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Streams <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    - Tasks <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - Sequences ![](images/commercial.png)
+    - Stages ![](images/commercial.png)
+    - Pipes ![](images/commercial.png)
+    - Streams ![](images/commercial.png)
+    - Tasks ![](images/commercial.png)
   - Data types
 
 #### Snowflake features
@@ -143,7 +141,7 @@ Additional features compatible with Snowflake, but not exclusive to it:
 |                    | [Data Export](Data-export).       |
 | Data Visualization | [ERD Guide](ER-Diagrams).         |
 
-> **Tip:** You can improve the performance in Snowflake by disabling metadata queries. For more information,
+> **Tip**: You can improve the performance in Snowflake by disabling metadata queries. For more information,
 > see [Disabling Metadata Queries](Data-Editor#disabling-metadata-queries).
 
 ![](images/database/snowflake/metadata-types.png)

@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -41,7 +41,7 @@ To start using **Visual Query Builder**, click the **Builder** button in the SQL
 
 ![](images/visual_query_builder/vqb-getting-started.png)
 
-> **Tip:** You can switch between the **SQL Editor** and the **Visual Query Builder** easily. If you write a valid SQL
+> **Tip**: You can switch between the **SQL Editor** and the **Visual Query Builder** easily. If you write a valid SQL
 > query in the [SQL Editor](SQL-Editor), it will show up in the Visual Query Builder. The same way, any query you build
 > visually will appear in the SQL Editor.
 
@@ -84,7 +84,7 @@ filtering, sorting, selecting columns, and setting join conditions, giving you f
 To open/close the **Query settings** window, click the **QUERY**
 button ![](images/visual_query_builder/query-button.png).
 
-> **Tip:** You can toggle the visibility of the generated SQL query text by using the **Show/hide generated SQL query
+> **Tip**: You can toggle the visibility of the generated SQL query text by using the **Show/hide generated SQL query
 text** button ![](images/visual_query_builder/query_builder_run_icon.png) on the right side of the window or by
 > pressing <kbd>Ctrl+B</kbd> (<kbd>⌃B</kbd> for macOS).
 
@@ -193,7 +193,7 @@ relationships:
 - **Inner join** behavior: If the table does not have any existing relationship with the tables already in the
   workspace, the system will create a `SIMPLE JOIN` with the first table you added to the workspace.
 
-> **Tip:** You can disable automatic joins based on foreign keys in the Miscellaneous tab by unchecking the
+> **Tip**: You can disable automatic joins based on foreign keys in the Miscellaneous tab by unchecking the
 **Auto-create joins according to foreign keys** option. For more information, see [Miscellaneous](#miscellaneous)
 > section.
 

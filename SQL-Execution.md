@@ -17,6 +17,7 @@
 
 
 You can execute one query, a highlighted portion of a script, or a whole script. You can execute them using the following:
+
 * Shortcut key combinations (see details further in this article)
 * Tools in the main toolbar:
 
@@ -91,6 +92,7 @@ SELECT * FROM Album;
 ```
 
 In other cases, tabs are named in the form of <kbd>Results &lt;**A**&gt; (&lt;**B**&gt;)</kbd>, where:
+
 * **A** is _an index of query_
 * **B** is _an index of the result set of this query_
 

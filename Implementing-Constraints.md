@@ -37,36 +37,37 @@ deleting primary keys.
 
 Creating a new primary key in DBeaver involves a series of steps that guide you through the process. Here's how you can do it:
 
-1) You can start the process of creating a new constraint in three ways:
-- Using the **[Properties editor](Properties-Editor)**: Open the Properties Editor and navigate to the **Constraints** tab of the corresponding table.
-This is where you'll find all the existing constraints for the table and where you'll create new ones.
+1. You can start the process of creating a new constraint in three ways:
 
-   ![](images/tutorial_images/8_New_Constraint.png)
+    - Using the **[Properties editor](Properties-Editor)**: Open the Properties Editor and navigate to the **Constraints** tab of the corresponding table.
+      This is where you'll find all the existing constraints for the table and where you'll create new ones.
 
-- Using the **[Database Navigator](Database-Navigator)**: Navigate to the database where the table you want to add a constraint to is located. Find
-and select the table for which you want to create a new constraint. Within the selected table, you'll find a folder
-named **Constraints**.
+    ![](images/tutorial_images/8_New_Constraint.png)
 
-- You can also utilize the **Create New Constraint** button ![](images/tutorial_images/Constraint_create_button.png) 
-  located at the bottom of the **Properties editor**.
+    - Using the **[Database Navigator](Database-Navigator)**: Navigate to the database where the table you want to add a constraint to is located. Find
+      and select the table for which you want to create a new constraint. Within the selected table, you'll find a folder
+      named **Constraints**.
 
-> **Tip**: You can create primary key during the column creation process as described in the
-> article [Creating columns](Creating-columns#create).
+    - You can also utilize the **Create New Constraint** button ![](images/tutorial_images/Constraint_create_button.png) 
+      located at the bottom of the **Properties editor**.
 
-2) Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
+    > **Tip**: You can create primary key during the column creation process as described in the
+    > article [Creating columns](Creating-columns#create).
+
+2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Constraints** folder (in the **Database Navigator**), and select **Create New Constraint**. If you're using 
    the third method, simply click the **Create New Constraint** button. This will open a new window where you'll be able
    to define the details of your new constraint.  
    
-   ![](images/tutorial_images/8a_Create_New_PK.png)
+    ![](images/tutorial_images/8a_Create_New_PK.png)
 
- Field   | Description                                                                                                                                                                                   
----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
- **Name**    | Here, you can specify the name of the constraint. It's a good practice to choose a name that clearly indicates the purpose of the constraint.                                                 
- **Type**    | This is where you select the type of constraint. Options include Primary Key, Unique Key, Check. The type of constraint you choose will depend on the rule you want to enforce on the column. 
- **Columns** | In this section, you can select the column or columns that the constraint will apply to. If you're creating a composite constraint, you can select multiple columns.                          
+     Field   | Description                                                                                                                                                                                   
+    ---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+     **Name**    | Here, you can specify the name of the constraint. It's a good practice to choose a name that clearly indicates the purpose of the constraint.                                                 
+     **Type**    | This is where you select the type of constraint. Options include Primary Key, Unique Key, Check. The type of constraint you choose will depend on the rule you want to enforce on the column. 
+     **Columns** | In this section, you can select the column or columns that the constraint will apply to. If you're creating a composite constraint, you can select multiple columns.                          
 
-3) After selecting the column, click **OK** to save your new constraint. A window will appear displaying the newly created
+3. After selecting the column, click **OK** to save your new constraint. A window will appear displaying the newly created
    primary key. This is a good time to double-check that everything is correct.
 
 #### Saving changes
@@ -87,31 +88,31 @@ Here are three options for committing the changes:
 To modify an existing primary key, you need to first delete it and then add a new primary key with the updated
 parameters.
 
-**Note**: Remember, modifying primary keys should be done with care. Primary keys are integral to maintaining the
+> **Note**: Remember, modifying primary keys should be done with care. Primary keys are integral to maintaining the
 integrity of your data, and changing them can have significant effects on your database. Always double-check your
 changes and make sure they align with your data requirements.
 
 ### Delete
 
-1) You can delete a primary key either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a primary key either through the **Properties Editor** or the **Database Navigator**:
 
-- Using the **Properties Editor**: Open the Properties Editor, navigate to the **Constraints** tab of the corresponding table,
-  and find the constraint you want to delete.
+    - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Constraints** tab of the corresponding table,
+      and find the constraint you want to delete.
 
-   ![](images/tutorial_images/8b_Delete_PK.png)
+    ![](images/tutorial_images/8b_Delete_PK.png)
 
-- Using the **Database Navigator**: Navigate to the database where the table with the constraint is located. Find and select
-  the constraint, open the **Constraints** folder, and find the constraint you want to delete.
+    - Using the **Database Navigator**: Navigate to the database where the table with the constraint is located. Find and select
+      the constraint, open the **Constraints** folder, and find the constraint you want to delete.
 
-2) To delete a primary key, right-click on the key's name and select **Delete**, or you can select the necessary primary
+2. To delete a primary key, right-click on the key's name and select **Delete**, or you can select the necessary primary
    key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the **Bottom Menu** of the **Properties Editor**).
 
-3) A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
+3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct constraint for deletion. 
 
-4) After confirming the deletion, you'll need to persist the changes to apply them to the database.
+4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
-**Important**: Be particularly cautious if you're considering using the **Cascade delete** option. This option will not
+> **Important**: Be particularly cautious if you're considering using the **Cascade delete** option. This option will not
 only delete the primary key but also any dependent records in your database. This can lead to significant data loss if
 not handled carefully.
 
@@ -143,7 +144,7 @@ This would prevent any records from being inserted or updated with an empty stri
 
 ![](images/tutorial_images/8d_Check_Expression.png)
 
-**Note**: Check expressions are a powerful tool for maintaining data integrity. They enforce specific
+> **Note**: Check expressions are a powerful tool for maintaining data integrity. They enforce specific
 conditions on your data, preventing invalid entries. Always consider the implications of your actions when working with
 check expressions.
 

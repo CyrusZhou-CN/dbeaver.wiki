@@ -1,64 +1,169 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Navigation](#navigation)
+  - [Browse database objects](#browse-database-objects)
+  - [Filter database objects](#filter-database-objects)
+  - [Group database objects in folders](#group-database-objects-in-folders)
+  - [Simple and advanced view](#simple-and-advanced-view)
+  - [Highlight object from editor](#highlight-object-from-editor)
+  - [Show all databases](#show-all-databases)
+- [Toolbar](#toolbar)
+- [View menu](#view-menu)
+- [Context menu](#context-menu)
+- [Additional capabilities](#additional-capabilities)
+  - [Drag and drop from Database Navigator](#drag-and-drop-from-database-navigator)
+  - [Shortcuts](#shortcuts)
+<!-- END doctoc -->
 
-Database Navigator is the main view to work with the structure and content of databases. To open Database Navigator, on the Windows menu, click **Database Navigator**. For information on how to change the view layout, please see the [Application Window Overview](Application-Window-Overview) article.
+
+### Overview
+
+**Database Navigator** is the main tool in DBeaver for working with database structure and data.
+It shows a tree of objects - like connections, schemas, tables, and views - based on your database type.
 
 ![](images/ug/Database-Navigator.png)
 
-Database Navigator contains a tree of objects, a toolbar and View menu which contain generic items. Each object in the tree has its own context menu.
-The tree contains the following objects:
-* Folders - ![](images/ug/folder-icon.png)
-* Database connections - ![](images/ug/PostgreSQL-icon.png)![](images/ug/SQLite-icon.png)![](images/ug/Cache-icon.png)![](images/ug/Exasol-icon.png)![](images/ug/Firebird-icon.png) and other (icons differ depending on the database type)
-* Database objects - various depending on the database type, such as Tables ![](images/ug/table-icon.png), Views ![](images/ug/view-icon.png), Columns ![](images/ug/column-icon-1.png) ![](images/ug/column-icon-2.png), Indexes ![](images/ug/Index-icon.png), etc.
+> **Tip**: If you don’t see Database Navigator, go to **Window -> Database Navigator** to open it.
 
-To open the view menu of Database Navigator, click the View Menu button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the window.
-For more information on where to find the view toolbar and menu, please see the [Views](Views) article.
+### Navigation
 
-The menu contains the following items:
+#### Browse database objects
 
-Icon|Menu item|Description
-----|---------|-----------
-![](images/ug/Driver-Manager-icon.png) |**Driver Manager**|Opens the Driver Manager window that allows you to create, edit and delete drivers for databases. See [Database Drivers](Database-drivers) for information about managing database drivers.
-![](images/ug/New-connection-icon.png) |**New Connection**|Opens the Create new connection wizard. See [Create Connection](Create-Connection) for information about creating connections.
-(empty) | **Active Project** |Displays a submenu which allows you to choose a project. See [Projects](Projects) and [Projects view](Projects-View) for information about projects.
-![](images/ug/New-Folder-icon.png) |**New Folder** |Opens a dialog box for creating a new folder
-![](images/ug/Collapse-All-icon.png) | **Collapse All** |Collapses the tree to the root level
-![](images/ug/Link-with-Editor-icon.png) | **Link with editor** | Synchronizes the active editor with the element in the database navigator
+Use the tree in **Database Navigator** to view and explore databases.
+Each connection shows its own set of objects - schemas, tables, views, procedures, and more.
+Expand a connection to access its contents.
+Click any object to open it in the appropriate editor or viewer.
 
-The toolbar is located in the title bar of the window. Its buttons duplicate the menu items, except for the **Active Project**.
+#### Filter database objects
 
-To open the context menu for an object, right-click the object in the tree. The following table summarizes the context menu items for all types of objects that may appear in the tree. Note that the presence or absence of the context menu items for an object depends on the database and object types.
+Use the filter bar above the navigator tree to search and filter database objects.
 
-Menu item|Description
----------|-----------
-**Open folder**|Opens a folder in a separate view
-**Create new connections / Create New Connection**|Opens the Create new connection wizard
-**New Folder**|Opens a dialog box for creating a new folder
-**Copy**|Copies an object to the clipboard
-**Paste**|Inserts the copied object into a selected folder - most convenient for copy-pasting connections
-**Delete**|Deletes an object<br/> **WARNING!** The Delete menu item removes the object not only from the tree but from the database itself or the file system, and this action is irreversible.
-**Rename**|Opens the Rename [object] dialog box
-**Properties**|Opens the Properties for [object] window which allows viewing and modifying the object`s properties
-**Refresh**|Depending on the object, refreshes the object itself, or its parent, or its subnodes – mostly used for refreshing tables and schemes
-**Connect**|Attempts to connect to the database
-**Invalidate/Reconnect**|Checks the status of connection, if it is broken, attempts to reconnect
-**Disconnect**|Disconnects from the database
-**SQL Editor**|Opens a new SQL editor for the connection
-**Recent SQL Editor**|Opens the most recently opened SQL editor
-**Edit Connection**|Opens the Connection Configuration window that allows configuring connection settings
-**Connection view**|Adjusts the display of database objects, offering **Simple**, **Advanced**, or **Custom** views for tailored navigation.
-**View [objects]**|Opens the object in a separate viewer
-**Edit [object]**|Opens the object in a separate editor
-**Create new [object]**|Opens an editor in which you can specify properties and save the new object
-**Filter**|Opens a submenu of one or more filtering options (depending on the object):<br/>-	Hide [object]<br/>-	Show only [object]<br/>-	Configure [objects] filter<br/>-	Toggle filter<br/>-	Clear filter<br/> See [Filters](Filter-Database-Objects) for information.
-**Copy Advanced Info**|Copies the full name of an object
-**Read Data in SQL Console**|Opens an SQL console displaying the object`s data
-**Compare**|- Appears only if you select several objects of the same level<br/> - Opens the Compare objects wizard which guides you through the steps to generate a comparison report for the selected objects
-**Generate SQL**|Opens a submenu on which you can select the type of SQL query to generate:<br/>- SELECT<br/>- INSERT<br/>- UPDATE<br/>- DELETE<br/>- MERGE<br/>- DDL<br/> Clicking one of the items (for example INSERT) generates a relevant query in a separate window.
-**Export Table Data**|Opens the Data Transfer wizard that helps you select a format and export table data
-**Import Table Data**|Opens a window with existing database connections in which you can select a table to import data from
-**Tools**|Opens a submenu that provides tools for database backup and restore, vacuum, etc.
+Start typing to highlight matching items. The filter supports partial matches and updates results instantly.
 
-For information on how to filter database objects in Database Navigator, please see the [Filter Database Objects](Filter-Database-Objects) article.
+You can also filter using the view options or context menu.
 
-While working in the [SQL Editor](SQL-Editor), you can drag the desired object from the Database Navigator to the part of your query. Please pay attention to the selected object name. Running the query immediately with the selected object will cause an error because only the selected part of the script is being executed and fails as it's not a complete query. An extra step to deselect it by clicking somewhere in the SQL Editor is required to remove the selection. Nevertheless, we cannot deselect the object name automatically after dragging. This action is needed when you drag and drop an object into a complex query or long script, and it would be difficult to track what and where exactly you've just dropped, and you can get an unexpected error.
-![Drag Drop](https://user-images.githubusercontent.com/49681450/224941557-6563afb7-23cd-4bae-a968-3dd81602c6ef.PNG)
+![](images/ug/filter-database-object.png)
+
+> **Tip**: The filter applies only to expanded nodes. For details, see [Filter database objects](Filter-Database-Objects).
+
+#### Group database objects in folders
+
+Use folders to organize connections:
+
+- Right-click in the tree and select **Create -> New Folder** to add a new folder.
+- Drag and drop connections or objects into folders to group them.
+
+![](images/ug/group-database-objects-in-folders.png)
+
+> **Tip**: You can also create subfolders within existing folders to further organize your database objects.
+
+#### Simple and advanced view
+
+Switch between **Simple**, **Advanced**, or **Custom** view to control how much detail is shown in **Database Navigator**.
+
+Use this option to simplify the tree or show all available objects, depending on your needs.
+
+![](images/ug/simple-and-advanced-view.png)
+
+> For details, see [Simple and advanced view](Simple-and-Advanced-View).
+
+#### Highlight object from editor
+
+Use **Link with editor** button ![](images/ug/Link-with-Editor-icon.png) to highlight the object currently opened in
+the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor) in **Database Navigator**.
+
+When enabled, **Database Navigator** selects and scrolls to the schema that contains the active object.
+
+Toggle this option from the top toolbar of the **Database Navigator**.
+
+![](images/ug/link-with-editor.png)
+
+#### Show all databases
+
+Enable **Show all databases** in the connection settings to display all databases in **Database Navigator**.
+
+Some databases (such as [PostgreSQL](Database-driver-PostgreSQL)) may show only the active database or a limited set
+of schemas by default.
+
+![](images/ug/show-all-databases.png)
+
+### Toolbar
+
+The toolbar contains buttons for the most basic and frequently used commands:
+
+| Icon                                           | Menu item                                    | Description                                                                                                                            |
+|------------------------------------------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/ug/Collapse-All-icon.png)           | **Collapse All**                             | Collapses all tree items to the root level.                                                                                            |
+| ![](images/ug/Link-with-Editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Database Navigator.                                                        |
+| ![](images/ug/show-all-connections-button.png) | **Show all connections/Show connected only** | Filters the tree to show either all connections or only connected ones.                                                                |
+| ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Read more](Filter-Database-Objects) |
+| ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Read more](#view-menu)                                                                                      |
+
+### View menu
+
+Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the **Database Navigator** panel to open additional options.
+
+| Icon                                                 | Menu item                   | Description                                           |
+|------------------------------------------------------|-----------------------------|-------------------------------------------------------|
+| ![](images/ug/new-connection-wizard-button.png)      | **New Database Connection** | Opens the connection wizard.                          |
+| ![](images/ug/driver-manager-button.png)             | **Driver Manager**          | Opens the driver manager for configuring drivers.     |
+|                                                      | **Active Project**          | Switches between projects.                            |
+| ![](images/ug/Create-new-folder-button.png)          | **New Folder**              | Creates a new folder in the current project.          |
+| ![](images/ug/Collapse-All-icon.png)                 | **Collapse All**            | Collapses all nodes in the tree.                      |
+| ![](images/ug/Link-with-Editor-icon.png)             | **Link with editor**        | Syncs the selected object with the active editor tab. |
+| ![](images/ug/Configure-columns-visibility-icon.png) | **Preferences**             | Opens DBeaver settings.                               |
+| ![](images/ug/Refresh-button.png)                    | **Refresh Projects**        | Reloads all projects and folders.                     |
+
+> **Tip**: Use the **View Menu** for project-level actions and layout options - it’s different from the context menu,
+> which changes based on the selected object.
+
+### Context menu
+
+Right-click an object in the **Database Navigator** tree to open its context menu. The menu shows different items depending on the database type and selected object.
+
+| Menu item                    | Description                                                                                                                                                                                                            |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Create**                   | Creates objects like connection, folder, and other.                                                                                                                                                                    |
+| **Open folder**              | Opens the selected folder in a new view.                                                                                                                                                                               |
+| **Copy**                     | Copies the selected object.                                                                                                                                                                                            |
+| **Paste**                    | Pastes the copied object into the selected folder or node.                                                                                                                                                             |
+| **Delete**                   | Deletes the object.<br/> **Warning**: This action removes the object from the database or file system. It can't be undone.                                                                                             |
+| **Rename**                   | Opens a dialog to rename the object.                                                                                                                                                                                   |
+| **Refresh**                  | Refreshes the selected node and its children.                                                                                                                                                                          |
+| **Connect**                  | Connects to the database.                                                                                                                                                                                              |
+| **Invalidate/Reconnect**     | Reconnects if the connection is broken.                                                                                                                                                                                |
+| **Disconnect**               | Disconnects from the database.                                                                                                                                                                                         |
+| **SQL Editor**               | Opens new script, last edited script for this connection.                                                                                                                                                              |
+| **Edit connection**          | Opens the connection settings.                                                                                                                                                                                         |
+| **Connection view**          | Lets you switch between **Simple**, **Advanced**, or **Custom** views. [Read more](Simple-and-Advanced-View)                                                                                                        |
+| **View `[object]`**          | Opens the object in a viewer.                                                                                                                                                                                          |
+| **Edit `[object]`**          | Opens the object in an editor.                                                                                                                                                                                         |
+| **Create new `[object]`**    | Starts creating a new object.                                                                                                                                                                                          |
+| **Filter**                   | Opens filtering options for the selected object:<br/> - Hide `[object]`<br/> - Show only `[object]`<br/> - Configure `[object]` filter<br/> - Toggle filter<br/> - Clear filter<br/> [Read more](Configure-Filters) |
+| **Copy Advanced Info**       | Copies the object’s full name.                                                                                                                                                                                         |
+| **Read data in SQL console** | Opens a console to preview data from the object.                                                                                                                                                                       |
+| **Compare/Migrate**          | Opens the [export](Data-compare) wizard.                                                                                                                                                                            |
+| **Generate SQL**             | Opens options to generate SQL statements:<br/> - `SELECT`<br/> - `INSERT`<br/> - `UPDATE`<br/> - `DELETE`<br/> - `MERGE`<br/> - `DDL`                                                                                  |
+| **Export Data**              | Opens the [export](Data-export) wizard.                                                                                                                                                                             |
+| **Import Data**              | Opens the [import](Data-import) wizard.                                                                                                                                                                             |
+| **Tools**                    | Opens tools like [Dashboards](Dashboards), [Tasks](Task-Management), [Backup and restore](Backup-Restore).                                                                                                    |
+
+> **Tip**: The available menu items change depending on the selected object and database.
+
+### Additional capabilities
+
+#### Drag and drop from Database Navigator
+
+You can drag objects from **Database Navigator** into the **SQL Editor** to quickly add their names to a query.
+
+> **Note**: After you drop an object, it stays selected in the editor. If you run the query right away, only the selected part
+> runs - which often causes an error because it's not a complete query. Click in the editor to deselect the object before
+> running the query.
+
+#### Shortcuts
+
+You can navigate, filter, and edit objects faster with keyboard shortcuts.
+
+> For a full list, see [Shortcuts](Shortcuts#database-navigator).

@@ -22,9 +22,9 @@ The **Query Manager** allows you to:
 
 - **Show or hide** session, transactions, and queries.
 - **Store query logs** in a file and configure the number of displayed records.
-- **Filter queries** by type, time range, connection, catalog, or schema. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- **Manage SQL history** by defining storage settings and enabling automatic cleanup. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- **Clear query history** manually or configure automatic deletion. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Filter queries** by type, time range, connection, catalog, or schema. ![](images/commercial.png)
+- **Manage SQL history** by defining storage settings and enabling automatic cleanup. ![](images/commercial.png)
+- **Clear query history** manually or configure automatic deletion. ![](images/commercial.png)
 
 > **Note**: Query history is saved after a restart only
 > in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition),
@@ -114,7 +114,7 @@ DBeaver provides an option to automatically remove old query history records. To
    older entries.
 4. Restart the DBeaver.
 
-> **Tip:** If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
+> **Tip**: If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
 > everything older than that during cleanup.
 
 <!-- PRO versions: [EE, AWS, TE] end -->
@@ -124,4 +124,4 @@ DBeaver provides an option to automatically remove old query history records. To
 You can erase all entries from the **Query Manager** by clicking the **Clear Log** button ![](images/ug/Clear-log-button.png) in the view's toolbar.  
 
 - In **Community Edition**, the query history is automatically deleted after a restart.
-- You can clear history manually by going to **Help -> Clear History** and selecting **Query Log History**. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- You can clear history manually by going to **Help -> Clear History** and selecting **Query Log History**. ![](images/commercial.png)

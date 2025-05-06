@@ -1,5 +1,5 @@
 <!-- META products: [CE, EE, UE, TE] -->
-**Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -64,14 +64,12 @@ changes or customizations made to a connection dashboard are temporary and speci
 connection.
 
 For instructions on managing dashboards, see the [Managing Dashboard panel](#managing-dashboard-panel) section.
-
 #### Project Dashboards
 
 Project dashboards can include web-based dashboards and are saved within the active [Project](Projects).
 
 For instructions on adding and configuring these dashboards, refer to
 the [Managing web-based dashboards](#managing-web-based-dashboards) section.
-
 ### Managing Dashboard panel
 
 The Dashboards panel aggregates a collection of real-time displays that update continuously. Each display consists of
@@ -134,6 +132,7 @@ To reset a chart:
 #### Changing chart representation
 
 To adjust chart representation settings:
+
 - Right-click on a chart and select the **Settings** menu option ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards toolbar.
 - Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's toolbar.
 
@@ -156,6 +155,7 @@ Then, in the opened dialog, change the parameters you want.
 #### Adjusting chart configuration
 
 To adjust a chart's configuration settings:
+
 - Right-click on a chart and select the **Settings** menu option ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards toolbar.
 - Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's toolbar.
 
@@ -182,7 +182,7 @@ The following chart parameters can be configured:
 | **Update period (ms)** | Frequency of chart updates in milliseconds, indicating how often the chart data gets refreshed.            |                                                                          |
 | **Maximum items**      | The maximum number of data points or items to display at any given time on the chart.                      |                                                                          |
 
-> **Note:** Predefined charts are read-only and cannot be re-configured, but you can copy them and use them as
+> **Note**: Predefined charts are read-only and cannot be re-configured, but you can copy them and use them as
 > templates to create new charts with any query and other settings. To learn about creating new charts, see the
 > [Managing charts](#managing-charts) section.
 
@@ -270,7 +270,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 If you need to change the chart's name, ID, or any other configuration setting, you can edit a chart.
 
-> **Note:** Only custom charts can be edited.
+> **Note**: Only custom charts can be edited.
 
 ##### To edit a chart's configuration
 
@@ -281,7 +281,7 @@ If you need to change the chart's name, ID, or any other configuration setting, 
 
 #### Deleting Dashboards
 
-> **Note:** Predefined charts cannot be deleted, but any custom dashboards can be deleted.
+> **Note**: Predefined charts cannot be deleted, but any custom dashboards can be deleted.
 
 If you want to delete a dashboard, follow the steps described below.
 

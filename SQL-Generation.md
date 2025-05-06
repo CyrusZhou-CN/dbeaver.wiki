@@ -89,6 +89,6 @@ DBeaver offers two methods for saving the SQL queries you've executed:
 - **Save as Script**: Also found in the **SQL console**'s context menu, this function saves the query immediately as a
   numbered script, without prompting you for a file name.
 
-**Tip**: Pressing <kbd>Ctrl+S</kbd> will transform the **SQL console** into a **SQL editor**, enabling more extensive
+> **Tip**: Pressing <kbd>Ctrl+S</kbd> will transform the **SQL console** into a **SQL editor**, enabling more extensive
 modifications.
 

@@ -27,7 +27,8 @@ storage considerations, and restrictions related to null values and certain data
 
 ### Create
 
-1) You can start the process of creating a new index in three ways:
+1. You can start the process of creating a new index in three ways:
+
 - Using the **[Properties editor](Properties-Editor)**: Open the Properties Editor and navigate to the **Indexes**
    tab of the corresponding table.
 
@@ -39,7 +40,7 @@ storage considerations, and restrictions related to null values and certain data
 - Additionally, to create a new index, you can utilize the **Create New Index**
   button ![](images/tutorial_images/New_Index_Button.png) located at the bottom of the **Properties editor**.
 
-2) Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
+2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Foreign Keys** folder (in the **Database Navigator**), and select **Create New Index**. If you're using 
    the third method, simply click the **Create New Index** button. This will open a new window where you'll be able
    to customize the index's settings to suit your needs.  
@@ -57,7 +58,7 @@ A composite index is an index that is built on several table columns. This type 
 execution speed when dealing with multiple-column conditions. It's recommended to put unique fields at the end of the
 composite index to maximize its efficiency.
 
-3) After you've chosen the column(s) for your index and configured any additional settings, you can finalize the creation
+3. After you've chosen the column(s) for your index and configured any additional settings, you can finalize the creation
 of the index by clicking **OK**. 
 
 #### Saving changes
@@ -91,7 +92,7 @@ make these modifications as required. Here's the process:
 
 ### Delete
 
-1) You can delete an index either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete an index either through the **Properties Editor** or the **Database Navigator**:
 
 - Using the **Properties Editor**: Open the **Properties Editor**, navigate to the **Indexes** tab of the corresponding table,
   and find the index you want to delete.
@@ -101,12 +102,12 @@ make these modifications as required. Here's the process:
 - Using the **Database Navigator**: Navigate to the database where the table with the index is located. Open the 
   **Indexes** folder, and find the index you want to delete.
 
-2) To delete an index, right-click on the index's name and select **Delete**, or you can select the necessary index and
+2. To delete an index, right-click on the index's name and select **Delete**, or you can select the necessary index and
    press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the
    **Bottom Menu** of the **Properties Editor**).
-3) A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
+3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct index for deletion.
-4) After confirming the deletion, you'll need to persist the changes to apply them to the database.
+4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
 ### Restrictions
 

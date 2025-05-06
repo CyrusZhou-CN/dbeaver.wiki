@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -32,7 +32,7 @@ compatibility:
 - [SQLite](Database-driver-SQLite)
 - [Snowflake](Snowflake)
 
-> **Important:** DBeaver does not and will not support 32-bit ODBC drivers due to the technical limitations of the
+> **Important**: DBeaver does not and will not support 32-bit ODBC drivers due to the technical limitations of the
 64-bit Java Virtual Machine (JVM).
 
 ### Installing ODBC driver manager
@@ -90,7 +90,7 @@ configuration:
 DBeaver allows you to replace the underlying database driver of a connection with our ODBC driver.
 This is not the same as creating a new ODBC connection as it keeps all database-specific functionality untouched.
 
-> **Note:** In this mode, you can't use database-specific authentication methods and settings.
+> **Note**: In this mode, you can't use database-specific authentication methods and settings.
 
 To do so, open existing connection and choose **ODBC** as the driver type from the drop-down menu:
 

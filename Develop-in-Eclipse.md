@@ -116,40 +116,40 @@ depends on (and which are not included in the standard Eclipse distribution):
 ```
 10. In Eclipse, run the Import wizard:
 
-    ![](images/development/eclipse/context-menu-import.png)
+   ![](images/development/eclipse/context-menu-import.png)
 
 11. Choose **Maven -> Existing Maven Projects**:
 
-    ![](images/development/eclipse/import-maven-1.png)
+   ![](images/development/eclipse/import-maven-1.png)
 
 12. Select the DBeaver checkout directory. Check all plugins and features Eclipse will find and finish the wizard:
 
-    ![](images/development/eclipse/import-maven-2.png)
+   ![](images/development/eclipse/import-maven-2.png)
 
 13. Eclipse will perform the project configuration process. This may take a few minutes:
 
-    ![](images/development/eclipse/import-maven-3.png)
+   ![](images/development/eclipse/import-maven-3.png)
 
 14. If Eclipse asks about additional plugin installation, just agree:
 
-    ![](images/development/eclipse/import-maven-4.png)
+   ![](images/development/eclipse/import-maven-4.png)
     ![](images/development/eclipse/import-maven-5.png)
     ![](images/development/eclipse/import-maven-6.png)
 
 15. Repeat steps 10–14 for the folder with the `dbeaver-common` repository:
 
-    ![](images/development/eclipse/import-maven-7.png)
+   ![](images/development/eclipse/import-maven-7.png)
 
 16. Restart Eclipse. Eclipse will build the project automatically, or you can press <kbd>Ctrl+B</kbd>.
 
 17. Switch to Hierarchical project presentations:
 
-    ![](images/development/eclipse/eclipse-project-hierarchy.png)
+   ![](images/development/eclipse/eclipse-project-hierarchy.png)
 
 18. If some modules fail to build (they will be marked with a red cross) - update the `dbeaver` and `dbeaver-common`
     Maven projects. If this does not help, try restarting Eclipse:
 
-    ![](images/development/eclipse/eclipse-maven-update.png)
+   ![](images/development/eclipse/eclipse-maven-update.png)
 
 19. If you cannot compile and see `Access Restriction` errors in the Error log, then you can turn these errors into
     warnings. Open the context menu on the **Access Restriction error line -> Quick Fix -> Configure problem severity**.
@@ -158,7 +158,7 @@ depends on (and which are not included in the standard Eclipse distribution):
 
 1. Import the DBeaver launch configuration using the Eclipse Import wizard:
 
-    ![](images/development/eclipse/import-launch-configuration-wizard.png)
+   ![](images/development/eclipse/import-launch-configuration-wizard.png)
 
     ![](images/development/eclipse/import-launch-configuration.png)
 
@@ -166,7 +166,7 @@ depends on (and which are not included in the standard Eclipse distribution):
 
 3. Choose `DBeaver.product` and click the **Debug** button:
 
-    ![](images/development/eclipse/debug-dialog.png)
+   ![](images/development/eclipse/debug-dialog.png)
 
 If the product does not start with the `No application id has been found` error, try this workaround:
 [https://stackoverflow.com/questions/13575695/eclipse-rcp-no-application-id-has-been-found](https://stackoverflow.com/questions/13575695/eclipse-rcp-no-application-id-has-been-found)  

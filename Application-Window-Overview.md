@@ -22,7 +22,7 @@ By default, the menu bar contains the following menus:
   [Diagrams](ER-Diagrams), and Import and Export items.
 * The **Edit** menu contains global commands like Cut, Copy, Paste, Delete and [Add Bookmark](Bookmarks) targeted at the active element.
 * The **Navigate** menu allows navigation through scripts and database objects.
-* The **Search** menu provides options to [search](Search) among files database objects and across data.
+* The **Search** menu provides options to [search](Search-Tool) among files database objects and across data.
 * The **SQL Editor** menu is for opening [SQL Editor](SQL-Editor) and managing its appearance.
 * The **Database** menu allows the management of database drivers, connections, and transactions and reconnecting to and disconnecting from a database.
 * The **Window** menu includes items to manage the look of DBeaver window: show/hide and minimize/maximize views and

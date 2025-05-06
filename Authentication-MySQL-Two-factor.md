@@ -6,7 +6,7 @@
 - [How to Use](#how-to-use)
 <!-- END doctoc -->
 
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 ### Overview
 
 In addition to Database Native authentication, DBeaver also provides an option for Two-Factor Authentication (2FA). This
@@ -23,16 +23,16 @@ documentation: [Multi-Factor Authentication](https://dev.mysql.com/doc/refman/8.
 
 When Two-Factor Authentication is enabled, you need to enter the secondary password along with your primary credentials:
 
-1) In the **Authentication** dropdown menu, choose the **Two-factor authentication** method.
-   <br><br>**Tip**: If you check the **Save credentials locally** option, you will not be asked to input your
-   credentials every time you connect.
+1. In the **Authentication** dropdown menu, choose the **Two-factor authentication** method.
 
-2) Input your **Username** and **Password** associated with your database.
+    > **Tip**: If you check the **Save credentials locally** option, you will not be asked to input your credentials every time you connect.
 
-3) Click the **Test Connection** button or attempt to connect to the database.
+2. Input your **Username** and **Password** associated with your database.
 
-4) A window for the **Secondary Password** will appear. Enter your secondary password.
+3. Click the **Test Connection** button or attempt to connect to the database.
 
-   ![](images/auth_methods/Two_factor/two-factor-window.png)
+4. A window for the **Secondary Password** will appear. Enter your secondary password.
 
-5) If all details are correct, DBeaver will establish a connection using both your primary and secondary passwords.
+    ![](images/auth_methods/Two_factor/two-factor-window.png)
+
+5. If all details are correct, DBeaver will establish a connection using both your primary and secondary passwords.

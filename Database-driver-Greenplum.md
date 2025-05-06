@@ -47,7 +47,7 @@ configuration of secure connections using SSH, proxies, Kubernetes, SSL, and the
 In this subsection, we will outline the settings for establishing a direct connection to a Greenplum database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Greenplum database.
 
-1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
+1. The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
 
 ![](images/database/greeenplum/greenplum-connection-main.png)
@@ -61,13 +61,13 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Database**              | Enter the name of the Greenplum database you want to connect to.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Port**                  | Enter the port number for your Greenplum database. The default Greenplum port is `5432`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br>  - [PostgreSQL Kerberos Authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br>- [PostgreSQL PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI Authentication](Authentication-PostgreSQL-SSPI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/><br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>  - [PostgreSQL Kerberos Authentication](Kerberos-Authentication) ![](images/commercial.png)<br>- [PostgreSQL PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI Authentication](Authentication-PostgreSQL-SSPI) ![](images/commercial.png)<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Local Client**          | Specify the local client, see our article about [Local client](Local-Client-Configuration).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | **Driver Settings**       | If there are any [specific driver settings](#greenplum-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-2) The second page of the connection settings offers additional options that allow you to customize your further
+2. The second page of the connection settings offers additional options that allow you to customize your further
    connection to the Greenplum database.
 
    ![](images/database/greeenplum/greenplum-connection-second-page.png)
@@ -134,9 +134,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 ### Secure Storage with Secret Providers  
 
@@ -151,6 +151,7 @@ along with numerous unique capabilities aimed at optimizing database operations.
 
 DBeaver lets you view and manipulate a wide range of Greenplum database objects. DBeaver has extensive support for
 various Greenplum metadata types, allowing you to interact with a wide variety of database objects, such as:
+
 - Databases
     - Schemas
         - Data types

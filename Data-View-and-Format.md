@@ -35,9 +35,9 @@ You can switch between data presentations based on your needs.
 |--------------------------------------------|---------------------------|--------------------------------------------|
 | ![Grid button](images/ug/Grid-button.png)  | **Grid**                  | Displays data in a grid, similar to Excel. |
 | ![Text button](images/ug/Text-button.png)  | **Text**                  | Shows data in plain text format.           |
-| ![XML button](images/ug/xml-button.png)    | **XML** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Shows XML data (for XML tables only).      |  
+| ![XML button](images/ug/xml-button.png)    | **XML** ![](images/commercial.png) | Shows XML data (for XML tables only).      |  
 
-> **Tip:** Use <kbd>CTRL+~</kbd> to toggle between views.
+> **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 
 #### Table and Record views
 
@@ -56,7 +56,7 @@ A</kbd>), right-click a cell and select **Layout -> Record**.
 
 ![](images/ug/Record-view.png)
 
-> **Tip:** You can navigate through rows using the navigation
+> **Tip**: You can navigate through rows using the navigation
 > buttons ![Navigation buttons](images/ug/Navigation-buttons.png) at the bottom or the arrow keys on your keyboard. For
 > more details on navigating through rows, see [Navigation](Navigation).
 
@@ -76,12 +76,12 @@ To toggle hints:
 2. Go to **Hints**.
 3. Select the specific hints you want to display.
 
-> **Tip**: You can configure where hints apply — globally, for a specific datasource, or for an individual entity. Use the
+> **Tip**: You can configure where hints apply - globally, for a specific datasource, or for an individual entity. Use the
 **Configure for** menu to select the desired level.
 
 | **Cell hint**                      | **Displayed information**                                                           |
 |------------------------------------|-------------------------------------------------------------------------------------|
-| **Foreign keys** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Shows linked table information.                                                     |
+| **Foreign keys** ![](images/commercial.png) | Shows linked table information.                                                     |
 | **Table references**               | Adds a button in the cell to navigate to related table.                             |
 | **Arrays**                         | Displays the number of elements in the array.                                       |
 | **Binary data**                    | Shows the size of the binary block in bytes.                                        |
@@ -91,17 +91,18 @@ To toggle hints:
 | **Column hint**      | **Displayed information**                                                                                                                               |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Keys information** | Displays information about imported and exported keys in column headers.                                                                                |
-| **Column status**    | Highlights read-only columns in column headers. For more details on table status indicators, see [Data Editor](Data-Editor#Table-status-indicators). |  
+| **Column status**    | Highlights read-only columns in column headers. For more details on table status indicators, see [Data Editor](Data-Editor#table-status-indicators). |  
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 For foreign key hints, you can customize what is displayed. Right-click a cell with primary key, go to **Hints ->
 Dictionary title for {column name} referenced row ...**, where you can:
+
 - Select specific columns to show in the hint.
 - Set a custom expression for descriptions.
 - Define a delimiter to separate values.
 <!-- PRO versions: [LE, EE, UE, TE] end -->
 
-> **Note:** Hints perform additional queries to display detailed information. For databases where minimizing
+> **Note**: Hints perform additional queries to display detailed information. For databases where minimizing
 > resource usage is important, you can disable metadata reading. For more details,
 > see [Disabling metadata queries](Data-Editor#disabling-metadata-queries).
 
@@ -142,7 +143,7 @@ To switch between these formats:
 
 4. To reset the format to default, right-click any cell and select **View/Format -> Set {column name} transform -> Default**.
 
-> **Tip:** To format multiple columns at once, open the **Transforms** window:  
+> **Tip**: To format multiple columns at once, open the **Transforms** window:  
 > 1. Right-click any cell and select **View/Format -> Columns transforms...**.  
 > 2. In the window that opens, adjust the formatting settings for multiple columns at the same time.
 

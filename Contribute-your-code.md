@@ -4,12 +4,16 @@
 - [Overview](#overview)
 - [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
 - [Can I fix a bug by myself](#can-i-fix-a-bug-by-myself)
-  - [Code guidelines](#code-guidelines)
-    - [Copyright notice](#copyright-notice)
+- [Code guidelines](#code-guidelines)
+  - [Formatting](#formatting)
+  - [Conditions](#conditions)
+  - [Code Quality and Readability](#code-quality-and-readability)
+  - [Method and Class Design](#method-and-class-design)
+  - [Abstraction and Encapsulation](#abstraction-and-encapsulation)
+  - [Specific Guidelines](#specific-guidelines)
+  - [Copyright notice](#copyright-notice)
   - [Include changes in the product](#include-changes-in-the-product)
-- [Create pull request](#create-pull-request)
-  - [Pull request guidelines](#pull-request-guidelines)
-- [Contribution rewards](#contribution-rewards)
+- [Commit message naming conventions](#commit-message-naming-conventions)
 <!-- END doctoc -->
 
 
@@ -41,7 +45,7 @@ You can find code examples of all these features in our [codebase](https://githu
 
 ### Can I fix a bug by myself
 
-If you identify a bug on our [board](https://github.com/dbeaver/dbeaver/issues) that needs fixing and it is not
+If you identify a bug on our [board](https://github.com/dbeaver/dbeaver/issues) that needs fixing, and it is not
 scheduled for the nearest milestone, you are welcome to attempt fixing it yourself. It is a good idea to ask in the
 ticket because some issues may not be resolved for specific reasons.
 
@@ -51,7 +55,7 @@ the DBeaver Community Edition.
 
 > For more information in releases, see [DBeaver Release Cycles](DBeaver-release-cycles)
 
-#### Code guidelines
+### Code guidelines
 
 The main rule is to use the same code style that is already applied in a particular source file.
 
@@ -62,16 +66,77 @@ The main rule is to use the same code style that is already applied in a particu
 - Utilize our automatic code style checks for pull requests. Every PR you submit to the `dbeaver/dbeaver` repository
   will be checked, and you will be able to see the report of the checklist.
 
-> IntelliJ IDEA code style can be found at: https://github.com/dbeaver/idea-rcp-launch-config-generator.
+> IntelliJ IDEA code style is generated automatically with workspace generation according to the [Develop in IDEA guide](Develop-in-IDEA) .
 
-##### Copyright notice
+#### Formatting
+- Line length must be 140 characters maximum.
+- You must use 4-space indentation and continuous indentation.
+- Add space between cast and variable (ex. `(String) object`).
+- Arrays don't have space between brackets and braces (ex. `new int[]{0xFF, 0xFE, 0x00, 0x00}`).
+- Declare each variable or field on its own line.
+- Long-method signature formatting looks like this:
+```java
+void test(
+    int a,
+    int b
+) throws Something {
+    ...
+}
+```
+- Ternary operators formatting, if the whole expression doesn't fit one line, looks like this:
+```java
+var result = test
+    ? opt1
+    : opt2;
+```
+
+#### Conditions
+- The number of nested conditions should be limited. Ideally, there should be no more than 3.
+- Don't forget about the break keyword in loops if further iteration is unplanned.
+- Use the switch format by default in cases where it is convenient.
+
+#### Code Quality and Readability
+- Avoid copy-pasting in all places.
+- Don't forget about `Nullable`/`NotNull` annotations.
+- Do not use busy waiting - not to have 100% CPU workload.
+- No magic numbers. 
+- Don't forget `null` checks in all places where you can have a `null` argument.
+- Avoid doing major refactoring within a small task because it will be difficult to find important changes in PR.
+- Use more common type in declarations if possible, ex. `List<Something> name = new ArrayList<Something>()` instead of `ArrayList<Something> name = new ArrayList<Something>()`.
+- Don't use wrapper classes for primitive data types if possible.
+- Don't forget to add localization for strings visible in the UI.
+- Pay attention to IDE hints on try-with-resources blocks. Use auto-closable constructions. Also, usually, we don't put more than one declaration to one try-with-resource 
+- Handle exceptional cases in the UI (throw an exception) when necessary. 
+- Use `CommonUtils` methods for basic Java conditions (ex. `CommonUtils.isNotEmpty()`). 
+- Use `var` only if you know the argument type. Use it only for simple types like `String` and `int` or for long name complex type. Unless it is not handy for code reading.
+- Use records only for data holders (DTO), which will never have any logic inside. 
+- Avoid using `VoidProgressMonitor` if possible.
+- Use static imports only in test classes.
+
+#### Method and Class Design
+- Carefully change the visibility of methods (`private` -> `public`). Do not forget about security levels.
+- Naming of classes and methods matters.
+- Don't forget about javadocs.
+- If you've added extension points, provide clear and concise description for them.
+
+#### Abstraction and Encapsulation
+- Don't forget about abstraction levels. Don't try adding specific implementations at the wrong levels.
+- Try not to violate encapsulation principles.
+- If you can improve your small task at a more abstract level, and it's not expensive, then do it.
+
+#### Specific Guidelines
+- SWT and UI dependencies cannot be added directly to model bundles.
+- Hardcoding colors are not allowed, especially in model plugins.
+- `//$NON-NLS-1$` - use this for strings that do not require localization.
+
+#### Copyright notice
 
 Every file you add or modify must include the following copyright header at the top:
 
 ```java
 /*
  * DBeaver - Universal Database Manager
- * Copyright (C) 2010-2024 DBeaver Corp and others
+ * Copyright (C) 2010-2025 DBeaver Corp and others
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -87,7 +152,7 @@ Every file you add or modify must include the following copyright header at the 
  */
 ```
 
-> **Tip:** Ensure the copyright header is present and up to date for each file in your pull request.
+> **Tip**: Ensure the copyright header is present and up to date for each file in your pull request.
 
 #### Include changes in the product
 
@@ -97,12 +162,19 @@ your plugin in the following files:
 * `features/org.jkiss.dbeaver.db.feature/feature.xml`  
 * `plugins/pom.xml`  
 
-> **Note:** If your changes aren’t listed in these files, they’ll be excluded from the final product, even if the code
+> **Note**: If your changes aren't listed in these files, they'll be excluded from the final product, even if the code
 > is functional.
 
-### Create pull request
+### Commit message naming conventions
+- Use the GitHub issue prefix at the start of the commit message (like ```#12345 Add support for super-duper database```).
+- Summarize the changes in a clear and concise manner.
+- Write your commit message as if you are giving a command. For example, use “Add feature” instead of “Added feature” or “Adding feature”.
+- Always capitalize the first word of the commit message.
+- Do not end commit message with a period.
+- Do not force-push, if possible. Especially after the code review started.
 
-Before creating a pull request, you should first create a ticket in our issue tracker. Leave a comment indicating that
+### Create pull request
+Before creating a pull request, you should first create a ticket in our issue tracker if it doesn't exist yet. Leave a comment indicating that
 you intend to implement the feature or fix the bug yourself. Once the DBeaver development or QA team has responded to
 your comment, you may begin your work.
 

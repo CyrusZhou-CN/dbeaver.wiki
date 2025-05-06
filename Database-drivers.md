@@ -29,7 +29,7 @@ the Driver Manager.
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 
-> **Tip:** DBeaver also supports ODBC drivers for users who prefer this standard. For more information on integrating
+> **Tip**: DBeaver also supports ODBC drivers for users who prefer this standard. For more information on integrating
 > ODBC drivers, see [ODBC driver](ODBC-JDBC-Driver).
 
 <!-- PRO versions: [LE, EE, UE, TE] end -->

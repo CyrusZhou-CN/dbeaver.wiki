@@ -1,5 +1,5 @@
 <!-- META products: [CE, LE, EE, UE] -->
-**Note**: This feature is available in Community, [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: This feature is available in Community, [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -13,9 +13,9 @@
 DBeaver has three password provider options:
 
 - **Master password (recommended)** – The most secure option for protecting sensitive
-  data. [Learn more](Managing-Master-Password)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  data. [Learn more](Managing-Master-Password)  ![](images/commercial.png)
 - **Automation (console)** – Allows automated tasks to run without password
-  prompts. [Learn more](Automation-Security)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  prompts. [Learn more](Automation-Security)  ![](images/commercial.png)
 - **Integrated security** – Uses your operating system’s security system to store passwords
   securely. [Learn more](Integrated-Security)
 
@@ -33,7 +33,7 @@ DBeaver has three password provider options:
 
 ### Enabling database secure password storage
 
-> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 
 By default, only global configuration settings are saved in secure storage. Otherwise, database credentials are kept in
 local [configuration files](Configuration-files-in-DBeaver). To store database connection credentials securely:
@@ -44,7 +44,7 @@ local [configuration files](Configuration-files-in-DBeaver). To store database c
 
 ### Advanced mode
 
-> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 
 Use **Advanced mode** to gain full control over secure storage settings, including encryption preferences and management
 of individual secured resources. 
@@ -53,11 +53,11 @@ of individual secured resources.
 2. In the **Encrypted data** section, click the **See what secured data was saved** button.
 
 In the opened window:
+
   - The **Contents** tab allows you to:
     - Review the resources that are secured. This includes resources protected by the Master Password and those secured
       through integrated operating system (OS) security mechanisms.
     - Delete entries if necessary to remove security constraints from the resources.
-
   - The **Advanced** tab allows you to set the encryption algorithm for new storages.
 
 <!-- PRO versions: [LE, EE, UE] end -->

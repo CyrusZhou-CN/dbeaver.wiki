@@ -1,4 +1,4 @@
-<!-- META products: [UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -8,7 +8,12 @@
 
 ### Overview
 
-To use DBeaver with Azure, certain permissions are required for different actions. Below is a summary of the necessary permissions and their purposes.
+To use DBeaver with Azure, you need to configure certain permissions in Microsoft Entra ID. These permissions
+are required for specific actions, like logging in, browsing resources, or provisioning users.
+
+> Learn more
+> about [permissions](https://learn.microsoft.com/en-us/sql/relational-databases/security/authentication-access/getting-started-with-database-engine-permissions?view=sql-server-ver16)
+> in the official Entra documentation.
 
 ### Required permissions
 

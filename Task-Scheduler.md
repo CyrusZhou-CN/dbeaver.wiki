@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -62,20 +62,25 @@ from the context menu. You can also cancel the schedule by clicking on Remove sc
 You first need to open the tasks view. There are three ways to do that:
 
 1. Database -> Tasks -> Database Tasks  
-   ![](images/ug/tools/task-schedule-macos-tasks_view-1.png)
 
-1. Window -> Database Tasks  
-   ![](images/ug/tools/task-schedule-macos-tasks_view-2.png)
+    ![](images/ug/tools/task-schedule-macos-tasks_view-1.png)
 
-1. Click on 'Show View (Database Tasks)' icon  
-   ![](images/ug/tools/task-schedule-macos-tasks_view-3.png)
+2. Window -> Database Tasks
 
-Select a task you want to schedule in the tasks view. To open the scheduler dialog, either:
+    ![](images/ug/tools/task-schedule-macos-tasks_view-2.png)
 
-1. Open the context menu with right-click -> Scheduler -> Schedule task  
+3. Click on 'Show View (Database Tasks)' icon  
+
+    ![](images/ug/tools/task-schedule-macos-tasks_view-3.png)
+
+    Select a task you want to schedule in the tasks view. To open the scheduler dialog, either:
+
+4. Open the context menu with right-click -> Scheduler -> Schedule task  
+
    ![](images/ug/tools/task-schedule-macos-open_dialog-1.png)
 
-1. or click on the 'Schedule task' icon  
+5. or click on the 'Schedule task' icon  
+
    ![](images/ug/tools/task-schedule-macos-open_dialog-2.png)
 
 DBeaver will open the scheduler dialog. It has a lot of similarities with the corresponding dialog in Windows, but
@@ -157,6 +162,7 @@ To enable OS-specific encryption:
 > For more details on configuring security, see [Security](Security).
 ### Overview of Windows Scheduler
 There are two implementations of the Windows scheduler present:
+
 1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
 2. COM-based (**New**): uses COM API to communicate with the scheduler; more flexible and provides more features than the CLI version.
 
@@ -167,10 +173,11 @@ COM-based implementation is used by default, starting from the 21.1 version of D
 If you encounter an error in Windows which contains the following text: `com.sun.jna.platform.win32.COM.COMException`,
 
 do the following:
+
 1. Open the file `dbeaver.ini`.
 
-   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+    > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+    > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
 

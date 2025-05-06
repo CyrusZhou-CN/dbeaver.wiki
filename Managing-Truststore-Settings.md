@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -18,8 +18,7 @@ Without the appropriate certificates, you might encounter an error message.
 On Windows operating systems, a system-specific trust store, known as the **Windows Truststore**, is available. However,
 this is a read-only trust store. 
 
-**Note**: You cannot import any certificates into this system trust store, it will appear empty. This Windows-specific
-the option does not display on MacOS or Linux systems.
+> **Note**: You cannot import any certificates into this system trust store, it will appear empty. This Windows-specific the option does not display on MacOS or Linux systems.
 
 Viewing certificates is permitted for the **Java Truststore**, but modifications are impossible.
 
@@ -30,17 +29,17 @@ To modify or manage certificates, DBeaver provides the **Custom Truststore**.
 ### Import Certificates
 To import a certificate into the **Custom Truststore**, follow the steps below:
 
-1) Navigate to **Windows** -> **Preferences** -> **General** -> **Security** -> **Certificates Trust Store** and click the **Import** button.
+1. Navigate to **Windows** -> **Preferences** -> **General** -> **Security** -> **Certificates Trust Store** and click the **Import** button.
 
-2) Browse your file system, locate the certificate file (`.cer` or `.crt`), and select it.  
+2. Browse your file system, locate the certificate file (`.cer` or `.crt`), and select it.  
 
-   ![](images/ug/truststore/Custom-truststore-certificate-import.png)  
+    ![](images/ug/truststore/Custom-truststore-certificate-import.png)  
 
-3) Assign an alias to the certificate and click **OK**.  
+3. Assign an alias to the certificate and click **OK**.  
 
-   ![](images/ug/truststore/Custom-truststore-preferences.png)  
+    ![](images/ug/truststore/Custom-truststore-preferences.png)  
 
-4) After applying changes to the trust store and clicking **Apply and Close**, DBeaver prompts a dialog suggesting a restart for the
+4. After applying changes to the trust store and clicking **Apply and Close**, DBeaver prompts a dialog suggesting a restart for the
 trust store changes to take effect.
 
 Once a certificate is added to the trust store, it enables secure connections and authentication. You can verify the validity of a certificate based on its expiration date.

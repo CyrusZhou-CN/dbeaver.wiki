@@ -26,7 +26,7 @@ This guide will walk you through the process of creating, modifying, and deletin
 
 Creating a new column in DBeaver involves a series of steps that guide you through the process. Here's how you can do it:
 
-1) Go to the **Columns** tab in the **[Properties editor](Properties-Editor)**, right-click on the pane of the object's
+1. Go to the **Columns** tab in the **[Properties editor](Properties-Editor)**, right-click on the pane of the object's
    sub-entities, and select **Create New Column** from the context menu.
 
    ![](images/tutorial_images/4_RightClick_CreateNewColumn.png)  
@@ -39,7 +39,7 @@ Creating a new column in DBeaver involves a series of steps that guide you throu
 - Another method to create a new column is by utilizing the **Create New Column**
   button ![](images/tutorial_images/4d_Column_Button.png) located at the bottom of the **[Editor panel](Data-Editor)**.  
 
-2) When creating a new column, you'll be presented with the **Edit Attribute** window. Here, you can customize the
+2. When creating a new column, you'll be presented with the **Edit Attribute** window. Here, you can customize the
    column's settings to suit your needs. You can adjust the **Name**, **Data type**, **Identity**, **Collation**,
    **Not null**, **Default**, add a **Comment** as needed, and configure **Keys** for the column.
 
@@ -88,12 +88,12 @@ settings. Right-click the column and select **View Column**.
 * Via the **Bottom Menu**: In the bottom menu of the **Properties Editor** interface, there is a **View Column** button ![](images/tutorial_images/View_column_button.png).
   Clicking this button will open the properties of the currently selected column in the **Editor panel**, allowing you to modify its settings.
 
-> **Note:** Not all databases support all types of column modifications, so always check the specific capabilities of
+> **Note**: Not all databases support all types of column modifications, so always check the specific capabilities of
 > your database system.
 
 ### Delete
 
-1) You can delete a column either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a column either through the **Properties Editor** or the **Database Navigator**:
 
 - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Constraints** tab of the corresponding table,
   and find the column you want to delete.
@@ -101,13 +101,13 @@ settings. Right-click the column and select **View Column**.
 - Using the **Database Navigator**: Navigate to the database where the table with the column is located. Find and select
   the table, open the **Columns** folder, and find the column you want to delete.
 
-2) To delete a column, right-click on the column's name and select **Delete**, or you can select the necessary column
+2. To delete a column, right-click on the column's name and select **Delete**, or you can select the necessary column
    and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the **Bottom Menu** of the **Properties Editor**).
 
-3) A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
+3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct column for deletion. 
 
-4) After confirming the deletion, you'll need to persist the changes to apply them to the database.
+4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
 
 ![](images/tutorial_images/4c_Delete_Column.png)

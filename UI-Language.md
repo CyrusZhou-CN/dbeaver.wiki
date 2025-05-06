@@ -15,7 +15,7 @@ The interface language of DBeaver can be customized to suit your preferences. Th
 
 1. Navigate to **Window -> Preferences -> User Interface**.
 
-   ![](images/ug/UI-Language-Preferences.png)
+    ![](images/ug/UI-Language-Preferences.png)
 
 2. Choose your desired language from the drop-down menu.
 
@@ -28,8 +28,8 @@ directly through the interface. If this occurs, please proceed to modify the con
 
 1. Locate the `dbeaver.ini` file.
 
-   > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-   > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+    > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
+    > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 2. Using a text editor, open this file to make changes.
 

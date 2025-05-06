@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -23,14 +23,12 @@ the `Neptune` option in the database connection settings of DBeaver. For those n
 our [Creating a Connection](Create-Connection) article provides detailed guidance.
 
 ![](images/database/neptune/neptune-drivers.png)
-
 <!-- PRO versions: [UE, TE] start -->
 
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
 > editions of DBeaver can connect to their AWS Neptune databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 
 <!-- PRO versions: [UE, TE] end -->
-
 #### Neptune specialty
 
 AWS Neptune, as a graph database service, is specialized for use cases involving highly connected data, such as social
@@ -39,7 +37,7 @@ Neptune is optimized for storing and querying graph data models, including prope
 Framework) data. For more detailed information, refer to
 the [AWS Neptune database documentation](https://docs.aws.amazon.com/neptune/).
 
-> **Important:** In DBeaver, AWS Neptune is read-only.
+> **Important**: In DBeaver, AWS Neptune is read-only.
 
 ### Setting up
 

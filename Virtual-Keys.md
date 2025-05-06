@@ -20,7 +20,6 @@ each row can be uniquely identified, allowing you to save changes to the table.
 
 > **Note**: Virtual keys exist only in DBeaver, not in the database itself. You can define these keys even if your
 > database does not support them.
-
 > **Tip**: All virtual entities are stored in the `data-sources.json` file. For more information,
 > refer to the [Configuration Files](Configuration-files-in-DBeaver#other-configuration-files) article.
 
@@ -33,16 +32,16 @@ Use virtual keys to handle data updates and relationships in tables that don't h
 You can access the settings for configuring virtual keys through two different methods:
 
 1. **[Properties Editor](Properties-Editor)**: 
-   1. Navigate to the **Properties Editor**.
-   2. Select the **Virtual** tab from the **Tabbed editors**.
+      1. Navigate to the **Properties Editor**.
+      2. Select the **Virtual** tab from the **Tabbed editors**.
    
-      ![](images/ug/virtual-entities/virtual-entities-in-properties-editor.png)
+         ![](images/ug/virtual-entities/virtual-entities-in-properties-editor.png)
 
 2. **[Data Editor](Data-Editor)**:
-   1. Right-click in the **Data Editor**.
-      - Select **Logical structure** to view different options for virtual entities.
-      - You can either choose a specific option from the list or click on **Edit** to open the configuration window
-        where you can manage virtual entities.
+      1. Right-click in the **Data Editor**.
+         - Select **Logical structure** to view different options for virtual entities.
+         - You can either choose a specific option from the list or click on **Edit** to open the configuration window
+           where you can manage virtual entities.
 
       ![](images/ug/virtual-entities/virtual-entities-in-data-editor.png)
 
@@ -58,18 +57,18 @@ unique identifier for rows in tables without a physical primary key.
 1. Navigate to the **Virtual Unique Key** settings.
 2. Configure the options:
 
-   ![](images/ug/virtual-entities/creating-a-virtual-unique-key.png)
+    ![](images/ug/virtual-entities/creating-a-virtual-unique-key.png)
 
-   | Field/Checkbox      | Description                                                                 |
-   |---------------------|-----------------------------------------------------------------------------|
-   | **Table**           | Automatically filled with the name of the table being modified.             |
-   | **Name**            | Enter a name for the virtual key.                                           |
-   | **Use All Columns** | Check this to include all columns from the table in the virtual unique key. |
-   | **Columns List**    | Displays columns available for selection.                                   |
-   | **Select All**      | Button to quickly select all columns in the **Columns List**.               |
+    | Field/Checkbox      | Description                                                                 |
+    |---------------------|-----------------------------------------------------------------------------|
+    | **Table**           | Automatically filled with the name of the table being modified.             |
+    | **Name**            | Enter a name for the virtual key.                                           |
+    | **Use All Columns** | Check this to include all columns from the table in the virtual unique key. |
+    | **Columns List**    | Displays columns available for selection.                                   |
+    | **Select All**      | Button to quickly select all columns in the **Columns List**.               |
 
-   > **Important**: Be careful with the **Use All Columns** option. It may cause changes in multiple rows if the columns
-   do not uniquely identify each row.
+    > **Important**: Be careful with the **Use All Columns** option. It may cause changes in multiple rows if the columns
+    do not uniquely identify each row.
 
 3. Click **OK** to save the virtual key.
 
@@ -100,15 +99,15 @@ define and enforce relationships between tables virtually, ensuring data integri
 2. Click **Add** to start defining a new foreign key.
 3. Define the foreign key details:
 
-   ![](images/ug/virtual-entities/creating-a-virtual-foreign-key.png)
+    ![](images/ug/virtual-entities/creating-a-virtual-foreign-key.png)
 
-   | Field/Option                  | Description                                                                                                                                                                                                                            |
-   |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Table**                     | Automatically displays the name of the current table.                                                                                                                                                                                  |
-   | **Reference table container** | Select the schema of the reference table.                                                                                                                                                                                              |
-   | **Reference Table**           | Choose a table to reference. Selecting a table updates the **Unique key** and **Columns** fields.                                                                                                                                      |
-   | **Unique key**                | Displays keys available in the reference table. Select one that the foreign key will link to.                                                                                                                                          |
-   | **Columns**                   | Customize which columns in your table map to columns in the reference table. Options in this dropdown are based on the selected unique key. Select `<new>` to create a new mapping or choose existing columns to modify their mapping. |
+    | Field/Option                  | Description                                                                                                                                                                                                                            |
+    |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Table**                     | Automatically displays the name of the current table.                                                                                                                                                                                  |
+    | **Reference table container** | Select the schema of the reference table.                                                                                                                                                                                              |
+    | **Reference Table**           | Choose a table to reference. Selecting a table updates the **Unique key** and **Columns** fields.                                                                                                                                      |
+    | **Unique key**                | Displays keys available in the reference table. Select one that the foreign key will link to.                                                                                                                                          |
+    | **Columns**                   | Customize which columns in your table map to columns in the reference table. Options in this dropdown are based on the selected unique key. Select `<new>` to create a new mapping or choose existing columns to modify their mapping. |
 
 4. Click **OK** to create the foreign key.
 
@@ -123,8 +122,8 @@ To modify or delete existing virtual keys, follow these steps:
 1. Access the Configuration Window as detailed in the
    section [Accessing the virtual key configuration window](#accessing-the-virtual-key-configuration-window).
 2. Choose the virtual key you wish to modify.
-   - To make changes, select **Edit** and adjust as needed. 
-   - To delete, choose **Remove**.
+     - To make changes, select **Edit** and adjust as needed. 
+     - To delete, choose **Remove**.
 
 > **Note**: Virtual foreign keys cannot be edited once created; they can only be removed if changes are needed.
 

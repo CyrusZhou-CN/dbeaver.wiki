@@ -37,13 +37,14 @@ DBeaver supports diagrams for existing tables, schemas, and custom visualization
 and customize elements or export diagrams for further use. Advanced notations, routing types, and certain features may
 depend on your product edition. For more, see [Database Structure Diagrams](Database-Structure-Diagrams).
 
-> **Tip:** Create custom diagrams to tailor visualizations. See [Custom Diagrams](Custom-Diagrams).
+> **Tip**: Create custom diagrams to tailor visualizations. See [Custom Diagrams](Custom-Diagrams).
 
 ### Selection of Elements in Diagrams
 You can use one of the two tools to select elements in diagrams:
+
 * Select – supports both, single and multi-select modes. To select a single element (table, connection, entity inside a table) in a diagram, just click that element. To select multiple elements, similar to using the Marquee tool, click outside the first element and draw until all elements you need are in focus:  
 
-  ![](images/ug/ERD-Select-tool.png)
+    ![](images/ug/ERD-Select-tool.png)
 
 ### Generate SQL
 
@@ -58,14 +59,17 @@ Diagrams in DBeaver support generating SQL for various commands, including `SELE
 - To generate a **JOIN** statement, [select multiple tables](#selection-of-elements-in-diagrams) in the diagram. 
 
 ### Structure Adjustment
-NOTE: All changes to existing database schemas cannot be saved and are intended for exploration purposes only.  
+
+> **Note**: All changes to existing database schemas cannot be saved and are intended for exploration purposes only.  
 You can do the following structural changes in the diagrams.
+
 *  Add new tables to a diagram by drag-n-dropping them onto the diagram field from the [Database Navigator](Database-Navigator).
 *  Rearrange tables in the diagram by dragging them all over the space. You can select several tables and drag them to a new location.
 *  Auto-arrange tables into a compact view after manual rearrangements: click the **Arrange Diagram** (![](images/ug/Arrange-diagrams.png)) in the toolbar or on the context menu (right-click anywhere on the diagram tab).
 *  (Available for [Custom Diagrams](Custom-Diagrams) only) - connect tables with a connector: click the **Show Palette** button (![](images/ug/Show-pallette-icon.png)) in the upper-left corner of the diagram tab and then, in the Palette panel, click **Connection**:
 
-   ![](images/ug/ERD-Connections.png)
+    ![](images/ug/ERD-Connections.png)
+
    Now click the tables that you want to connect with each other in turn, one by one. To stop the connection line, double-click the last table
 *  (Available for [Custom Diagrams](Custom-Diagrams) only) - removes tables and connections: right-click the table or connection and click **Delete** on the context menu or just click the table or connection and press <kbd>Delete</kbd>.
 
@@ -74,7 +78,9 @@ You can do the following structural changes in the diagrams.
 > relationships in environments where physical constraints are not defined.
 
 ### View Adjustment
+
 You can adjust the view of any diagram in the following ways:
+
 * Enable/disable the diagram grid: Click **Toggle Grid** (![](images/ug/Toggle-grid.png)) in the toolbar.
 * Modify attributes visibility: Right-click the diagram and, on the context menu, click **Show Attributes** and then select one of the options:
   - **All** - all attributes  
@@ -104,36 +110,39 @@ structure representations to suit your needs.
 - **IDEF1X** (default): Highly recommended for designing relational databases. It places a strong emphasis on detailing
   entity relationships and constraints. For more information, see [IDEF1X Notation](https://www.softwaregems.com.au/Documents/Documentary%20Examples/IDEF1X%20Notation.pdf).
 
-  ![](images/ug/1DEF1X-notation-sample.png)
+    ![](images/ug/1DEF1X-notation-sample.png)
 
 - **Bachman**: A notation that is particularly useful for data processing diagrams and reflects the data structure of
   the designed system from the data management perspective. For a more detailed understanding, refer
   to [Bachman Notation](https://www.conceptdraw.com/examples/bachman-notation).
 
-  ![](images/ug/Bachman-notation-sample.png)
+    ![](images/ug/Bachman-notation-sample.png)
+
   > **Note**: Bachman notation is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
   <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+
 - **Crow's Foot**: This notation is widely used and is particularly intuitive for representing cardinality and
   relationships between entities. More information is available
   on [Crow's Foot Notation](https://miro.com/diagramming/crows-foot-notation-in-er-diagrams/).
 
-  ![](images/ug/Crows-foot-notation-sample.png)
+    ![](images/ug/Crows-foot-notation-sample.png)
 
 #### Routing types
 
 - **Shortest paths** (default): Calculate and display the shortest possible lines connecting entities, ensuring a compact and
   efficient diagram representation.
 
-  ![](images/ug/Shortest-paths-router-sample.png)
+    ![](images/ug/Shortest-paths-router-sample.png)
 
-  > **Tip**: Click on a connection to view detailed relationships.
+    > **Tip**: Click on a connection to view detailed relationships.
 
 - **Orthogonal paths**: Uses right-angled lines for clear, structured layouts; Showing direct relationships between
   tables and columns.
 
-  ![](images/ug/Orthogonal-paths-router-sample.png)
-  > **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
-  <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+    ![](images/ug/Orthogonal-paths-router-sample.png)
+
+> **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
+<a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
 #### Setting Notation and Routing type
 
 To set notation or routing type in an Diagram:
@@ -169,7 +178,7 @@ To remove the filter, click the cross icon next to the search field.
 #### Table Manipulation
 * Press `.` (period) to change the mode to move/resize tables, then use `ARROWS` and `ENTER`|`↩` to move/resize tables.
 
-> **Note:** To use this feature on macOS, you may need to enable accessibility permissions for DBeaver. This can be done in `System Preferences —> Security & Privacy —> Accessibility`.
+> **Note**: To use this feature on macOS, you may need to enable accessibility permissions for DBeaver. This can be done in `System Preferences -> Security & Privacy -> Accessibility`.
 
 #### Focus
 

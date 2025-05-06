@@ -26,7 +26,7 @@ To apply a template in the SQL Editor, in the script pane:
 To edit, add, or remove templates, click the Configure icon in the bottom toolbar, then go to **Preferences -> SQL
 Editor -> Templates**.
 
-> **Tip:** For more information on managing templates,
+> **Tip**: For more information on managing templates,
 > see [Eclipse documentation](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Fconcepts%2Fconcept-editor-templates.htm).
 ### Standard Eclipse templates
 

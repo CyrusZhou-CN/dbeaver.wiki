@@ -56,6 +56,7 @@ DBeaver manages a variety of data formats, and for most cells, activating the Ce
   ![](images/ug/Edit-cell-window.png)
 
 This window is divided into two main sections:
+
 - **Column Info**: Provides detailed properties of the column.
 - **Value**: Enables users to modify the cell's value. After making changes, click **Save** to apply them. For
   extended editing, use the **Open Editor** option for a separate editor tab.

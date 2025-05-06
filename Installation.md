@@ -41,7 +41,8 @@ version is already installed. To install DBeaver, run the installer executable a
 To install DBeaver manually without using an installer:
 
 1. Extract the contents of the archive.
-   > **Note:**
+   > **Note**:
+   > 
    > * Do not unzip the archive over a previous version of DBeaver. If you already have any version of DBeaver extracted
        in the same location, remove it before unzipping the new version.
    > * All configurations, scripts, and other necessary data are stored in a separate location (usually in the user's
@@ -63,7 +64,7 @@ To install DBeaver using an RPM package:
 1. Run `sudo rpm -ivh dbeaver-<version>.rpm`.  
 2. Execute `dbeaver &`.  
 
-> **Note:** To upgrade DBeaver to a newer version, use the `-Uvh` parameter. For
+> **Note**: To upgrade DBeaver to a newer version, use the `-Uvh` parameter. For
 > instance: `sudo rpm -Uvh dbeaver-<version>.rpm`.
 ### Automatic updates
 
@@ -73,4 +74,4 @@ Periodically, DBeaver automatically checks for new versions. If the check is not
 available, it will prompt you to decide whether to upgrade. If you choose to upgrade, the installer will be downloaded
 and launched automatically upon completion. 
 
-> **Note:** DBeaver itself will be gracefully closed to avoid data loss.
+> **Note**: DBeaver itself will be gracefully closed to avoid data loss.

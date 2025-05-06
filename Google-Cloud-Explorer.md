@@ -1,5 +1,5 @@
 <!-- META products: [UE, TE] -->
-**Note**: This feature is available in [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -33,13 +33,13 @@ following pre-requisites:
 
 2. Proceed to the **Google Cloud Platform** section within Cloud Explorer.
 
-   ![](images/ug/cloud-explorer/gcp-cloud-configuration.png)  
+    ![](images/ug/cloud-explorer/gcp-cloud-configuration.png)  
 
 3. Select one of the available authentication methods in DBeaver.
 
-   > **Tip**: For detailed information about the authentication methods supported by DBeaver for GCP connections, see
-   > the [Cloud Explorer documentation](Cloud-Explorer#google-cloud-platform). If your connection requires SSH, fill in
-   > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
+    > **Tip**: For detailed information about the authentication methods supported by DBeaver for GCP connections, see
+    > the [Cloud Explorer documentation](Cloud-Explorer#google-cloud-platform). If your connection requires SSH, fill in
+    > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
 
 4. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
    Close** to save your settings and close the settings window.
@@ -48,4 +48,4 @@ following pre-requisites:
 
 6. Select the desired database from the drop-down menu to start connecting it to DBeaver.
 
-   ![](images/ug/cloud-explorer/gcp-cloud-services.png)
+    ![](images/ug/cloud-explorer/gcp-cloud-services.png)

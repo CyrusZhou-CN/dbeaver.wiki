@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -37,6 +37,7 @@
 ### How it works
 
 You can compare two schema/database structures and generate a report in the following formats:
+
 - DDL script (series of create/alter/drop statements)
 - Diff diagram (sort of [Diagram](ER-Diagrams))
 - Liquibase changelog
@@ -64,7 +65,8 @@ Re-validate that you have chosen the correct objects to compare. You can change 
 
 ![](images/ug/tools/schema_compare_settings.png)
 
-**Note:** You must select only those schemas/directories/containers that contain tables:
+> **Note**: You must select only those schemas/directories/containers that contain tables:
+
 - Schemas – if the database supports schemas. 
 - Databases – if the database supports catalogs and does not support schemas. 
 
@@ -83,7 +85,7 @@ If everything is correct, click **Next**. You'll see the comparison settings.
 
 2. Select the report format in the **Report Engine** field. 
 
-![](images/ug/tools/schema_compare_change_engine.png)
+    ![](images/ug/tools/schema_compare_change_engine.png)
 
 3. You can simply exclude specific types of objects from comparison.  
 For example, it is possible not to show sequences, views, or external keys in the final comparison result.

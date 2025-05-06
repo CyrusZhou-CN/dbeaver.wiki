@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -24,7 +24,7 @@ you to work with multiple files of different formats within a single connection,
 
 You can query data from different sources simultaneously, apply filters and sorting, and even join data across files.
 
-> **Important:** When using the **Multi Source** driver, all connected files are read-only. To make changes,
+> **Important**: When using the **Multi Source** driver, all connected files are read-only. To make changes,
 > update the original files outside DBeaver.
 
 Before you start, create a connection in DBeaver and select the **Multi Source** driver. If you haven’t
@@ -101,7 +101,7 @@ DBeaver will create:
 - `Default` schema: `employees`, `sales`  
 - `Reports` schema: `monthly`, `yearly`, `summary`  
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.  
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.  
 
 #### Internal database
 

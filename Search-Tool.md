@@ -29,6 +29,7 @@ The view contains a toolbar that provides common tools for all types of search a
 For information about specific tools of File search, see the [File Search](File-Search) article.
 
 If the search is short, the results appear almost instantly. But if it takes some time, the Search view indicates the progress in the following ways:
+
 * The **Cancel Current Search** button in the toolbar has the Active state (![](images/ug/Cancel-Search-active.png))
 * The progress bar appears in the bottom-right corner of the view indicating the process: ![](images/ug/Search-progress-field.png) 
 * The button to show the search progress in a separate view (![](images/ug/Show-progress-button.png)) appears in the bottom-right corner of the view next to the search progress bar. Clicking the button opens the Background Tasks view:
@@ -39,6 +40,7 @@ If the search is short, the results appear almost instantly. But if it takes som
 DBeaver stores the history of search queries made during the current session. You can reopen the Search view with results of a previous search query. You can also remove individual queries and clear the history.
 To manage the search history, use the **Show Previous Searches** button in the toolbar (![](images/ug/Previous-Searches-button.png)).  
 To open the results of a previous search query, do one of the following:
+
 * Click the arrow next to the **Show Previous Searches** button in the toolbar and then click the query in the dropdown list:  
  
   ![](images/ug/Search-history-menu.png)
@@ -48,6 +50,7 @@ To open the results of a previous search query, do one of the following:
   ![](images/ug/Previous-Searches-window.png)
  
 To remove one or more of the previous search queries:
+
 1. Click the **Show Previous Searches** button in the toolbar or click the arrow next to it and then **History** on the dropdown menu. The Previous Searches window opens.
 2. Click the query to remove or select several of them by clicking and simultaneously holding the <kbd>Ctrl</kbd> key.
 3. Click **Remove**.

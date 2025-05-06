@@ -178,13 +178,13 @@ DBeaver supports secure connections to your SQLite database. Guidance on configu
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
-- [**SSH Configuration**](SSH-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**SSH Configuration**](SSH-Configuration) ![](images/commercial.png)
 
-- [**Proxy Configuration**](Proxy-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Proxy Configuration**](Proxy-configuration) ![](images/commercial.png)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 ### Secure Storage with Secret Providers  
 

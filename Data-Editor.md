@@ -17,6 +17,7 @@
 ### Overview
 
 The Data editor appears:
+
 * as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;
 * as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
 
@@ -28,7 +29,7 @@ The central part of the Data editor is the data grid. The editor also provides [
 To learn how many rows the table data contains, click the **Calculate total row count** button in the bottom toolbar.
 The number of rows appears in a status field next to the button: ![](images/ug/Calculate-rows-button.png)
 
-> **Tip:** To learn about ways to navigate data in the table data, see [Navigation](Navigation) article.
+> **Tip**: To learn about ways to navigate data in the table data, see [Navigation](Navigation) article.
 
 ### Top toolbar
 The top toolbar contains the following buttons:
@@ -130,7 +131,7 @@ following items:
 | **View/Format**         | Opens a submenu that provides options for formatting and modifying the view of data. See the [Data View and Format](Data-View-and-Format) article.                                                                                                                                                                                                                                                                                                                   |
 | **Navigate**            | Opens a submenu that helps users to navigate through the table data. See the [Navigation](Navigation) article.                                                                                                                                                                                                                                                                                                                                                       |
 | **Layout**              | Changes the layout of data, see the [Data View and Format](Data-View-and-Format#table-and-record-views) article.                                                                                                                                                                                                                                                                                                                                                     |
-| **Export data**         | Opens the Data Transfer wizard that guides you through the steps to export data to a selected format. See the [Data Transfer](Data-Transfer) article.<br/>**Note**: The system exports the whole result set including records that are not visible on the screen and preserves all applied data filters and ordering.                                                                                                                                                |
+| **Export data**         | Opens the Data Transfer wizard that guides you through the steps to export data to a selected format. See the [Data Transfer](Data-transfer) article.<br/>**Note**: The system exports the whole result set including records that are not visible on the screen and preserves all applied data filters and ordering.                                                                                                                                                |
 | **Generate SQL**        | Opens a submenu where you can select the type of SQL query to generate. See the [SQL Generation](SQL-Generation) article.                                                                                                                                                                                                                                                                                                                                            |
 | **Generate Mock Data**  | Opens Mock Data Generator. See the [Mock Data Generation in DBeaver](Mock-Data-Generation-in-DBeaver) article.                                                                                                                                                                                                                                                                                                                                              |
 | **Logical structure**   | Opens a submenu allowing you to write virtual column expressions. See the article about [Virtual column expressions](Virtual-column-expressions).                                                                                                                                                                                                                                                                                                                    |
@@ -159,4 +160,4 @@ information in SQL and data editors**.
     corner of the table grid. For more information on indicators,
     see [Table status indicators](#table-status-indicators).
 
-> **Tip:** This setting is particularly valuable for managing databases like Google BigQuery or Snowflake.
+> **Tip**: This setting is particularly valuable for managing databases like Google BigQuery or Snowflake.

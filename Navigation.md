@@ -24,7 +24,7 @@ To see the details, click the details button in the status field.
 
 To fetch the whole result set, click the **Fetch all rows** button (![](images/ug/Fetch-all-rows-button.png)) in the bottom toolbar or right-click the table and click **Navigate -> Fetch All Data** on the context menu.
 
-NOTE: Be careful when fetching the whole result set. If it is huge, it might cause program hangup or out-of-memory errors.
+> **Note**: Be careful when fetching the whole result set. If it is huge, it might cause program hangup or out-of-memory errors.
 
 You can navigate through the result set using standard shortcuts <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PgUp</kbd>, <kbd>PgDown</kbd>, <kbd>Ctrl+Home</kbd>, <kbd>Ctrl+End</kbd>.
 
@@ -37,6 +37,7 @@ To jump to a specific line, right-click anywhere in the table and click **Naviga
 
 ## History
 DBeaver remembers the history of actions such as applying filters to data, opening reference tables and other tables via links. You can navigate among such tables and filtered views:
+
 * Use the forward and backward buttons in the top toolbar: ![](images/ug/History-navigation.png)
 * Click <kbd>Ctrl+Left</kbd> or <kbd>Ctrl+Right</kbd>  
 
@@ -62,7 +63,7 @@ Another way is to right-click such a cell and click **Navigate -> Navigate link*
 The linked table opens in the same editor, filtered by the cell value:
  
 ![](images/ug/Linked-table.png)  
-NOTE: The table name in green above the table indicates which table is currently open in the editor.
+> **Note**: The table name in green above the table indicates which table is currently open in the editor.
 
 To navigate back and forth between the initial and linked tables, use the history navigation buttons (![](images/ug/History-navigation.png)) in the top toolbar of the editor.  
 You can open a linked table in a separate editor. To do so, simultaneously hold the <kbd>Ctrl</kbd> key (or <kbd>⌘ command</kbd> key on macOS) and click the Navigate link icon (![](images/ug/Navigate-link-icon2.png)) in the cell.

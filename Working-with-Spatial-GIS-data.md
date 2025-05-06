@@ -20,6 +20,7 @@ geometric object is typically composed of a sequence of points that define its s
 understanding of spatial data, you can refer to this [detailed explanation](https://en.wikipedia.org/wiki/Spatial_database).
 
 DBeaver's support of spatial data covers the following databases:
+
 - PostgreSQL (PostGIS)
 - Greenplum
 - Redshift
@@ -32,11 +33,11 @@ DBeaver's support of spatial data covers the following databases:
 - DuckDB
 - Exasol
 - Altibase
-- Oracle <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- BigQuery <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Snowflake <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Oracle ![](images/commercial.png)
+- SQL Server ![](images/commercial.png)
+- BigQuery ![](images/commercial.png)
+- Snowflake ![](images/commercial.png)
+- AlloyDB ![](images/commercial.png)
 
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.
@@ -55,6 +56,7 @@ graphical representation of your spatial data, enhancing your ability to underst
 Every table column has its own color on the map. This helps you find the information you need on the map if you know
 which column it belongs to.
 If you click on an object on the map the following information will be displayed:
+
 1. Name of the column in the header
 2. Displayable data (strings, numbers, dates etc.) from every other column in the corresponding row
 
@@ -132,7 +134,8 @@ WHERE ST_Intersects(
 
 ![](images/ug/gis-viewport-area.png)
 
-In this query, you replace `<paste bounds here>` with the coordinates you copied from the viewport. 
+In this query, you replace `<paste bounds here>` with the coordinates you copied from the viewport.
+
 - The `ST_MakeEnvelope` function creates a rectangular polygon using these coordinates. 
 - The `ST_Intersects` function then finds any spatial objects in the provinces table that intersect with this rectangle. 
 - The `ST_Transform` function is used to ensure that the geometries are in the same coordinate system (in this case, `EPSG:4326`).
@@ -151,6 +154,7 @@ You can copy coordinates to the clipboard from any point on the map: just right-
 #### Miscellaneous buttons
 
 You can use buttons at the bottom of the view for additional features:
+
 * Open the temporary generated `HTML` file in your default browser.
 * Copy the current map to the clipboard as a picture.
 * Save the current map as a picture into the selected folder.

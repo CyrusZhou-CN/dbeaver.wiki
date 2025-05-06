@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -47,7 +47,7 @@ configuration of secure connections using SSH, proxies, Kubernetes and SSL.
 In this subsection, we will outline the settings for establishing a direct connection to a Redis database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Redis database.
 
-1) The first page of the connection settings requires you to fill in specific fields to establish the initial
+1. The first page of the connection settings requires you to fill in specific fields to establish the initial
    connection.
 
 ![](images/database/redis/redis-connection-main.png)
@@ -72,7 +72,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Driver Name**             | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**         | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                       |
 
-2) The second page of the connection settings offers additional options that allow you to customize the keys settings.
+2. The second page of the connection settings offers additional options that allow you to customize the keys settings.
 
    ![](images/database/redis/redis-connection-second-page.png)
 

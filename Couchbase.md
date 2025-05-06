@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -110,7 +110,7 @@ in DBeaver, there are specific custom properties available, such as Timeouts and
 | **Keystore password**    | Password for the keystore file.                                                                 |
 | **couchbase.sslEnabled** | A Boolean property to enable or disable SSL. Set to `true` to enable SSL.                       |
 
-> **Tip:** All timeout settings are specified in milliseconds.
+> **Tip**: All timeout settings are specified in milliseconds.
 
 #### Secure Connection Configurations
 
@@ -124,9 +124,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 > **Note**: For SSL configuration, the required properties are set within the
 > DBeaver [Driver settings](#couchbase-driver-properties).

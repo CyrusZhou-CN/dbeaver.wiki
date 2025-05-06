@@ -2,7 +2,7 @@
 
 DBeaver offers you the ability to use most of its features with a keyboard and screen readers. Here you will find a guidelines on how to use DBeaver without a mouse in some common cases.
 
-> **Note:** DBeaver is tested primarily with standard Windows keyboard shortcuts for accessibility.
+> **Note**: DBeaver is tested primarily with standard Windows keyboard shortcuts for accessibility.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -60,9 +60,9 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 **Themes**: DBeaver supports theme customization to enhance your user experience. Among the available options, DBeaver provides integration for the High-Contrast theme native to Windows systems. For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
 
-**Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface —> Appearance —> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Database Navigator** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
+**Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface -> Appearance -> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Database Navigator** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
 
-**Data Colorization**: You can [color rows in the **Data Grid**](Data-View-and-Format#rows-coloring) by following some rules or even by [selecting colors for particular data types](Data-View-and-Format#coloring-by-data-types).
+**Data Colorization**: You can [color rows in the **Data Grid**](Data-View-and-Format#coloring-rows-by-data-types) by following some rules or even by [selecting colors for particular data types](Data-View-and-Format#coloring-rows-by-data-types).
 
 ### DBeaver Views and Wizards
 

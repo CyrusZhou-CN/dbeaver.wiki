@@ -6,7 +6,7 @@ To search for data in the result set, press <kbd>CTRL+F</kbd>. The standard Find
  
 You can also use the Find and Replace feature.
 
-NOTE: The system searches only in already fetched rows.
+> **Note**: The system searches only in already fetched rows.
 
 Setting|Description
 ----|-----

@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -51,6 +51,7 @@ selected format if the appropriate options are enabled.
 You may face various problems while setting up a new SMTP profile.
 
 Several common errors when using Gmail and solutions for them are described below:
+
 - `535-5.7.8 Username and Password not accepted`. Check that the username and password are correct. If you are confident that you have entered valid credentials, then try creating an app password.<br>Read more at https://support.google.com/accounts/answer/185833
 - `534-5.7.9 Application-specific password required`. You have two-factor authorization enabled. You will need to generate a special password for DBeaver to use.<br>Read more at https://support.google.com/accounts/answer/185833
 

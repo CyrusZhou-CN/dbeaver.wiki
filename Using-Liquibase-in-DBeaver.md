@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -41,7 +41,7 @@ the [Schema Compare](Schema-compare#databases-supporting-schema-comparison) arti
 
 4. Open DBeaver, then open the **Schema Compare** tool. The key will be verified automatically.
 
-> **Note:** If you add the key in both `dbeaver.ini` and through the Import Key dialog, the `.ini` file key takes
+> **Note**: If you add the key in both `dbeaver.ini` and through the Import Key dialog, the `.ini` file key takes
 > priority.
 
 ### Add Liquibase Pro key via the UI
@@ -64,7 +64,7 @@ You can also add the key directly in the UI:
 
 If the license key is valid, the **Object types** dialog includes Pro objects.
 
-> **Tip:** If Pro objects don’t appear in the changelog, check the logs. The key might be invalid or expired.
+> **Tip**: If Pro objects don’t appear in the changelog, check the logs. The key might be invalid or expired.
 
 ![](images/ug/tools/schema_compare_settings_PRO_types.png)
 

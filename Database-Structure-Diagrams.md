@@ -20,7 +20,7 @@ To view the Diagram for a full database schema, double-click the schema name in 
 
 ![](images/ug/ERD-DB-Schema.png)
 
-NOTE: Table and schema diagrams are read-only. You can rearrange the layout, drag-n-drop elements inside a diagram but you cannot save the changes state or delete/add anything. This is because the diagrams represent the actual state of databases.
+> **Note**: Table and schema diagrams are read-only. You can rearrange the layout, drag-n-drop elements inside a diagram but you cannot save the changes state or delete/add anything. This is because the diagrams represent the actual state of databases.
 
 ### Relationship Notation
 

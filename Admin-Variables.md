@@ -18,6 +18,7 @@
 A variable is a special template which is replaced with an associated value. Variables help keep your configuration clean and tidy by avoiding unnecessary repetitions: instead of manually replacing each occurrence of some value, you can replace the value of a variable just once and its occurrences will be kept intact.
 
 Variables are available in a lot of places. You might find them in:
+
 1. The Connection settings
 2. The SSH tunnel settings
 3. [Data Transfer](Data-transfer) and in other tasks
@@ -48,6 +49,7 @@ Variables may be a part of something bigger: e.g., a part of a path. For example
 A value of a particular variable may be resolved from different places depending on its origin.
 
 The resolution is performed in the following order (from the highest to the lowest priority):
+
 1. Dialog, where a specific variable is used
 2. Datasource-specific variables (`host`, `port`, `server`, `database`, etc.)
 3. Application-specific variables (`application.name`, `application.version`, `home`, etc.)

@@ -40,7 +40,7 @@ Follow the appropriate steps based on your operating system and preference.
    restrictions.
 4. Exit the Registry Editor and restart DBeaver to apply the changes.
 
-> **Important:** Editing the Windows Registry can significantly affect your system. Always make sure to back up the registry before making any changes. For more information on how to work with the Windows Registry, refer to the [Microsoft Documentation on Registry Editing](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry).
+> **Important**: Editing the Windows Registry can significantly affect your system. Always make sure to back up the registry before making any changes. For more information on how to work with the Windows Registry, refer to the [Microsoft Documentation on Registry Editing](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry).
 
 #### Configuration options
 

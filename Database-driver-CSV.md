@@ -21,7 +21,7 @@ This guide provides instructions on how to set up and use CSV files with DBeaver
 to work with CSV data as if it were in a database. You can retrieve data and apply filters, sorting, and other
 operations, even combining data from multiple files.
 
-> **Important:** When using the **CSV Pro** driver, all connected CSV files are read-only. To make changes, you need
+> **Important**: When using the **CSV Pro** driver, all connected CSV files are read-only. To make changes, you need
 > to update the original files outside DBeaver.
 
 Before you start, you need to create a connection in DBeaver and select the **CSV Pro** driver. If you haven’t done
@@ -101,7 +101,7 @@ CREATE TABLE employees (
   CREATE INDEX idx_employees_id ON employees (id);
 ```
 
-> **Important:** If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
+> **Important**: If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
 > types will be inferred from the data.
 
 #### Folder structure
@@ -130,7 +130,7 @@ DBeaver will create:
 - `Default` schema: `employees`, `sales`
 - `Reports` schema: `monthly`, `yearly`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

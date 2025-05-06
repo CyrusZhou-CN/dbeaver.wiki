@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -66,7 +66,7 @@ configuration of secure connections using SSH, proxies, SSL, and the setup of OD
 In this subsection, we will outline the settings for establishing a direct connection to a Google Cloud PostgreSQL database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Google Cloud PostgreSQL database.
 
-1) The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
+1. The first page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
 
 ![](images/database/gcp_postgresql/gcp-postgresql-connection-main.png)
@@ -85,7 +85,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**       | If there are any [specific driver settings](#driver-properties), configure them here.                                                                                                                                                                                                                                                                                                 |
 
-2) The second page of the connection settings offers additional options that allow you to customize your further
+2. The second page of the connection settings offers additional options that allow you to customize your further
    connection to the Google Cloud PostgreSQL database.
 
    ![](images/database/gcp_postgresql/gcp-postgresql-connection-settings.png)
@@ -169,6 +169,7 @@ along with numerous unique capabilities aimed at optimizing database operations.
 
 DBeaver lets you view and manipulate a wide range of Google Cloud PostgreSQL database objects. DBeaver has extensive support for
 various PostgreSQL metadata types, allowing you to interact with a wide variety of database objects, such as:
+
 - Databases
     - Schemas
         - Data types

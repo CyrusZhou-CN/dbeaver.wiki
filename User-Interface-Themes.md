@@ -14,12 +14,13 @@ components. By default, DBeaver is configured to use the **Light** theme.
 
 ## Change the DBeaver theme
 
-1) Go to **Window** -> **Preferences** -> **User Interface** -> **Appearance**.
+1. Go to **Window** -> **Preferences** -> **User Interface** -> **Appearance**.
 
-2) Select from the following available themes:
-   * **Light**
-   * **Dark**
-   * **Classic**
+2. Select from the following available themes:
+
+   - **Light**
+   - **Dark**
+   - **Classic**
 
 > **Note**: To fully apply the selected theme, you must restart DBeaver.
 

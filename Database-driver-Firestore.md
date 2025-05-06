@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This driver is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -114,23 +114,23 @@ The process for managing Firestore collections mirrors the familiar experience o
 
 To work with Firestore subcollections, follow these instructions:
 
-1) Open the collection in [Data Editor](Data-Editor) and click the Subcollections button ![](images/ug/subcollections-button.png)
+1. Open the collection in [Data Editor](Data-Editor) and click the Subcollections button ![](images/ug/subcollections-button.png)
    located in the [right sidebar](Data-Editor#right-side-bar) to access the management interface for Firestore's subcollections.
-2) In the Subcollections window, you will find options to create new subcollections, delete the existing ones, or refresh the list
+2. In the Subcollections window, you will find options to create new subcollections, delete the existing ones, or refresh the list
    to view the latest data.
-3) To add a Subcollection, click the **Create collection**
+3. To add a Subcollection, click the **Create collection**
    button ![](images/ug/cloud-explorer/new-configuration-button.png). You will be prompted to enter a name for the new
    collection.
-4) After setting up the subcollection's name, it is ready to be filled with data, structured according to your application's
+4. After setting up the subcollection's name, it is ready to be filled with data, structured according to your application's
    requirements.
 
 #### Viewing Subcollections
 
 To view subcollections:
 
-1) Navigate to the collection in Data Editor.
-2) Select the object (collection) for which you wish to view the subcollections.
-3) Click the Subcollections button ![](images/ug/subcollections-button.png).
+1. Navigate to the collection in Data Editor.
+2. Select the object (collection) for which you wish to view the subcollections.
+3. Click the Subcollections button ![](images/ug/subcollections-button.png).
 
 ![](images/database/firestore/subcollection-button-location.png)
 

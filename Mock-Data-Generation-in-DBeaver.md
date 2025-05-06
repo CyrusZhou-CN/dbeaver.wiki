@@ -1,5 +1,5 @@
 <!-- META products: [EE, UE, TE] -->
-**Note**: This feature is available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
@@ -45,37 +45,37 @@ projects that require generating thousands of data entities.
 
         ![](images/ug/mock-data/start-generating-mock-data.png)
 
-> **Tip:** It is possible to select multiple tables and generate mock data for all of them simultaneously.
+    > **Tip**: It is possible to select multiple tables and generate mock data for all of them simultaneously.
 
 2. After launching the **Mock Data Wizard**:
 
     1. A configuration window appears where you can set the initial settings:
 
-       | Option              | Description                                            |
-       |---------------------|--------------------------------------------------------|
-       | **Remove old data** | Deletes any existing data before generating new data.  |
-       | **Row count**       | Specify the number of rows to generate.                |
-       | **Batch size**      | Define the size of batches for data generation.        |
+        | Option              | Description                                            |
+        |---------------------|--------------------------------------------------------|
+        | **Remove old data** | Deletes any existing data before generating new data.  |
+        | **Row count**       | Specify the number of rows to generate.                |
+        | **Batch size**      | Define the size of batches for data generation.        |
     
-        ![](images/ug/mock-data/launching-the-Mock-Data-Wizard.png)
+         ![](images/ug/mock-data/launching-the-Mock-Data-Wizard.png)
 
     2. After configuring the initial settings, select a column in the table. Use the dropdown menu to choose the
        desired generator for each column according to your needs. Refer to
        the [specific parameters](#data-generators) section for detailed configuration options for each
        generator type.
 
-       ![](images/ug/mock-data/choose-the-desired-generator.png)
+         ![](images/ug/mock-data/choose-the-desired-generator.png)
 
     3. In the right column, configure the specific settings for the selected generator. These settings vary depending on
        the generator type. <br><br>
 
-       The following parameters are common across all types of data generators and can be configured to tailor the mock
-       data:
+        The following parameters are common across all types of data generators and can be configured to tailor the mock
+        data:
 
-       | Parameter       | Description                                                                                                      |
-       |-----------------|------------------------------------------------------------------------------------------------------------------|
-       | **% of NULLs**  | Specifies the percentage of NULL values to generate for the column.                                              |
-       | **Random Seed** | Sets a seed for the data generation process to ensure reproducibility. Leave this field empty for a random seed. |
+        | Parameter       | Description                                                                                                      |
+        |-----------------|------------------------------------------------------------------------------------------------------------------|
+        | **% of NULLs**  | Specifies the percentage of NULL values to generate for the column.                                              |
+        | **Random Seed** | Sets a seed for the data generation process to ensure reproducibility. Leave this field empty for a random seed. |
 
 3. Click the **Proceed** button to start the generation process.
 

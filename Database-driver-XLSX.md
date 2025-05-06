@@ -1,5 +1,5 @@
 <!-- META products: [LE, EE, UE, TE] -->
-**Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -20,7 +20,7 @@ This guide provides instructions on how to set up and use XLSX files with DBeave
 to work with XLSX data as if it were in a database. You can retrieve data and apply filters, sorting, and other
 operations, even combining data from multiple files.
 
-> **Important:** When using the **XLSX** driver, all connected XLSX files are read-only. To make changes, you
+> **Important**: When using the **XLSX** driver, all connected XLSX files are read-only. To make changes, you
 > need to update the original files outside DBeaver.
 
 Before you start, you need to create a connection in DBeaver and select the **XLSX** driver. If you haven’t done
@@ -47,7 +47,7 @@ requires the following fields:
 | **File paths**            | Specify the location of the XLSX file(s). Choose an action:        | When Editing or Adding, choose from:                                                                                                                           |
 |                           | - **Edit**: Modify an existing file or folder selection.           | - **File**: Select a single XLSX file.                                                                                                                         |
 |                           |                                                                    | - **Folder**: Choose a directory containing multiple XLSX files.                                                                                               |
-|                           | - **Add**: Add a new file or folder.                               | - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate and Team Editions. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>    |
+|                           | - **Add**: Add a new file or folder.                               | - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate and Team Editions. ![](images/commercial.png)    |
 |                           | - **Remove**: Delete a selected file or folder.                    |                                                                                                                                                                |
 | **Driver name**           | This field will be auto-filled based on your selected driver type. |                                                                                                                                                                |
 | **Driver settings**       | If there are any specific driver settings, configure them here.    |                                                                                                                                                                |
@@ -118,7 +118,7 @@ CREATE TABLE sales
 );
 ```
 
-> **Important:** If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
+> **Important**: If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
 > types will be inferred from the data.
 
 #### Folder structure
@@ -131,7 +131,7 @@ When working with a folder containing multiple XLSX files, DBeaver organizes the
 | Subfolder files         | Schema named after the subfolder |
 | Files in deeper folders | Ignored                          |
 
-> **Note:** Each file becomes a schema, and each sheet in a file becomes a table in that schema.
+> **Note**: Each file becomes a schema, and each sheet in a file becomes a table in that schema.
 
 If your folder looks like this:
 
@@ -168,7 +168,7 @@ DBeaver will create:
   - `yearly.2023`  
   - `yearly.2024`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

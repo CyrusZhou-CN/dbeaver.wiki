@@ -11,6 +11,7 @@
 For Oracle database users, DBeaver supports script execution through Oracle **SQL Plus**.
 
 To use this feature:
+
 - Ensure **SQL Plus** is installed on your system and properly configured to connect to your Oracle database. For more
   details on configuring **SQL Plus**,
   see [official Oracle documentation](https://docs.oracle.com/database/121/SQPUG/pt_one.htm#sthref33).
