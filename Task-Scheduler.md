@@ -135,7 +135,7 @@ The task scheduler uses the DBeaver [command line](Command-Line) interface to pe
 Command-line parameter `-runTask TASK_ID` launches saved task executions (immediately).
 TASK_ID has the form `@projectName:taskName`.
 You can omit the project name part if you have only one project in your workspace.
-In Windows, you can use the `dbeaver-cli` executable to run tasks.
+In Windows, you can use the `dbeaverc` (legacy name `dbeaver-cli`) executable to run tasks.
 Please note that if you use `dbeaver` executable (for any reason),
 you will need to add the command line parameter `-nosplash` to avoid a splash screen appearance.
 

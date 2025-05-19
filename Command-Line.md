@@ -18,8 +18,8 @@ system:
 
 ### Windows
 
-You can use the `dbeaver-cli.exe [parameters]` executable. This executable does not spawn a new window, so you can see
-the output messages.
+You can use the `dbeaverc.exe [parameters]` executable. 
+This executable does not spawn a new window, so you can see the output messages.
 
 ### Mac
 Parameters can be passed to DBeaver in one of two ways:

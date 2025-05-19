@@ -98,12 +98,12 @@ You can view and manage multiple query results within a single tab.
 
 To use the Multiple results feature in the SQL Editor, follow these steps:
 
-1. **Add Toolbar Item**: Add the **Toggle execution result orientation** ![](images/ug/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar.
+1. **Add Toolbar Item**: Add the **Show multiple results in a single tab** ![](images/ug/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar. [Read more](Toolbar-Customization) on Toolbar customization.
 
     **Alternatively**:
 
-    - Right-click in the SQL Editor window and navigate to **Execute** -> **Toggle execution result orientation**.
-    - Navigate to **SQL Editor** -> **Toggle execution result orientation**.
+    - Right-click in the SQL Editor window and navigate to **Execute -> Layout -> Show multiple results in a single tab**.
+    - Navigate to **SQL Editor** -> **Show multiple results in a single tab**.
 
 2. **Toggle**: Click the toolbar item to activate multiple query results view.
 

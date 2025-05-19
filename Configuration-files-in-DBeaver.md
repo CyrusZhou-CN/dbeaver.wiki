@@ -56,9 +56,8 @@ Here are the common locations based on the operating system and installation met
 | **Windows**      | `C:\Program Files\[DBeaver Edition]\dbeaver.ini` for a default installation.                      |
 
 > Replace `[DBeaver Edition]` with your specific installation, such as `Dbeaver` for Community
-> Edition, `DBeaverLite` for Lite Edition, `DBeaverEE` for Enterprise Edition, `DBeaverUltimate`, and `DBeaverTeam` for
-> Ultimate and Team Editions respectively.
-
+> Edition, `DBeaverLite` for Lite Edition, `DBeaverEE` for Enterprise Edition, and `DBeaverUltimate` for
+> Ultimate Edition.
 
 #### Other configuration files
 

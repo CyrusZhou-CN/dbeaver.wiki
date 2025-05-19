@@ -12,6 +12,7 @@
 
 ### Overview
 
+
 The installation process depends on the distribution type and your operating system.
 
 DBeaver supports the following operating systems:
@@ -19,6 +20,7 @@ DBeaver supports the following operating systems:
 - **Microsoft Windows**: Windows 8.1, Windows Server 2012 or later versions.
 - **Windows Server**: Windows Server 2016 or later versions.
 - **macOS**: macOS 11 or later versions.
+- **Linux**: Most modern distributions.
 
 For downloading the product, please visit the appropriate links below:
 
@@ -31,9 +33,10 @@ necessary dependencies. Additionally, the installer automatically upgrades DBeav
 version is already installed. To install DBeaver, run the installer executable and follow the on-screen instructions.
 
 > **Note**:
-> * The installer does not modify any system settings or the Java installation.
-> * The included JDK is accessible only to DBeaver.
-> * DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to purchase a separate
+> 
+> - The installer does not modify any system settings or the Java installation.
+> - The included JDK is accessible only to DBeaver.
+> - DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to purchase a separate
     Java license to use DBeaver.
 
 ### ZIP archive

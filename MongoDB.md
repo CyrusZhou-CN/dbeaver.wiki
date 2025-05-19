@@ -89,13 +89,6 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 ### MongoDB driver properties
 
-The settings for MongoDB **Driver properties** enable you to adjust the performance of the MongoDB JDBC driver.
-These adjustments can influence the efficiency, compatibility, and features of your MongoDB database.
-
-For a complete walkthrough on setting up MongoDB JDBC driver properties, you can refer to the official
-[MongoDB JDBC documentation](https://www.mongodb.com/docs/drivers/java/sync/current/).
-This guide detail driver's properties and how they can be used to optimize MongoDB database connections. 
-
 You can customize the MongoDB driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 MongoDB database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
@@ -151,12 +144,11 @@ MongoDB-specific capabilities, such as:
 
 Additional features compatible with MongoDB, but not exclusive to it:
 
-| Category           | Feature                                  |
-|--------------------|------------------------------------------|
-| Data Transfer      | [Data Import](Data-import) |
-|                    | [Data Export](Data-export) |
+| Category           | Feature                                     |
+|--------------------|---------------------------------------------|
+| Data Transfer      | [Data Import](Data-import)               |
+|                    | [Data Export](Data-export)               |
 | Session Management | [Session Manager](Session-Manager-Guide) |
-| Schema Management  | [Schema Compare](Schema-compare)         |
 
 #### Browsing MongoDB collections
 
@@ -207,7 +199,7 @@ SET propsName.val1=123
 WHERE propName.subProp='value'
 ```
 
-**Note**: The MongoDB dialect does not support SQL sub-queries.
+> **Note**: The MongoDB dialect does not support SQL sub-queries.
 
 ###### Conditions
 SELECT queries with `WHERE` clauses support `AND`, `OR`, `<`, `<=`, `>`, `>=`, `=` and `!=` operators:
@@ -217,7 +209,7 @@ SELECT * FROM Employees
 WHERE (Country = 'CA' OR Country = 'RU') AND Age > 20;
 ```
 > **Tip**: Be aware that `AND` has a higher precedence than `OR` and will be evaluated first; enclose it with parentheses
-to maintain the correct order.
+> to maintain the correct order.
 
 ###### Nested fields
 
@@ -275,8 +267,9 @@ In version 22.x only `COUNT` function is supported.
 ##### INSERT statement
 
 You cannot use conditions in `INSERT` statements, only the basic form is supported:
+
 ```sql
-    INSERT INTO <collection-name> (field1, field2) VALUES (val1, val2);
+INSERT INTO <collection-name> (field1, field2) VALUES (val1, val2);
 ```
 
 ##### UPDATE statement
@@ -284,14 +277,15 @@ You cannot use conditions in `INSERT` statements, only the basic form is support
 While you can use various expressions in the `WHERE` clause, sub-selects or joins are not permissible.
 
 ```sql
-    UPDATE <collection-name> SET field2=val3 WHERE field1=val1;
+UPDATE <collection-name> SET field2=val3 WHERE field1=val1;
 ```
 
 ##### DELETE statement
 
 You may use any expression in the `WHERE` clause, but sub-selects or joins are not allowed.
+
 ```sql
-    DELETE FROM <collection-name> WHERE field1=val1;
+DELETE FROM <collection-name> WHERE field1=val1;
 ```
 
 ##### CREATE TABLE statement
@@ -299,13 +293,13 @@ You may use any expression in the `WHERE` clause, but sub-selects or joins are n
 In the `CREATE TABLE` statement, only the collection name can be specified, column lists are not allowed.
 
 ```sql
-    CREATE TABLE  <collection-name>;
+CREATE TABLE  <collection-name>;
 ```
 
 ##### DROP TABLE statement
 
 ```sql
-    DROP TABLE  <collection-name>;
+DROP TABLE  <collection-name>;
 ```
 
 ##### Working with dates

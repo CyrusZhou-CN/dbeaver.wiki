@@ -13,7 +13,7 @@
   - [Specific Guidelines](#specific-guidelines)
   - [Copyright notice](#copyright-notice)
   - [Include changes in the product](#include-changes-in-the-product)
-- [Commit message naming conventions](#commit-message-naming-conventions)
+- [Commit message rules](#commit-message-rules)
 <!-- END doctoc -->
 
 
@@ -165,8 +165,8 @@ your plugin in the following files:
 > **Note**: If your changes aren't listed in these files, they'll be excluded from the final product, even if the code
 > is functional.
 
-### Commit message naming conventions
-- Use the GitHub issue prefix at the start of the commit message (like ```#12345 Add support for super-duper database```).
+### Commit message rules
+- You must use the GitHub issue prefix at the start of the commit message (like ```#12345 Add support for super-duper database```).
 - Summarize the changes in a clear and concise manner.
 - Write your commit message as if you are giving a command. For example, use “Add feature” instead of “Added feature” or “Adding feature”.
 - Always capitalize the first word of the commit message.
@@ -184,13 +184,12 @@ for this process. Generally, you will need to:
 
 - Create a fork of the `dbeaver/dbeaver` repository.
 - Create a new branch in your fork.
-- Commit your changes to this branch.
-- Create a pull request to the upstream repository.
+- Commit your changes to this branch, following the [commit message rules](Contribute-your-code#commit-message-rules).
+- Create a pull request to the upstream repository. 
+> **Important**: When committing changes in your branch, you must include the ticket number in the commit message like
+> this: `dbeaver/dbeaver#issue-number Initial commit for my super-duper feature`. Othervise, your Pull request can't be merged.
 
-> **Important**: When committing changes in your branch, include the ticket number in the commit message like
-> this: `dbeaver/dbeaver#issue-number Initial commit for my super-duper feature`.
-> You may make any number of commits. We typically perform a squash merge before integrating changes into the main
-> repository.
+You may make any number of commits. We typically perform a squash merge before integrating changes into the main repository.
 
 #### Pull request guidelines
 
@@ -203,4 +202,4 @@ for this process. Generally, you will need to:
 
 We appreciate your contributions and offer rewards for accepted pull requests. Keep contributing to improve the
 project and receive a reward from the team! For more details,
-visit [Help the Beaver](https://dbeaver.com/help-beaver/).
+visit [Help the Beaver](https://dbeaver.com/help-dbeaver/).
