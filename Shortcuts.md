@@ -193,7 +193,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs    |
 | Ctrl+/                     | ⌃/                 | Add or remove single line comment                       |
 | Ctrl+Shift+/               | ⌃⇧/                | Add or remove multi line comment                        |
-| Ctrl+Alt+T                 | ⌃⌥T                | Switch active SQL editor panel                          |
+| Ctrl+Alt+Shift+T           | ⌃⌥⇧T               | Switch active SQL editor panel                          |
 | Ctrl+T                     | ⌃T                 | Show/hide results panel                                 |
 | Ctrl+Shift+\               | ⌃⇧\                | Close results tab                                       |
 | Ctrl+Shift+F               | ⌃⇧F                | Format text                                             |
@@ -213,6 +213,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Shift+O               | ⌃⇧O                | Show server output console                              |
 | Ctrl+Alt+Shift+W           | ⌃⌥⇧W               | Toggles text editor soft word wrap                      |
 | Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                        |
+| Alt+Ctrl+→                 | ⌥+⌘+→              | Trigger AI Text suggestion                              |
 
 ### Diagrams
 

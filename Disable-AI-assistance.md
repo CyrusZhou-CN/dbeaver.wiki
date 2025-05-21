@@ -11,7 +11,7 @@
 To hide the **AI smart completion** and **AI Chat**, and disable AI commands in the SQL Editor:
 
 1. Navigate to **Window -> Preferences -> General -> AI**.
-2. Deselect **Enable smart completion**.
+2. Deselect **Enable AI integration**.
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
 ### Permanent disable

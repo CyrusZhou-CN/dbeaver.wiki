@@ -1,20 +1,19 @@
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [CE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Define the scope](#define-the-scope)
 - [History](#history)
-- [Install AI assistant in Community Edition](#install-ai-assistant-in-community-edition)
 <!-- END doctoc -->
 
+
+
+> **Note**: This feature is available in the Community edition only. If you're using Lite, Enterprise, or Ultimate editions, use [AI chat](AI-chat) instead.
 
 To interact with databases using the **AI Smart completion**:
 
 1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistance.
-
-    > For users of the Community edition to access **AI smart completion**, [install the AI extension](AI-Smart-Assistance#install-ai-assistant-in-community-edition).
-
 2. Launch the **SQL Editor**.
-3. Click on the **GPT Chat smart completion** icon ![](images/ai/ai_smart_assistance_10.png) located in the left toolbar
+3. Click on the **AI smart completion** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
    of the **SQL Editor**.
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
@@ -41,19 +40,4 @@ This action narrows down the AI's focus, ensuring it generates more relevant que
 
 ### History
 
-The **History** field allows you to review previous requests. 
-
-### Install AI assistant in Community Edition
-
-For users of the DBeaver Community, the GPT extension requires manual installation:
-
-1. Navigate to **Help -> Install New Software**.
-2. Within the installation dialog, locate the **Work with** dropdown. Choose **DBeaver AI integration** from the
-   list.
-
-    ![](images/ai/ai_smart_assistance_8.png)
-
-3. Check the box next to **AI Support**. Click **Next** and proceed through the installation prompts.
-4. A **Trust Artifacts** window will appear. Ensure you select all the artifacts listed and click on **Trust Selected**.
-5. Once the installation is complete, restart DBeaver.
-6. After restarting, launch the **SQL Editor**. On the left toolbar, you’ll now see the **GPT Chat** icon ![](images/ai/ai_smart_assistance_10.png).
+The **History** field allows you to review previous requests.

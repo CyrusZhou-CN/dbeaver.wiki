@@ -15,6 +15,7 @@
   - [Layout Adjustment](#layout-adjustment)
   - [Outline](#outline)
   - [Error indication](#error-indication)
+    - [Explain errors with AI](#explain-errors-with-ai)
 - [Features summary](#features-summary)
 <!-- END doctoc -->
 
@@ -201,6 +202,13 @@ icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hov
 > see [Query analysis settings](SQL-Code-Editor#query-analysis-settings).
 
 ![](images/ug/sql-editor-error-highlighting.png)
+
+##### Explain errors with AI
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+
+You can use AI to explain and fix errors after query execution.
+
+> For details, see [AI error explanation](AI-error-explanation).
 
 ### Features summary
 

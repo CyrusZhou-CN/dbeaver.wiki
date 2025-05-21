@@ -1,98 +1,218 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Advanced filters configuration](#advanced-filters-configuration)
-  - [Ordering Data in Columns](#ordering-data-in-columns)
-  - [Managing Display of Columns in Data Table](#managing-display-of-columns-in-data-table)
-  - [Sorting Columns in Data Table](#sorting-columns-in-data-table)
+- [Overview](#overview)
+- [Filtering and sorting data](#filtering-and-sorting-data)
+  - [Filter using SQL expressions](#filter-using-sql-expressions)
+  - [Filter by cell value](#filter-by-cell-value)
+  - [Apply preset SQL filters or templates](#apply-preset-sql-filters-or-templates)
+  - [Clear filters](#clear-filters)
+  - [Save filter settings](#save-filter-settings)
+- [Result set settings](#result-set-settings)
+  - [Managing display of columns in data table](#managing-display-of-columns-in-data-table)
+  - [Ordering data in columns](#ordering-data-in-columns)
+  - [Sorting columns in data table](#sorting-columns-in-data-table)
+  - [Custom filters](#custom-filters)
 <!-- END doctoc -->
 
 
-You can apply custom filters to table contents or query results. There are several ways in which you can filter data in the table.
+### Overview
 
-One of the ways is to use the filter field above the table next to the top toolbar. To filter data, enter an SQL expression into the field and click the Apply filter criteria button (![](images/ug/Apply-filter-criteria-button.png)) next to the field or press <kbd>Enter</kbd>.
+DBeaver lets you filter data in the [Data editor](Data-Editor) to quickly find what you need. You can filter using SQL expressions, preset filters, specific cell values, or advanced filter settings.
 
-![](images/ug/Filter_field.png)
- 
-You can apply ready-to-use SQL expressions or SQL expression templates via the context menu. To select a ready SQL expression or a template, press <kbd>F11</kbd> or right-click the cell, then click **Order/Filter** on the context menu and then click one of the expressions.
+### Filtering and sorting data
 
-![](images/ug/Filters-menu.png)
- 
-The third way is to filter data by a cell value using the filter icon in the column header. To filter data this way, click the filter icon in the column header and then double-click the cell value in the Filter by the column value dialog box:
+#### Filter using SQL expressions
 
-![](images/ug/Filter-via-column-header.png)
+Filter data directly using custom SQL criteria:
 
-The data updates dynamically. To remove a filter, click the Remove All Filters/Orderings button (![](images/ug/Remove-all-filters-orderings.png)) in the top toolbar of the editor.
+1. Enter an SQL expression in the [filter field](Data-Editor#top-toolbar) above the table.
+2. Click **Apply filter criteria** (![](images/filters/data_filters/Apply-filter-criteria-button.png)) or press <kbd>Enter</kbd>.
 
-You can save the current filter settings for the database object to apply the next time you reopen it in the editor. To save the current filter settings, click the Save filter settings for current object button (![](images/ug/Save-filter-settings-for-current-object.png)) in the top toolbar.
+![](images/filters/data_filters/Filter_field.png)
 
-# Advanced filters configuration
+To revert or switch between previously used filters:
 
-The main tool for managing the appearance of the data table is the Result Set Order/Filter Settings window.
+- Delete the SQL expression and press <kbd>Enter</kbd> to clear the current filter.
+- Use the arrow buttons (![](images/filters/data_filters/filter-history-arrows.png)) to navigate back and forward
+  through your filter history. For more details, see [Navigation](Navigation#history).
 
-![](images/ug/Result-Set-Settings-window.png)
+#### Filter by cell value
 
-To open this window, click the Custom Filters button (![](images/ug/Filter-button.png)) in the top toolbar of the editor or click the Configure button (![](images/ug/Configure-columns-visibility-icon.png)) and then click **Order/Filter** on the dropdown menu.
+Quickly filter data based on specific values in your columns:
 
-The Result Set Order/Filter Settings window provides tools to:
+1. Do one of these:
+   - Click the filter icon in the column header.
+   - Right-click a cell.
+2. Select **Filter by value**, then choose a specific value and **Apply filter criteria**.
 
-* Order data inside columns
-* Manage the display of columns in the table
-* Manage the order of columns in the table
-* Filter data in the table using an SQL expression
+    ![](images/filters/data_filters/Filter-via-column-header.png)
 
-Another tool for managing the data appearance is the column headers. In the data table, every column header contains three elements which each has its own function: Data (column) type icon, column name, filter icon, and ordering icon.
+#### Apply preset SQL filters or templates
 
-![](images/ug/Column-header.png)
+Use built-in filter expressions or templates to quickly apply common criteria:
 
-* By simply clicking the column name or column type, the icon highlights the whole column.
-* You can click the column type icon and then drag and drop the column to a different position in the table.
-* You can click the column name and then drag the cursor to the right or left to highlight multiple columns. 
-* Clicking the ordering icon allows you to order the data in the column in ascending or descending order - see the 'Ordering Data in Columns' section, further in this article
-* Clicking the filter icon allows you to filter the data by a cell value.
+1. Do one of these:
+    - Press <kbd>Ctrl+F11</kbd> (<kbd>⌃F11</kbd> on macOS), or right-click a cell and select **Order** or **Filter**.
+    - Click the arrow in the column header.
+2. Select a filter expression or template from the menu.
 
-## Ordering Data in Columns
-You can order data in columns in one of the following ways:
+    | Menu section        | Option                               | Description                                             |
+    |---------------------|--------------------------------------|---------------------------------------------------------|
+    | **Order**           | Order by [column name] `ASC`         | Sort rows by ascending values.                          |
+    |                     | Order by [column name] `DESC`        | Sort rows by descending values.                         |
+    | **Filter by value** | [column name] = `value`              | Show rows equal to the selected value.                  |
+    |                     | [column name] <> `value`             | Show rows not equal to the selected value.              |
+    |                     | [column name] > `value`              | Show rows greater than the selected value.              |
+    |                     | [column name] < `value`              | Show rows less than the selected value.                 |
+    | **Custom**          | [column name] = ..                   | Specify a custom equality filter.                       |
+    |                     | [column name] <> ..                  | Specify a custom inequality filter.                     |
+    |                     | [column name] > ..                   | Specify a custom "greater than" filter.                 |
+    |                     | [column name] < ..                   | Specify a custom "less than" filter.                    |
+    | **Clipboard**       | [column name] = `clipboard content`  | Filter rows equal to clipboard content.                 |
+    |                     | [column name] <> `clipboard content` | Filter rows not equal to clipboard content.             |
+    |                     | [column name] > `clipboard content`  | Filter rows greater than clipboard content.             |
+    |                     | [column name] < `clipboard content`  | Filter rows less than clipboard content.                |
+    |                     | [column name] IS `NULL`              | Show rows with null values.                             |
+    |                     | [column name] IS `NOT NULL`          | Show rows with non-null values.                         |
+    | **Other options**   | Save filter settings                 | Save current filter configuration for reuse             |
+    |                     | Remove all filters/orderings         | Clear all active filters and sorting                    |
+    |                     | Customize filters                    | Define advanced filter criteria or manage saved filters |
 
-1. Click the ordering icon  (![](images/ug/No-order.png)) in the header of the column.
+    ![](images/filters/data_filters/Filters-menu.png)
 
-    ![](images/ug/Column-headers.png)  
+#### Clear filters
 
-   The icon has three states:  
-   * Clicking once establishes ascending order (![](images/ug/Order-ascending.png)) 
-   * Clicking a second time changes the order to descending (![](images/ug/Order-descending.png))  
-   * Clicking a third time removes the ordering from the column (![](images/ug/No-order.png))  
+To remove all active filters and sorting at once, click **Remove All Filters/Orderings** (![](images/filters/data_filters/Remove-all-filters-orderings.png)).
 
-To order data by several columns, go column by column, setting the order with the Ordering icon, starting from the column by which you want to order data first.
-  
-2. Click the Custom Filters button (![](images/ug/Filter-button.png)) in the top toolbar of the editor to open the Result Set Order/Filter Settings window (see above):
+#### Save filter settings
 
-   a) Next to the column by which you want to order data in the first turn, set the ascending or descending order using the same three-state principle as described above.  
-   b) Set the ordering in other columns by which you want to sort the data in the second, third, etc. turn. The **Order** column indicates the order in which the sorting will happen.  
-   > **Note**: The number (**#**) column indicates the initial order of columns.  
-   ![](images/ug/Sorting-ordering-columns.png)  
-   c) To easily move the ordering setting from column to column, you can use the Move up/down/to top/to bottom/ buttons: ![](images/ug/Move-up-down-buttons.png)   
+To save your current filter settings for future use:
 
-To reset the data ordering to its initial state, click the Reset button (![](images/ug/Reset-button.png)) in the same window.
+1. Click the arrow next to **Customize filters** (![](images/ug/Filter-button.png)).
 
-Also, to remove all ordering settings, click the Remove All Filters/Orderings button (![](images/ug/Remove-all-filters-orderings.png)) in the top toolbar of the Data Editor.
+    ![](images/filters/data_filters/filter-criteria-button-arrow.png)
 
-## Managing Display of Columns in Data Table
+2. Select **Save filter settings for current object** (![](images/filters/data_filters/Save-filter-settings-for-current-object.png)).
 
-To hide a single column, right-click the column or any cell in it and click **View/Format -> Hide column** on the context menu. To unhide a hidden column, open the Result Set Order/Filter Settings window (see the image at the beginning of this article) and select the checkbox next to the column name, or click the Reset button (![](images/ug/Reset-button.png)).
+Saved settings reapply automatically when you reopen the table or query results.
 
-To display or hide columns in the data table, in the Result Set Order/Filter Settings window:
+### Result set settings
 
-1. Select the checkboxes next to the columns that you want to see in the table and clear the checkboxes next to those that you want to hide.
+The main way to customize your data table’s appearance is with the **Result Set Order/filter Settings** window.
 
-   ![](images/ug/Unhide-columns.png)  
+![](images/filters/data_filters/Result-Set-Settings-window.png)
 
-2. Use the Show All (![](images/ug/Show-all-button.png))  and Show None (![](images/ug/Show-None-button.png)) buttons at the bottom of the window.
+To open this window:
 
-## Sorting Columns in Data Table
+- Click the **Custom Filters** button (![](images/ug/Filter-button.png)) in the editor's top toolbar.
+- Click the **Show attribute filters** button (![](images/ug/Filter-button.png)) in the column header, then select
+  **Customize filters** from the dropdown menu.
+- Right-click on the table and select **Filters -> Customize filters** from the context menu.
 
-You can modify the order of columns in the data table in two ways:
+The **Result Set Order/filter Settings** window provides the following options:
 
-1.	Click the icon in the column header and drag-and-drop the column to a new position.
-2.	To sort the column alphabetically, in the Result Set Order/Filter Settings window (open by clicking the Custom Filters button (![](images/ug/Filter-button.png)) in the top toolbar of the editor), click the Sort button (![](images/ug/Sort-button.png))
-3.	In the Result Set Order/Filter Settings window, click the column to set the focus to it and then move it using the navigation buttons: (![](images/ug/Move-up-down-buttons.png))
+| Feature               | Description                                                                                                                                                    |
+|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Visible**           | Set column visibility. <br> For details, see [Managing display of columns in data table](#managing-display-of-columns-in-data-table).                          |
+| **Pinned**            | Pin columns in position.                                                                                                                                       |
+| **Order**             | Sort data within columns. <br> For details, see [Ordering data in columns](#ordering-data-in-columns).                                                         |
+| **Criteria**          | Filter using SQL expressions. You can also enter criteria directly in the filter field. For details, see [Filter field syntax](#filter-using-sql-expressions). |
+
+> **Tip**:  You can also adjust the table directly from column headers. For details,
+> see [Ordering data in columns](#ordering-data-in-columns).
+
+#### Managing display of columns in data table
+
+1. Open the **Result Set Order/filter Settings** window
+
+2. To show or hide specific columns:  
+   - Select checkboxes for columns you want to show  
+   - Clear checkboxes for columns you want to hide
+
+3. Click **OK** to apply the changes.
+
+    ![](images/filters/data_filters/Unhide-columns.png)
+
+You can also quickly manage columns using these toolbar buttons:
+
+| Button                                                 | Action              |
+|--------------------------------------------------------|---------------------|
+| ![](images/filters/data_filters/Show-all-button.png)   | Show all columns.   |
+| ![](images/filters/data_filters/Show-None-button.png)  | Hide all columns.   |
+| ![](images/filters/data_filters/Reset-button.png)      | Reset to default.   |
+
+#### Ordering data in columns
+
+You can order data in columns three ways:
+
+1. **From column headers**:
+
+   1. Click the arrow next to **Customize filters** (![](images/filters/data_filters/filter-criteria-button.png)).
+   2. Choose ordering options from the dropdown menu.
+
+    | Menu section   | Option                        | Description                         |
+    |----------------|-------------------------------|-------------------------------------|
+    | **Order**      | Order by [column name] `ASC`  | Sort rows by ascending values.      |
+    |                | Order by [column name] `DESC` | Sort rows by descending values.     |
+   
+    > **Note**: After selecting an ordering option, an arrow appears in the column header.  
+      If ascending (`ASC`), clicking the arrow switches it to descending (`DESC`).
+
+    To remove ordering, click the order icon in the column header.
+
+    > **Tip**: To sort by multiple columns, set sorting column-by-column, starting with the primary column.
+   
+2. **From context menu**:
+
+    Right-click on the column, choose **Order** and select **Order by [column name] `ASC`** or **Order
+    by [column name] `DESC`**.
+
+3. Sorting columns in data **Result Set Order/filter Settings** window:
+    
+     1. Open the [**Result Set Order/filter Settings** window](#result-set-settings).  
+    
+        ![](images/filters/data_filters/Sorting-ordering-columns.png)
+    
+        The **Order** column shows sorting priority. To set or change sorting:
+    
+    2. Click the cell in the **Order** column next to the column name:
+        - **One click**: ascending order (↑).
+        - **Two clicks**: descending order (↓).
+        - **Three clicks**: removes sorting.
+
+    3. Click **OK** to apply the changes.
+
+        You can also quickly manage sorting order using these toolbar buttons:
+    
+        | Button                                                          | Action                  |
+        |-----------------------------------------------------------------|-------------------------|
+        | ![](images/filters/data_filters/Move-up-down-buttons.png)       | Move columns up or down |
+        | ![](images/filters/data_filters/Reset-button.png)               | Reset to default        |
+
+#### Sorting columns in data table
+
+You can rearrange columns two ways:
+
+- Drag the column type icon in the header to a new position.
+- Open the **Result Set Order/filter Settings** window, then:
+    - Click **Sort** (![](images/filters/data_filters/Sort-button.png)) to sort columns alphabetically.
+    - Click the column name, then use buttons (![](images/filters/data_filters/Move-up-down-buttons.png)) to move the
+      column up or down and click **OK**.
+
+#### Custom filters
+
+Use **Custom filters** to manually set `WHERE` and `ORDER BY` conditions.
+
+To use custom filters:
+
+1. Open the **Result Set Order/filter Settings** window.
+2. Go to the **Custom** tab.
+3. In the **Where** box, enter a custom SQL condition.
+    - Example: `InvoiceId = 1`
+4. In the **Order by** box, define how to sort the rows.
+    - Example: `UnitPrice DESC`
+5. Click **OK** to apply the changes.
+
+> **Tip**: You don’t need to write the full SQL statement - just the conditions. `WHERE` and `ORDER BY` keywords are
+> already implied.

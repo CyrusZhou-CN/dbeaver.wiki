@@ -1,0 +1,30 @@
+<!-- META products: [LE, EE, UE, TE] -->
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Describe an object](#describe-an-object)
+<!-- END doctoc -->
+
+The **Describe Database Object** command helps you quickly understand the purpose of a table, view, or another object.
+It uses AI to generate a short, human-readable description based on object metadata.
+
+![](images/ai/ai-describe-db-object.png)
+
+### Describe an object
+
+To use the Metadata description:
+
+1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
+2. Open the [Database Navigator](Database-Navigator) or [Properties Editor](Properties-Editor).
+3. Right-click a supported object:
+
+      - Schemas  
+      - Tables  
+      - Views  
+      - Indexes  
+      - Triggers  
+      - Procedures
+
+4. Select **Describe database object** from the context menu.
+
+5. The AI generates A pop-up with a short description.

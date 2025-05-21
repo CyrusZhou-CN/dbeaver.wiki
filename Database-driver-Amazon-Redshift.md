@@ -41,9 +41,10 @@ driver must be selected:
 > **Important**: Starting with version `25.0`, **Redshift Serverless** uses a separate driver.  
 > The default **Redshift** driver still works for standard clusters.  
 > If your Serverless connection broke after the update, follow this steps:
+> 
 > 1. Choose connection in the [Database Navigator](Database-Navigator).
 > 2. Navigate to **Database** in the [Menu bar](Application-Window-Overview#menu-bar).
-> 3. Click **Change Connection(s) driver** and Choose **Redshift Serverless**.
+> 3. Click **Change Connection(s) driver** and choose **Redshift Serverless**.
 
 ![](images/database/redshift/redshift-drivers.png)
 

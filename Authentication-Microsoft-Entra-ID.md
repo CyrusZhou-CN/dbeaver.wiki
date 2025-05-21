@@ -80,9 +80,9 @@ To use the credentials listed above, you need to set them as environment variabl
 
 1. Open **System Properties -> Environment Variables**.
 2. Add user or system variables:
-   - `AZURE_CLIENT_ID`
-   - `AZURE_TENANT_ID`
-   - `AZURE_CLIENT_SECRET`
+     - `AZURE_CLIENT_ID`
+     - `AZURE_TENANT_ID`
+     - `AZURE_CLIENT_SECRET`
 3. Restart DBeaver.
 
 ### Troubleshooting

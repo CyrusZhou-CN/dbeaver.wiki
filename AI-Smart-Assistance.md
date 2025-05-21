@@ -3,7 +3,6 @@
 #### Table of contents
 - [Overview](#overview)
 - [AI assistant setup](#ai-assistant-setup)
-  - [Install AI assistant in Community Edition](#install-ai-assistant-in-community-edition)
 - [AI assistant features](#ai-assistant-features)
   - [Data privacy](#data-privacy)
 - [Disable AI assistance](#disable-ai-assistance)
@@ -15,11 +14,12 @@
 DBeaver offers the ability to construct SQL queries using natural language with **AI smart completion** and **AI Chat**. This feature works through integrations with the following AI services:  
 
 - **OpenAI** ([GPT language model](https://platform.openai.com/docs/models/))
-- **Azure OpenAI** ([Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service))
-- **Google Gemini** ([Gemini](https://gemini.google.com/))
-- **Ollama** ([Ollama](https://ollama.com/))
+- **Azure OpenAI** ([Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service)) ![](images/commercial.png)
+- **Google Gemini** ([Gemini](https://gemini.google.com/)) ![](images/commercial.png)
+- **Ollama** ([Ollama](https://ollama.com/)) ![](images/commercial.png)
+- **GitHub Copilot** ([Copilot](https://github.com/features/copilot)) ![](images/commercial.png)
 
-DBeaver is not affiliated with OpenAI, Microsoft Azure, Google, or Ollama. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings#basic-setup).
+DBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings#basic-setup).
 
 ### AI assistant setup
 
@@ -27,48 +27,31 @@ To activate the AI assistance in DBeaver, configure the API token:
 
 1. Navigate to **Window -> Preferences -> General -> AI**.
 
-2. Ensure the **Enable smart completion** option is activated.
+2. Ensure the **Enable AI integration** option is activated.
 
-    > This option is enabled by default in the PRO versions. For users of the Community edition, [install the AI extension](#install-ai-assistant-in-community-edition).
+    > For users of the Community edition, [install the AI extension](AI-Assistance-settings#install-ai-assistant-in-community-edition).
 
 3. In the **API token** field, input your AI secret key.
 
 4. Save the changes.
 
-   ![](images/ai/ai_smart_assistance_5.png)
+    ![](images/ai/ai-token-settings.png)
 
-   > For more info on configuration settings, see [AI assistant settings](AI-Assistance-settings).
-
-#### Install AI assistant in Community Edition
-
-For users of the DBeaver Community, the GPT extension requires manual installation:
-
-1. Navigate to **Help -> Install New Software**.
-
-2. Within the installation dialog, locate the **Work with** dropdown. Choose **DBeaver AI integration** from the
-   list.
-
-    ![](images/ai/ai_smart_assistance_8.png)
-
-3. Check the box next to **AI Support**. Click **Next** and proceed through the installation prompts.
-
-4. A **Trust Artifacts** window will appear. Ensure you select all the artifacts listed and click on **Trust Selected**.
-
-5. Once the installation is complete, restart DBeaver.
-
-6. After restarting, launch the **SQL Editor**. On the left toolbar, you’ll now see the **GPT Chat**
-   icon ![](images/ai/ai_smart_assistance_10.png).
-
-At this point, [AI smart completion](AI-smart-completion) will be available in the SQL Editor.
+     > For more info on configuration settings, see [AI assistant settings](AI-Assistance-settings).
 
 ### AI assistant features
 
 - [**AI smart completion**](AI-smart-completion). Type plain-language queries, and AI converts them into SQL.
-
 - [**AI Chat**](AI-chat). ![](images/commercial.png) Chat naturally with AI to get your queries.
 
 - [**AI command**](AI-command). ![](images/commercial.png) Use AI command directly in the SQL Editor. Type commands like
   `@ai show films in which Grace Mostel starred`, and AI wll generate the SQL for you.
+- [**AI query suggestion**](AI-query-suggestion). ![](images/commercial.png) Get SQL suggestions as you type in the SQL
+  Editor.
+- [**AI smart metadata description**](AI-smart-metadata-description). ![](images/commercial.png) Helps quickly understand the
+  purpose of a table, view, or another object.
+- [**AI error explanation**](AI-error-explanation). ![](images/commercial.png) When a SQL query fails, click **Explain and Fix** to
+  see what went wrong and how to fix it.
 
 > **Best practices for prompt formulation**:
 > 

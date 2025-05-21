@@ -18,6 +18,9 @@
     - [Formatting](#formatting)
   - [Saving the driver and adding a connection](#saving-the-driver-and-adding-a-connection)
 - [Editing driver](#editing-driver)
+  - [Change connection driver](#change-connection-driver)
+  - [Update driver manually](#update-driver-manually)
+  - [Update driver automatically](#update-driver-automatically)
 <!-- END doctoc -->
 
 
@@ -228,3 +231,62 @@ Editing an existing driver can be done through several access points:
 - **Database Navigator**: Right-click on a database connection to open the context menu, then select **Edit
   Configuration** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
   This method allows you to modify the driver settings linked specifically to that connection.
+
+#### Change connection driver
+
+You can change the driver version for an existing connection:
+
+1. Select a connection in the [Database Navigator](Database-Navigator).
+2. Go to **Database** in the [Menu bar](Application-Window-Overview#menu-bar).
+3. Click **Change connection(s) driver**, then select a different driver.
+
+    ![](images/ug/drivers/change-connection-driver.png)
+
+> **Note**: DBeaver uses two types of drivers: built-in and downloadable (Maven-based).  
+> You can only change the version for downloadable drivers. To update a built-in driver, update it manually.
+
+#### Update driver manually
+
+To update a driver version manually:
+
+1. In [Database Navigator](Database-Navigator), right-click your connection.
+2. Click **Edit Connection**.
+3. In the window that opens, click **Driver Settings**.
+4. Go to the **Libraries** tab.
+5. Double-click the driver file - this opens its folder.
+
+    > If there’s no driver listed (for example, you deleted it), click **Add File** or **Add Folder**, then select the driver file manually.
+
+6. Replace the file with the new version. You need to download the `.jar` file manually. Sources vary depending on the
+   driver:
+
+    - **Official vendor site** - some drivers are only available on the database vendor’s site.
+    - **GitHub releases** - many open-source drivers publish binaries in the **Releases** section.
+    - **Maven Central** - some drivers are available at [search.maven.org](https://search.maven.org).
+    - **Other public repositories** - some projects host drivers on project-specific sites or custom registries.
+
+    > **Tip**: You don’t need to delete the whole folder - just replace or remove old `.jar` files to avoid conflicts.
+
+7. Click **OK**, then **Test Connection** to verify it works.
+
+#### Update driver automatically
+
+You can configure your drivers to update automatically on startup.
+
+1. Go to **Window -> Preferences -> Connections -> Drivers**.
+
+    ![](images/ug/drivers/update-driver-automatically.png)
+
+2. Configure driver-related settings:
+
+    | Setting                           | Description                                                                           |
+    |-----------------------------------|---------------------------------------------------------------------------------------|
+    | **Check for new driver versions** | Automatically checks for driver updates when DBeaver starts.                 |
+    | **Proxy Host**                    | Hostname of the proxy server used for driver downloads.                               |
+    | **Proxy Port**                    | Port number for the proxy.                                                            |
+    | **User**                          | Username for proxy authentication (if needed).                                        |
+    | **Password**                      | Password for proxy authentication.                                                    |
+    | **Local folder**                  | Local folder where downloaded drivers are stored. You can specify a custom directory. |
+    | **File repositories**             | URLs of remote repositories used for downloading drivers.                             |
+
+3. Click **Apply and Close**.

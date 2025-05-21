@@ -18,12 +18,13 @@ to an Azure database using DBeaver.
 1. Click on the Cloud Explorer button ![](images/ug/cloud-explorer/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.
 
-2. Navigate to the **Microsoft Azure** section, choose the authentication type and enter your credentials.  
+2. Navigate to the **Microsoft Azure** section, choose the authentication type and enter your credentials. For detailed
+   information on authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID#application-credentials).
 
     ![](images/ug/cloud-explorer/azure-cloud-configuration.png)
 
-    > For detailed information on authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
-
+    > To use [Azure Storage](Cloud-Storage), you must fill in the **Account ID** and **Access Key** fields in the **Storage account** section.
+   
 3. Click on **Apply and Close**. This action will save your input and close the settings window.
 
 4. Once you have completed the previous step, you will notice **Azure configuration** appear in your configurations. This means

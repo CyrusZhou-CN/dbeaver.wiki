@@ -1,86 +1,66 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Introduction](#introduction)
-- [How to open](#how-to-open)
-  - [How to edit](#how-to-edit)
-  - [How to add](#how-to-add)
-- [How to use](#how-to-use)
-  - [Dependency Declaration](#dependency-declaration)
-    - [Supported formats](#supported-formats)
-  - [Declare Artifacts Manually](#declare-artifacts-manually)
+- [Overview](#overview)
+- [Modes](#modes)
 <!-- END doctoc -->
 
 
-## Introduction
+## Overview
 
- DBeaver has the functionality to add and edit artifacts in existing drivers.
+DBeaver has the functionality to add and edit artifacts in existing drivers.
 
-## How to open
+You can add or edit artifacts in existing drivers:
 
-> Database -> Driver Manager -> `Select driver`-> Libraries
+1. **Open the driver**: Go to **Database** -> **Driver Manager** -> select a driver -> **Libraries** tab
 
-### How to edit
+2. **Edit an artifact**: Double-click the library you want to change
 
-    Double click on the library
+3. **Add an artifact**: Click **Add Artifact**
 
-### How to add
+## Modes
 
-    Click `Add Artifact`
+When adding artifacts, you can choose between two modes. Editing only supports the second one.
 
-## How to use
+1. **Dependency declaration**:
+    Paste artifact coordinates or Maven XML. Supported formats:
 
-For add mode, **DBeaver** supports two modes **Dependency Declaration** and **Declare Artifacts Manually**. The editing mode only supports the second **Declare Artifacts Manually**.
+    - **Gradle format**:
 
-### Dependency Declaration
+        ```
+        group:artifact_name:version
+        ```
 
-Mode parses the inputted text and creates artifacts out of the results of parsing. It supports the multiple input formats written below.
+    - **Single Maven dependency**:
 
-![Dependency Declaration](images/edit-maven-artifacts-dependency-declaration.png)
-
-#### Supported formats
-
-* Short Gradle
-
-    ```
-    group:artifact_name:version
-    ```
-
-* Maven
-  * For a single artifact
-
-    ``` XML
-    <dependency>
-        <groupId>group</groupid>
-        <artifactId>artifact</artifactId>
-        <version>version</version>
-    </dependency>
-    ```
-
-  * For multiple artifacts
-  
-    ```XML
-    <dependencies>
+        ```xml
         <dependency>
-            <groupId>group</groupid>
+            <groupId>group</groupId>
             <artifactId>artifact</artifactId>
             <version>version</version>
         </dependency>
-        <dependency>
-            <groupId>group</groupid>
-            <artifactId>artifact</artifactId>
-            <version>version</version>
-        </dependency>
-        <dependency>
-            <groupId>group</groupid>
-            <artifactId>artifact</artifactId>
-            <version>version</version>
-        </dependency>
-    <dependencies>
-    ```
+        ```
 
-### Declare Artifacts Manually
+    - **Multiple Maven dependencies**:
 
-It allows you to manually set up parameters. It allows you to add only one item per dialog.  
+        ```xml
+        <dependencies>
+            <dependency>
+                <groupId>group</groupId>
+                <artifactId>artifact</artifactId>
+                <version>version</version>
+            </dependency>
+            <dependency>
+                <groupId>group</groupId>
+                <artifactId>artifact</artifactId>
+                <version>version</version>
+            </dependency>
+        </dependencies>
+        ```
 
-![Declare artifacts manually](images/edit-maven-artifacts-manual.png)
+    ![Dependency Declaration](images/edit-maven-artifacts-dependency-declaration.png)
+
+2. **Declare artifacts manually**:
+    Add artifacts one at a time with input fields.
+
+    ![Declare artifacts manually](images/edit-maven-artifacts-manual.png)

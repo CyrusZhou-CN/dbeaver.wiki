@@ -144,6 +144,12 @@ To initiate a backup:
 
 3. The **Dump** window will appear. Select the necessary objects and click **Next**.
 
+    ![](images/ug/tools/backup-restore/postgresql-dump-choose-objects-window.png)
+
+    > **Note**: By default, when all schemas are selected, DBeaver enables the **Complete backup** checkbox and
+    > skips `-n` flags in the `pg_dump` command to include all database objects. Clear the checkbox to add `-n` for each
+    > selected schema and back up only those. For details, see the [`pg_dump` --schema documentation](https://www.postgresql.org/docs/current/app-pgdump.html#APP-PGDUMP-OPTIONS).
+
 4. The **Backup settings** tab will be displayed. Here you can find the following checkboxes and fields:
 
     ![](images/ug/tools/backup-restore/postgresql-dump-window.png)

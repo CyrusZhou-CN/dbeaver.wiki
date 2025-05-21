@@ -48,6 +48,7 @@ DBeaver requires the Master password in these cases:
   settings for tasks (like notifications), if those credentials are encrypted.
 - **Using [Tableau](Tableau-integration-in-DBeaver)**: The Master Password is necessary for connecting or publishing
   data to Tableau.
+- **Using [AI features](AI-Smart-Assistance)**: To store and encrypt your AI access token.
 
 ### Configuring Master Password
 

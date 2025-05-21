@@ -11,27 +11,21 @@
 <!-- END doctoc -->
 ### Overview
 
-**Cloud Storage** extends the functionality of [**Cloud Explorer**](Cloud-Explorer) to enable file management within cloud
-environments of Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure. This feature simplifies the process of
-interacting with cloud-stored files. To use **Cloud Storage**, you must have either an existing cloud provider
-access connection or configure a new one.
+**Cloud Storage** lets you manage files in your cloud environment. This feature simplifies working with cloud-stored files - upload, download, and organize files just like in a local file system. It supports:
 
-The following are the specific cloud storage services that **Cloud Storage** interacts with in each cloud
-environment:
+- [Amazon S3](https://aws.amazon.com/s3/)
+- [Google Cloud Storage](https://cloud.google.com/storage/)
+- [Azure Blob Storage](https://azure.microsoft.com/products/storage/blobs/)
 
-- AWS: [Amazon Simple Storage Service (S3)](https://aws.amazon.com/s3/)
-- GCP: [Google Cloud Storage](https://cloud.google.com/storage/)
-
-> **Tip**: For detailed setup instructions, refer to the [Cloud configuration](Cloud-Explorer#cloud-configuration)
-> section in the **Cloud Explorer** article.
+To use **Cloud Storage**, set up a cloud access [configuration](Cloud-Explorer#cloud-configuration) in the Cloud
+Explorer.
 
 ### Cloud Storage
 
-After configuring your cloud provider access, you can start using **Cloud Storage**. To access it, follow these
-steps:
+After configuring your cloud provider access, you can start using **Cloud Storage**. To access it:
 
-* Click the **Cloud Storage** button ![](images/ug/cloud-storage/Cloud-storage-button.png) on the toolbar.
-* Alternatively, go to the menu and select **Window -> Cloud Storage**.
+- Click the **Cloud Storage** button ![](images/ug/cloud-storage/Cloud-storage-button.png) on the toolbar.
+- Alternatively, go to the menu and select **Window -> Cloud Storage**.
 
 This action will launch a window displaying the cloud services for which credentials were provided during setup. In this
 window, use the dropdown menu to navigate through folders and view files stored in the cloud.
