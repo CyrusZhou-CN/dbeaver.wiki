@@ -6,6 +6,7 @@
 - [System-specific Features](#system-specific-features)
 - [Managing Certificates](#managing-certificates)
   - [Import Certificates](#import-certificates)
+  - [Extended cloud certificates](#extended-cloud-certificates)
   - [Viewing and Deleting Certificates](#viewing-and-deleting-certificates)
 <!-- END doctoc -->
 You can manage trust store settings in DBeaver to enable secured driver downloads and establish SSL connections. This is
@@ -27,6 +28,7 @@ To modify or manage certificates, DBeaver provides the **Custom Truststore**.
 ## Managing Certificates
 
 ### Import Certificates
+
 To import a certificate into the **Custom Truststore**, follow the steps below:
 
 1. Navigate to **Windows** -> **Preferences** -> **General** -> **Security** -> **Certificates Trust Store** and click the **Import** button.
@@ -43,6 +45,12 @@ To import a certificate into the **Custom Truststore**, follow the steps below:
 trust store changes to take effect.
 
 Once a certificate is added to the trust store, it enables secure connections and authentication. You can verify the validity of a certificate based on its expiration date.
+
+### Extended cloud certificates
+
+Some cloud databases and services, like AWS, require additional certificate authorities (CAs) to work correctly.
+
+To trust these cloud provider certificates automatically, enable **Load extended cloud certificates** in [Certificates Trust Store settings](#import-certificates).
 
 ### Viewing and Deleting Certificates
 

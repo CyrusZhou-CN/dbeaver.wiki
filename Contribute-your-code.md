@@ -5,6 +5,7 @@
 - [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
 - [Can I fix a bug by myself](#can-i-fix-a-bug-by-myself)
 - [Code guidelines](#code-guidelines)
+  - [Nullability](#nullability)
   - [Formatting](#formatting)
   - [Conditions](#conditions)
   - [Code Quality and Readability](#code-quality-and-readability)
@@ -68,9 +69,18 @@ The main rule is to use the same code style that is already applied in a particu
 
 > IntelliJ IDEA code style is generated automatically with workspace generation according to the [Develop in IDEA guide](Develop-in-IDEA) .
 
+#### Nullability
+
+To address nullability issues, we use `@org.jkiss.code.NotNull` and `@org.jkiss.code.Nullable` annotations
+throughout our codebase and annotate all API's return types and parameters with these.
+
+- The usage of these annotations is **mandatory**.
+- Carefully design your APIs to limit the utilization of nullable types.
+- When dealing with a nullable type, you must explicitly check if it is `null` and gracefully handle such situations.
+
 #### Formatting
 - Line length must be 140 characters maximum.
-- You must use 4-space indentation and continuous indentation.
+- You must use 4-space for standard and continuation indentation.
 - Add space between cast and variable (ex. `(String) object`).
 - Arrays don't have space between brackets and braces (ex. `new int[]{0xFF, 0xFE, 0x00, 0x00}`).
 - Declare each variable or field on its own line.
@@ -97,7 +107,6 @@ var result = test
 
 #### Code Quality and Readability
 - Avoid copy-pasting in all places.
-- Don't forget about `Nullable`/`NotNull` annotations.
 - Do not use busy waiting - not to have 100% CPU workload.
 - No magic numbers. 
 - Don't forget `null` checks in all places where you can have a `null` argument.
