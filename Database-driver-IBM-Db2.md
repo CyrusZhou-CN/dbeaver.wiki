@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to create a IBM DB2 connection with DBeaver. Easily connect using the IBM2 database driver and configure." keywords="dbeaver db2 driver download" headline="DBeaver Documentation | Connect to IBM DB2 with DBeaver" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

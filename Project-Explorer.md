@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 The **Project Explorer** view displays detailed contents of the currently active project. To open the **Project Explorer**, click **Window** -> **Project Explorer**.

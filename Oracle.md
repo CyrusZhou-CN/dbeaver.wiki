@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to use the Oracle SQL Client, Oracle database explorer, with DBeaver. Steps for setting up your connection." keywords="dbeaver oracle connection, dbeaver connect to oracle, oracle sql client, oracle database explorer" headline="DBeaver Documentation |  Set Up and Use Oracle" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

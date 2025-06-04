@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -144,7 +145,7 @@ For configuring specific settings, navigate to **Window -> Preferences -> Genera
 
 ### PRO version preferences
 
-For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition), and [Team](/docs/team-edition) editions, additional configurations are available:
+For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions, additional configurations are available:
 
 #### SQL Completion
 

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 In some cases, custom JDBC drivers work incorrectly in DBeaver - they show the wrong metadata like table columns, constraints or foreign keys.  

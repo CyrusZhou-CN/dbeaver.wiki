@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="How to reset your password for your database." keywords="dbeaver change password, dbeaver reset password" headline="DBeaver Documentation |  Change Your Password" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

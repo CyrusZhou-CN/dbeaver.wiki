@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

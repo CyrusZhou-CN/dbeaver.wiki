@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 To search for database metadata, click the arrow next to the **Search** button in the main toolbar and then click **DB Metadata Search** on the dropdown menu:

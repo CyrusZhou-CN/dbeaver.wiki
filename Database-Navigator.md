@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Get a walkthrough of the Database Navigator and its structure, including the menu items for all objects and how to make them show up." keywords="dbeaver database navigator not showing, dbeaver show database navigator, dbeaver show connections, dbeaver open database navigator, database structure, database objects" headline="DBeaver Documentation | Database Navigator" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

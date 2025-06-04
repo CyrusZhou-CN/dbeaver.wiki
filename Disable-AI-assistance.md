@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -19,7 +20,7 @@ To hide the **AI smart completion** and **AI Chat**, and disable AI commands in 
 To turn off AI assistant permanently:
 
 - Use the system variable by setting `DBEAVER_AI_DISABLED` to `true`.
-- Or, add `Dai.disabled=true` to the `dbeaver.ini` file.
+- Or, add `-Dai.disabled=true` to the `dbeaver.ini` file.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to import and export data in many formats including csv, copy data from one database to another, and move data between tables." keywords="dbeaver data transfer, dbeaver import csv, dbeaver copy data from one database to another" headline="DBeaver Documentation | Data Transfer" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to easily set up a Salesforce connection with DBeaver using a built-in database driver. " keywords="dbeaver salesforce" headline="DBeaver Documentation | Salesforce" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

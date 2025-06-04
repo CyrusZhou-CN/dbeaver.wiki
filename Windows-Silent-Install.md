@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="See how to install or uninstall DBeaver in silent mode using the Windows Installer command line parameters." keywords="dbeaver silent install windows" headline="DBeaver Documentation | Windows Silent Install" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

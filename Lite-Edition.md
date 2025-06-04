@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="View the user guide and manual for DBeaver Lite Edition, a database management and visualization tool, and lightweight sql client." keywords="data visualization tool, lightweight sql client, dbeaver lite manual, dbeaver lite docs" headline="DBeaver Documentation | DBeaver Lite Edition" -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents

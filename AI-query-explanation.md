@@ -1,0 +1,22 @@
+<!-- frontmatter client=Desktop -->
+<!-- META products: [LE, EE, UE, TE] -->
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- START doctoc -->
+<!-- END doctoc -->
+
+You can use **Explain Query using AI** to quickly understand what your SQL query does. The LLM translates your SQL into
+plain language, helps you catch mistakes, and makes it easier to understand complex logic.
+
+To use it:
+
+1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
+2. Open your query in the [SQL Editor](SQL-Editor).
+3. Select the needed query text.
+4. Right-click and choose **Execute -> Explain Query using AI**.
+
+    - Alternatively, from the [menu bar](Application-Window-Overview#menu-bar), select **SQL Editor -> Explain Query using AI**.
+
+    ![](images/ai/explain-query-using-ai.png)
+
+    > This opens the [AI Chat](AI-chat) with an explanation of the selected query. You can continue the conversation,
+    > ask follow-up questions, and iterate on the query with help from the LLM.

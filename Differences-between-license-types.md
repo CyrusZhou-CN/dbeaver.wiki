@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 
 The following comparison table details the specific differences between **Annual** and **Perpetual** subscription. The

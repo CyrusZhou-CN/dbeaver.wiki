@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE] -->
 
 Please note: This article has been updated and its content is now available in a revised form at a new location. Please

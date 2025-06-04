@@ -209,8 +209,9 @@ nav:
     - AI chat: AI-chat.md
     - AI commands: AI-command.md
     - Query suggestion: AI-query-suggestion.md
+    - Explain query using AI: AI-query-explanation.md
     - Smart metadata description: AI-smart-metadata-description.md
-    - SQL error explanation: AI-error-explanation.md
+    - Explain SQL errors: AI-error-explanation.md
     - AI assistance settings: AI-Assistance-settings.md
     - Disable AI assistance: Disable-AI-assistance.md
   - Data transfer and schema compare:

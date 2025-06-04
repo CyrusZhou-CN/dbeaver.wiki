@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to set up and use PostgreSQL with DBeaver. Easily create a connection with the built-in postgres driver. " keywords="dbeaver postgresql driver download, postgres driver, dbeaver connect to postgresql, postgresql connection " headline="DBeaver Documentation | Connect to PostgreSQL" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

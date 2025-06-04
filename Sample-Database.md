@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE] -->
 
 If you want to test **DBeaver** features, you can create a demo database. There is a specialized database that can be

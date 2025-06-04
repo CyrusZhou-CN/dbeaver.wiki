@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -26,6 +27,14 @@ For downloading the product, please visit the appropriate links below:
 
 - [DBeaver PRO Products](https://dbeaver.com/download/).
 - [DBeaver Community Edition](https://dbeaver.io/download/#requirements).
+
+> You can also install DBeaver as a plugin in Eclipse-based IDEs:
+> 
+> - With **Eclipse Marketplace** - open the Eclipse Marketplace, search for [DBeaver](https://marketplace.eclipse.org/content/dbeaver), then drag the
+    Install button into your Eclipse IDE. Follow the installation wizard to accept licenses and restart Eclipse.
+> - With the **Install New Software** wizard - from the Eclipse main menu, select **Help -> Install New Software**,
+    paste `https://dbeaver.com/update/ee/latest/` into the **Work with** field, and press **Enter**.
+
 ### Windows and MacOS installer
 
 The installer distribution is the recommended method for installing DBeaver on Windows and MacOS. It includes all

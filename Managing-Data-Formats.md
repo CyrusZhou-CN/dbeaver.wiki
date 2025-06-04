@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to adjust format preferences for displaying different data types in DBeaver. Change date and time formats, & more." keywords="dbeaver date format, dbeaver timestamp format, dbeaver datetime format" headline="DBeaver Documentation | Manage Data Formats" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

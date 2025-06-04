@@ -1,147 +1,161 @@
+<!-- frontmatter client=Desktop description="Learn how to use Task Scheduler, a feature that lets you schedule and automate routine tasks." keywords="dbeaver task scheduler, dbeaver schedule tasks" headline="DBeaver Documentation | Task Scheduler" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-- [Task Scheduling from the Tasks View](#task-scheduling-from-the-tasks-view)
-  - [For Windows Users](#for-windows-users)
-  - [For macOS or GNU and Linux Users](#for-macos-or-gnu-and-linux-users)
-- [Viewing Schedule Details](#viewing-schedule-details)
+- [Task scheduling](#task-scheduling)
+  - [Schedule tasks](#schedule-tasks)
+  - [Edit scheduled tasks](#edit-scheduled-tasks)
+  - [Remove scheduled tasks](#remove-scheduled-tasks)
+  - [Scheduling specifics for macOS and Linux](#scheduling-specifics-for-macos-and-linux)
+- [View scheduled tasks in system tools](#view-scheduled-tasks-in-system-tools)
   - [Windows](#windows)
-  - [macOS or Linux](#macos-or-linux)
-- [Monitoring Task Execution](#monitoring-task-execution)
+- [macOS and Linux](#macos-and-linux)
+- [Monitoring task execution](#monitoring-task-execution)
 - [Running tasks from the command line](#running-tasks-from-the-command-line)
 - [Troubleshooting](#troubleshooting)
   - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
-  - [Overview of Windows Scheduler](#overview-of-windows-scheduler)
-    - [Windows Task Scheduler](#windows-task-scheduler)
-      - [Excluding Legacy Scheduler](#excluding-legacy-scheduler)
-    - [Windows Task Scheduler - Incorrect Date Format](#windows-task-scheduler---incorrect-date-format)
-      - [Applicable to Legacy Scheduler](#applicable-to-legacy-scheduler)
-  - [macOS - Unable to read or write to crontab](#macos---unable-to-read-or-write-to-crontab)
+  - [Windows scheduler overview](#windows-scheduler-overview)
+  - [Windows scheduler errors](#windows-scheduler-errors)
+    - [Excluding the COM-based scheduler (using legacy scheduler)](#excluding-the-com-based-scheduler-(using-legacy-scheduler))
+    - [Incorrect date format](#incorrect-date-format)
+  - [macOS scheduler errors](#macos-scheduler-errors)
+    - [Unable to read or write to crontab](#unable-to-read-or-write-to-crontab)
   - [Tasks from password protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
   - [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
 
-## Overview
+### Overview
 
-DBeaver allows you to schedule the execution of regular tasks. It supports `Windows Task Scheduler` on Windows
-and `cron` on macOS and GNU/Linux. Additionally, you can manually configure task
-scheduling [via the command line](#running-tasks-from-the-command-line).
+DBeaver lets you schedule tasks to run automatically. It supports **Windows Task Scheduler** on Windows and **cron** on macOS and Linux. You can also schedule tasks manually [from the command line](#running-tasks-from-the-command-line).
 
-## Task Scheduling from the Tasks View
-### For Windows Users
-You can open the tasks view from the main toolbar:
+> **Tip**: For details,
+> see [Windows Task Scheduler](https://learn.microsoft.com/windows/win32/taskschd/task-scheduler-start-page) for Windows
+> or [cron](https://man7.org/linux/man-pages/man5/crontab.5.html) for macOS and Linux.
 
-![](images/ug/tools/task-main-toolbar.png)
+### Task scheduling
 
-or from the main menu Window.
-Select a task that you want to schedule in the tasks view and open the context menu:
+Open the **Database Tasks** view:
 
-![](images/ug/tools/task-schedule-menu.png)
+- From the main toolbar, click the **Show View (Database Tasks)** icon(![](images/ug/tools/task-main-toolbar.png)).
+    
+    > **Note** The toolbar is customizable. For further information, refer
+    > to [Toolbar Customization](Toolbar-Customization) article.
 
-DBeaver will open the scheduler configuration dialog. You can configure task frequency,
-recurrence period and start time there:
+- From the main menu, select **Window -> Database Tasks**.
+- From the main menu, select **Database -> Tasks -> Database Tasks**.
 
-![](images/ug/tools/task-schedule-settings.png)
-![](images/ug/tools/task-schedule-settings-monthly.png)
+#### Schedule tasks
 
-To schedule the task, click on the Schedule button. If everything is OK,
-you will see the confirmation dialog:
+1. Select the task to schedule and open the scheduling dialog:
 
-![](images/ug/tools/task-schedule-success.png)
+   - Right-click the task and select **Scheduler -> Schedule task**:  
+    
+       ![](images/ug/tools/task-schedule-menu.png)
 
-If anything goes wrong, you will see an error message dialog.
-You can view error details in the [Error Log](Log-files) view.
+   - Or, select the task and click the **Schedule task** icon (![](images/ug/tools/task-schedule-icon.png)) in the **Database Tasks** toolbar.
 
-You can change the scheduler settings at any moment by choosing Edit scheduled task command
-from the context menu. You can also cancel the schedule by clicking on Remove schedule.
+2. In the scheduler dialog, configure your task schedule:
 
-### For macOS or GNU and Linux Users
-You first need to open the tasks view. There are three ways to do that:
+   - **Set task frequency**: choose how often your task runs - `Minutely`, `Hourly`, `Daily`, `Weekly`, or `Monthly`.
+   - **Define recurrence period**: set how often the task repeats within your selected frequency.
+   - **Specify start time (`Daily`, `Weekly`, or `Monthly` only)**: set a specific time when the task should start.
 
-1. Database -> Tasks -> Database Tasks  
+       ![](images/ug/tools/task-schedule-settings-monthly.png)
 
-    ![](images/ug/tools/task-schedule-macos-tasks_view-1.png)
+3. Click **Schedule** to save your settings. You'll see a confirmation when scheduling succeeds.
 
-2. Window -> Database Tasks
+    ![](images/ug/tools/task-schedule-success.png)
 
-    ![](images/ug/tools/task-schedule-macos-tasks_view-2.png)
+If an error occurs, DBeaver shows an error message. To investigate, see the [Error Log](Log-files).
 
-3. Click on 'Show View (Database Tasks)' icon  
+#### Edit scheduled tasks
 
-    ![](images/ug/tools/task-schedule-macos-tasks_view-3.png)
+Right-click the task and select **Edit scheduled task** to change frequency, recurrence, or start time.
 
-    Select a task you want to schedule in the tasks view. To open the scheduler dialog, either:
+#### Remove scheduled tasks
 
-4. Open the context menu with right-click -> Scheduler -> Schedule task  
+Right-click the task and select **Remove schedule** to delete it.
 
-   ![](images/ug/tools/task-schedule-macos-open_dialog-1.png)
+#### Scheduling specifics for macOS and Linux
 
-5. or click on the 'Schedule task' icon  
+On macOS and Linux, scheduling uses **cron**, which has limitations:
 
-   ![](images/ug/tools/task-schedule-macos-open_dialog-2.png)
+- For hourly tasks, you can only set minutes. For example, if you set the minute to `42`, your task runs at `1:42 PM`,
+  `2:42 PM`, and so on.
 
-DBeaver will open the scheduler dialog. It has a lot of similarities with the corresponding dialog in Windows, but
-unfortunately, there are fewer settings on macOS and GNU/Linux due to the limitations of `cron`.
-For instance, when configuring an hourly task, you can only choose the minute at which the scheduler executes the task.
-In the example below, the task executes at 1:42 PM, 2:42 PM, 3:42 PM, and so on:
+- You can't set start dates or precise seconds. Even if you select seconds in the UI, exact timing isn't
+  guaranteed - tasks run approximately at the chosen time.
 
-![](images/ug/tools/task-schedule-macos-minutely_task.png)
+- On macOS `10.15` or newer, when you schedule for the first time, macOS asks you to confirm permission
+  for DBeaver to access system scheduler settings (**crontabs**):
 
-There is also no start date option and, in the case of minutely tasks, no start time either. The scheduler will execute the task at the specified time, but there are no guarantees when the execution starts.
-It is also worth pointing out that even though you can specify the seconds in the start time selector,
-the scheduler will ignore them. Even though we try to be compliant with as many cron implementations as possible, most cron implementations do not support this type of granularity.
+    ![](images/ug/tools/task-schedule-macos-permissions.png)
 
-On macOS 10.15 or newer versions, when scheduling a task for the first time, you will be prompted with
-something like this:
+    Click **Allow** to allow task scheduling.
 
-![](images/ug/tools/task-schedule-macos-permissions.png)
+### View scheduled tasks in system tools
 
-Click 'Yes' to proceed. The reason for that prompt is that macOS considers the `cron` settings (crontabs)
-to be system settings, and DBeaver will not be able to change them without your permission.
+You can check scheduled tasks created by DBeaver directly in your operating system.
 
-After that, you will see the confirmation message.
-Just like in Windows, you can change the scheduler settings at any moment by choosing the
-'Edit scheduled task' command from the context menu, or cancel the schedule by clicking on 'Remove schedule'.
+#### Windows
 
-## Viewing Schedule Details
-### Windows
-You can see and change the scheduled task details in the Windows Task Scheduler.
-Click on the Open scheduler settings command in the task view context menu:
+DBeaver tasks are stored in **Windows Task Scheduler**. To view them:
 
-![](images/ug/tools/task-schedule-windows-task-manager.png)
+1. Open **Windows Task Scheduler**.
+2. Expand the task library, and select the `DBeaver` folder.
 
-DBeaver stores all tasks in a folder called `DBeaver`.
+    ![](images/ug/tools/task-schedule-windows-task-manager.png)
 
-### macOS or Linux
-You can take a look at the crontab DBeaver uses to schedule tasks in `cron`
-by clicking the 'Open scheduler settings' command in the task view context menu.
-You can also do it in the terminal by using the command `crontab -l`.
-Although you can also edit the crontab by using `crontab -e`, we strongly do not recommend it.
+You can also quickly open the task in Task Scheduler from DBeaver. Right-click the task in the tasks view, and
+select **Open scheduler settings**.
 
-## Monitoring Task Execution
-You can look through the task execution logs on the right side of the tasks view.
-By double-clicking on a task run item, you can see the full log with all details, errors, and warnings:
+### macOS and Linux
+
+Scheduled tasks use **cron**. You can check scheduled tasks from the terminal:
+
+```
+crontab -l
+```
+
+You can also quickly open the task in Task Scheduler from DBeaver. Right-click the task in the tasks view, and
+select **Open scheduler settings**.
+
+### Monitoring task execution
+
+Monitor scheduled task execution in the task view. Task logs appear on the right side.
+
+Double-click a log entry to see detailed execution information, including errors and warnings:
 
 ![](images/ug/tools/task-run-logs.png)
 
-DBeaver keeps the task run logs in the [workspace](Workspace-Location) directory,
-subfolder .metadata/task-stats.
+DBeaver stores these logs in your [workspace](Workspace-Location) under `.metadata/task-stats`.
 
-## Running tasks from the command line
-The task scheduler uses the DBeaver [command line](Command-Line) interface to perform task executions.
-Command-line parameter `-runTask TASK_ID` launches saved task executions (immediately).
-TASK_ID has the form `@projectName:taskName`.
-You can omit the project name part if you have only one project in your workspace.
-In Windows, you can use the `dbeaverc` (legacy name `dbeaver-cli`) executable to run tasks.
-Please note that if you use `dbeaver` executable (for any reason),
-you will need to add the command line parameter `-nosplash` to avoid a splash screen appearance.
+### Running tasks from the command line
+
+Execute scheduled tasks immediately using the DBeaver [command line](Command-Line) interface.
+
+Use the `-runTask TASK_ID` parameter to launch a saved task:
+
+```
+-runTask @projectName:taskName
+```
+
+If your workspace contains only one project, you can skip `@projectName`.
+
+On Windows, run tasks using the `dbeaver-cli` executable.
+
+> **Tip**: If you use the `dbeaver` executable instead, add the `-nosplash` parameter to avoid showing the splash
+> screen.
 
 
-## Troubleshooting
-### User Authentication and Corporate Security
+### Troubleshooting
+
+Resolve common task scheduler errors with the following tips.
+
+#### User Authentication and Corporate Security
 
 When you:
 
@@ -160,61 +174,78 @@ To enable OS-specific encryption:
 2. Switch from **Master password** to **Integrated security**.
 
 > For more details on configuring security, see [Security](Security).
-### Overview of Windows Scheduler
-There are two implementations of the Windows scheduler present:
 
-1. CLI-based (**Legacy**): uses `schtasks.exe` to communicate with the scheduler; sensitive to locale-dependent data, such as Unicode names and date-time format.
-2. COM-based (**New**): uses COM API to communicate with the scheduler; more flexible and provides more features than the CLI version.
+#### Windows scheduler overview
 
-COM-based implementation is used by default, starting from the 21.1 version of DBeaver EE.
+Windows scheduler supports two implementations in DBeaver:
 
-#### Windows Task Scheduler
-##### Excluding Legacy Scheduler
-If you encounter an error in Windows which contains the following text: `com.sun.jna.platform.win32.COM.COMException`,
+- **COM-based (default)**: Uses the COM API, offering greater flexibility and better Unicode support.
+- **CLI-based (legacy)**: Uses `schtasks.exe`, but can have issues with locale-dependent formats and Unicode names.
 
-do the following:
+The COM-based scheduler is default starting from DBeaver EE 21.1.
 
-1. Open the file `dbeaver.ini`.
+#### Windows scheduler errors
 
-    > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-    > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+##### Excluding the COM-based scheduler (using legacy scheduler)
 
-2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
+If you see an error containing `com.sun.jna.platform.win32.COM.COMException`, switch to the legacy scheduler:
 
-#### Windows Task Scheduler - Incorrect Date Format
-##### Applicable to Legacy Scheduler
-If you encounter an error in Windows which looks like this: 
-`ERROR: Invalid Start Date (Date should be in %some_format% format).`,
+1. Open `dbeaver.ini`.
 
-do the following:
+    > **Tip**: To find `dbeaver.ini`,
+    see [How to locate dbeaver.ini](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
-1. Open the file `dbeaver.ini` in the directory with your DBeaver installation
-1. Place the line `-Ddbeaver.scheduler.windows.dateFormat=%some_format%` (where %some_format% is a format from the error message) below the `-vmargs` line.
+2. Add this line below the `-vmargs` line:
 
-This flag is available starting from the 7.3.4 EA version of DBeaverEnterprise and might be removed in the future.
+    ```
+    -Ddbeaver.scheduler.windows.legacy=true
+    ```
 
-### macOS - Unable to read or write to crontab
+##### Incorrect date format
 
-When scheduling tasks on macOS 10.15 or newer versions, the OS will prompt you to elevate DBeaver's permissions to administer your computer.
-If you do not grant these permissions, DBeaver will fail to schedule your tasks with an error `Unable to read or write to crontab`.
-To bypass this, simply restart DBeaver and try to schedule the task again. The operating system will prompt you to elevate the permissions again.
-If macOS never prompted to do that in the first place, you could grant `Full disk access` permissions in the macOS settings. Here is how to do that:
+If you get an error like this:
 
-1. Open `System Preferences`.
-1. Click on `Security & Privacy`.
-1. Choose the `Privacy` tab.
-1. Choose the `Full Disk Access` folder.
-1. Unlock the preferences lock to the bottom if it is locked.
-1. Click the + button.
-1. Select DBeaver in the file picker that opens.
-1. Click `Open`.
-1. Close the lock.
+```
+ERROR: Invalid Start Date (Date should be in %some_format% format).
+```
 
-### Tasks from password protected projects cannot be run
+Set the correct date format manually:
+
+1. Open `dbeaver.ini`.
+2. Add this line below the `-vmargs` line (replace `%some_format%` with the format shown in your error message):
+
+    ```
+    -Ddbeaver.scheduler.windows.dateFormat=%some_format%
+    ```
+
+> **Tip**: This setting is available from DBeaver Enterprise 7.3.4 EA and may be removed in the future.
+
+#### macOS scheduler errors 
+
+##### Unable to read or write to crontab
+
+When scheduling tasks on macOS 10.15 or later, you may get this error:
+
+```
+Unable to read or write to crontab
+```
+
+macOS requires permissions to edit system scheduler settings (**crontabs**). If permissions weren't granted:
+
+Restart DBeaver and schedule the task again. macOS should prompt for permissions automatically.
+
+If that doesn’t help, manually grant **Full Disk Access**:
+
+1. Open **System Settings** -> **Privacy & Security** and select **Full Disk Access**.
+2. Unlock settings (click the lock icon and enter your password).
+3. Click **+**, find DBeaver, and click **Open**.
+
+#### Tasks from password protected projects cannot be run
 
 You need to pass a password for one or more projects via the command-line interface.
 
 To do so, you need to set the `dbeaver.project.password` parameter in [the external configuration file](Admin-Variables#declare-external-variables-in-a-file) like so:
+
 ```
 # You can specify a single password for all projects:
 dbeaver.project.password=p4$$w0rd
@@ -226,11 +257,10 @@ dbeaver.project.password=@General:p4$$w0rd,@Other:12345
 The syntax for a single entry is `@ <name of the project> : <password of the project>`; others are separated by the `,` symbol.
 
 Please note that `@` and `:` symbols are mandatory.
-### Console task execution without password interruptions
+#### Console task execution without password interruptions
 
 For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)
 setting. This setting allows for uninterrupted task performance, preventing continuous password prompts during
 operation. Only enable this on machines where task execution is critical and security can be controlled.
-
 
 > **Tip**: For setup and management details, see [Automation security](Automation-Security).

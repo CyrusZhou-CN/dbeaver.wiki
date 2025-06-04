@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 To edit the configuration settings of a database connection, in the [Database Navigator](Database-Navigator) or in the [Projects](Projects) view, right-click the connection and click **Edit Connection** on the context menu. The Connection configuration window will open:
 

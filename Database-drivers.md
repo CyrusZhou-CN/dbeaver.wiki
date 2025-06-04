@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to add a JDBC driver manually for a database that is not supported by default. " keywords="dbeaver drivers, add driver manually, jdbc driver, oracle driver download, postgresql driver, manually install driver" headline="DBeaver Documentation | Database Drivers" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -17,7 +18,7 @@
     - [DDL](#ddl)
     - [Formatting](#formatting)
   - [Saving the driver and adding a connection](#saving-the-driver-and-adding-a-connection)
-- [Editing driver](#editing-driver)
+- [Edit driver](#edit-driver)
   - [Change connection driver](#change-connection-driver)
   - [Update driver manually](#update-driver-manually)
   - [Update driver automatically](#update-driver-automatically)
@@ -223,13 +224,13 @@ settings for performance optimization or to correct structural issues.
 Once you have completed configuring your driver, click the **Ok** button to save the settings. You are now ready to
 [Create a connection](Create-Connection).
 
-### Editing driver
+### Edit driver
 
 Editing an existing driver can be done through several access points:
 
 - **Driver Manager**: Navigate through **Databases -> Driver Manager** in the main menu to edit any listed driver.
 - **Database Navigator**: Right-click on a database connection to open the context menu, then select **Edit
-  Configuration** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
+  Connection** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
   This method allows you to modify the driver settings linked specifically to that connection.
 
 #### Change connection driver

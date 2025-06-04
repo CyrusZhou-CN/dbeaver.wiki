@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -56,43 +57,43 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 
 ### Result Set
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                   |
-|----------------------------|--------------------|----------------------------------------------------------|
-| Alt+Insert                 | ⌥Insert            | Add new row                                              |
-| Ctrl+D                     | ⌃D                 | Copy values from row above to current row                |
-| Ctrl+Alt+D                 | ⌃⌥D                | Copy values from row below to current row                |
-| Alt+Delete                 | ⌥⌦                 | Delete current row                                       |
-| Ctrl+Alt+Insert            | ⌃⌥Insert           | Duplicate current row                                    |
-| Enter                      | ↩                  | Edit cell value with inline editor                       |
-| Esc                        | Esc                | Reset cell to original value                             |
-| Ctrl+S                     | ⌃S                 | Apply data changes                                       |
-| Ctrl+Alt+Shift+T           | ⌃⌥⇧T               | Set focus to filter editor/data editor                   |
-| Ctrl+Shift+7               | ⌃⇧7                | Switch focus to results viewer/active panel              |
-| Ctrl+Tab                   | Ctrl+Tab           | Switch focus between the Grid view and the Value panel   |
-| Ctrl+Alt+Shift+Enter       | ⌃⌥⇧↩               | Apply cell changes                                       |
-| Shift+Enter                | ⇧↩                 | Edit cell value in separate dialog/editor                |
-| Ctrl+Shift+=               | ⌃⇧=                | Fetch all rows                                           |
-| Ctrl+Alt+N                 | ⌃⌥N                | Fetch next page of results                               |
-| Ctrl+F11                   | ⌃F11               | Filter by unique attribute values                        |
-| F11                        | F11                | Filter context menu                                      |
-| Ctrl+Alt+Shift+Left        | ⌃⌥⇧←               | Move to first row                                        |
-| Ctrl+Alt+Shift+Right       | ⌃⌥⇧→               | Move to last row                                         |
-| Alt+Space                  | ⌥Space             | Follow foreign key link                                  |
-| Ctrl+Alt+Right             | ⌃⌥→                | Move to next row                                         |
-| Ctrl+Alt+Left              | ⌃⌥←                | Move to previous row                                     |
-| Ctrl+Shift+1               | ⌃⇧1                | Foreign keys and tables referencing current table        |
-| Ctrl+R                     | ⌃R                 | Reject data changes                                      |
-| Ctrl+Backspace             | ⌃⌫                 | Set cell to default value                                |
-| Ctrl+\`                    | ⌃\`                | Switch results presentation                              |
-| Tab                        | Tab                | Toggle results Grid/Record view                          |
-| F7                         | F7                 | Toggle extra result panels                               |
-| Ctrl+2                     | ⌃2                 | Toggle results sort order (ascending/descending/default) |
-| Ctrl+Alt+C                 |                    | Select column(s)                                         |
-| Ctrl+Alt+R                 |                    | Select row(s)                                            |
-| Shift+F11                  |                    | Show context menu for column                             |
-| Ctrl+G                     |                    | Go to row                                                |
-| Ctrl+Shift+G               |                    | Go to column                                             |
-| Ctrl+Alt+9                 | ⌘+⌥+9              | Zoom out (decrease default font size)                    |
-| Ctrl+Alt+0                 | ⌘+⌥+0              | Zoom in (increase default font size)                     |
+|-----------------------|--------------------|----------------------------------------------------------|
+| Alt+Insert            | ⌥Insert            | Add new row                                              |
+| Ctrl+D                | ⌃D                 | Copy values from row above to current row                |
+| Ctrl+Alt+D            | ⌃⌥D                | Copy values from row below to current row                |
+| Alt+Delete            | ⌥⌦                 | Delete current row                                       |
+| Ctrl+Alt+Insert       | ⌃⌥Insert           | Duplicate current row                                    |
+| Enter                 | ↩                  | Edit cell value with inline editor                       |
+| Esc                   | Esc                | Reset cell to original value                             |
+| Ctrl+S                | ⌃S                 | Apply data changes                                       |
+| Ctrl+Alt+Shift+T      | ⌃⌥⇧T               | Set focus to filter editor/data editor                   |
+| Ctrl+Shift+7          | ⌃⇧7                | Switch focus to results viewer/active panel              |
+| Ctrl+Tab              | Ctrl+Tab           | Switch focus between the Grid view and the Value panel   |
+| Ctrl+Alt+Shift+Enter  | ⌃⌥⇧↩               | Apply cell changes                                       |
+| Shift+Enter           | ⇧↩                 | Edit cell value in separate dialog/editor                |
+| Ctrl+Shift+=          | ⌃⇧=                | Fetch all rows                                           |
+| Ctrl+Alt+N            | ⌃⌥N                | Fetch next page of results                               |
+| Ctrl+F11              | ⌃F11               | Filter by unique attribute values                        |
+| F11                   | F11                | Filter context menu                                      |
+| Ctrl+Alt+Shift+Left   | ⌃⌥⇧←               | Move to first row                                        |
+| Ctrl+Alt+Shift+Right  | ⌃⌥⇧→               | Move to last row                                         |
+| Alt+Space             | ⌥Space             | Follow foreign key link                                  |
+| Ctrl+Alt+Right        | ⌃⌥→                | Move to next row                                         |
+| Ctrl+Alt+Left         | ⌃⌥←                | Move to previous row                                     |
+| Ctrl+Shift+1          | ⌃⇧1                | Foreign keys and tables referencing current table        |
+| Ctrl+R                | ⌃R                 | Reject data changes                                      |
+| Ctrl+Backspace        | ⌃⌫                 | Set cell to default value                                |
+| Ctrl+\`               | ⌃\`                | Switch results presentation                              |
+| Tab                   | Tab                | Toggle results Grid/Record view                          |
+| F7                    | F7                 | Toggle extra result panels                               |
+| Ctrl+2                | ⌃2                 | Toggle results sort order (ascending/descending/default) |
+| Ctrl+Alt+C            |                    | Select column(s)                                         |
+| Ctrl+Alt+R            |                    | Select row(s)                                            |
+| Shift+F11             |                    | Show context menu for column                             |
+| Ctrl+G                |                    | Go to row                                                |
+| Ctrl+Shift+G          |                    | Go to column                                             |
+| Alt+9                 | ⌘+⌥+9              | Zoom out (decrease default font size)                    |
+| Alt+0                 | ⌘+⌥+0              | Zoom in (increase default font size)                     |
 
 ### Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

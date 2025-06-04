@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="A guide to using DBeaver features with a keyboard and screen reader, and without a mouse." keywords="dbeaver accessibilitity, dbeaver screen reader, dbeaver change font size" headline="DBeaver Documentation | Accessibility Guide" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 DBeaver offers you the ability to use most of its features with a keyboard and screen readers. Here you will find a guidelines on how to use DBeaver without a mouse in some common cases.

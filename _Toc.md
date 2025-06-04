@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- DOCTOC SKIP -->
 ##### User Table of Contents

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to to create custom ER diagrams. Custom diagrams can contain any tables, relations, and notes." keywords="create er diagram, generate er diagram" headline="DBeaver Documentation | Custom Diagrams" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 You can create custom Diagrams that can contain any tables, relations and notes.  

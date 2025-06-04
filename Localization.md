@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents

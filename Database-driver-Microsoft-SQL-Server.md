@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Easily set up a Microsoft SQL Server (mssql) connection using a built-in database driver on DBeaver." keywords="dbeaver mssql, dbeaver connect to sql server, dbeaver sql server driver, dbeaver microsoft sql server, SQL Server JDBC driver" headline="DBeaver Documentation | Connect to Microsoft SQL Server" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

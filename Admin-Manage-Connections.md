@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to manage and secure DBeaver database connections as an administrator." keywords="dbeaver export connections, dbeaver import json connection file" headline="DBeaver Documentation | Manage Connections as an Admin" -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="A guide to using the Schema Compare feature to compare database schemas." keywords="dbeaver compare two databases, dbeaver schema compare" headline="DBeaver Documentation | Schema Compare" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

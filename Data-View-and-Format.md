@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="See the viewing and formatting options for your data in DBeaver's Data Editor, including multiple view types and format options." keywords="dbeaver view table data, dbeaver data types, xml data, sql data formatting" headline="DBeaver Documentation | Data View and Format" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

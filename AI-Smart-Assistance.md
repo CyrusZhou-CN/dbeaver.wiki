@@ -1,15 +1,13 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [AI assistant setup](#ai-assistant-setup)
 - [AI assistant features](#ai-assistant-features)
   - [Data privacy](#data-privacy)
 - [Disable AI assistance](#disable-ai-assistance)
 <!-- END doctoc -->
 
-
-### Overview
 
 DBeaver offers the ability to construct SQL queries using natural language with **AI smart completion** and **AI Chat**. This feature works through integrations with the following AI services:  
 
@@ -41,17 +39,18 @@ To activate the AI assistance in DBeaver, configure the API token:
 
 ### AI assistant features
 
-- [**AI smart completion**](AI-smart-completion). Type plain-language queries, and AI converts them into SQL.
-- [**AI Chat**](AI-chat). ![](images/commercial.png) Chat naturally with AI to get your queries.
-
-- [**AI command**](AI-command). ![](images/commercial.png) Use AI command directly in the SQL Editor. Type commands like
-  `@ai show films in which Grace Mostel starred`, and AI wll generate the SQL for you.
-- [**AI query suggestion**](AI-query-suggestion). ![](images/commercial.png) Get SQL suggestions as you type in the SQL
+- [**AI smart completion**](AI-smart-completion). Type plain-language queries, and let AI convert them into SQL.
+- [**AI Chat**](AI-chat). ![](images/commercial.png) Chat naturally with AI to ask questions and get queries.
+- [**AI command**](AI-command). ![](images/commercial.png) Run AI commands directly in the SQL Editor. Type commands like  
+  `@ai show films in which Grace Mostel starred`, and let AI generate the SQL for you.
+- [**AI query suggestion**](AI-query-suggestion). ![](images/commercial.png) See SQL suggestions as you type in the SQL
   Editor.
-- [**AI smart metadata description**](AI-smart-metadata-description). ![](images/commercial.png) Helps quickly understand the
-  purpose of a table, view, or another object.
-- [**AI error explanation**](AI-error-explanation). ![](images/commercial.png) When a SQL query fails, click **Explain and Fix** to
-  see what went wrong and how to fix it.
+- [**AI query explanation**](AI-query-explanation). ![](images/commercial.png) Run AI to explain what a query does in plain
+  language.
+- [**AI smart metadata description**](AI-smart-metadata-description). ![](images/commercial.png) Let AI describe the purpose
+  of a table, view, or other object.
+- [**AI error explanation**](AI-error-explanation). ![](images/commercial.png) Click **Explain and Fix** to see what went
+  wrong and how to fix a failed query.
 
 > **Best practices for prompt formulation**:
 > 

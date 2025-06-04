@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how the Session Manager allows you to terminate, disconnect, view, and search for sessions." keywords="dbeaver session manager" headline="DBeaver Documentation | Session Manager Guide" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

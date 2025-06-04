@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
@@ -14,7 +15,7 @@ AI query completion helps you finish entire SQL statements based on what you’v
 To use the **AI query suggestion**:
 
 1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
-2. Enable AI query suggestion in the [SQL Competition](AI-Assistance-settings#preferences) preferences.
+2. Enable AI query suggestion in the [SQL Competition](AI-Assistance-settings#sql-completion) preferences.
 3. Start writing a query in the SQL Editor.
 4. *(Optional)* Add a comment above the query to guide the AI.
 

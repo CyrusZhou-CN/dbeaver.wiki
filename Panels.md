@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to use Value Panels. This guide covers the Value Viewer, Metadata panel, Calculations panel, and Grouping for data analysis." keywords="dbeaver sum column, dbeaver group by" headline="DBeaver Documentation | Panels" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

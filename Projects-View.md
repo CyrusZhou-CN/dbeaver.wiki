@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to use DBeaver Projects to manage your database projects. Group connections, scripts, and files for efficient database development." keywords="dbeaver projects, database projects" headline="DBeaver Docs | Projects View – Organize Database Projects" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

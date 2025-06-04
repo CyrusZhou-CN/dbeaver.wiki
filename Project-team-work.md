@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn about Git operations in DBeaver, such as creating and cloning repositories, committing changes, and pulling updates." keywords="dbeaver git integration,dbeaver github" headline="DBeaver Documentation | Project Teamwork with Git" -->
 <!-- META products: [EE, UE] -->
 
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only. For Git functionality specific to the Team Edition, please refer to

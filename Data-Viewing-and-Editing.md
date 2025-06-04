@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="A guide on data editing and viewing tools in the Data Editor. See how to manipulate rows, use copy and paste options, and preview changes." keywords="dbeaver delete row, dbeaver insert data, dbeaver insert row, dbeaver add data to table" headline="DBeaver Documentation | Data Viewing and Editing" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

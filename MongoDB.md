@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to create a MongoDB connection with DBeaver. Easily connect using the MongoDB database driver." keywords="dbeaver mongodb, dbeaver mongo, connect to mongodb, mongodb gui tools" headline="DBeaver Documentation | Connect to MongoDB with DBeaver" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

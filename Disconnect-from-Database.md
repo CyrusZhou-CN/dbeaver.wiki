@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 You might need to disconnect from a database to free up resources or close transactions. To disconnect from a database, click the connection in the [Database Navigator](Database-Navigator) or [Projects](Projects) view, and then click the Disconnect button in the toolbar or click **Database -> Disconnect** on the main menu:
 

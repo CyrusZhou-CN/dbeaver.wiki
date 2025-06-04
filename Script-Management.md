@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to manage scripts, including how to save, load, and rename them. " keywords="dbeaver script location, where does dbeaver save scripts, dbeaver where are scripts stored, dbeaver scripts folder" headline="DBeaver Documentation | Script Management" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE] -->
 
 Besides the base [Eclipse](https://www.eclipse.org/) platform DBeaver uses the following components:

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop description="Learn how to execute a query, explore result tabs, export results, and evaluate SQL expressions." keywords="query execution, sql execution, run sql queries, " headline="DBeaver Documentation | SQL Execution" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

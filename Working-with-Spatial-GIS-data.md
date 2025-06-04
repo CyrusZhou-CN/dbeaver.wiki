@@ -1,3 +1,4 @@
+<!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -33,6 +34,7 @@ DBeaver's support of spatial data covers the following databases:
 - DuckDB
 - Exasol
 - Altibase
+- Yellowbrick
 - Oracle ![](images/commercial.png)
 - SQL Server ![](images/commercial.png)
 - BigQuery ![](images/commercial.png)
