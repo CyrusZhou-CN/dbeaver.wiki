@@ -92,14 +92,15 @@
   - [Invalidate/Reconnect to Database](Invalidate-and-Reconnect-to-Database)
   - [Disconnect from Database](Disconnect-from-Database)
   - [Change current user password](Change-current-user-password)
-  - Advanced settings
+  - Network configurations
     - [SSH Configuration](SSH-Configuration)
+    - [SSL configuration](SSL-Configuration)
     - [Proxy configuration](Proxy-configuration)
     - [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
     - [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png)
     - [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
-    - [Certificate Management](Managing-Truststore-Settings) ![](images/commercial.png)
-    - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
+  - [Manage truststore certificates](Managing-Truststore-Settings) ![](images/commercial.png)
+  - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
   - Cloud configuration settings
     - [AWS Credentials](AWS-Credentials) ![](images/commercial.png)
     - [AWS SSO](AWS-SSO) ![](images/commercial.png)
@@ -217,7 +218,6 @@
 #### Tutorials
 - [Connecting to Oracle Database using JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver)
 - [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
-- [SSL configuration](SSL-Configuration)
 - [How to set a variable if dbeaver.ini is read-only](How-to-set-a-variable-if-dbeaver-ini-is-read-only)
 - [New Table Creation](New-Table-Creation)
   - [Creating columns](Creating-columns)

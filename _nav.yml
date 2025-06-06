@@ -41,7 +41,11 @@ nav:
           - Multiple datasource connections: Separate-Connections.md
       - Network configurations:
           - SSH: SSH-Configuration.md
-          - SSL: SSL-Configuration.md
+          - SSL:
+              - SSL Configuration: SSL-Configuration.md
+              - Manage truststore certificates: Managing-Truststore-Settings.md
+              - Import custom certificates: Import-SSL-Certificates.md
+              - Oracle SSL configuration: SSL-Configuration-Oracle.md
           - Proxy: Proxy-configuration.md
           - Kubernetes: Kubernetes-configuration.md
           - AWS SSM: AWS-SSM-Configuration.md
@@ -67,7 +71,6 @@ nav:
           - Driver manager: Database-drivers.md
           - ODBC JDBC driver: ODBC-JDBC-Driver.md
           - File-based driver properties: File-based-driver-properties.md
-          - Certificate management: Managing-Truststore-Settings.md
           - How to add additional artifacts to the driver: How-to-add-additional-artifacts-to-the-driver.md
           - JDBC time zones: JDBC-Time-Zones.md
           - JDBC tracing: JDBC-Tracing.md

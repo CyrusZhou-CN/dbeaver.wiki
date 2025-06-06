@@ -4,88 +4,213 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Creating tasks](#creating-tasks)
-- [Create a task from tool configuration](#create-a-task-from-tool-configuration)
-- [Task editing and execution](#task-editing-and-execution)
+- [Overview](#overview)
+- [Database Tasks view](#database-tasks-view)
+  - [Toolbar actions](#toolbar-actions)
+  - [Context menu actions](#context-menu-actions)
+- [Create tasks](#create-tasks)
+  - [Task setup](#task-setup)
+- [Manage tasks](#manage-tasks)
+  - [Add, edit, or delete tasks](#add-edit-or-delete-tasks)
+  - [Run a task](#run-a-task)
   - [Adjusting task configurations](#adjusting-task-configurations)
-- [Create a task from task management view](#create-a-task-from-task-management-view)
-- [Tasks folders](#tasks-folders)
-- [Scheduling tasks](#scheduling-tasks)
+  - [Scheduling tasks](#scheduling-tasks)
+- [Customize the Database Tasks view](#customize-the-database-tasks-view)
+  - [Group tasks](#group-tasks)
+  - [Configure columns](#configure-columns)
+  - [Folders](#folders)
+    - [Move tasks between folders](#move-tasks-between-folders)
+    - [Delete a folder](#delete-a-folder)
 <!-- END doctoc -->
-### Creating tasks
-The task is a saved configuration of a database tool. It can be started from the task management view or from the menu by a single click.
-You can create tasks for frequently used tools.
 
-### Create a task from tool configuration
-You can save the tool configuration into a task and run your task later with a single click.
-For example, you can start the [Data Transfer](Data-transfer) wizard and configure the data export from several tables in the SQLite database into CSV files:
+### Overview
 
-![](images/ug/tools/task-save-from-tool.png)
+Use tasks to save and reuse configurations for database tools like data transfer or import/export. Tasks help you
+automate routine actions and run them with one click. You can create tasks from tool wizards or from the main menu,
+group them in folders, and manage them in a dedicated view.
 
-Click on the `Save configuration as task` button and fill the task properties:
+### Database Tasks view
 
-![](images/ug/tools/task-create-dialog.png)
+All your tasks are stored in the **Database Tasks** view. Use it to review, organize, and run tasks when you need them.
 
-Now click on the `Open Tasks view` link to open the task list:
+From this view, you can:
 
-![](images/ug/tools/task-view.png)
+- Add, edit, or delete tasks.
+- See task information.
+- Run tasks manually.
+- Schedule tasks.
 
-You can configure the Database Tasks View to see more or fewer View columns. Right-click inside the Database Tasks tab and choose the `Configure columns` button from the menu.
+![](images/ug/tools/task_manager/task-view.png)
 
-![](images/ug/tools/task-view-configure.png)
+To open it:
 
-![](images/ug/tools/task-view-configure-dialog.png)
+- Go to **Database -> Tasks -> Database Tasks**,
+- Or click **Open Tasks view** (![](images/ug/tools/task_manager/open-database-tasks-button.png)) from the task creation wizard.
 
-Also, you can create a new task from the main menu `Database -> Tasks -> Create new task...`.
+#### Toolbar actions
 
-![](images/ug/tools/task-main-menu.png)
+The toolbar includes quick-access buttons:
 
-![](images/ug/tools/task-main-menu-create.png)
+| Icon                                                          | Name                  | Description                                                       |
+|---------------------------------------------------------------|-----------------------|-------------------------------------------------------------------|
+| ![](images/ug/tools/task_manager/schedule-task-button.png)    | **Open scheduler**    | Configure time-based task runs.                                   |
+| ![](images/ug/Refresh-button.png)                             | **Refresh**           | Reload the task list.                                             |
+| ![](images/ug/tools/task_manager/group-tasks-by-category.png) | **Group by category** | Toggle grouping by category (Common/Database-specific).           |
+| ![](images/ug/tools/task_manager/group-tasks-by-type.png)     | **Group by type**     | Toggle grouping by type (Export, Import, etc.).                   |
+| ![](images/ug/tools/task_manager/run-task-button.png)         | **Run task**          | Start the selected task manually.                                 |
+| ![](images/ug/tools/task_manager/view-menu-button.png)        | **View menu**         | Open options to create a new task, add a folder, or delete items. |
 
-### Task editing and execution
+> **Tip**: You can also right-click a task in the list to access these actions.
 
-From the task view, you can add, edit, remove, and execute saved tasks. You can use the context menu or view tools for
-these actions. 
+#### Context menu actions
 
-![](images/ug/tools/task-view-menu.png)
+Right-click any task in the **Database Tasks** view to access task actions:
+
+| Action                      | Description                                  |
+|-----------------------------|----------------------------------------------|
+| **Run task**                | Execute the selected task immediately.       |
+| **Edit task**               | Open the task editor.                        |
+| **Create new task...**      | Open the task creation wizard.               |
+| **Copy**                    | Copy task name to clipboard.                 |
+| **Delete**                  | Remove the selected task.                    |
+| **Create new task folder**  | Create a folder to organize tasks.           |
+| **Rename folder**           | Rename a selected folder.                    |
+| **Scheduler**               | Access task scheduling settings.             |
+| **Group tasks by category** | Enable grouping by user-defined categories.  |
+| **Group tasks by type**     | Enable grouping by task type.                |
+| **Copy**                    | Copy task info to clipboard.                 |
+| **Configure columns**       | Choose which columns to display in the view. |
+| **Auto-size columns**       | Adjust column widths to fit content.         |
+
+### Create tasks
+
+You can create a new task from:
+
+- [Database Tasks](#database-tasks-view) view: Go to **Database -> Tasks -> Database Tasks**
+- [Menu bar](Application-Window-Overview#menu-bar): Go to **Database -> Tasks -> Create New Task**
+- [Toolbar](Application-Window-Overview#toolbar): click arrow next to **Open Tasks view** (![](images/ug/tools/task_manager/open-database-tasks-button.png)) and choose **Create new task**.
+
+    > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
+
+- [Database Navigator](Database-Navigator): Right-click a database object, then select **Tools -> Create new task**
+- [Properties editor](Properties-Editor): Right-click a database object, then choose **Tools -> Create new task**
+
+Alternatively, you can save tasks directly from tools
+like [Data Transfer](Data-transfer), [Data Compare](Data-compare), [Back up and Restore](Backup-Restore), [Mock Data generator](Mock-Data-Generation-in-DBeaver).
+Just configure the tool, click **Save task**, fill in the task details, and save.
+
+#### Task setup
+
+1. Open the task creation wizard.
+
+    ![](images/ug/tools/task_manager/task-creation-wizard.png)
+
+2. Fill in the task properties and choose the tool you want to automate:
+    
+    | Field                               | Description                                                                   |
+    |-------------------------------------|-------------------------------------------------------------------------------|
+    | **Name**                            | Enter a unique name for the task.                                             |
+    | **Description**                     | (Optional) Add a short description to help identify the task later.           |
+    | **Task folder**                     | (Optional) Select a [folder](#folders) to organize tasks.                     |
+    | **Task type**                       | Choose the tool you want to automate. Select from the list of task types:<br> |
+    |                                     | **Common**: Available for any database type.                                  |
+    |                                     | **Database-specific**: Available only for supported database types.           |
+    | **Max execution time (in seconds)** | (Optional) Set a time limit for task execution. Default is `300`.             |
+
+     > **Note**: The list of available task types depends on the databases listed in **Database Navigator**.
+     > Database-specific tasks only appear if their corresponding database (like PostgreSQL, MySQL, etc.) is present.
+
+3. Click **Next**.
+4. Complete the task-specific configuration wizard.
+5. Save the task when you're done.
+
+### Manage tasks
+
+To manage tasks open the [Database Tasks](#database-tasks-view) view.
+
+![](images/ug/tools/task_manager/task-view.png)
+
+#### Add, edit, or delete tasks
+
+You can manage tasks using the toolbar or by right-clicking a task in the **Database Tasks** view.
+
+Available actions:
+
+| Action     | How to use it                                                                                                                                                                                                              |
+|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Add**    | Click the **View Menu** button (![](images/ug/tools/task_manager/view-menu-button.png)) in the view's toolbar and select **Create new task...**, or right-click to open the context menu and choose **Create new task...** |
+| **Edit**   | Select a task, then right-click and choose **Edit task**                                                                                                                                                                   |
+| **Delete** | Select a task, then right-click and choose **Delete**                                                                                                                                                                      |
+
+> **Warning**: Deleted tasks can’t be restored.
+
+#### Run a task
+
+1. Select a task in the **Database Tasks** view.
+2. Right-click it to open the context menu.
+3. Click **Run task**.
+    - Alternatively, use **Run task** button (![](images/ug/tools/task_manager/run-task-button.png)) on the view’s toolbar.
 
 #### Adjusting task configurations
 
 The process of editing a task is similar to the process of creating a task.
 
-By clicking on **Edit** or double-clicking on a task, the task edit wizard will be opened. In this wizard, you can:
+By double-clicking on a task or right-click and choose **Edit task**, the task edit wizard will be opened. In this wizard, you can:
 
-* Change the task properties.
-* Change the file format, either output for an export task or input for an import task.
-* Alter the set of objects for data transfer.
-* Adjust any export/import configuration.
+- Change the task properties.
+- Change the file format, either output for an export task or input for an import task.
+- Alter the set of objects for data transfer.
+- Adjust any export/import configuration.
 
 After modifying the task settings, click the **Save task** button. This button is located on the left side of the task
 configuration wizard.
 
-![](images/ug/tools/task-edit-wizard-objects.png)
+#### Scheduling tasks
 
-### Create a task from task management view
-You can create a task from scratch using the tasks view. Open tasks view and click on the  `Create new task` button in the View toolbar or in the context menu.
-In the task wizard, you can choose the task category, task type, task folder, and name. On the next wizard pages, actual tool configuration pages will be shown (they depend on the chosen task type).
-
-### Tasks folders
-
-For better structuring, you can store your tasks in the folders. Create folder can also be from the context menu Database Tasks View.
-
-![](images/ug/tools/task-folders-menu.png)
-
-![](images/ug/tools/task-folders-menu-2.png)
-
-You can choose a project for the new task folder and add a new unique name.
-
-![](images/ug/tools/task-folders-create-dialog.png)
-
-You can change the task folder for an existing task in the task Edit dialog (use button `Back`). Or you can drag your task to another task folder in the View.
-
-The task folder as a task can be deleted with the button `Delete`.
-<!-- PRO versions: [EE, UE, TE] start -->
-### Scheduling tasks
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can schedule tasks for later/regular execution. See the [Task Scheduler](Task-Scheduler) article.
-<!-- PRO versions: [EE, UE, TE] end -->
+
+### Customize the Database Tasks view
+
+You can personalize how tasks are displayed in the **Database Tasks** view. Group them by type or category, and choose
+which columns are visible.
+
+#### Group tasks
+
+To organize your task list:
+
+1. Right-click anywhere in the task list
+2. Select **Group tasks by category** or **Group tasks by type** from the context menu
+
+> **Tip**: You can enable both grouping options at the same time.
+
+#### Configure columns
+
+To show or hide columns:
+
+1. Right-click anywhere in the task list
+2. Click **Configure columns**
+3. Select the columns to show or hide
+
+    ![](images/ug/tools/task_manager/task-view-configure-dialog.png)
+
+#### Folders
+
+You can organize tasks into folders. To create one: 
+
+1. Right-click in the **Database Tasks** view and select **Create new task folder**.
+2. Enter a unique name and choose a project.
+
+##### Move tasks between folders
+
+You can:
+
+- Open a task for editing, click **Back**, and change the folder.
+- Drag and drop tasks between folders directly in the view.
+
+##### Delete a folder
+
+To remove a folder, right-click it and select **Delete**.
+
+> **Warning**: All tasks inside will also be deleted. Deleted tasks can’t be restored.

@@ -43,7 +43,11 @@ Focused on usability, DBeaver offers:
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
   * ### Network configuration settings 
     * [SSH configuration](SSH-Configuration)
-    * [SSL configuration](SSL-Configuration)
+    * #### SSL 
+      * [SSL configuration](SSL-Configuration)
+      * [Manage truststore certificates](Managing-Truststore-Settings) ![](images/commercial.png)
+      * [Import custom certificates](Import-SSL-Certificates)
+      * [Oracle SSL configuration](SSL-Configuration-Oracle)
     * [Proxy configuration](Proxy-configuration)
     * [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
     * [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
@@ -265,7 +269,6 @@ Focused on usability, DBeaver offers:
       * [Workspace location](Workspace-Location)
       * [Resetting your workspace](Reset-workspace)
   * [Keyboard shortcuts](Shortcuts)
-  * [Certificate management](Managing-Truststore-Settings) ![](images/commercial.png)
   * [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
   * [Configuration files](Configuration-files-in-DBeaver)
 * ## DBeaver editions 

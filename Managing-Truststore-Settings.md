@@ -47,6 +47,9 @@ trust store changes to take effect.
 
 Once a certificate is added to the trust store, it enables secure connections and authentication. You can verify the validity of a certificate based on its expiration date.
 
+> **Tip**: You can also automate certificate management by placing files in a predefined folder. For details,
+> see [Import custom certificates](Import-SSL-Certificates).
+
 ### Extended cloud certificates
 
 Some cloud databases and services, like AWS, require additional certificate authorities (CAs) to work correctly.

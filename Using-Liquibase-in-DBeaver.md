@@ -52,14 +52,14 @@ You can also add the key directly in the UI:
 1. Go to **Preferences** > **Editors** > **Schema Compare**.
 2. Use the **Import Liquibase Pro Key** button to open the import key dialog.
 
-![Schema compare import button](images/ug/tools/schema_compare_import_LB_key_button.png)
+![Schema compare import button](images/ug/tools/schema_compare/schema_compare_import_LB_key_button.png)
 
 - **Paste** the key manually in the **Liquibase Key** field.
 - Use **Load** to import the key from a file.
 - Click **Check Key State** to verify the key. Results appear in the **Messages** field.
 
-![Invalid key state](images/ug/tools/schema_compare_import_LB_dialog_invalid_state.png)  
-![Valid key state](images/ug/tools/schema_compare_import_LB_dialog_valid_state.png)
+![Invalid key state](images/ug/tools/schema_compare/schema_compare_import_LB_dialog_invalid_state.png)  
+![Valid key state](images/ug/tools/schema_compare/schema_compare_import_LB_dialog_valid_state.png)
 
 ### Enable PRO objects in schema compare
 
@@ -67,7 +67,7 @@ If the license key is valid, the **Object types** dialog includes Pro objects.
 
 > **Tip**: If Pro objects don’t appear in the changelog, check the logs. The key might be invalid or expired.
 
-![](images/ug/tools/schema_compare_settings_PRO_types.png)
+![](images/ug/tools/schema_compare/schema_compare_settings_PRO_types.png)
 
 ### Object types being compared by LiquibasePRO
 
