@@ -101,7 +101,7 @@ refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 
 ### Secure Connection Configurations
 
-DBeaver supports secure connections to your AlloyDB database. Guidance on configuring such connections, specifically
+DBeaver supports secure connections to your MySQL database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 

@@ -48,7 +48,7 @@ completed.
 - [Redshift](Database-driver-Amazon-Redshift)
 - [Teradata](Database-driver-Teradata)
 - TimescaleDB
-- Trino
+- [Trino](Database-driver-Trino)
 - Yellowbrick
 - YugabyteDB
 

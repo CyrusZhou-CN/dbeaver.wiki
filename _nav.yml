@@ -94,6 +94,7 @@ nav:
           - Redis: Redis.md
           - Salesforce: Database-driver-Salesforce.md
           - Teradata: Database-driver-Teradata.md
+          - Trino: Database-driver-Trino.md
       - Cloud:
           - AWS:
               - Athena: Database-driver-Amazon-Athena.md
@@ -210,7 +211,7 @@ nav:
     - Overview: AI-Smart-Assistance.md
     - Smart completion: AI-smart-completion.md
     - AI chat: AI-chat.md
-    - AI commands: AI-command.md
+    - AI command: AI-command.md
     - Query suggestion: AI-query-suggestion.md
     - Explain query using AI: AI-query-explanation.md
     - Smart metadata description: AI-smart-metadata-description.md

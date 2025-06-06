@@ -154,6 +154,7 @@
   - [Redis](Redis) ![](images/commercial.png)
   - [Salesforce](Database-driver-Salesforce) ![](images/commercial.png)
   - [Teradata](Database-driver-Teradata)
+  - [Trino](Database-driver-Trino)
 - Cloud
   - AWS
     - [Athena](Database-driver-Amazon-Athena)
