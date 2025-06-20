@@ -20,7 +20,7 @@ depends on (and which are not included in the standard Eclipse distribution):
 
 1. Open the menu **Help -> Install New Software**.
 
-2. Copy `https://p2.dev.dbeaver.com/eclipse-repo/` into the "Work with" field and press Enter.
+2. Copy `https://repo.dbeaver.net/p2/ce/` into the "Work with" field and press Enter.
 
 3. Check all plugins and finish the installation process:
 

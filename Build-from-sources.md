@@ -4,6 +4,7 @@
 #### Table of contents
 - [Prerequisites](#prerequisites)
 - [Build steps](#build-steps)
+- [Dependencies](#dependencies)
 <!-- END doctoc -->
 
 
@@ -44,3 +45,9 @@ license to use DBeaver.
       ```
 
 After the build process completes, the binaries can be found in the `product/community/target/products` directory.
+
+### Dependencies
+
+DBeaver has the following external Java dependencies:
+- https://download.eclipse.org/releases/${eclipse-version} - Eclipse P2 repository
+- https://repo.dbeaver.net/p2/ce/ - Additional dependencies from Maven (https://github.com/dbeaver/dbeaver-deps-ce) 

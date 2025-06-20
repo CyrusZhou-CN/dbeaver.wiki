@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [UE, TE] -->
-> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href=/docs/cloudbeaver">CloudBeaver Enterprise</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
 
 <!-- START doctoc -->
 #### Table of contents
