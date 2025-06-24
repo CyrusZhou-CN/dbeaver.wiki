@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -10,8 +10,6 @@
   - [Ollama](#ollama)
 - [AI integration configuration](#ai-integration-configuration)
 - [AI assistant configuration](#ai-assistant-configuration)
-  - [SQL Completion](#sql-completion)
-- [PRO version preferences](#pro-version-preferences)
   - [SQL Completion](#sql-completion)
   - [Send database structure](#send-database-structure)
   - [Sample data](#sample-data)
@@ -45,7 +43,6 @@ using:
     DBeaver currently supports:
 
     - **gpt-3.5-turbo** (recommended for SQL).
-    - **gpt-3.5-turbo-instruct**.
     - **gpt-4**.
     - **gpt-4-turbo**.
     - **gpt-4o**.
@@ -113,58 +110,49 @@ For configuring engine configuration, navigate to **Window -> Preferences -> Gen
 
 ![](images/ai/ai-token-settings.png)
 
-| Setting                                    | Description                                                                                                                                                                                                |
-|--------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **API token**                              | Input your secret key from the provider platform.                                                                                                                                                          |
-| **Model**                                  | Choose the AI model.                                                                                                                                                                                       |
-| **Temperature**                            | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                         |
-| **Write GPT/Ollama queries to debug log**  | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                        |
-| **Endpoint**                               | Configure a custom endpoint URL for Azure OpenAPI interactions.                                                                                                                                            |
-| **API version**                            | Select the version of the API you wish to use.                                                                                                                                                             |
-| **Deployment**                             | Specify the deployment name chosen during model deployment.                                                                                                                                                |
-| **Context size**                           | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
+| Setting                                   | Description                                                                                                                                                                                                |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable AI integration**                 | Displays the AI assistance in the SQL Editor.                                                                                                                                                              |
+| **API token**                             | Input your secret key from the provider platform.                                                                                                                                                          |
+| **Model**                                 | Choose the AI model.                                                                                                                                                                                       |
+| **Temperature**                           | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                         |
+| **Write GPT/Ollama queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                        |
+| **Endpoint**                              | Configure a custom endpoint URL for Azure OpenAPI interactions.                                                                                                                                            |
+| **API version**                           | Select the version of the API you wish to use.                                                                                                                                                             |
+| **Deployment**                            | Specify the deployment name chosen during model deployment.                                                                                                                                                |
+| **Context size**                          | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
 
 > **Note**: The availability of Engine settings may vary depending on the AI provider you are using.
 
 ### AI assistant configuration
 
 For configuring specific settings, navigate to **Window -> Preferences -> General -> AI -> Configuration**.
-> **Note**: In the Community Edition, settings are located directly under the **AI** tab.
 
 ![](images/ai/ai-pro-settings.png)
 
 #### SQL Completion
 
-| Setting                                   | Description                                                                                                                                        |
-|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable AI integration**                 | Displays the AI assistance in the SQL Editor.                                                                                                      |
-| **Include source in query comment**       | Shows your original request above the AI-generated query in the SQL Editor.                                                                        |
-| **Execute SQL immediately**               | Runs the translated SQL query immediately after generation.                                                                                        |
-| **Send attribute type information**       | Send attribute type information to the AI provider. It makes better completion, but consumes more tokens.                                          |
-| **Send object description**               | Send object description to the AI provider. Improves completion, but may consume significant amount of tokens.                                     |
-
-### PRO version preferences
-
-For users of the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions, additional configurations are available:
-
-#### SQL Completion
-
-| Setting                                      | Description                                                                                                                                                                                                |
-|----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Format SQL query**                         | Adds formatting to the generated SQL. Uses database-default case.                                                                                                                                          |
-| **Table join rule**                          | Choose between explicit JOIN or JOIN with sub-queries.                                                                                                                                                     |
-| **Send previous AI chat answers**            | Sends previous assistant responses to the AI provider. This can improve completion quality but increases token usage. Can be skipped if not required.                                                      |
-| **Enable AI query suggestion**               | Triggers smart SQL text suggestions using a shortcut. Suggestions are based on the current query and comments.                                                                                             |
+| Setting                                             | Description                                                                                                                                           |
+|-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Include source in query comment**                 | Shows your original request above the AI-generated query in the SQL Editor.                                                                           |
+| **Format SQL query** ![](images/commercial.png)              | Adds formatting to the generated SQL. Uses database-default case.                                                                                     |
+| **Table join rule** ![](images/commercial.png)               | Choose between explicit JOIN or JOIN with sub-queries.                                                                                                |
+| **Execute SQL immediately**                         | Runs the translated SQL query immediately after generation.                                                                                           |
+| **Send previous AI chat answers** ![](images/commercial.png) | Sends previous assistant responses to the AI provider. This can improve completion quality but increases token usage. Can be skipped if not required. |
+| **Enable AI query suggestion** ![](images/commercial.png)    | Triggers smart SQL text suggestions using a shortcut. Suggestions are based on the current query and comments.                                        |
 
 #### Send database structure
 
-| Setting                                      | Description                                                                                                                                                                                                |
-|----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Send foreign keys information**            | Helps AI understand table relationships.                                                                                                                                                                   |
-| **Send unique and primary keys information** | Sends unique and primary key metadata to the AI provider. Improves the quality of query generation, especially for joins and constraints, but uses more tokens.                                            |
-
+| Setting                                                        | Description                                                                                                                                                     |
+|----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Send column data type information**                          | Sends column data types (like `INT`, `VARCHAR`, etc.) to the AI provider. Improves completion quality, but consumes more tokens.                                |
+| **Send object description**                                    | Sends object description to the AI provider. Improves completion, but may consume significant amount of tokens.                                                 |
+| **Send foreign keys information** ![](images/commercial.png)            | Helps AI understand table relationships.                                                                                                                        |
+| **Send unique and primary keys information** ![](images/commercial.png) | Sends unique and primary key metadata to the AI provider. Improves the quality of query generation, especially for joins and constraints, but uses more tokens. |
 
 #### Sample data
+
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can send a few rows of real data to the AI provider. This helps the AI understand your table structure and content
 better, so it can generate more accurate queries.

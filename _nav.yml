@@ -208,8 +208,7 @@ nav:
             - Google Cloud SSO: GCP-SSO.md
             - Google Cloud credentials: GCP-Credentials.md
   - AI:
-    - Overview: AI-Smart-Assistance.md
-    - Smart completion: AI-smart-completion.md
+    - AI assistance: AI-Smart-Assistance.md
     - AI chat: AI-chat.md
     - AI command: AI-command.md
     - Query suggestion: AI-query-suggestion.md
