@@ -46,7 +46,9 @@ nav:
               - Manage truststore certificates: Managing-Truststore-Settings.md
               - Import custom certificates: Import-SSL-Certificates.md
               - Oracle SSL configuration: SSL-Configuration-Oracle.md
-          - Proxy: Proxy-configuration.md
+          - Proxy:
+              - Proxy configuration: Proxy-configuration.md
+              - Proxy configuration with system files: Proxy-configuration-with-system-files.md
           - Kubernetes: Kubernetes-configuration.md
           - AWS SSM: AWS-SSM-Configuration.md
       - Transaction mode:

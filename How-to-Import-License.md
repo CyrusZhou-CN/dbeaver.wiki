@@ -97,12 +97,16 @@ A monthly subscription requires internet access on the workstation for the first
 
 If you do not have an active internet connection or work behind a corporate firewall while importing the Subscription
 license, the following error can appear:
+
 ```
 Invalid subscription
 Can`t find the subscription information for license ‘DB-841MRZHY-ZH54’.
 Check your internet connection and/or firewall settings and restart the application.
 ```
-In this case, you need to check that DBeaver has internet access, or you will need to configure your firewall.
+
+In this case, you need to check that DBeaver has internet access. If you're behind a firewall, you may need to
+configure a proxy. The UI option might not be available in such cases. For instructions,
+see [Configure proxy using system files](Proxy-configuration#configure-proxy-using-system-files).
 
 ### License extension
 

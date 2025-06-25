@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -6,6 +6,7 @@
 - [How to configure a proxy for drivers download](#how-to-configure-a-proxy-for-drivers-download)
 - [How to configure network for license activation](#how-to-configure-network-for-license-activation)
 - [How to configure a proxy for external databases access](#how-to-configure-a-proxy-for-external-databases-access)
+- [Configure proxy using system files](#configure-proxy-using-system-files)
 <!-- END doctoc -->
 
 
@@ -26,8 +27,10 @@ Sometimes corporate firewalls allow access to external resources using a web bro
 ## How to configure a proxy for drivers download
 
 You need to ask your network administrator about proxy parameters.  
-Then go to Preferences->Connections->Drivers.  
+Then go to **Window -> Preferences -> Connections -> Drivers**.
+
 ![](images/ug/network/drivers-proxy.png)
+
 You can enter a proxy host/port and (optionally) user/password here. It will be used for drivers download only.  
 Drivers are usually downloaded from maven.org web site. You may also ask your network admin to add `maven.org` to the list of allowed external domains.
 
@@ -35,10 +38,13 @@ Drivers are usually downloaded from maven.org web site. You may also ask your ne
 
 You need to configure a global proxy server.  
 If you cannot activate your subscription license then you first need to use a trial version to start DBeaver and configure a proxy.  
-Go to Preferences->General->Network Connections:
+
+Go to **Preferences -> Connections -> Network Connections**:
+
 ![](images/ug/network/global-proxy.png)
 
-Switch to Manual or Native proxy (native proxy settings will use an active web browser proxy configuration).  
+Switch to Manual or Native proxy (native proxy settings will use an active web browser proxy configuration).
+
 > **Note**: in order to activate/update a license DBeaver only needs to access the website `dbeaver.com`. You
 > may ask your network administrator to add `dbeaver.com` to the white list.
 
@@ -56,3 +62,14 @@ You can configure proxy settings for an individual connection.
     ![](images/ug/network/connection-proxy.png)
 
 > **Note**: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
+
+## Configure proxy using system files
+
+If you can't use the UI or need to apply proxy settings globally, you can configure proxy access using system files or
+environment variables.
+
+See [Proxy configuration with system files](Proxy-configuration-with-system-files) for details on:
+
+- editing the `dbeaver.ini` file
+- using `JAVA_TOOL_OPTIONS` environment variable
+- configuring the `.prefs` file for Eclipse-based networking
