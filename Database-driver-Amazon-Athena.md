@@ -42,6 +42,10 @@ refer to the [AWS Athena database documentation](https://docs.aws.amazon.com/ath
 For a detailed overview of the supported features and capabilities of AWS Athena within DBeaver, please see the section
 on [Powering Athena with DBeaver](#powering-athena-with-dbeaver).
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

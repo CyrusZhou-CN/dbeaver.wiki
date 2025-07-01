@@ -35,6 +35,10 @@ DBeaver also supports various IBM DB2 databases such as **Db2 for IBM i**, and *
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for Db2.
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Db2 connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Db2 database using DBeaver.
@@ -216,12 +220,13 @@ Beyond regular SQL operations, DBeaver provides a range of Db2-specific capabili
 
 Additional features compatible with Db2, but not exclusive to it:
 
-| Category           | Feature                                         |
-|--------------------|-------------------------------------------------|
-| Data Transfer      | [Data Import](Data-import)     |
-|                    | [Data Export](Data-export)     |
-| Session Management | [Session Manager](Session-Manager-Guide)     |
-| Lock Management    | [Lock Manager](Lock-Manager)                                    |
-| Schema Management  | [Schema Compare](Schema-compare)             |
-| Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
-|                    | [ERD Guide](ER-Diagrams)                     |
+| Category           | Feature                                                              |
+|--------------------|----------------------------------------------------------------------|
+| Data Transfer      | [Data Import](Data-import)                                        |
+|                    | [Data Export](Data-export)                                        |
+| Session Management | [Session Manager](Session-Manager-Guide)                          |
+| Lock Management    | [Lock Manager](Lock-Manager)                                      |
+| Schema Management  | [Schema Compare](Schema-compare)                                  |
+| Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)                        |
+|                    | [ERD Guide](ER-Diagrams)                                          |
+| Query insights     | [Disable metadata queries](Data-Editor#disable-metadata-queries)  |

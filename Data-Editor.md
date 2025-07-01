@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop search.boost=4 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -11,7 +11,7 @@
 - [Column context menu](#column-context-menu)
 - [Cell context menu](#cell-context-menu)
 - [Additional features](#additional-features)
-  - [Disabling metadata queries](#disabling-metadata-queries)
+  - [Disable metadata queries](#disable-metadata-queries)
 <!-- END doctoc -->
 
 
@@ -142,7 +142,7 @@ following items:
 
 ### Additional features
 
-#### Disabling metadata queries
+#### Disable metadata queries
 
 If you want to improve performance and save money in databases where you pay for each query, you can stop reading the
 metadata queries in the Data Editor. This means the editor would not automatically ask for information about tables and 
@@ -152,13 +152,25 @@ To enable, navigate to **Window -> Preferences -> Connections -> Metadata** and 
 information in SQL and data editors**.
 
 - **Benefits**:
-  - Makes the Editor work faster because it runs fewer queries.
-  - Saves money in databases where each query costs you, by only running queries that you start yourself.
+    - Makes the Editor work faster because it runs fewer queries.
+    - Saves money in databases where each query costs you, by only running queries that you start yourself.
 
 - **Disadvantages**:
-  - You won't have auto-completion or other tools that need metadata.
-  - Results from queries are read-only. To check if modifications are possible, look for an indicator in the top left
-    corner of the table grid. For more information on indicators,
-    see [Table status indicators](#table-status-indicators).
+    - You won't have auto-completion or other tools that need metadata.
+    - Results from queries are read-only. To check if modifications are possible, look for an indicator in the top left
+      corner of the table grid. For more information on indicators,
+      see [Table status indicators](#table-status-indicators).
 
-> **Tip**: This setting is particularly valuable for managing databases like Google BigQuery or Snowflake.
+> **Tip**: This setting is particularly valuable for managing databases, such as:
+>
+> - [Amazon Athena](Database-driver-Amazon-Athena)  
+> - [Amazon Redshift Serverless](Database-driver-Amazon-Redshift)  
+> - [Amazon Timestream](Database-driver-Amazon-Timestream)  
+> - [AWS DynamoDB](AWS-DynamoDB)  
+> - [AWS Keyspaces](AWS-Keyspaces)  
+> - [Azure Databricks](Database-driver-Azure-Databricks)  
+> - [Google BigQuery](Database-driver-BigQuery)  
+> - [Google Cloud Spanner](Database-driver-Google-Cloud-Spanner)  
+> - [Snowflake](Snowflake)  
+>
+> In general, any cloud database may charge for metadata queries, even when you're just browsing schema or table lists.

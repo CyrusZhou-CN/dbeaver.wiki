@@ -12,6 +12,11 @@
 <!-- END doctoc -->
 
 > **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Supported features
 - Table data view
 - Table data edit in document (json) mode

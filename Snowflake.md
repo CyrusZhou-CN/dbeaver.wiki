@@ -32,9 +32,11 @@ Snowflake is a cloud-native data platform designed for fast, scalable analytics 
 separates storage and compute, so you can scale each independently. Snowflake handles structured and semi-structured
 data, supports concurrent workloads, and automatically manages performance, availability, and maintenance. Snowflake
 stores data in a compressed columnar format and runs queries using MPP (massively parallel processing) for high
-performance.
+performance. For details, see the [Snowflake documentation](https://docs.snowflake.com/).
 
-> For details, see the [Snowflake documentation](https://docs.snowflake.com/).
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
 ### Setting Up
 
@@ -136,13 +138,11 @@ Beyond regular SQL operations, DBeaver provides a range of Snowflake-specific ca
 
 Additional features compatible with Snowflake, but not exclusive to it:
 
-| Category           | Feature                              |
-|--------------------|--------------------------------------|
-| Data Transfer      | [Data Import](Data-import).       |
-|                    | [Data Export](Data-export).       |
-| Data Visualization | [ERD Guide](ER-Diagrams).         |
-
-> **Tip**: You can improve the performance in Snowflake by disabling metadata queries. For more information,
-> see [Disabling Metadata Queries](Data-Editor#disabling-metadata-queries).
+| Category           | Feature                                                             |
+|--------------------|---------------------------------------------------------------------|
+| Data Transfer      | [Data Import](Data-import).                                      |
+|                    | [Data Export](Data-export).                                      |
+| Data Visualization | [ERD Guide](ER-Diagrams).                                        |
+| Query insights     | [Disable metadata queries](Data-Editor#disable-metadata-queries) |
 
 ![](images/database/snowflake/metadata-types.png)

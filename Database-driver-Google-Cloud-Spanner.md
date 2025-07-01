@@ -42,6 +42,10 @@ system, ensuring precise synchronization across all nodes. This advanced timekee
 and offers a robust solution for strong consistency on a global scale. For a more comprehensive understanding of Google Spanner, please refer to the
 [official documentation](https://cloud.google.com/spanner/docs).
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

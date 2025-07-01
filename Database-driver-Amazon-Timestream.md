@@ -46,6 +46,10 @@ Timestream. For more detailed information, refer to the [AWS Timestream database
 For a detailed overview of the supported features and capabilities of AWS Timestream within DBeaver, please see the section
 on [Powering Timestream with DBeaver](#powering-timestream-with-dbeaver).
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

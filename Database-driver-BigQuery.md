@@ -4,7 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
   - [Overview](#overview)
-  - [Feature highlights](#feature-highlights)
+  - [BigQuery specialty](#bigquery-specialty)
   - [Setting up](#setting-up)
   - [BigQuery connection settings](#bigquery-connection-settings)
     - [Connection details](#connection-details)
@@ -26,19 +26,19 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/bigquery/bigquery-drivers.png)
 
-### Feature highlights
+### BigQuery specialty
 
-DBeaver's database management capabilities include support for various data types tailored for complex data operations, 
-such as:
+BigQuery is a fully managed, serverless data warehouse built for large-scale analytics. It’s optimized for fast SQL
+queries across massive datasets and supports both structured and semi-structured data. BigQuery separates storage and
+compute, and uses a distributed architecture to execute queries efficiently. Data is stored in a columnar format, and
+the system can auto-scale to handle multiple workloads in parallel. BigQuery also supports advanced data types like 
+`GEOGRAPHY` for spatial analysis, `BIGNUMERIC` for high-precision calculations, and `INTERVAL` for time-based
+logic. You can customize schemas using views and automate workflows using stored procedures. For more on BigQuery
+features, see the [BigQuery docs](https://cloud.google.com/bigquery/docs/introduction) overview.
 
-* **BIGNUMERIC**: Handles large-scale or high-precision decimal numbers.
-* **GEOGRAPHY**: Manages spatial information.
-* **INTERVAL**: Tracks durations with precision.
-
-Additionally, DBeaver provides tools for database schema customization and task automation:
-
-* **Views**: Enables the creation of virtual tables based on SQL queries.
-* **Procedures**: Allows for the definition and execution of stored procedures for routine database tasks.
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
 ### Setting up
 
@@ -92,9 +92,9 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
 
-- [**AWS SSM**](AWS-SSM-Configuration)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
 ### Secure Storage with Secret Providers  
 
@@ -131,5 +131,5 @@ DBeaver provides additional features compatible with BigQuery, but not exclusive
 |                   | [ERD Guide](ER-Diagrams)                                           |
 | Data Generation   | [Mock Data Generation](Mock-Data-Generation-in-DBeaver)            |
 | Query insights    | [Result details](Panels#result-details-panel)                      |
-|                   | [Disable metadata queries](Data-Editor#disabling-metadata-queries) |
+|                   | [Disable metadata queries](Data-Editor#disable-metadata-queries) |
 | Dashboards        | [Bytes Processed for Project](Dashboards)                          |

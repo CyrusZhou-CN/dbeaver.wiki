@@ -17,6 +17,10 @@
 DBeaver supports the Keyspaces schema browser, data viewer and CQL queries execution.
 It also supports various administrative tools.
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Connecting to Keyspaces
 
 AWS Keyspaces uses AWS IAM authentication.  

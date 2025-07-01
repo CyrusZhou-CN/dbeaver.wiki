@@ -67,6 +67,10 @@ the [AWS Redshift database documentation](https://docs.aws.amazon.com/redshift/)
 For a detailed overview of the supported features and capabilities of AWS Redshift within DBeaver, please see the section
 on [Powering Redshift with DBeaver](#powering-redshift-with-dbeaver).
 
+> **Warning**: The Redshift Serverless may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

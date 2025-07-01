@@ -35,6 +35,10 @@ for machine learning tasks. It also facilitates collaborative work through its n
 code, visualizations, and insights effectively. For more detailed information and a comprehensive understanding of
 Azure Databricks, please refer to the [official documentation](https://learn.microsoft.com/en-us/azure/databricks/).
 
+> **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
+> information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
+> avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
+
 ### Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

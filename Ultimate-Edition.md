@@ -278,7 +278,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | [**Keyspaces**](AWS-Keyspaces)                      |               Not available in Community Edition                |                ✓                 |
 | **Machbase**                                           |                                -                                |                -                 |
 | [**MongoDB**](MongoDB)                              |               Not available in Community Edition                |                -                 |
-| **Neo4j**                                              |                                ✓                                |                -                 |
+| **Neo4j**                                              |               Not available in Community Edition                |                -                 |
 | **Neptune**                                            |               Not available in Community Edition                |                ✓                 |
 | **Open Distro Elasticsearch**                          |                                ✓                                |                -                 |
 | **OrientDB**                                           |                                -                                |                -                 |

@@ -105,7 +105,7 @@ Dictionary title for {column name} referenced row ...**, where you can:
 
 > **Note**: Hints perform additional queries to display detailed information. For databases where minimizing
 > resource usage is important, you can disable metadata reading. For more details,
-> see [Disabling metadata queries](Data-Editor#disabling-metadata-queries).
+> see [Disabling metadata queries](Data-Editor#disable-metadata-queries).
 
 ### Formatting data
 

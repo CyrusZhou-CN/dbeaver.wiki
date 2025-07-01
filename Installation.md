@@ -18,7 +18,7 @@ The installation process depends on the distribution type and your operating sys
 
 DBeaver supports the following operating systems:
 
-- **Microsoft Windows**: Windows 8.1, Windows Server 2012 or later versions.
+- **Microsoft Windows**: Windows 10 or later versions.
 - **Windows Server**: Windows Server 2016 or later versions.
 - **macOS**: macOS 11 or later versions.
 - **Linux**: Most modern distributions.
