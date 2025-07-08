@@ -48,12 +48,6 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
 <div class="grid cards" markdown>
 
-  - **Overview**
-
-    Get a high-level understanding of DBeaver's features and capabilities.
-
-    [DBeaver overview](Getting-started)
-
   - **Install DBeaver**
 
     Learn how to install DBeaver on your system.
@@ -66,6 +60,12 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
     [Activate license](How-to-Import-License)
 
+ - **Getting started**
+
+    Learn the basics to get started with CloudBeaver, including setup steps and key features.
+
+    [Quick start](Getting-started)
+
   - **Application overview**
 
     Navigate the DBeaver interface with ease.
@@ -76,6 +76,24 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
     Start exploring databases and performing basic operations.
 
-    [Getting started](Basic-operations)
+    [First steps](Basic-operations)
+
+  - **Use AI**
+
+    Write and explain SQL with help from the built-in AI assistant.
+
+    [How to use AI](AI-Smart-Assistance)
+
+  - **Transfer data**
+
+    Export, import, or copy data between databases and files.
+
+    [Data transfer](Data-transfer)
+
+  - **Compare schemas**
+
+    Compare database structures and generate DDL scripts, diagrams, or Liquibase reports.
+
+    [Schema compare guide](Schema-compare)
 
 </div>

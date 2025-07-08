@@ -34,5 +34,4 @@ If you have a group or unlimited license, it is also possible to assign users. I
 ![](images/license/as-group.png)
 
 The license will remain in your personal account. The end user's email will be in the end-user column on the Assignment tab.
-
 Also, the new license end user will be able to find the license in the personal account and [import it](How-to-Import-License) but the end user cannot change the license data. If the new license end-user has not been signed up on our website, the account will be created automatically. The new user will receive a welcome email with a link to set up a password while the previous user will receive an email that the license has been withdrawn.

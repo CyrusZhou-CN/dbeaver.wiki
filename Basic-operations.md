@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [First launch](#first-launch)
 - [Database navigator](#database-navigator)
 - [Object editor](#object-editor)
@@ -14,12 +13,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide outlines the essential steps to quickly get started with DBeaver.
 
-To begin working with this guide, it is essential that you install the appropriate version of DBeaver for your operating
-system. Please download it from the official [DBeaver website](https://dbeaver.com/download/).
+> To begin working with this guide, it is essential that you install the appropriate version of DBeaver for your operating
+> system. Please download it from the official [DBeaver website](https://dbeaver.com/download/).
 
 ### First launch
 
