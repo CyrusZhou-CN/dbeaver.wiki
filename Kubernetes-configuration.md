@@ -1,13 +1,13 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop search.boost=4 -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Setting up Kubernetes](#setting-up-kubernetes)
   - [Kubectl settings](#kubectl-settings)
   - [Testing port forwarding](#testing-port-forwarding)
 <!-- END doctoc -->
+
 In some scenarios, you may need to interact with databases that are part of a Kubernetes cluster. DBeaver offers a way
 to configure Kubernetes settings to facilitate this. Before proceeding, ensure that you meet the following
 prerequisites:
@@ -21,28 +21,31 @@ prerequisites:
 
 To set up a tunnel to a Kubernetes cluster in DBeaver, you need to configure the following settings:
 
-1. First, you need to add a Network Handler for Kubernetes. To do this, click on the **Network configurations...** button
-and select **Kubernetes**.  
+1. Start [creating a new connection](Create-Connection).
+2. Click on the plus (![](images/plus-button.png)) button and select **Kubernetes**.
 
     ![](images/ug/network/k8s/add-kubernetes.png)
 
-2. After making your selection, a new tab will appear in the menu at the top, where you can proceed to configure the various
-   settings. 
+3. After selecting, a **Kubernetes** tab will appear in the menu at the top.
 
     ![](images/ug/network/k8s/connection-kubernetes.png)
 
-Here you need to fill out the following fields:
+4. In the **Kubernetes** tab, enter the necessary configuration details:
 
-| Field         | Description                                                                                                                                                                                                                                                               |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Configuration | Specify the path to your Kubernetes configuration file.                                                                                                                                                                                                                   |
-| Context       | Manually select a **kube-context** if your configuration offers multiple contexts for different clusters. The default setting is `default`.                                                                                                                               |
-| Namespace     | The default value is `default`, but this may differ in managed Kubernetes environments. Obtain the correct namespace from your `kubectl` config.                                                                                                                          |
-| Resource      | By clicking the **Find Resource** button <img src="images/ug/network/k8s/find-resource.png" style="width:20px; height:20px"/> next to the field, a list of available services to connect to will open. From this list, you can select the service you wish to connect to. |
-| Port          | Configure Kubernetes port forwarding by using `kubectl`.                                                                                                                                                                                                                  |
+    | Field         | Description                                                                                                                                                                                                                       |
+    |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | Configuration | Specify the path to your Kubernetes configuration file.                                                                                                                                                                           |
+    | Context       | Manually select a **kube-context** if your configuration offers multiple contexts for different clusters. The default setting is `default`.                                                                                       |
+    | Namespace     | The default value is `default`, but this may differ in managed Kubernetes environments. Obtain the correct namespace from your `kubectl` config.                                                                                  |
+    | Resource      | By clicking the **Find Resource** button ![](images/ug/network/k8s/find-resource.png) next to the field, a list of available services to connect to will open. From this list, you can select the service you wish to connect to. |
+    | Port          | Configure Kubernetes port forwarding by using `kubectl`.                                                                                                                                                                          |
 
-> **Tip**: When clicking the dropdown menus in **Context** and **Namespace**, you can select settings directly from
-> your `kubectl` config.
+     > When clicking the dropdown menus in **Context** and **Namespace**, you can select settings directly from
+     > your `kubectl` config.
+
+5. After configuring settings, click on **Test port forwarding** button to test whether all parameters are valid.
+
+> **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.
 
 ### Kubectl settings
 

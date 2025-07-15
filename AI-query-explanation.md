@@ -12,9 +12,7 @@ To use it:
 1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
 2. Open your query in the [SQL Editor](SQL-Editor).
 3. Select the needed query text.
-4. Right-click and choose **Execute -> Explain Query using AI**.
-
-    - Alternatively, from the [menu bar](Application-Window-Overview#menu-bar), select **SQL Editor -> Explain Query using AI**.
+4. Right-click and choose **AI commands -> Explain Query using AI**.
 
     ![](images/ai/explain-query-using-ai.png)
 

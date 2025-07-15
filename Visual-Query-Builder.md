@@ -17,7 +17,7 @@
       - [Adjusting column order](#adjusting-column-order)
       - [Aliases](#aliases)
       - [Grouping and aggregation](#grouping-and-aggregation)
-  - [Conditions](#conditions)
+  - [Where condition](#where-condition)
       - [Adding and removing conditions](#adding-and-removing-conditions)
   - [Joins](#joins)
     - [Modifying joins](#modifying-joins)
@@ -131,7 +131,7 @@ By default, all columns (`*`) from the tables you add are selected. To customize
   will be added to the query. Click on the first cell in the **Column or Expression** column and select a column from
   the dropdown list that appears.
 
-  ![](images/visual_query_builder/using-the-columns-tab-in-the-query-settings.png)
+    ![](images/visual_query_builder/using-the-columns-tab-in-the-query-settings.png)
 
 - **Removing a Column**: To remove a column, click on the row containing its name and press the **Remove**
   button ![](images/visual_query_builder/query_builder_remove_icon.png).
@@ -158,20 +158,20 @@ desired name. This alias will be reflected in the SQL script area and the final 
 > **Tip** When you remove columns, they are also removed from the grouping expression. Any newly added columns will be
 > automatically included in the grouping expression.
 
-### Conditions
+### Where condition
 
-You can add conditional expressions using the **Conditions** tab, which allows you to manage query conditions by 
+You can add conditional expressions using the **Where** tab, which allows you to manage query conditions by 
 filtering your query results.
 
-- Select the **Conditions** tab in the **Query settings**. In this tab, you can specify details related to the columns:
+Select the **Where** tab in the **Query settings**. In this tab, you can specify details related to the columns:
 
-  | Setting           | Description                                                                                          |
-  |-------------------|------------------------------------------------------------------------------------------------------|
-  | **Left Operand**  | Defines the left operand of the conditional expression. This can be a column or a numeric value.     |
-  | **Operation**     | Specifies the comparison rule (e.g., `=`, `>`, `LIKE`) to apply between the left and right operands. |
-  | **Right Operand** | Defines the right operand of the expression, which can be a column, numeric value, or string.        |
+| Setting           | Description                                                                                          |
+|-------------------|------------------------------------------------------------------------------------------------------|
+| **Left Operand**  | Defines the left operand of the conditional expression. This can be a column or a numeric value.     |
+| **Operation**     | Specifies the comparison rule (e.g., `=`, `>`, `LIKE`) to apply between the left and right operands. |
+| **Right Operand** | Defines the right operand of the expression, which can be a column, numeric value, or string.        |
 
-  ![](images/visual_query_builder/vqb-conditions.png)
+![](images/visual_query_builder/vqb-conditions.png)
 
 ##### Adding and removing conditions
 
@@ -213,13 +213,20 @@ the [Joins tab](#joins-tab).
 ##### Joins tab
 
 Open the **Joins** tab in the **Query settings** to manage and adjust join settings for all tables in the
-workspace. In this tab, you can work with the following columns:
-  
-| Setting              | Description                                                                                                  |
-|----------------------|--------------------------------------------------------------------------------------------------------------|
-| **Table/Conditions** | Displays the tables involved in the join along with the join conditions.                                     |
-| **Type**             | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).   |
-| **Alias**            | Lets you define a custom name for the join.                                                                  |
+workspace. In this tab, you can work with the following options:
+
+| Options                   | Icon                                                           | Description                                                                                                                                                 |
+|---------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Table/Conditions**      |                                                                | Displays the tables involved in the join along with the join conditions.                                                                                    |
+| **Type**                  |                                                                | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).                                                  |
+| **Alias**                 |                                                                | Lets you define a custom name for the join.                                                                                                                 |
+| **Add Column/Expression** | ![](images/visual_query_builder/query_builder_add_icon.png)    | Adds a new join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu.           |
+| **Remove**                | ![](images/visual_query_builder/query_builder_remove_icon.png) | Removes the selected join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu. |
+
+To change a join condition:
+
+- select the cell under **Table/Conditions** and edit the expression directly.
+- select the cell and click the three dots button to open the **Edit value** dialog.
 
 ![](images/visual_query_builder/vqb-joins.png)
 
@@ -227,14 +234,14 @@ workspace. In this tab, you can work with the following columns:
 
 You can set the order of rows in the result table.
 
-- Select the **Sorting** tab in the **Query settings**. In this tab, you can specify details related to the columns:
+Select the **Sorting** tab in the **Query settings**. In this tab, you can specify details related to the columns:
 
-  | Setting                         | Description                                                                                                                                              |
-  |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-  | **Conditions or Expressions**   | Click on the first cell in this column to display a drop-down list of all available columns. Select the column you want to sort by clicking on its name. |
-  | **Order**                       | Defines whether the selected column should be sorted in ascending or descending order.                                                                   |
+| Setting                         | Description                                                                                                                                              |
+|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Conditions or Expressions**   | Click on the first cell in this column to display a drop-down list of all available columns. Select the column you want to sort by clicking on its name. |
+| **Order**                       | Defines whether the selected column should be sorted in ascending or descending order.                                                                   |
 
-  ![](images/visual_query_builder/vqb-sorting.png)
+![](images/visual_query_builder/vqb-sorting.png)
 
 #### Adding and removing sorting conditions
 

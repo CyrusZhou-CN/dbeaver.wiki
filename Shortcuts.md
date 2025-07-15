@@ -185,36 +185,37 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Ctrl+-|⌘-|Zoom out text, decrease default font size for text editors|
 
 ### SQL Editor
-| Shortcut for Windows/Linux | Shortcut for macOS | Action                                                  |
-|----------------------------|--------------------|---------------------------------------------------------|
-| Alt+X                      | ⌥X                 | Execute SQL script                                      |
-| Alt+N                      | ⌥N                 | Execute SQL script natively                             |
-| Ctrl+Enter                 | ⌘↩                 | Execute SQL statement                                   |
-| Ctrl+                      | ⌃                  | Execute SQL statement in a new tab                      |
-| Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs    |
-| Ctrl+/                     | ⌃/                 | Add or remove single line comment                       |
-| Ctrl+Shift+/               | ⌃⇧/                | Add or remove multi line comment                        |
-| Ctrl+Alt+Shift+T           | ⌃⌥⇧T               | Switch active SQL editor panel                          |
-| Ctrl+T                     | ⌃T                 | Show/hide results panel                                 |
-| Ctrl+Shift+\               | ⌃⇧\                | Close results tab                                       |
-| Ctrl+Shift+F               | ⌃⇧F                | Format text                                             |
-| Ctrl+Alt+'                 | ⌃⌥'                | Select value of the selected SQL expression             |
-| Ctrl+Shift+E               | ⌃⇧E                | Explain execution plan                                  |
-| Ctrl+Shift+[               | ⌃⇧[                | Jump to the corresponding bracket                       |
-| Ctrl+Shift+]               | ⌃⇧]                | Select the text between brackets                        |
-| Ctrl+Alt+Shift+O           | ⌃⌥⇧O               | Load SQL script from file system                        |
-| Ctrl+Shift+T               | ⌃⇧T                | Maximize/normalize results panel                        |
-| Alt+Down                   | ⌥↓                 | Switch to the next query                                |
-| Alt+Up                     | ⌥↑                 | Switch to the previous query                            |
-| Ctrl+F2                    | ⌃F2                | Rename current SQL script                               |
-| F4                         | F4                 | Open editor of current (highlighted) database object    |
-| Ctrl+Alt+Shift+A           | ⌃⌥⇧A               | Select and show all rows (no fetch size limit)          |
-| Ctrl+Alt+Shift+C           | ⌃⌥⇧C               | Select row count for query under cursor                 |
-| Ctrl+Shift+.               | ⌃⇧.                | Set active connection from database navigator selection |
-| Ctrl+Shift+O               | ⌃⇧O                | Show server output console                              |
-| Ctrl+Alt+Shift+W           | ⌃⌥⇧W               | Toggles text editor soft word wrap                      |
-| Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                        |
-| Alt+Ctrl+→                 | ⌥+⌘+→              | Trigger AI Text suggestion                              |
+
+| Shortcut for Windows/Linux | Shortcut for macOS | Action                                                                                                                                             |
+|----------------------------|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Alt+X                      | ⌥X                 | Execute SQL script                                                                                                                                 |
+| Alt+N                      | ⌥N                 | Execute SQL script natively                                                                                                                        |
+| Ctrl+Enter                 | ⌘↩                 | Execute SQL statement                                                                                                                              |
+| Ctrl+                      | ⌃                  | Execute SQL statement in a new tab                                                                                                                 |
+| Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs                                                                                               |
+| Ctrl+/                     | ⌃/                 | Add or remove single line comment                                                                                                                  |
+| Ctrl+Shift+/               | ⌃⇧/                | Add or remove multi line comment                                                                                                                   |
+| Ctrl+Alt+Shift+T           | ⌃⌥⇧T               | Switch active SQL editor panel                                                                                                                     |
+| Ctrl+T                     | ⌃T                 | Show/hide results panel                                                                                                                            |
+| Ctrl+Shift+\               | ⌃⇧\                | Close results tab                                                                                                                                  |
+| Ctrl+Shift+F               | ⌃⇧F                | Format text                                                                                                                                        |
+| Ctrl+Alt+'                 | ⌃⌥'                | Select value of the selected SQL expression                                                                                                        |
+| Ctrl+Shift+E               | ⌃⇧E                | Explain execution plan                                                                                                                             |
+| Ctrl+Shift+[               | ⌃⇧[                | Jump to the corresponding bracket                                                                                                                  |
+| Ctrl+Shift+]               | ⌃⇧]                | Select the text between brackets                                                                                                                   |
+| Ctrl+Alt+Shift+O           | ⌃⌥⇧O               | Load SQL script from file system                                                                                                                   |
+| Ctrl+Shift+T               | ⌃⇧T                | Maximize/normalize results panel                                                                                                                   |
+| Alt+Down                   | ⌥↓                 | Switch to the next query                                                                                                                           |
+| Alt+Up                     | ⌥↑                 | Switch to the previous query                                                                                                                       |
+| Ctrl+F2                    | ⌃F2                | Rename current SQL script                                                                                                                          |
+| F4                         | F4                 | Open editor of current (highlighted) database object                                                                                               |
+| Ctrl+Alt+Shift+A           | ⌃⌥⇧A               | Select and show all rows (no fetch size limit)                                                                                                     |
+| Ctrl+Alt+Shift+C           | ⌃⌥⇧C               | Select row count for query under cursor                                                                                                            |
+| Ctrl+Shift+.               | ⌃⇧.                | Set active connection from database navigator selection                                                                                            |
+| Ctrl+Shift+O               | ⌃⇧O                | Show server output console                                                                                                                         |
+| Ctrl+Alt+Shift+W           | ⌃⌥⇧W               | Toggles text editor soft word wrap                                                                                                                 |
+| Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                                                                                                                   |
+| Alt+Ctrl+→                 | ⌥+⌘+→              | Trigger AI query suggestion. Press <kbd>→</kbd>, <kbd>Tab</kbd>, or <kbd>Enter</kbd> to insert the suggestion. Press <kbd>Esc</kbd> to dismiss it. |
 
 ### Diagrams
 

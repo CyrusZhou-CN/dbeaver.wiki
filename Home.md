@@ -37,23 +37,27 @@ Focused on usability, DBeaver offers:
   * [Disconnecting from database](Disconnect-from-Database)
   * [Editing database connection](Edit-Connection)
   * [Invalidating and reconnecting to database](Invalidate-and-Reconnect-to-Database)
+  * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
+  * [Changing current user password](Change-current-user-password)
   * [Local client configuration](Local-Client-Configuration)
   * [Connection types](Connection-Types)
   * [Multiple datasource connections](Separate-Connections)
   * [Configure connection initialization settings](Configure-Connection-Initialization-Settings)
   * ### Network configuration settings 
-    * [SSH configuration](SSH-Configuration)
-    * #### SSL 
-      * [SSL configuration](SSL-Configuration)
-      * [Manage truststore certificates](Managing-Truststore-Settings) ![](images/commercial.png)
-      * [Import custom certificates](Import-SSL-Certificates)
-      * [Oracle SSL configuration](SSL-Configuration-Oracle)
-    * [Proxy configuration](Proxy-configuration)
-    * [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
-    * [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
-    * #### System operations and security 
-      * [Shell commands](Working-with-Shell-Commands-in-DBeaver)
-      * [Changing current user password](Change-current-user-password)
+    * [Network configuration](Network-configuration)
+    * #### Connection network options 
+      * [SSH configuration](SSH-Configuration)
+      * ##### SSL 
+        * [SSL configuration](SSL-Configuration)
+        * [Manage truststore certificates](Managing-Truststore-Settings) ![](images/commercial.png)
+        * [Import custom certificates](Import-SSL-Certificates)
+        * [Oracle SSL configuration](SSL-Configuration-Oracle)
+      * ##### Proxy 
+        * [Proxy configuration](Proxy-configuration)
+        * [Proxy configuration with system files](Proxy-configuration-with-system-files)
+      * [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
+      * [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
+    * [Network profiles](Network-profiles)
   * ### Database authentication models 
     * [Authentication models overview](Database-authentication-models)
     * [Database native](Authentication-Database-Native)

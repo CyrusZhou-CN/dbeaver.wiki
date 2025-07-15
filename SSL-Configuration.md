@@ -1,8 +1,7 @@
-<!-- frontmatter client=Desktop description="Learn how to set up SSL configuration, import an SSL certificate, and troubleshoot issues." keywords="dbeaver ssl, dbeaver ssl certificate, dbeaver ssl connection" headline="DBeaver Documentation | SSL Configuration" -->
+<!-- frontmatter client=Desktop description="Learn how to set up SSL configuration, import an SSL certificate, and troubleshoot issues." keywords="dbeaver ssl, dbeaver ssl certificate, dbeaver ssl connection" headline="DBeaver Documentation | SSL Configuration" search.boost=4 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting up SSL configuration](#setting-up-ssl-configuration)
 - [Setting up SSL configuration via Driver properties](#setting-up-ssl-configuration-via-driver-properties)
 - [Troubleshooting SSL issues](#troubleshooting-ssl-issues)
@@ -11,8 +10,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver supports the ability to establish connections using Secure Socket Layer (SSL), a protocol for creating
 authenticated and encrypted links between networked computers.
 
@@ -20,15 +17,18 @@ authenticated and encrypted links between networked computers.
 
 ### Setting up SSL configuration
 
-To set up SSL, you need to configure the following settings:
+To set up **SSH**, you need to configure the following settings:
 
-1. Navigate to the **SSL** tab within the **Connection settings**.
+1. Start [creating a new connection](Create-Connection).
+2. Click on the plus (![](images/plus-button.png)) button and select **SSL**.
 
-2. Enable the **Use SSL** option to activate SSL for your connection.
+    ![](images/ug/network/ssl/ssl-configuration-select-ssl.png)
+
+3. After selecting, an **SSL** tab will appear in the menu at the top.
 
     ![](images/ug/network/ssl/connection-ssl.png)
 
-3. Enter the necessary SSL configuration details (optional):
+4. In the **SSL** tab, enter the necessary configuration details:
 
     | Parameter                                    | Description                                         |
     |----------------------------------------------|-----------------------------------------------------|
@@ -50,8 +50,9 @@ To set up SSL, you need to configure the following settings:
     > **Note**: The availability of these parameters can vary depending on the database. Check the SSL tab for your
     > database within the **Connection settings** for any specific options.
 
-4. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
-   configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
+5. After configuring settings, click on **Test Configuration** button to test whether all parameters are valid.
+
+> **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.
 
 ### Setting up SSL configuration via Driver properties
 

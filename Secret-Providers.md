@@ -17,7 +17,7 @@
 
 ### Overview 
 
-DBeaver supports cloud-based secret providers from [**AWS Secrets Manager**](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications-security/configure-asm.html) and [**HashiCorp Vault**](https://docs.api7.ai/apisix/how-to-guide/security/secrets-management/manage-secrets-in-hashicorp-vault).  
+DBeaver supports secret providers from [**AWS Secrets Manager**](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications-security/configure-asm.html) and [**HashiCorp Vault**](https://developer.hashicorp.com/vault/docs).  
 
 Before configuring a secret provider in DBeaver, ensure that:
 

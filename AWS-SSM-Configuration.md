@@ -1,15 +1,11 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuring AWS CLI and Session Manager Plugin paths](#configuring-aws-cli-and-session-manager-plugin-paths)
 - [Setting up AWS SSM](#setting-up-aws-ssm)
 <!-- END doctoc -->
-
-### Overview
 
 In some scenarios, you may need to interact with AWS resources through Systems Manager (SSM) to manage and automate
 operations. DBeaver offers a way to configure AWS SSM settings to facilitate this.
@@ -40,25 +36,26 @@ Manager Plugin. Follow these steps to configure the paths:
 
 To configure AWS SSM, follow these steps:
 
-1. Start setting up a [database connection](Create-Connection).
-
-2. Add a Network Handler for **AWS SSM**. To do this, click on the **Network configurations...**
-   button and select **AWS SSM** tab.
+1. Start [creating a new connection](Create-Connection).
+2. Click on the plus (![](images/plus-button.png)) button and select **AWS SSM**.
 
     ![](images/ug/network/ssm/add-aws-ssm.png)
 
-3. After making your selection, a new tab will appear in the menu at the top, where you can proceed to configure the
-   various settings.
+3. After selecting, an **AWS SSM** tab will appear in the menu at the top.
 
     ![](images/ug/network/ssm/connection-aws-ssm.png)
 
-Here you need to fill out the following fields:
+4. In the **AWS SSM** tab, enter the necessary configuration details:
 
-| Field                      | Description                                                                                                                                                                              |
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Instance ID**            | Enter the ID of the EC2 instance you want to connect to.                                                                                                                                 |
-| **Region**                 | Specify the AWS region where your EC2 instance is located.                                                                                                                               |
-| **Credentials**            | Select the type of credentials you want to use. You can choose from `Default credentials`, `AWS profile`, or `Access/secret keys`. [Read more about AWS Credentials](AWS-Credentials) |
-| **Role Name** (Optional)   | Enter the name or ARN of the AWS IAM role if you want to assume a role for this connection.                                                                                              |
-| **Enable SSO**             | Check this box to enable Single Sign-On (SSO) authentication. [Learn more about AWS SSO](AWS-SSO)                                                                                     |
-| **3rd party account**      | Check this box if you are using a third-party AWS account for this connection.                                                                                                           |
+    | Field                      | Description                                                                                                                                                                              |
+    |----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Instance ID**            | Enter the ID of the EC2 instance you want to connect to.                                                                                                                                 |
+    | **Region**                 | Specify the AWS region where your EC2 instance is located.                                                                                                                               |
+    | **Credentials**            | Select the type of credentials you want to use. You can choose from `Default credentials`, `AWS profile`, or `Access/secret keys`. [Read more about AWS Credentials](AWS-Credentials) |
+    | **Role Name** (Optional)   | Enter the name or ARN of the AWS IAM role if you want to assume a role for this connection.                                                                                              |
+    | **Enable SSO**             | Check this box to enable Single Sign-On (SSO) authentication. [Learn more about AWS SSO](AWS-SSO)                                                                                     |
+    | **3rd party account**      | Check this box if you are using a third-party AWS account for this connection.                                                                                                           |
+
+5. After configuring settings, click on **Test configuration** button to test whether all parameters are valid.
+
+> **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.

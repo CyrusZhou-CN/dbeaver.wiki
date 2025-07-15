@@ -39,18 +39,21 @@ nav:
           - Connection types: Connection-Types.md
           - Local client configuration: Local-Client-Configuration.md
           - Multiple datasource connections: Separate-Connections.md
-      - Network configurations:
-          - SSH: SSH-Configuration.md
-          - SSL:
-              - SSL Configuration: SSL-Configuration.md
-              - Manage truststore certificates: Managing-Truststore-Settings.md
-              - Import custom certificates: Import-SSL-Certificates.md
-              - Oracle SSL configuration: SSL-Configuration-Oracle.md
-          - Proxy:
-              - Proxy configuration: Proxy-configuration.md
-              - Proxy configuration with system files: Proxy-configuration-with-system-files.md
-          - Kubernetes: Kubernetes-configuration.md
-          - AWS SSM: AWS-SSM-Configuration.md
+      - Network configuration:
+          - Network configuration: Network-configuration.md
+          - Connection network options:
+            - SSH configuration: SSH-Configuration.md
+            - SSL:
+                - SSL configuration: SSL-Configuration.md
+                - Manage truststore certificates: Managing-Truststore-Settings.md
+                - Import custom certificates: Import-SSL-Certificates.md
+                - Oracle SSL configuration: SSL-Configuration-Oracle.md
+            - Proxy:
+                - Proxy configuration: Proxy-configuration.md
+                - Proxy configuration with system files: Proxy-configuration-with-system-files.md
+            - Kubernetes configuration: Kubernetes-configuration.md
+            - AWS SSM configuration: AWS-SSM-Configuration.md
+          - Network profiles: Network-profiles.md
       - Transaction mode:
           - Transaction log: Transaction-Log.md
           - Pending transactions: Pending-Transactions.md

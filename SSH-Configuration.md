@@ -2,8 +2,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-- [Configuring SSH Tunnels](#configuring-ssh-tunnels)
+- [Configure SSH tunnels](#configure-ssh-tunnels)
   - [Configuring Jump servers](#configuring-jump-servers)
     - [Practical use](#practical-use)
   - [Advanced settings](#advanced-settings)
@@ -15,35 +14,51 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 Sometimes the database cannot be accessed directly, in such cases you can use the SSH tunnel. The SSH or Secure Shell is a network communication protocol that allows two computers to communicate and encrypts the shared data. 
 
 DBeaver supports the following SSH authentication methods:
- - Username/password
- - Public key authentication
- - Agent authentication
+
+- Username/password
+- Public key authentication
+- Agent authentication
 
 Available agent authentication implementations:
- - [pageant](https://www.digitalocean.com/community/tutorials/how-to-use-pageant-to-streamline-ssh-key-authentication-with-putty) _(Windows only)_
- - [ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+- [pageant](https://www.digitalocean.com/community/tutorials/how-to-use-pageant-to-streamline-ssh-key-authentication-with-putty) _(Windows only)_
+- [ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 > **Note**: You have to run the agent first before connecting to the database in DBeaver.
 
-### Configuring SSH Tunnels
+### Configure SSH tunnels
 
-SSH can either be configured individually for each connection in **Connection settings** -> **SSH** or as a network profile which can be selected from the drop-down menu on the same page mentioned earlier:
+To set up **SSH**, you need to configure the following settings:
 
-![](images/ug/network/ssh/ssh-configuration.png)
+1. Start [creating a new connection](Create-Connection).
+2. Click on the plus (![](images/plus-button.png)) button and select **SSH**.
 
-In order to use **SSH**, you have to enable it first. After that, configure it for your needs, then click on <kbd>Test
-tunnel configuration</kbd> to test whether all parameters are valid or not.
+    ![](images/ug/network/ssh/ssh-configuration-select-ssh.png)
 
-It is often required to set the hostname to `localhost` in **Connection settings** -> **Main**. **SSH** establishes a
-connection between two machines, authenticating each side to the other, and passing commands and output back and forth.
-After connecting to remote machine, all commands you execute are executed on that remote machine, so by having the host
-set to `localhost` you are opening a connection to the database on this remote machine, not on your local machine, and
-just redirect I/O to the latter.
+3. After selecting, an **SSH** tab will appear in the menu at the top.
+
+    ![](images/ug/network/ssh/ssh-configuration.png)
+
+4. In the **SSH** tab, enter the necessary configuration details:
+
+    | Field                            | Description                                                                |
+    |----------------------------------|----------------------------------------------------------------------------|
+    | **Host/IP**                      | Remote server address. Use IP or hostname (e.g. `192.168.0.10`, `myhost`). |
+    | **Port**                         | SSH port (default is `22`).                                                |
+    | **User name**                    | Your SSH username.                                                         |
+    | **Authentication method**        | Choose how to authenticate: `Password`, `Public Key`, or `Agent`.          |
+    | **Password** (optional)          | Enter your SSH password.                                                   |
+    | **Save credentials** (optional)  | Enable this to store credentials securely.                                 |
+
+5. After configuring settings, click on **Test tunnel configuration** button to test whether all parameters are valid.
+
+6. Set the host in **Main** tab to `localhost`. This tells the database connection to use the remote server
+   accessed via SSH, but tunnel I/O through your local machine.
+
+> **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.
 
 #### Configuring Jump servers
 
@@ -147,10 +162,10 @@ Depending on the authentication method selected, DBeaver also compares:
 ### Configuring Cloud SSH Tunnels
 
 - To configure Cloud SSH Tunnels, start by navigating to the **Cloud Explorer** button ![](images/ug/cloud-explorer/cloud-explorer-button.png) in the Toolbar.
-- Select **Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) for an existing connection or **New** button ![](images/ug/cloud-explorer/new-configuration-button.png) to create a new connection.
+- Select **Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) for an existing connection or **New** button ![](images/plus-button.png) to create a new connection.
 - In the opened window, go to the **Tunnels** tab.
 
-   ![](images/ug/cloud-explorer/ssh-cloud-tunnel-configuration.png)
+    ![](images/ug/cloud-explorer/ssh-cloud-tunnel-configuration.png)
 
 - This tab allows you to set up SSH tunnels specifically for cloud connections.
 - The configuration here is similar to the standard SSH setup, but it's integrated within your cloud service provider's

@@ -39,15 +39,6 @@ using:
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
 3. In DBeaver, go to [Engine Settings](#ai-integration-configuration) and insert this key into **API token** field.
 4. Choose the model.
-
-    DBeaver currently supports:
-
-    - **gpt-3.5-turbo** (recommended for SQL).
-    - **gpt-4**.
-    - **gpt-4-turbo**.
-    - **gpt-4o**.
-    - **gpt-4o-mini**.
-
 5. Apply the changes.
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
@@ -57,17 +48,14 @@ using:
 1. Sign in to your [GitHub account](https://github.com/).
 2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription.
 3. In DBeaver, go to [Engine Settings](#ai-integration-configuration) and select **GitHub Copilot**.
-4. Click **Generate code** to get your OAuth code.
-5. Click **Copy** - this opens the GitHub authorization page.
+4. Click **Authorize** to get your OAuth code.
+5. Click **Copy and Open** - this opens the GitHub authorization page.
 6. Paste the code, confirm access, and authorize the GitHub Copilot plugin.
 7. After completing the OAuth flow, the access token will be filled in automatically in DBeaver.
+
+    > **Important**: The token is visible only once. After you save the changes, it’ll be masked for security.
+
 8. Choose the model.
-
-    DBeaver currently supports:
-
-    - **gpt-3.5-turbo** (recommended for SQL).
-    - **gpt-4**.
-
 9. Apply the changes.
 
 <!-- PRO versions: [LE, EE, UE, TE] start -->
@@ -115,6 +103,7 @@ For configuring engine configuration, navigate to **Window -> Preferences -> Gen
 | **Enable AI integration**                 | Displays the AI assistance in the SQL Editor.                                                                                                                                                              |
 | **API token**                             | Input your secret key from the provider platform.                                                                                                                                                          |
 | **Model**                                 | Choose the AI model.                                                                                                                                                                                       |
+| **Refresh models**                        | Re-reads the list of all enabled models from the provider.                                                                                                                                                 |
 | **Temperature**                           | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                         |
 | **Write GPT/Ollama queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                        |
 | **Endpoint**                              | Configure a custom endpoint URL for Azure OpenAPI interactions.                                                                                                                                            |

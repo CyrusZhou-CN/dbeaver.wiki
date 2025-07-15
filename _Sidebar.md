@@ -92,13 +92,14 @@
   - [Invalidate/Reconnect to Database](Invalidate-and-Reconnect-to-Database)
   - [Disconnect from Database](Disconnect-from-Database)
   - [Change current user password](Change-current-user-password)
-  - Network configurations
+  - [Network configurations](Network-configuration)
     - [SSH Configuration](SSH-Configuration)
     - [SSL configuration](SSL-Configuration)
     - [Proxy configuration](Proxy-configuration)
     - [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png)
     - [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png)
     - [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png)
+  - [Network profiles](Network-profiles)
   - [Manage truststore certificates](Managing-Truststore-Settings) ![](images/commercial.png)
   - [Separate Connections](Separate-Connections) <!--CMD:SKIP-->
   - Cloud configuration settings

@@ -120,7 +120,7 @@ To work with Firestore subcollections, follow these instructions:
 2. In the Subcollections window, you will find options to create new subcollections, delete the existing ones, or refresh the list
    to view the latest data.
 3. To add a Subcollection, click the **Create collection**
-   button ![](images/ug/cloud-explorer/new-configuration-button.png). You will be prompted to enter a name for the new
+   button ![](images/plus-button.png). You will be prompted to enter a name for the new
    collection.
 4. After setting up the subcollection's name, it is ready to be filled with data, structured according to your application's
    requirements.

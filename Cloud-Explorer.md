@@ -82,7 +82,7 @@ Once completed, **Cloud Explorer** will display your cloud databases.
 #### Add a new configuration
 
 To create an additional setup, click the **New** button
-![](images/ug/cloud-explorer/new-configuration-button.png) in the **Cloud Explorer** dialog.
+![](images/plus-button.png) in the **Cloud Explorer** dialog.
 
 #### Amazon Web Services
 
