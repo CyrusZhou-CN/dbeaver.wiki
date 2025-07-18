@@ -35,6 +35,10 @@ completed.
 
 - [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)
 - Cockroach
+- [Db2 for LUW](Database-driver-IBM-Db2)
+
+    > **Note**: Kerberos authentication is only supported with [version 11.x of the Db2 driver](https://www.ibm.com/docs/en/db2/11.1.0).
+  
 - EnterpriseDB (EDB)
 - Fujitsu
 - [Greenplum](Database-driver-Greenplum)

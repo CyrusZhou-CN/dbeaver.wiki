@@ -25,6 +25,8 @@ DBeaver offers the ability to construct SQL queries using natural language with 
 
 DBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings#basic-setup).
 
+> **Important**: Some paid AI provider plans don’t allow access for use in third-party applications. Make sure your subscription includes this capability before connecting.
+
 ### AI assistant setup
 
 To activate the AI assistance in DBeaver, configure the API token:
