@@ -91,28 +91,23 @@ Here's the description of each attribute:
 
 ### Consumer Settings
 
-| Id                       | Name                          | Description                                                                                                                                                    | Type    | Default Value           | Allowed Values                      |
-|--------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------------------|-------------------------------------|
-| `formatterProfile`       | Formatting Profile            | Specifies the profile used for formatting data.                                                                                                                | String  | *&lt;empty&gt;*         | *Any*                               |
-| `valueFormat`            | Value Formatting              | Specifies how the data is interpreted.                                                                                                                         | String  | `UI`                    | `UI`, `EDIT`, `NATIVE`              |
-| `lobExtractType`         | Binaries Policy               | Specifies how binaries are processed.                                                                                                                          | String  | `INLINE`                | `SKIP`, `FILES`, `INLINE`           |
-| `lobEncoding`            | Binaries Encoding             | Specifies how binaries are encoded.                                                                                                                            | String  | `BINARY`                | `BASE64`, `HEX`, `BINARY`, `NATIVE` |
-| `outputClipboard`        | Copy to Clipboard             | Specifies that the data should be copied to the clipboard rather written to files on a disk.                                                                   | Boolean | `false`                 | *Any*                               |
-| `outputFolder`           | Output Directory              | Output directory pattern. Specifies there the output files should be located.<br>                                                                              | String  | *N/A*                   | *Any*                               |
-| `outputFilePattern`      | Output Filename               | Output filename pattern.                                                                                                                                       | String  | `${table}_${timestamp}` | *Any*                               |
-| `outputEncoding`         | Output Encoding               | Specifies the file encoding.                                                                                                                                   | String  | `UTF-8`                 | *Any*                               |
-| `outputEncodingBOM`      | Insert BOM                    | Specifies whether the byte order mark should be written to the output file.<br>Common for encoding such as `UTF-16LE`, `UTF-16BE`, `UTF-32LE`, and `UTF-32LE`. | Boolean | `false`                 | *Any*                               |
-| `outputTimestampPattern` | Timestamp Pattern             | Pattern used for the `${timestamp}` variable in `outputFolder` and `outputFilePattern`.                                                                        | String  | `yyyyMMddHHmm`          | *Any*                               |
-| `appendToFile`           | Append to the end of the file | If file already exists, appends data at end of it.<br>Only works against compatible processors.                                                                | Boolean | `false`                 | *Any*                               |
-| `useSingleFile`          | Write to the single file      | Write all streams to the single file.<br>Only works against compatible processors.                                                                             | Boolean | `false`                 | *Any*                               |
-| `compressResults`        | Compress                      | Specifies whether the output file should be compressed using ZIP.                                                                                              | Boolean | `false`                 | *Any*                               |
-| `splitOutFiles`          | Split output file             | Specifies whether the output file should be split using the `maxOutFileSize` threshold. If size exceeds this threshold, a separate file is created and so on.  | Boolean | `false`                 | *Any*                               |
-| `maxOutFileSize`         | Maximum file size             | Maximum size of a single file.<br>See `splitOutFiles`                                                                                                          | Integer | `10000000`              | *Any*                               |
-
-<!--
-|`mappings`|Column mappings|Mappings of the columns. Allows to skip certain columns.|Object|*TBD*|*TBD*|
-|`eventProcessors`|Event processors|Special processors invoked after the transfer is finished.|*TBD*|*TBD*|*Any*|
--->
+| Id                         | Name                         | Description                                                                                                                                                                                                                                                                                                | Type    | Default Value           | Allowed Values                            |
+|----------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------------------|-------------------------------------------|
+| `formatterProfile`         | Formatting Profile           | Specifies the profile used for formatting data.                                                                                                                                                                                                                                                            | String  | *&lt;empty&gt;*         | *Any*                                     |
+| `valueFormat`              | Value Formatting             | Specifies how the data is interpreted.                                                                                                                                                                                                                                                                     | String  | `UI`                    | `UI`, `EDIT`, `NATIVE`                    |
+| `lobExtractType`           | Binaries Policy              | Specifies how binaries are processed.                                                                                                                                                                                                                                                                      | String  | `INLINE`                | `SKIP`, `FILES`, `INLINE`                 |
+| `lobEncoding`              | Binaries Encoding            | Specifies how binaries are encoded.                                                                                                                                                                                                                                                                        | String  | `BINARY`                | `BASE64`, `HEX`, `BINARY`, `NATIVE`       |
+| `outputClipboard`          | Copy to Clipboard            | Specifies that the data should be copied to the clipboard rather written to files on a disk.                                                                                                                                                                                                               | Boolean | `false`                 | *Any*                                     |
+| `outputFolder`             | Output Directory             | Output directory pattern. Specifies there the output files should be located.<br>                                                                                                                                                                                                                          | String  | *N/A*                   | *Any*                                     |
+| `outputFilePattern`        | Output Filename              | Output filename pattern.                                                                                                                                                                                                                                                                                   | String  | `${table}_${timestamp}` | *Any*                                     |
+| `outputEncoding`           | Output Encoding              | Specifies the file encoding.                                                                                                                                                                                                                                                                               | String  | `UTF-8`                 | *Any*                                     |
+| `outputEncodingBOM`        | Insert BOM                   | Specifies whether the byte order mark should be written to the output file.<br>Common for encoding such as `UTF-16LE`, `UTF-16BE`, `UTF-32LE`, and `UTF-32LE`.                                                                                                                                             | Boolean | `false`                 | *Any*                                     |
+| `outputTimestampPattern`   | Timestamp Pattern            | Pattern used for the `${timestamp}` variable in `outputFolder` and `outputFilePattern`.                                                                                                                                                                                                                    | String  | `yyyyMMddHHmm`          | *Any*                                     |
+| `dataFileConflictBehavior` | File name conflict behavior  | Controls how file name collisions are handled during export.<br>- `ASK` shows a prompt to choose an action; <br>- `APPEND` opens the existing file and writes to the end (if supported); <br>- `PATCHNAME` creates a new file with a timestamp suffix; <br>`OVERWRITE` replaces the existing file content. | String  | `ASK`                   | `ASK`, `APPEND`, `PATCHNAME`, `OVERWRITE` |
+| `useSingleFile`            | Write to the single file     | Write all streams to the single file.<br>Only works against compatible processors.                                                                                                                                                                                                                         | Boolean | `false`                 | *Any*                                     |
+| `compressResults`          | Compress                     | Specifies whether the output file should be compressed using ZIP.                                                                                                                                                                                                                                          | Boolean | `false`                 | *Any*                                     |
+| `splitOutFiles`            | Split output file            | Specifies whether the output file should be split using the `maxOutFileSize` threshold. If size exceeds this threshold, a separate file is created and so on.                                                                                                                                              | Boolean | `false`                 | *Any*                                     |
+| `maxOutFileSize`           | Maximum file size            | Maximum size of a single file.<br>See `splitOutFiles`                                                                                                                                                                                                                                                      | Integer | `10000000`              | *Any*                                     |
 
 ### Processor Settings
 
@@ -252,45 +247,3 @@ provided in the **Options** column for detailed instructions on using each proce
 | `splitByColNum`   | Column group         | Column number for grouping rows on sheet by column value                             | Integer | `0`                 | *Any*                                                                                                    |
 | `dateFormat`      | Excel date format    | Excel date and time format (e.g. m/d/yy h:mm) it can be changed in Excel application | String  | `m/d/yy`            | `m/d/yy`, `d-mmm-yy`, `d-mmm`, `mmm-yy`, `h:mm AM/PM`, `h:mm:ss AM/PM`, `h:mm`, `h:mm:ss`, `m/d/yy h:mm` |
 | `appendStrategy`  | Append strategy      | A strategy that will be used when appending data to an existing file                 | String  | `create new sheets` | `create new sheets`, `use existing sheets`                                                               |
-
-<!--
-
-final StringBuilder sb = new StringBuilder();
-final DataTransferProcessorDescriptor[] processors = DataTransferRegistry.getInstance().getNodeById("stream_consumer").getProcessors();
-
-// Processors summary
-sb.append("|Id|Name|Description|Options|\n|---|---|---|---|");
-for (DataTransferProcessorDescriptor processor : processors) {
-    final String id = processor.getId().substring(7);
-
-    sb.append("\n|`%s`|%s|%s|[Navigate](#%s-processor)|".formatted(
-        id,
-        processor.getName(),
-        CommonUtils.escapeHtml(processor.getDescription()),
-        processor.getName().replaceAll("\\s", "-")
-    ));
-}
-
-// Processor properties
-for (DataTransferProcessorDescriptor processor : processors) {
-    sb.append(String.format("\n\n#### %s processor", processor.getName()));
-    sb.append("\n|Id|Name|Description|Type|Default Value|Allowed Values|\n|---|---|---|---|---|---|");
-    for (DBPPropertyDescriptor property : processor.getProperties()) {
-        final Object[] values = ((IPropertyValueListProvider<?>) property).getPossibleValues(null);
-        final String defaultValue = CommonUtils.toString(property.getDefaultValue());
-        sb.append(String.format("\n|`%s`|%s|%s|%s|%s|%s|",
-            property.getId(),
-            CommonUtils.escapeHtml(property.getDisplayName()),
-            CommonUtils.escapeHtml(property.getDescription()),
-            CommonUtils.escapeHtml(property.getDataType().getSimpleName()),
-            CommonUtils.isEmpty(defaultValue) ? CommonUtils.escapeHtml("*<empty>*") : String.format("`%s`", CommonUtils.escapeHtml(defaultValue)),
-            ArrayUtils.isEmpty(values) ? "*Any*" : Arrays.stream(values)
-                .map(x -> String.format("`%s`", CommonUtils.escapeHtml(CommonUtils.toString(x))))
-                .collect(Collectors.joining(", "))
-        ));
-    }
-}
-
-DBWorkbench.getPlatformUI().copyTextToClipboard(sb.toString(), false);
-
--->

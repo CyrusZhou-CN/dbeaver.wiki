@@ -155,49 +155,49 @@ DBeaver lets you view and manipulate a wide range of Db2 database objects. DBeav
 various Db2 metadata types, allowing you to interact with a wide variety of database objects, such as:
 
 - Schemas
-  - Tables
-    - Columns
-    - Unique Constraints
-    - Foreign Keys
+    - Tables
+        - Columns
+        - Unique Constraints
+        - Foreign Keys
+        - Indexes
+        - References
+        - Check Constraints
+        - Partitions
+        - Periods
+        - Triggers
+        - Columns Masks
+    - Views
+    - MQTs
     - Indexes
-    - References
-    - Check Constraints
-    - Partitions
-    - Periods
+    - Sequences
+    - Aliases
+    - Nicknames
     - Triggers
-    - Columns Masks
-  - Views
-  - MQTs
-  - Indexes
-  - Sequences
-  - Aliases
-  - Nicknames
-  - Triggers
-  - XML Schemas
-  - Application Objects
-    - Functions
-    - Modules
-    - Packages
-    - Procedures
-    - User Defined Types
+    - XML Schemas
+    - Application Objects
+        - Functions
+        - Modules
+        - Packages
+        - Procedures
+        - User Defined Types
 - Federation
-  - Wrappers
-  - Remote Servers
-  - User Mappings
+    - Wrappers
+    - Remote Servers
+    - User Mappings
 - Global metadata
-  - Types
-  - Variables
-  - XML Strings
+    - Types
+    - Variables
+    - XML Strings
 - Storage
-  - Bufferpools
-  - Tablespaces
-  - Storage Groups
+    - Bufferpools
+    - Tablespaces
+    - Storage Groups
 - Administer
-  - Session Manager
+    - Session Manager
 - Security
-  - Roles
-  - Groups
-  - Users
+    - Roles
+    - Groups
+    - Users
 
 ### Db2 features in DBeaver
 

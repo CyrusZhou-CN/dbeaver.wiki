@@ -85,7 +85,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 - [Connection Details Configuration](Create-Connection#connection-details)
 - [Database Navigator](Database-Navigator)
-- Security Settings Guide
+- [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
@@ -151,9 +151,9 @@ DBeaver lets you view and manipulate a few Couchbase database objects. DBeaver h
 various Couchbase metadata types, allowing you to interact with:
 
 - Buckets
-  - Indexes
+    - Indexes
 - Cluster
-  - Users
+    - Users
 
 #### Couchbase features in DBeaver
 

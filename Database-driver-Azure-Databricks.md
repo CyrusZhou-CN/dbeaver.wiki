@@ -117,13 +117,13 @@ DBeaver lets you view and manipulate a wide range of Databricks database objects
 various Databricks metadata types, allowing you to interact with a wide variety of database objects, such as:
 
 - Databases
-  - Tables
-    - Columns
-    - Keys
-    - Foreign keys
-    - References
-  - Views
-  - Procedures
+    - Tables
+        - Columns
+        - Keys
+        - Foreign keys
+        - References
+    - Views
+    - Procedures
 
 ### Databricks features in DBeaver
 

@@ -110,14 +110,14 @@ along with numerous unique capabilities aimed at optimizing database operations.
 DBeaver lets you view and manipulate a range of BigQuery database objects, such as:
 
 - Schemas
-  - Tables
-    - Columns
-    - Keys
-    - Foreign keys
-    - Indexes
-    - References
-  - Views
-  - Procedures
+    - Tables
+        - Columns
+        - Keys
+        - Foreign keys
+        - Indexes
+        - References
+    - Views
+    - Procedures
 
 ### BigQuery additional features in DBeaver
 

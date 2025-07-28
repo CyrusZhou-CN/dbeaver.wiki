@@ -131,12 +131,12 @@ various MySQL metadata types, allowing you to interact with a wide variety of da
 
 - Databases
     - Tables
-      - Columns
-      - Constraints
-      - Indexes
-      - Foreign Keys
-      - References
-      - Triggers
+        - Columns
+        - Constraints
+        - Indexes
+        - Foreign Keys
+        - References
+        - Triggers
     - Views
     - Indexes
     - Procedures
@@ -144,7 +144,7 @@ various MySQL metadata types, allowing you to interact with a wide variety of da
     - Events
 - Users
 - Administer
-  - Session Manager
+    - Session Manager
 
 ### MySQL Features in DBeaver
 

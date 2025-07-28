@@ -13,7 +13,6 @@
   - [SQL Completion](#sql-completion)
   - [Send database structure](#send-database-structure)
   - [Sample data](#sample-data)
-- [Install AI assistant in Community Edition](#install-ai-assistant-in-community-edition)
 <!-- END doctoc -->
 
 
@@ -150,18 +149,3 @@ better, so it can generate more accurate queries.
 |----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Send sample data**                         | Sends sample data to the AI provider. Improves completion quality, but increases token usage.                                                                                                              |
 | **Sample data row count**                    | Sets how many rows to include when sending sample data. Used only if **Send sample data** is enabled.                                                                                                      |
-
-### Install AI assistant in Community Edition
-
-For users of the DBeaver Community, the GPT extension requires manual installation:
-
-1. Navigate to **Help -> Install New Software**.
-2. Within the installation dialog, locate the **Work with** dropdown. Choose **DBeaver AI integration** from the
-   list.
-
-    ![](images/ai/ai_smart_assistance_8.png)
-
-3. Check the box next to **AI Support**. Click **Next** and proceed through the installation prompts.
-4. A **Trust Artifacts** window will appear. Ensure you select all the artifacts listed and click on **Trust Selected**.
-5. Once the installation is complete, restart DBeaver.
-6. After restarting, launch the **SQL Editor**. On the left toolbar, you’ll now see the **GPT Chat** icon ![](images/ai/ai_smart_assistance_10.png).

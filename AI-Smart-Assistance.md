@@ -35,8 +35,6 @@ To activate the AI assistance in DBeaver, configure the API token:
 
 2. Ensure the **Enable AI integration** option is activated.
 
-    > For users of the Community edition, [install the AI extension](AI-Assistance-settings#install-ai-assistant-in-community-edition).
-
 3. In the **API token** field, input your AI secret key.
 
 4. Save the changes.

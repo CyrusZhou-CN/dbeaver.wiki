@@ -158,25 +158,25 @@ various SQL Server metadata types, allowing you to interact with a wide variety 
 
 - Databases
     - Schemas
-      - Tables
-      - External Tables
-      - Views
-        - Columns
+        - Tables
+        - External Tables
+        - Views
+            - Columns
         - Triggers
         - External Properties
-      - Indexes
-      - Procedures
-      - Sequences
-      - Synonyms
-      - Triggers
-      - Data Types
+        - Indexes
+        - Procedures
+        - Sequences
+        - Synonyms
+        - Triggers
+        - Data Types
     - Database triggers
 - Security
-  - Logins
+    - Logins
 - Administer
-  - Sessions
+    - Sessions
 - Agent
-  - Jobs
+    - Jobs
 
 ### Google Cloud SQL Server additional features in DBeaver
 

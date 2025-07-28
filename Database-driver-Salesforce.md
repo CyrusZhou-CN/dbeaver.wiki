@@ -111,10 +111,10 @@ DBeaver lets you view Salesforce database objects and has support for a limited 
 allowing you to interact with a select variety of database objects, such as:
 
 - Tables
-  - Columns
-  - Keys
-  - Foreign Keys
-  - References
+    - Columns
+    - Keys
+    - Foreign Keys
+    - References
 - Data Types
 
 ## Salesforce Object Query Language

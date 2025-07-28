@@ -126,20 +126,20 @@ various MariaDB metadata types, allowing you to interact with a wide variety of 
 
 - Databases
     - Tables
-      - Columns
-      - Constraints
-      - Foreign Keys
-      - References
-      - Triggers
-      - Indexes
-      - Partitions
+        - Columns
+        - Constraints
+        - Foreign Keys
+        - References
+        - Triggers
+        - Indexes
+        - Partitions
     - Views
     - Procedures
     - Packages
     - Events
 - Users
 - Administer
-  - Session Manager
+    - Session Manager
 
 ### MariaDB features in DBeaver
 

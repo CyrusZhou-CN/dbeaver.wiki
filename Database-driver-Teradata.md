@@ -126,24 +126,24 @@ DBeaver lets you view and manipulate a wide range of Teradata database objects. 
 various Teradata metadata types, allowing you to interact with a wide variety of database objects, such as:
 
 - Databases
-  - Tables
-    - Columns
-    - Keys
-    - Foreign keys
+    - Tables
+        - Columns
+        - Keys
+        - Foreign keys
+        - Indexes
+        - References
+        - Triggers
+    - Views
     - Indexes
-    - References
-    - Triggers
-  - Views
-  - Indexes
-  - Procedures
-  - Macros
-  - Data Types
+    - Procedures
+    - Macros
+    - Data Types
 - Administration
-  - Zones
-  - Maps
-  - Users
-  - Roles
-  - Profiles
+    - Zones
+    - Maps
+    - Users
+    - Roles
+    - Profiles
 
 ### Teradata features in DBeaver
 
