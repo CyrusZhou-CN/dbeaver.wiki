@@ -118,6 +118,7 @@ DBeaver lets you view and manipulate a range of BigQuery database objects, such 
         - References
     - Views
     - Procedures
+    - ML Models
 
 ### BigQuery additional features in DBeaver
 
