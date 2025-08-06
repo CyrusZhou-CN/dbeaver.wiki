@@ -48,7 +48,7 @@ To activate the AI assistance in DBeaver, configure the API token:
 #### Create and edit queries
 
 - [**AI Chat**](AI-chat). ![](images/commercial.png) Chat naturally with AI to ask questions and get queries.
-- [**AI command**](AI-command). ![](images/commercial.png) Run AI command directly in the SQL Editor. Type command like  
+- [**AI command**](AI-command). Run AI command directly in the SQL Editor. Type command like  
   `@ai show films in which Grace Mostel starred`, and let AI generate the SQL for you.
 - [**AI query suggestion**](AI-query-suggestion). ![](images/commercial.png) See SQL suggestions as you type in the SQL Editor.
 - [**AI smart completion**](AI-smart-completion). Type plain-language queries, and let AI convert them into SQL.

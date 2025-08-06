@@ -13,6 +13,7 @@
 - [Manage tasks](#manage-tasks)
   - [Add, edit, or delete tasks](#add-edit-or-delete-tasks)
   - [Run a task](#run-a-task)
+    - [Run tasks from the command line](#run-tasks-from-the-command-line)
   - [Adjusting task configurations](#adjusting-task-configurations)
   - [Scheduling tasks](#scheduling-tasks)
 - [Customize the Database Tasks view](#customize-the-database-tasks-view)
@@ -150,6 +151,23 @@ Available actions:
 2. Right-click it to open the context menu.
 3. Click **Run task**.
     - Alternatively, use **Run task** button (![](images/ug/tools/task_manager/run-task-button.png)) on the view’s toolbar.
+
+##### Run tasks from the command line
+
+You can run saved tasks using the DBeaver [command line](Command-Line) interface. Use the `-runTask`
+parameter like this: 
+
+```
+-runTask "@projectName:taskName"
+```
+
+Tasks run in the background without keeping the client open.
+
+If your workspace has only one project, you can omit the `@projectName:` part.
+
+On Windows, use the `dbeaverc` executable (or the legacy name `dbeaver-cli`) to run tasks.
+
+> **Tip**: Add the `-nosplash` [parameter](Command-Line#system-parameters) to skip the splash screen.
 
 #### Adjusting task configurations
 

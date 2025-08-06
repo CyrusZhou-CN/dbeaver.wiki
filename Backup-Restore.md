@@ -22,23 +22,20 @@
 
 This article provides an in-depth guide to the Backup and Restore features available in DBeaver. DBeaver supports a wide range of databases for backup and restore operations:
 
-* **Classic databases**:
-    - PostgreSQL
-    - MySQL
-    - MariaDB
-    - TiDB
-    - SingleStore
-    - EnterpriseDB
-    - Greenplum
-    - YugabyteDB
-    - CrateDB
-    - Materialize
-    - TimescaleDB
-    - Yellowbrick
-* **Cloud databases**:
-     - AlloyDB
-     - Google Cloud SQL for PostgreSQL
-     - Google Cloud SQL for MySQL
+| **Classic databases**                         | **Cloud databases**                                                              |
+|-----------------------------------------------|----------------------------------------------------------------------------------|
+| CrateDB                                       | [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)                             |
+| [Greenplum](Database-driver-Greenplum)     | [Google Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud)           |
+| [MariaDB](Database-driver-MariaDB)         | [Google Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud) |
+| Materialize                                   |                                                                                  |
+| [MySQL](Database-driver-MySQL)             |                                                                                  |
+| [PostgreSQL](Database-driver-PostgreSQL)   |                                                                                  |
+| SingleStore                                   |                                                                                  |
+| TiDB                                          |                                                                                  |
+| TimescaleDB                                   |                                                                                  |
+| [Yellowbrick](Database-driver-Yellowbrick) |                                                                                  |
+| YugabyteDB                                    |                                                                                  |
+| EnterpriseDB                                  |                                                                                  |
 
 The native backup and restore differs from the standard DBeaver [Data Transfer](Data-transfer) feature by focusing on creating and applying database backups using specialized utilities. These tools are tailored for high-performance interactions with databases, potentially accelerating the backup and restore processes compared to general data transfer methods.
 

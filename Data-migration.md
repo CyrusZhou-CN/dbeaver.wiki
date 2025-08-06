@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Data migration process](#data-migration-process)
 - [Step 1 Define the data source](#step-1-define-the-data-source)
 - [Step 2 Define data transfer target type](#step-2-define-data-transfer-target-type)
@@ -27,10 +26,8 @@
 
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-### Overview
-
 **Data Migration** in DBeaver provides the functionality to transfer data between different databases or between tables
-within the same database. This guide walks you through the steps to execute a data migration using DBeaver.
+within the same database.
 
 ### Data migration process
 
@@ -67,16 +64,16 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 Buttons:
 
-| Icon                                                 | Option            | Description                                                                                                                              |
-|------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/dt/dt_migration/browse-button.png)        | **Browse**        | Allows selection of target container.                                                                                                    |
-| ![](images/dt/dt_migration/configure-button.png)     | **Configure**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                         |
-| ![](images/dt/dt_migration/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                           |
-| ![](images/dt/dt_migration/up-button.png)            | **Up**            | Moves the selected mapping closer to the head of the queue.                                                                              |
-| ![](images/dt/dt_migration/down-button.png)          | **Down**          | Moves the selected mapping closer to the tail of the queue.                                                                              |
-| ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section. |
-| ![](images/dt/dt_migration/auto-assign-button.png)   | **Auto assign**   | Automatically populates the **Target** column based on the source.                                                                       |
-| ![](images/dt/dt_migration/choose-button.png)        | **Choose...**     | Specify the target container where the data will be transferred in.                                                                      |
+| Icon                                                 | Option            | Description                                                                                                                                                                                                                                                                                |
+|------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/dt/dt_migration/configure-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                                                                                                                                                                           |
+| ![](images/dt/dt_migration/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                                                                                                                                                                             |
+| ![](images/dt/dt_migration/up-button.png)            | **Up**            | Moves the selected mapping closer to the head of the queue.                                                                                                                                                                                                                                |
+| ![](images/dt/dt_migration/down-button.png)          | **Down**          | Moves the selected mapping closer to the tail of the queue.                                                                                                                                                                                                                                |
+| ![](images/dt/dt_migration/mapp-with-ai-button.png)  | **Map with AI**   | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
+| ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
+
+> **Note**: **Map with AI** button is available only when AI is enabled. For setup instructions, see [AI assistant setup](AI-Smart-Assistance#ai-assistant-setup).
 
 Fields:
 
@@ -92,7 +89,8 @@ Fields:
 
 ###### Specify target container
 
-Press the **Choose...** button to select the container where the data will be transferred.
+In the mapping table, click the **Target** cell for the desired **Source** row, then click the three dots button (![](images/dt/dt_migration/target-button.png)) to select the
+container where the data will be transferred.
 
 ###### Define a target table
 
@@ -108,10 +106,10 @@ You can specify the target table where the data will be transferred in multiple 
     - **Skip**: Skips the data transfer for this table.
     - **Browse**: Opens the **Choose Target Table** window
 
-- **Browse** button: Alternatively, press the **Browse** button to select a table from the existing tables in the target
-  container.
+- **Browse** button: Click the **Target** cell for the desired **Source** row, then click the three dots
+  button (![](images/dt/dt_migration/target-button.png)).
 
-  ![](images/dt/dt_migration/choose-target-table.png)
+    ![](images/dt/dt_migration/choose-target-table.png)
 
 ##### Mapping
 
@@ -193,13 +191,14 @@ names are transformed during the data transfer.
 
 In the window, the following settings are available:
 
-| Option                                      | Description                                                                                                                                                                       |
-|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Name case**                               | Sets the letter casing for table and column names. Choices include **Default**, **Upper case**, and **Lower case**.                                                               |
-| **Replace spaces**                          | Determines how spaces in table and column names are handled. Options are: **Do not replace**, **Replace with underscore**, and **Remove, convert to CamelCase**.                  |
-| **Max data type length**                    | Sets the maximum length for data types.                                                                                                                                           |
-| **Save current changes to global settings** | If checked, saves the current mapping rules to global settings. Otherwise, they will be saved at the data source settings level.                                                  |
-| **Global settings**                         | Opens the global settings window for **Names Mapping Rules**. Alternatively, to open global settings, go to **Window** -> **Preferences** -> **Connections** -> **Data Transfer** |
+| Option                                        | Description                                                                                                                                                                                                                                                      |
+|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Name case**                                 | Sets the letter casing for table and column names. Choices include **Default**, **Upper case**, and **Lower case**.                                                                                                                                              |
+| **Replace spaces**                            | Determines how spaces in table and column names are handled. Options are: **Do not replace**, **Replace with underscore**, and **Remove, convert to CamelCase**.                                                                                                 |
+| **Max data type length**                      | Sets the maximum length for data types.                                                                                                                                                                                                                          |
+| **Save current changes to global settings**   | If checked, saves the current mapping rules to global settings. Otherwise, they will be saved at the data source settings level.                                                                                                                                 |
+| **Global settings**                           | Opens the global settings window for **Names Mapping Rules**. Alternatively, to open global settings, go to **Window** -> **Preferences** -> **Connections** -> **Data Transfer**                                                                                |
+| **Choose mapping strategy** ![](images/commercial.png) | Defines how AI Custom Mapping matches columns between source and target tables. You can choose to match by **Data types**, **Column names**, or **Data types and column names**. This option is used when clicking the [Map with AI](#available-options) button. |
 
 In addition to using the Global settings button, you can also access these settings by navigating to **Window** -> **Preferences** -> **Connections** -> **Data Transfer**.
 

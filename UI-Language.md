@@ -5,6 +5,7 @@
 - [Overview](#overview)
   - [Changing interface language in preferences](#changing-interface-language-in-preferences)
   - [Changing interface language in configuration file](#changing-interface-language-in-configuration-file)
+  - [Supported languages](#supported-languages)
 <!-- END doctoc -->
 
 
@@ -42,6 +43,8 @@ XX
 ```
 
 Replace `XX` with the language code from the list below:
+
+#### Supported languages
 
 | Language                | Code    |
 |-------------------------|---------|

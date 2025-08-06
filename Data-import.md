@@ -37,8 +37,9 @@ DBeaver enables you to import data into tables. This guide explains the import p
     > clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This
     > feature is exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
 
-4. In the next window, set XLSX-to-table mappings. Please refer to
-   our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
+4. In the next window, set XLSX-to-table mappings.
+
+    > Refer to our [mapping process](Data-migration#step-3-tables-mapping) guide for more detailed information.
 
     ![](images/dt/xlsx/dt-xlsx-tables-mapping.png)
 

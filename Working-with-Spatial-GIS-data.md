@@ -22,24 +22,24 @@ understanding of spatial data, you can refer to this [detailed explanation](http
 
 DBeaver's support of spatial data covers the following databases:
 
-- PostgreSQL (PostGIS)
-- Greenplum
-- Redshift
+- [PostgreSQL (PostGIS)](Database-driver-PostgreSQL)
+- [Greenplum](Database-driver-Greenplum)
+- [Redshift](Database-driver-Amazon-Redshift)
 - CockroachDB
-- MySQL
-- MariaDB
-- SQLite (GeoPackage)
+- [MySQL](Database-driver-MySQL)
+- [MariaDB](Database-driver-MariaDB)
+- [SQLite (GeoPackage)](Database-driver-SQLite)
 - H2GIS
 - SAP HANA
 - DuckDB
 - Exasol
 - Altibase
-- Yellowbrick
-- Oracle ![](images/commercial.png)
-- SQL Server ![](images/commercial.png)
-- BigQuery ![](images/commercial.png)
-- Snowflake ![](images/commercial.png)
-- AlloyDB ![](images/commercial.png)
+- [Yellowbrick](Database-driver-Yellowbrick)
+- [Oracle](Oracle) ![](images/commercial.png)
+- [SQL Server](Database-driver-Microsoft-SQL-Server) ![](images/commercial.png)
+- [BigQuery](Database-driver-BigQuery) ![](images/commercial.png)
+- [Snowflake](Snowflake) ![](images/commercial.png)
+- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png)
 
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.

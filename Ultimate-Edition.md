@@ -241,7 +241,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **Trino**                                                                            |                                -                                |                -                 |
 | **Vertica**                                                                          |                                ✓                                |                -                 |
 | **Virtuoso**                                                                         |                                -                                |                -                 |
-| **Yellowbrick**                                                                      |                                -                                |                -                 |
+| [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |                -                 |
 | **YugabyteDB**                                                                       |                                -                                |                -                 |
 
 ##### Non-Relational databases

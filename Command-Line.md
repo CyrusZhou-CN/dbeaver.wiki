@@ -3,47 +3,55 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Windows](#windows)
-- [Mac](#mac)
+- [MacOS](#macos)
 - [Linux](#linux)
+- [Using dbeaver.ini](#using-dbeaver.ini)
 - [Command line parameters](#command-line-parameters)
   - [DBeaver control](#dbeaver-control)
   - [System parameters](#system-parameters)
-    - [VM arguments](#vm-arguments)
+    - [VM parameters](#vm-parameters)
     - [Connection parameters](#connection-parameters)
-  - [Declare external variables in a file](#declare-external-variables-in-a-file)
 <!-- END doctoc -->
 
 
 Command line parameters can be passed directly to the DBeaver executable. The way to do this depends on your operating
-system:
+system.
 
 ### Windows
 
-You can use the `dbeaverc.exe [parameters]` executable. 
-This executable does not spawn a new window, so you can see the output messages.
+You can use the `dbeaverc.exe [parameters]` executable. This version doesn’t spawn a new window, so you can see output
+messages in the same terminal.
 
-### Mac
-Parameters can be passed to DBeaver in one of two ways:
+### MacOS
 
-- Use the open command followed by the `-a` flag and the name of the application, along with any necessary arguments.
-  Depending on the version of DBeaver, you might need to
-  specify `DBeaver.app`, `DBeaverLite.app`, `DBeaverEE.app`, `DBeaverUltimate.app`, or `DBeaverTeam.app`. For
-  example: `open -a "DBeaver.app" --args [parameters]`. 
+Parameters can be passed in two ways:
 
-> **Note**: This method does not redirect logging messages, stdout, and stderr to the terminal.
+- Use the `open` command with the `-a` flag and the app name, followed by `--args` and your parameters.
 
-- Pass parameters directly to the DBeaver executable in the terminal using the path where the `.app` file is located.
-  For example: `/Applications/DBeaver.app/Content/MacOS/dbeaver [parameters]`. This method redirects logging messages,
-  stdout, and stderr to the terminal.
+    Depending on the edition, use `DBeaver.app`, `DBeaverLite.app`, `DBeaverEE.app`, or `DBeaverUltimate.app`.
+
+    > **Example**: `open -a "DBeaver.app" --args [parameters]`
+
+    This method does **not** redirect logs, `stdout`, or `stderr` to the terminal.
+
+- Run the actual executable directly from inside the `.app` package.
+
+    > **Example**: `/Applications/DBeaver.app/Contents/MacOS/dbeaver [parameters]`
+
+    This method **does** redirect logs, `stdout`, and `stderr` to the terminal.
 
 ### Linux
 
-Pass parameters directly to the DBeaver executable in the terminal. For example: `/usr/bin/dbeaver-ce [parameters]`.
-This method redirects logging messages, stdout, and stderr to the terminal.
+Pass parameters directly to the DBeaver executable in the terminal.
 
-<br><br>
-For both Windows and Mac, parameters can also be added in the `dbeaver.ini` configuration file. These should be written
-at the beginning of the file, with each parameter on its own line.
+> **Example**: `/usr/bin/dbeaver-ce [parameters]`.
+
+This method redirects logging messages, `stdout`, and `stderr` to the terminal.
+
+### Using dbeaver.ini
+
+Parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the
+file, with each parameter on its own line.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
@@ -52,48 +60,60 @@ at the beginning of the file, with each parameter on its own line.
 
 #### DBeaver control
 
-| Name                         | Value                                                                                                                                                                                                                                                                                                  | Example                                                                                                                                    |
-|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| `-help`                      | Prints help message.                                                                                                                                                                                                                                                                                   |
-| `-stop`                      | Quits DBeaver.                                                                                                                                                                                                                                                                                         |
-| `-dump`                      | Prints DBeaver thread dump. [Learn more about Thread Dump](Making-a-thread-dump)                                                                                                                                                                                                                    |
-| `-f`                         | Opens the file in DBeaver UI, if the command has -con argument, connects it to datasource.                                                                                                                                                                                                             | `-f c:\some-path\some-file.sql`                                                                                                            |
-| `-con`                       | Opens database connection in DBeaver UI.                                                                                                                                                                                                                                                               | See [connection parameters table](#connection-parameters)                                                                                  |
-| `-closeTabs`                 | Closes all open editor tabs.                                                                                                                                                                                                                                                                           |
-| `-disconnectAll`             | Closes all open connections.                                                                                                                                                                                                                                                                           |
-| `-reuseWorkspace`            | Forces reuse of single workspace by multiple DBeaver instances.                                                                                                                                                                                                                                        |
-| `-newInstance`               | Forces new DBeaver instance creation (do not try to reuse already running one).                                                                                                                                                                                                                        |
-| `-bringToFront`              | Brings the DBeaver window on top of other applications.                                                                                                                                                                                                                                                |
-| `-var` ![](images/commercial.png)     | Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with `-var`. Used right before `-runTask`. Template: `-var variableName=variableValue`. | `-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.                             |
+| Name                         | Value                                                                                                                           | Example                                                   |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| `-help`                      | Prints help message.                                                                                                            |
+| `-stop`                      | Quits DBeaver.                                                                                                         |
+| `-dump`                      | Prints DBeaver thread dump. [Learn more about Thread Dump](Making-a-thread-dump)                                    |
+| `-f`                         | Opens the file in DBeaver UI, if the command has [`-con` argument](#connection-parameters), connects it to datasource. | `-f c:\some-path\some-file.sql`                           |
+| `-con`                       | Opens database connection in DBeaver UI. [Learn more](#connection-parameters)                                          | See [connection parameters table](#connection-parameters) |
+| `-closeTabs`                 | Closes all open editor tabs.                                                                                                    |
+| `-disconnectAll`             | Closes all open connections.                                                                                                    |
+| `-reuseWorkspace`            | Forces reuse of single workspace by multiple DBeaver instances.                                                        |
+| `-newInstance`               | Forces new DBeaver instance creation (do not try to reuse already running one).                                        |
+| `-bringToFront`              | Brings the DBeaver window on top of other applications.                                                                |
+| `-runTask` ![](images/commercial.png) | Executes specified task. [Learn more](Task-Management#run-tasks-from-the-command-line)                                       | `-runTask "@projectName:taskName"`.                       |
+| `-var` ![](images/commercial.png)     | Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with `-var`. Used right before `-runTask`. Example: `-var variableName=variableValue`. | `-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.                             |
 | `-vars`                      | Path to a property file with variables.                                                                                                                                                                                                                                                                | `-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file) |
-| `-runTask` ![](images/commercial.png) | Executes specified task.                                                                                                                                                                                                                                                                               | `-runTask "@projectName:taskName"`.<br/>PRO versions only. See [Task Scheduler](Task-Scheduler).                                        |
 | `-license` ![](images/commercial.png) | Path to the license file.                                                                                                                                                                                                                                                                              | `-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.                                                                             |
 
 #### System parameters
 
-| Name        | Value                                                                          | Example                                 |
-|-------------|--------------------------------------------------------------------------------|-----------------------------------------|
-| `-nl`       | Locale.                                                                        | `en_US`                                 |
-| `-data`     | Workspace path.                                                                | `c:\ProgramData\MyWorkspace`            |
-| `-nosplash` | Omits splash screen.                                                           | `true`                                  |
-| `-clean`    | Clears all Eclipse caches. Use it if DBeaver fails to start after it upgrades. |                                         |
-| `-vmargs`   | VM parameters.                                                                 | See [VM arguments table](#vm-arguments) |
+| Name        | Value                                                                                                                                                      | Example                                   |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
+| `-nl`       | UI language and locale (affects UI translation, number/date formats). For supported values, see [Supported languages](UI-Language#supported-languages). | `-nl "en_US"`                             |
+| `-data`     | Workspace path.                                                                                                                                            | `-data "c:\ProgramData\MyWorkspace"`      |
+| `-nosplash` | Omits splash screen.                                                                                                                                       |                                           |
+| `-clean`    | Clears all Eclipse caches. Use it if DBeaver fails to start after it upgrades.                                                                    |                                           |
+| `-vmargs`   | Passes VM parameters. [Learn more](#vm-parameters)                                                                                                         | See [VM arguments table](#vm-parameters)  |
 
-##### VM arguments
+> **Important**: The `-data` parameter only affects the **workspace** location. Other folders are created in
+> the [default location](Workspace-Location#default-location-of-the-workspace).
+
+##### VM parameters
 
 You can pass any advanced Java parameters supported by your local JVM.
 Parameters supported by HotSpot JVM (21): `https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html`
 
 Parameters supported by all JVMs:
 
-| Name   | Value                                      | Example     |
-|--------|--------------------------------------------|-------------|
+| Name   | Value                                               | Example     |
+|--------|-----------------------------------------------------|-------------|
 | `-Xms` | Sets initial memory available for DBeaver. | `-Xmx1000m` |
 | `-Xmx` | Sets maximum memory available for DBeaver. | `-Xmx4000m` |
 
 ##### Connection parameters
-All connection parameters must be supplied as a single command line argument. The parameters are divided by pipe (`|`). The parameter name and value is divided by `=`.  
-For example `-con "driver=sqlite|database=C:\db\SQLite\Chinook.db|name=SQLiteChin|openConsole=true|folder=SQLite"`
+
+Use the `-con` argument to open a database connection in the DBeaver UI.
+
+Pass all parameters as a **single string**, using:
+
+- `|` to separate parameters
+- `=` to separate names and values
+
+> **Example**: `-con "driver=sqlite|database=C:\db\SQLite\Chinook.db|name=SQLite"`
+
+See the table below for supported arguments.
 
 | Name                 | Description                                                                                                   | Example                                                                                                                                                                               |
 |----------------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -120,5 +140,4 @@ For example `-con "driver=sqlite|database=C:\db\SQLite\Chinook.db|name=SQLiteChi
 | `create`             | Creates new connection.                                                                                       | `create=false` (true by default). If it is set as false, then an existing connection configuration will be used. The name or id parameter must be specified.                          |
 | `save`               | Saves new connection.                                                                                         | When `create=true`, then `save=false` (default) makes new connection temporary, `save=true` means that new connection will be saved and accessible between DBeaver launches. |
 
-#### Declare external variables in a file
-See the [main article](Admin-Variables#declare-external-variables-in-a-file)
+> **Tip**: See how to [declare external variables in a file](Admin-Variables#declare-external-variables-in-a-file)

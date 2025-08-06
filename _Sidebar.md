@@ -156,6 +156,7 @@
   - [Salesforce](Database-driver-Salesforce) ![](images/commercial.png)
   - [Teradata](Database-driver-Teradata)
   - [Trino](Database-driver-Trino)
+  - [Yellowbrick](Database-driver-Yellowbrick)
 - Cloud
   - AWS
     - [Athena](Database-driver-Amazon-Athena)

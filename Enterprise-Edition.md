@@ -211,7 +211,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **Trino**                                                                            |                                -                                |
 | **Vertica**                                                                          |                                ✓                                |
 | **Virtuoso**                                                                         |                                -                                |
-| **Yellowbrick**                                                                      |                                -                                |
+| [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
 ##### Non-Relational databases

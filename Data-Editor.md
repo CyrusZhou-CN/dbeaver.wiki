@@ -25,10 +25,9 @@ The Data editor appears:
 The Data editor allows to view and edit data of a database table or view.
 The central part of the Data editor is the data grid. The editor also provides [top toolbar](#top-toolbar), [bottom toolbar](#bottom-toolbar), [left side bar](#left-side-bar), [right side bar](#right-side-bar) and a filter field:
 
-![](images/ug/Data-Editor-with-markup.png)
+> To configure how data is displayed and edited, see [Data Editor preferences](Data-Editor-preferences).
 
-To learn how many rows the table data contains, click the **Calculate total row count** button in the bottom toolbar.
-The number of rows appears in a status field next to the button: ![](images/ug/Calculate-rows-button.png)
+![](images/ug/Data-Editor-with-markup.png)
 
 > **Tip**: To learn about ways to navigate data in the table data, see [Navigation](Navigation) article.
 
@@ -90,6 +89,9 @@ The bottom toolbar provides the following buttons:
 | ![](images/ug/Configure-columns-visibility-icon.png)  | **Configure**                                 | Opens a menu with settings.                                                                                                                                                                          |
 | ![](images/ug/fetch-size-window.png)                  | **Result-set fetch size**                     | Displays the initial fetch number of rows in the result set on loading or refreshing.                                                                                                                |
 | ![](images/ug/Calculate-total-rows-button.png)        | **Calculate total row count**                 | Calculates the total number of rows in the table.                                                                                                                                                    |
+
+To learn how many rows the table data contains, click the **Calculate total row count** button.
+The number of rows appears in a status field next to the button: ![](images/ug/Calculate-rows-button.png)
 
 > **Note**: Some of these buttons may be disabled and may not work if you are using a read-only connection, connecting to
 > a read-only database or if you see the result of a complex query, such as joining two or more tables.

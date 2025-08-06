@@ -173,7 +173,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Trino**                                                                            |                                -                                |
 | **Vertica**                                                                          |                                ✓                                |
 | **Virtuoso**                                                                         |                                -                                |
-| **Yellowbrick**                                                                      |                                -                                |
+| [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
 ##### Non-Relational databases

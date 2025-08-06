@@ -129,6 +129,7 @@ Focused on usability, DBeaver offers:
       * [Salesforce authentication](Authentication-Salesforce) ![](images/commercial.png)
     * [Teradata](Database-driver-Teradata)
     * [Trino](Database-driver-Trino)
+    * [Yellowbrick](Database-driver-Yellowbrick)
   * ### Cloud 
     * AWS 
       * [Athena](Database-driver-Amazon-Athena)
@@ -174,25 +175,27 @@ Focused on usability, DBeaver offers:
   * [Project security](Project-security) ![](images/commercial.png)
 * ## Editors in DBeaver 
   * [Editors overview](Database-Object-Editor)
-  * ### Data Editor tools 
-    * [Data Editor overview](Data-Editor)
+  * ### Data Editor 
+    * [Data Editor](Data-Editor)
     * #### Viewing and editing data 
-      * [Data View and Format](Data-View-and-Format)
-      * [Data Filters](Data-Filters)
+      * [Data view and format](Data-View-and-Format)
+      * [Data filters](Data-Filters)
       * [Data viewing and editing](Data-Viewing-and-Editing)
       * [Data refresh](Data-Refresh)
-      * [Navigation](Navigation)
-    * #### Data operations 
-      * [Managing Panels](Panels)
-      * [Managing Data formats](Managing-Data-Formats)
-      * [Managing Charts](Managing-Charts) ![](images/commercial.png)
-    * #### Advanced data types 
-      * [Working with Spatial Geographic Information System (GIS) data](Working-with-Spatial-GIS-data)
-        * [GIS examples](GIS-examples)
-      * [Working with XML and JSON](Working-with-XML-and-JSON)
+      * [Result set navigation](Navigation)
+      * [Panels](Panels)
+      * [Managing charts](Managing-Charts) ![](images/commercial.png)
+      * [Mock data](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png)
+      * [Dashboards](Dashboards)
+    * [Working with XML and JSON](Working-with-XML-and-JSON)
+    * [Spatial geographic information system (GIS) data](Working-with-Spatial-GIS-data)
+      * [GIS examples](GIS-examples)
+    * #### Virtual entities 
       * [Virtual column expressions](Virtual-column-expressions)
       * [Virtual keys](Virtual-Keys)
-    * [Mock Data generation](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png)
+    * #### Data Editor preferences 
+      * [Data Editor preferences](Data-Editor-preferences)
+      * [Data format preferences](Managing-Data-Formats)
   * ### SQL Editor tools 
     * [SQL Editor overview](SQL-Editor)
     * #### Query execution and management tools 
@@ -211,7 +214,7 @@ Focused on usability, DBeaver offers:
       * [Overview](AI-Smart-Assistance)
       * [AI smart-completion](AI-smart-completion)
       * [AI chat](AI-chat) ![](images/commercial.png)
-      * [AI commands](AI-command) ![](images/commercial.png)
+      * [AI commands](AI-command)
       * [Query suggestion](AI-query-suggestion) ![](images/commercial.png)
       * [Explain query using AI](AI-query-explanation) ![](images/commercial.png)
       * [Smart metadata description](AI-smart-metadata-description) ![](images/commercial.png)

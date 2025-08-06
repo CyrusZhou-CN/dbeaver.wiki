@@ -100,6 +100,7 @@ nav:
           - Salesforce: Database-driver-Salesforce.md
           - Teradata: Database-driver-Teradata.md
           - Trino: Database-driver-Trino.md
+          - Yellowbrick: Database-driver-Yellowbrick.md
       - Cloud:
           - AWS:
               - Athena: Database-driver-Amazon-Athena.md
@@ -159,14 +160,16 @@ nav:
         - Data refresh: Data-Refresh.md
         - Result set navigation: Navigation.md
         - Panels: Panels.md
-        - Managing data formats: Managing-Data-Formats.md
         - Managing charts: Managing-Charts.md
-    - Spatial geographic information system (GIS) data: Working-with-Spatial-GIS-data.md
+        - Mock data: Mock-Data-Generation-in-DBeaver.md
+        - Dashboards: Dashboards.md
     - Working with XML and JSON: Working-with-XML-and-JSON.md
-    - Virtual column expressions: Virtual-column-expressions.md
-    - Virtual keys: Virtual-Keys.md
-    - Mock data: Mock-Data-Generation-in-DBeaver.md
-    - Dashboards: Dashboards.md
+    - Spatial geographic information system (GIS) data: Working-with-Spatial-GIS-data.md
+    - Virtual entities:
+      - Virtual column expressions: Virtual-column-expressions.md
+      - Virtual keys: Virtual-Keys.md
+    - Data Editor preferences: Data-Editor-preferences.md
+    - Data format preferences: Managing-Data-Formats.md
   - SQL Editor:
     - SQL Editor: SQL-Editor.md
     - Visual query builder: Visual-Query-Builder.md
@@ -276,6 +279,7 @@ nav:
       - Importing CA certificates from your local Java into DBeaver: Importing-CA-certificates-from-your-local-Java-into-DBeaver.md
     - Troubleshooting:
       - Troubleshooting system issues: Troubleshooting-system-issues.md
+      - Troubleshooting task scheduler issues: Troubleshooting-task-scheduler-issues.md
       - Making a thread dump: Making-a-thread-dump.md
       - Posting issues: Posting-issues.md
     - Windows silent install: Windows-Silent-Install.md

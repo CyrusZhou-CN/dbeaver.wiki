@@ -53,7 +53,7 @@ completed.
 - [Teradata](Database-driver-Teradata)
 - TimescaleDB
 - [Trino](Database-driver-Trino)
-- Yellowbrick
+- [Yellowbrick](Database-driver-Yellowbrick)
 - YugabyteDB
 
 ## Settings
