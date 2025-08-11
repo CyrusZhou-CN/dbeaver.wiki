@@ -26,6 +26,7 @@
   - [Sorting](#sorting)
     - [Adding and removing sorting conditions](#adding-and-removing-sorting-conditions)
   - [Miscellaneous](#miscellaneous)
+  - [Disable Visual Query Builder](#disable-visual-query-builder)
 <!-- END doctoc -->
 
 ## Overview
@@ -265,3 +266,14 @@ You can configure additional settings in the **Miscellaneous** tab.
 | **Autosave on SQL-editor switch**               | Enable autosave when switching between SQL editors by selecting this check-box.                                      |
 
 ![](images/visual_query_builder/vqb-miscellaneous.png)
+
+### Disable Visual Query Builder
+
+You can disable the **Visual Query Builder**. When disabled, the **Builder** tab in the SQL Editor is hidden.
+
+1. Go to **Window -> Preferences -> SQL Editor**
+2. In the **SQL Presentations** section, check the box **Disable Visual Query Builder**
+3. Click **Apply and Close**
+
+> **Tip**: You can also disable the Visual Query Builder
+> in [admin preferences](Admin-Manage-Preferences#sql-editor-settings).

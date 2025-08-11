@@ -188,6 +188,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  sql.proposals.insert.table.alias                      | string  | `PLAIN`           | `NONE`, `EXTENDED`                     | Inserts table aliases (in FROM clauses).                        
  SQLEditor.format.activeQuery                          | boolean | `true`          | `true`, `false`                        | Enables formatting of the query under cursor only.                                                                                    
  script.auto.folders                                   | boolean | `false`         | `true`, `false`                        | Creates script folder for each connection.                      
+ com.dbeaver.ee.vqb.disabled                           | boolean | `false`         | `true`, `false`                        | Disables the Visual Query Builder in the SQL Editor.             
 
 ### Data Editor settings
 

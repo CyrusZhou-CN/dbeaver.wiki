@@ -132,6 +132,8 @@ nav:
           - Parquet: Database-driver-Parquet.md
           - XLSX: Database-driver-XLSX.md
           - XML: Database-driver-XML.md
+      - Graph:
+          - Neo4j: Database-driver-Neo4j.md
   - Navigation:
     - Database navigator:
         - Database navigator: Database-Navigator.md

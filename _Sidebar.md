@@ -110,7 +110,7 @@
     - [GCP Credentials](GCP-Credentials) ![](images/commercial.png)
     - [GCP SSO](GCP-SSO) ![](images/commercial.png)
 - [Local Client Configuration](Local-Client-Configuration)
-- [Connection Types](Connection-Types)
+- [Connection types](Connection-Types)
 - [Configure Connection Initialization Settings](Configure-Connection-Initialization-Settings)
 - [Tableau integration](Tableau-integration-in-DBeaver) ![](images/commercial.png)
 - Transactions

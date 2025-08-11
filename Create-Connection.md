@@ -80,7 +80,7 @@ see [Disable multiple connections opening for MFA authentication](Separate-Conne
     the [Java IPv6 Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/net/ipv6_guide/).
 
 > **Important**: DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
-purchase a separate Java license to use DBeaver.
+> purchase a separate Java license to use DBeaver.
 
 ### Connection management
 
@@ -145,13 +145,13 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 
 ![](images/ug/Connection-details.png)
 
-| Setting               | Description                                                                                                                                                                       |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connection Name**   | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties. |
-| **Connection Type**   | Choose the type of connection, such as production, development, or test.                                                                                                          |
-| **Descriptions**      | Add descriptions for your connection for better understanding.                                                                                                                    |
-| **Navigator View**    | Customize the navigator view settings.                                                                                                                                            |
-| **Connection Folder** | Organize your connections by placing them in specific folders.                                                                                                                    |
+| Setting               | Description                                                                                                                                                                                                                                   |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connection name**   | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties.                                                             |
+| **Connection type**   | Use [connection types](Connection-Types) to reflect environments like **Development**, **Test**, or **Production**. **Development** is the default type for new connections. You can also create your own with custom behavior and colors. |
+| **Descriptions**      | Add descriptions for your connection for better understanding.                                                                                                                                                                                |
+| **Navigator view**    | Customize the [navigator view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                      |
+| **Connection folder** | [Organize](Database-Navigator#group-database-objects-in-folders) your connections by placing them in specific folders.                                                                                                                     |
 
 > **Tip**: Read more about variables in our [article](Pre-configured-Variables)
 

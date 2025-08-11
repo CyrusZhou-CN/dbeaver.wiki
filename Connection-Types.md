@@ -2,88 +2,122 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Change Connection Type](#change-connection-type)
-- [Create Connection Type](#create-connection-type)
-- [Edit Connection Type](#edit-connection-type)
-- [Delete Connection Type](#delete-connection-type)
+- [Manage connection types](#manage-connection-types)
+  - [Change connection type](#change-connection-type)
+  - [Create connection type](#create-connection-type)
+  - [Edit connection type](#edit-connection-type)
+  - [Delete connection type](#delete-connection-type)
+  - [Default connection types](#default-connection-types)
+    - [Comparison of default types](#comparison-of-default-types)
 <!-- END doctoc -->
 
 
-Connection types define how DBeaver behaves regarding:
+Connection types control how DBeaver behaves when working with a database. They help define environment-specific behavior, such as:
 
-* Default transactions commit mode - with or without automatic commit of changes to the database.
+- transaction commit mode
+- SQL execution confirmation
+- automatic cleanup of idle transactions and connections
+- background color for easy environment recognition
 
-> **Note**: You can override the default commit behavior during your work with connections by changing the commit mode, see [Auto and Manual Commit Modes](Auto-and-Manual-Commit-Modes).
-
-* SQL statements execution (with or without user confirmation): If set to the required user confirmation for SQL execution, DBeaver shows a confirmation message every time you attempt to execute a ‘transaction’ type of query (INSERT/DELETE/UPDATE, etc.):
-
-  ![](images/ug/Confirm-query-execution-dialog.png)
-
-For your convenience, DBeaver supports color-coding of connection types so that you know at once which behavior to expect when you use a certain connection. The screenshot below visualizes how the color coordinated database connections are used in [Database Navigator](Database-Navigator) as well as editors related to these connections:
+You can assign a connection type when creating or editing a connection. You can also define your own types with custom
+settings and colors. Connection type colors appear in the [Database Navigator](Database-Navigator), all related
+editors and tabs:
 
 ![](images/ug/Colored_connections.png)
 
-To manage connection types for a database connection, in the Database Navigator or Projects view, click the connection to set the focus on it and then press <kbd>F4</kbd> to open the connection properties window. Then, in the properties window, in the navigation pane on the left, click **General** to see the general settings. You can see **Connection Type** field among the settings:
+### Manage connection types
 
-![](images/ug/Connection-Properties-General.png)
+New connections use the **Development** type by default. You can switch to another default type, or create your own with
+custom settings.
 
-There are three default connection types – **Development**, **Test**, and **Production**. You can change the connection type for your database connection as well as you can create a new connection type, edit or delete an existing one.
+> Learn more about [default connection types](#default-connection-types).
 
-### Change Connection Type
-By default, the **Development** connection is preset for all database connections. You can change the connection type to one of the default connection types or to a custom type, if there are any.
+#### Change connection type
 
-To change the connection type:
+1. In the [Database Navigator](Database-Navigator) or **Projects** view, select a connection
+2. Open the connection properties by pressing <kbd>F4</kbd> or by right-clicking the connection and selecting **Edit
+   connection** from the context menu
+3. In the left pane, choose **General**
+4. You'll find the **Connection type** field among the settings:
 
-1. In the connection properties window, on the **General** page, click the **Connection type** field and then click the connection type in the dropdown list:
+    ![](images/ug/Connection-Properties-General.png)
 
-    ![](images/ug/Choose-connection-type.png)  
- 
-2. To test the connection, click **Test Connection**. To confirm the change, click **OK**.
+5. To confirm the change, click **OK**.
 
-### Create Connection Type
+#### Create connection type
 
-To create a connection type:
+1. Navigate to **Window -> Preferences -> Connections -> Connections types**
 
-1. In the connection properties window (<kbd>F4</kbd>  on a connection), on the **General** page, click **Edit** next to the **Connection type** field. The Properties for connection types window opens.
+    ![](images/ug/Properties-for-connection-types_window.png)
 
-    ![](images/ug/Properties-for-connection-types_window.png)  
+2. Click the **New** button (![](images/ug/New-connection-type.png)) to add a connection type
 
-   The window displays existing connection types and their settings.
+3. Configure the settings for the new type:
 
-2. Click the new connection type button. A new connection type appears in the list.
+    | Setting                         | Description                                                                                                                    |
+    |---------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+    | **Identifier**                  | Unique ID for the type (used internally)                                                                                       |
+    | **Name**                        | Display name shown in the UI                                                                                                   |
+    | **Description**                 | Short explanation of what this connection type is for                                                                          |
+    | **Color**                       | Visual indicator used to highlight connections of this type                                                                    |
+    | **Confirm SQL execution**       | Show a confirmation dialog before running `INSERT`, `UPDATE`, or `DELETE` queries                                              |
+    | **Confirm data changes**        | Ask for confirmation before saving changes to the database                                                                     |
+    | **Auto-commit by default**      | Enable autocommit mode as the default behavior. [Learn more](Auto-and-Manual-Commit-Modes#auto-commit-mode)                 |
+    | **Smart commit mode**           | Start transactions automatically for data-changing statements. [Learn more](Auto-and-Manual-Commit-Modes#smart-commit-mode) |
+    | **Return to auto-commit**       | Re-enable autocommit after commit or rollback (only with smart commit)                                                         |
+    | **End idle transactions (sec)** | Roll back and close transactions after being idle for the specified time                                                       |
+    | **Close idle connection (sec)** | Disconnect after inactivity. Set to `0` to disable automatic disconnection                                                     |
 
-    ![](images/ug/New-connection-type.png)  
+     > **Tip**: For embedded databases, **Close idle connection** is always ignored - they stay connected indefinitely.
 
-3. Now you can specify the settings for the new connection type:
+4. Click **Apply** to save your changes, or **Apply and Close** to save and exit. Use **Restore Defaults** to undo all edits.
 
-    | Setting                                                | Description                                                                                                                                                                                     | 
-    |--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Confirm SQL execution**                              | Displays a confirmation dialog for any non-SELECT SQL operations.                                                                                                                               |
-    | **Confirm data changes**                               | Displays a confirmation dialog before persisting changes in the database.                                                                                                                       |
-    | **Auto-commit by default**                             | Sets SQL operations to commit automatically, making it the default transactional mode.                                                                                                          |
-    | **Smart commit mode**                                  | Initiates a transaction before any data modifying queries (e.g., `INSERT`, `UPDATE`), allowing configuration of additional keywords for transaction activation.                                 |
-    | **Return to auto-commit on transaction end**           | Switches back to auto-commit mode after the transaction is completed (explicit commit or rollback), only active with **Smart commit mode**.                                                     | 
-    | **Automatically end long idle transactions (seconds)** | Closes transactions after a specified idle period with no user activity, performing a rollback before transaction ends.                                                                         |
-    | **Close idle connection after (seconds)**              | Closes connections with no activity after a specified number of seconds. A value of zero and unchecking this option allows the connections with the current type to remain active indefinitely. |
+#### Edit connection type
 
-    > **Tip**: For embedded databases, the setting **Close idle connection after (seconds)** is always ignored. This
-    means they will never automatically disconnect, regardless of the configured value.
-   
-4. Click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window. To discard all changes and return to the previous state, click **Restore Defaults**.
+1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
+2. On the **General** page, click **Edit** next to the **Connection type** field
+3. Select a connection type and update its settings as described in [Create connection type](#create-connection-type)
+4. Click **Apply** or **Apply and Close** to save changes. Use **Restore Defaults** to reset the type.
 
-### Edit Connection Type
+> **Note**: The [default connection types](#default-connection-types) can't be edited.
 
-To edit a connection type:
+#### Delete connection type
 
-1. In the connection properties window (<kbd>F4</kbd>  on a connection), on the **General** page, click **Edit** next to the **Connection type** field.
-2. Specify the settings for the new connection type the same way as when you create a connection type, see 'Create Connection Types' section above.
-3. When you finish editing the connection types, click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window. To discard all changes and return to the previous state, click **Restore Defaults**.
+1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
+2. On the **General** page, click **Edit** next to the **Connection type** field
+3. Select the connection type you want to remove, then click the **Delete** button (![](images/ug/Delete-connection-type-button.png))
+4. In the confirmation dialog, click **Yes** to delete or **No** to cancel
+5. Click **Apply** or **Apply and Close** to save your changes.
 
-### Delete Connection Type
+#### Default connection types
 
-To delete a connection type:
+DBeaver includes three built-in connection types:
 
-1. In the connection properties window (<kbd>F4</kbd> on a connection), on the **General** page, click **Edit** next to the **Connection type** field. The Properties for connection types window opens.
-2. In the Properties window, in the list of connection types, click the connection type to set the focus on it and then click the delete button under the list: ![](images/ug/Delete-connection-type-button.png)
-3. Click **Yes** in the confirmation dialog box to confirm the deletion. Otherwise, click **No**.
-4. Click **Apply** to apply the changes and keep the window open or click **Apply and Close** to apply the changes and close the window.
+- **Development** – for local use
+- **Test** – for staging environments
+- **Production** – for live databases
+
+You can change the type assigned to a connection or [create](#create-connection-type) new types,
+and [edit](#edit-connection-type) or [delete](#delete-connection-type) existing ones.
+
+> **Tip**: Use connection types to clearly separate environments and avoid mistakes in production.
+
+##### Comparison of default types
+
+| Setting                      | **Development**           | **Test**                 | **Production**           |
+|------------------------------|---------------------------|--------------------------|--------------------------|
+| **Autocommit**               | On                        | On                       | Off                      |
+| **Confirm SQL execution**    | Off                       | Off                      | On                       |
+| **Confirm data change**      | Off                       | On                       | On                       |
+| **Smart commit mode**        | Off                       | Off                      | Off                      |
+| **Return to auto-commit**    | On                        | On                       | Off                      |
+| **Auto-close transactions**  | On                        | On                       | On                       |
+| **Idle transaction timeout** | 1800 seconds (30 minutes) | 900 seconds (15 minutes) | 600 seconds (10 minutes) |
+| **Auto-close connections**   | On                        | On                       | On                       |
+| **Idle connection timeout**  | 14400 seconds (4 hours)   | 7200 seconds (2 hours)   | 3600 seconds (1 hour)    |
+| **Background color**         | White                     | Olive green              | Brick red                |
+
+> If **Confirm SQL execution** is enabled for a connection type, DBeaver will ask for confirmation before running
+> transactional queries like `INSERT`, `UPDATE`, or `DELETE`.
+> 
+> ![](images/ug/Confirm-query-execution-dialog.png)
