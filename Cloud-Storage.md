@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to manage files in your cloud environment using Cloud Storage. Upload, download, and organize cloud files." keywords="cloud storage, cloud" headline="DBeaver Documentation | Cloud Storage" -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
 

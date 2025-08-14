@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to create, modify, or delete a database indexes in DBeaver." keywords="database indexes" headline="DBeaver Documentation | Creating Database Indexes" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

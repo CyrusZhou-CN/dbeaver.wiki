@@ -1,18 +1,18 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to set up an Apache Hive connection with DBeaver. Easily connect using the Apache Hive database driver." keywords="apache hive" headline="DBeaver Documentation | Apache Hive" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-  - [Hive specialty](#hive-specialty)
+  - [Apache Hive specialty](#apache-hive-specialty)
 - [Setting up](#setting-up)
-- [Hive connection settings](#hive-connection-settings)
+- [Apache Hive connection settings](#apache-hive-connection-settings)
   - [Connection details](#connection-details)
-- [Hive driver properties](#hive-driver-properties)
+- [Apache Hive driver properties](#apache-hive-driver-properties)
 - [Secure Connection Configurations](#secure-connection-configurations)
 - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
-- [Powering Hive with DBeaver](#powering-hive-with-dbeaver)
-  - [Hive database objects](#hive-database-objects)
-- [Hive features](#hive-features)
+- [Powering Apache Hive with DBeaver](#powering-apache-hive-with-dbeaver)
+  - [Apache Hive database objects](#apache-hive-database-objects)
+- [Apache Hive features](#apache-hive-features)
 <!-- END doctoc -->
 
 
@@ -32,7 +32,7 @@ configuration. You must select the appropriate driver in the **Connect to a data
 
 > **Tip**: Systems like Impala use Hive-compatible drivers, so the standard Hive JDBC driver works in this case.
 
-#### Hive specialty
+#### Apache Hive specialty
 
 Apache Hive is a data warehouse system built on top of Hadoop for querying and analyzing large datasets using a SQL-like
 language called HiveQL. It's optimized for batch processing and is commonly used for data summarization, ad-hoc queries,
@@ -48,7 +48,7 @@ integrates with other big data tools in the Hadoop ecosystem.
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH and proxies for Hive.
 
-### Hive connection settings
+### Apache Hive connection settings
 
 The page of the connection settings requires you to fill in specific fields to establish the initial connection.
 
@@ -64,7 +64,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Driver Settings**       | If there are any [specific driver settings](#hive-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Driver Settings**       | If there are any [specific driver settings](#apache-hive-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
 #### Connection details
 
@@ -80,7 +80,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Hive driver properties
+### Apache Hive driver properties
 
 The settings for Hive **Driver properties** enable you to adjust the performance of the Hive driver.
 These adjustments can influence the efficiency, compatibility, and features of your Hive database.
@@ -108,12 +108,12 @@ articles. For a comprehensive understanding, please refer to these articles:
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup
 instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Hive with DBeaver
+### Powering Apache Hive with DBeaver
 
 DBeaver provides a host of features designed for Hive databases. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Hive database objects
+#### Apache Hive database objects
 
 DBeaver lets you view and manipulate a wide range of Hive database objects. DBeaver has extensive
 support for various Hive metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -126,7 +126,7 @@ support for various Hive metadata types, allowing you to interact with a wide va
 > Hive doesn’t support referential integrity, so you won’t see primary keys or foreign keys.  
 > Diagrams also aren’t relevant.
 
-### Hive features
+### Apache Hive features
 
 DBeaver is not limited to typical SQL tasks. It also includes features specific to Hive.  
 
