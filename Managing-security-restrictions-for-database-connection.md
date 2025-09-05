@@ -21,6 +21,9 @@ Within the **Security** section of the connection configuration, the following o
 1. **Read-only connection**: This setting, when enabled, restricts the connection to read-only operations, ensuring no
    data can be modified or deleted.
 
+    > **Tip**: Alternatively, you can use the [toolbar](Application-Window-Overview#toolbar) icon
+    `Make [database name] read-only` (![](images/make-database-read-only-icon.png)) to quickly toggle this mode.
+
 2. By clicking on the **Edit permissions**, you can access additional security settings:
 
 | Setting option              | Description                                                                      |

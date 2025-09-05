@@ -24,7 +24,7 @@ To interact with databases using the **AI Smart completion**:
 
     ![](images/ai/ai_smart_assistance_2.png)
 
-### Define the scope
+## Define the scope
 
 To enhance the precision of AI-assisted SQL queries, especially in extensive database schemas, setting the scope is key.
 This action narrows down the AI's focus, ensuring it generates more relevant queries.
@@ -39,6 +39,6 @@ This action narrows down the AI's focus, ensuring it generates more relevant que
     - **Connection**: Sets the AI to consider all schemas within the current database connection.
     - **Custom**: Allows you to define a more specific scope, such as a particular table or schema.
 
-### History
+## History
 
 The **History** field allows you to review previous requests.

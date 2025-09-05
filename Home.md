@@ -214,6 +214,7 @@ Focused on usability, DBeaver offers:
       * [Overview](AI-Smart-Assistance)
       * [AI smart-completion](AI-smart-completion)
       * [AI chat](AI-chat) ![](images/commercial.png)
+      * [AI speech recognition](AI-speech-recognition) ![](images/commercial.png)
       * [AI commands](AI-command)
       * [Query suggestion](AI-query-suggestion) ![](images/commercial.png)
       * [Explain query using AI](AI-query-explanation) ![](images/commercial.png)

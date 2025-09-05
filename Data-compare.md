@@ -111,7 +111,7 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 <!-- PRO versions: [UE, TE] start -->
 > **Tip**: You can export file to a remote file system via [Cloud Storage](Cloud-Storage) using the
 > **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png).
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 
 #### Execution log
 

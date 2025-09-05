@@ -3,15 +3,13 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Show the suggestion](#show-the-suggestion)
+- [Using AI query suggestion](#using-ai-query-suggestion)
 <!-- END doctoc -->
 
 AI query suggestion helps you finish entire SQL statements based on what you’ve started typing. It works inside
 the [SQL Editor](SQL-Editor) and shows suggestions as ghost text.
 
-### Show the suggestion
-
-To use the **AI query suggestion**:
+## Using AI query suggestion
 
 1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
 2. Enable AI query suggestion in the [SQL Competition](AI-Assistance-settings#sql-completion) preferences.

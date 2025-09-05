@@ -14,7 +14,7 @@ To hide the **AI smart completion** and **AI Chat**, and disable AI commands in 
 1. Navigate to **Window -> Preferences -> General -> AI**.
 2. Deselect **Enable AI integration**.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 ### Permanent disable
 
 To turn off AI assistant permanently:
@@ -26,4 +26,4 @@ To turn off AI assistant permanently:
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
 Once this feature is permanently disabled, it cannot be re-enabled via **Preferences**.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->

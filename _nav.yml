@@ -25,7 +25,7 @@ nav:
           - Master password: Managing-Master-Password.md
           - Automation (console) security: Automation-Security.md
           - Integrated security: Integrated-Security.md
-      - Secret providers: Secret-Providers.md
+      - Secret Management: Secret-Providers.md
   - Configure connection:
       - Connection settings:
           - Create connection: Create-Connection.md
@@ -45,8 +45,9 @@ nav:
             - SSH configuration: SSH-Configuration.md
             - SSL:
                 - SSL configuration: SSL-Configuration.md
-                - Manage truststore certificates: Managing-Truststore-Settings.md
-                - Import custom certificates: Import-SSL-Certificates.md
+                - Truststore management:
+                    - Manage certificates: Managing-Truststore-Settings.md
+                    - Import custom certificates: Import-SSL-Certificates.md
                 - Oracle SSL configuration: SSL-Configuration-Oracle.md
             - Proxy:
                 - Proxy configuration: Proxy-configuration.md
@@ -168,7 +169,7 @@ nav:
     - Working with XML and JSON: Working-with-XML-and-JSON.md
     - Spatial geographic information system (GIS) data: Working-with-Spatial-GIS-data.md
     - Virtual entities:
-      - Virtual column expressions: Virtual-column-expressions.md
+      - Virtual columns: Virtual-column-expressions.md
       - Virtual keys: Virtual-Keys.md
     - Data Editor preferences: Data-Editor-preferences.md
     - Data format preferences: Managing-Data-Formats.md
@@ -220,10 +221,11 @@ nav:
   - AI:
     - AI assistance: AI-Smart-Assistance.md
     - AI chat: AI-chat.md
+    - AI speech recognition: AI-speech-recognition.md
     - AI command: AI-command.md
     - Query suggestion: AI-query-suggestion.md
-    - Explain query using AI: AI-query-explanation.md
-    - Smart metadata description: AI-smart-metadata-description.md
+    - Explain query with AI: AI-query-explanation.md
+    - Describe object with AI: AI-smart-metadata-description.md
     - Explain SQL errors: AI-error-explanation.md
     - AI assistance settings: AI-Assistance-settings.md
     - Disable AI assistance: Disable-AI-assistance.md

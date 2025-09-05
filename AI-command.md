@@ -1,5 +1,15 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Using AI command](#using-ai-command)
+<!-- END doctoc -->
+
+
+The AI command lets you run natural language requests directly in the SQL Editor. Just type `@ai` with your question,
+and DBeaver will generate and execute the SQL for you.
+
+## Using AI command
 
 To use the **AI command**:
 
@@ -9,4 +19,9 @@ To use the **AI command**:
 
     > **Example**: `@ai show all customers with invoices in the last month`  
 
-4. Execute the AI command. The results will appear in the [**Result**](SQL-Editor#results-panel) panel.  
+4. Execute the AI command. The results will appear in the [**Result**](SQL-Editor#results-panel) panel.
+
+> **Warning**: Depending on your [AI query execution settings](AI-Assistance-settings#ai-query-execution), the query
+> may run without being shown first. In this case, changes to the database (including deletes) can execute before you see
+> the command. The query appears in the Server output only after execution. If you want to preview queries,
+> use [chat](AI-chat). The AI command is for those who prefer not to see them.

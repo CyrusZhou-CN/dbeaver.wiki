@@ -111,7 +111,7 @@ You can customize the Greenplum driver in DBeaver via the **Edit Driver** page, 
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Greenplum database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Greenplum database connections via ODBC/JDBC drivers. This
@@ -120,7 +120,7 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### Secure Connection Configurations
 

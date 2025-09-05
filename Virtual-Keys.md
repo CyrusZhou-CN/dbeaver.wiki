@@ -35,14 +35,15 @@ You can access the settings for configuring virtual keys through two different m
 1. **[Properties Editor](Properties-Editor)**: 
       1. Navigate to the **Properties Editor**.
       2. Select the **Virtual** tab from the **Tabbed editors**.
+      3. In the **Virtual Foreign/Unique Keys** section, click **Add**
+      4. Configure the options
    
          ![](images/ug/virtual-entities/virtual-entities-in-properties-editor.png)
 
 2. **[Data Editor](Data-Editor)**:
-      1. Right-click in the **Data Editor**.
-         - Select **Logical structure** to view different options for virtual entities.
-         - You can either choose a specific option from the list or click on **Edit** to open the configuration window
-           where you can manage virtual entities.
+      1. Right-click inside the **Data Editor**.
+      2. Select **Logical structure -> Define virtual unique key/Add virtual foreign key**
+      3. Configure the options
 
       ![](images/ug/virtual-entities/virtual-entities-in-data-editor.png)
 

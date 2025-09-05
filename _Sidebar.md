@@ -47,7 +47,7 @@
   - [Toolbar Customization](Toolbar-Customization)
   - [SQL Templates](SQL-Templates)
   - [SQL Assist and Auto-Complete](SQL-Assist-and-Auto-Complete)
-  - [AI Smart Assistance (ChatGPT)](AI-Smart-Assistance)
+  - [AI Assistance](AI-Smart-Assistance)
   - [SQL Formatting](SQL-Formatting)
   - [SQL Execution](SQL-Execution)
   - [SQL Terminal](SQL-Terminal)

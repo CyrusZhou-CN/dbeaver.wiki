@@ -317,7 +317,7 @@ To add a web chart to a dashboard, follow these steps:
 > also use DBeaver's pre-configured variables in the URL. For more information on existing variables,
 > see the [Pre-configured variables](Pre-configured-Variables) article.
 
-<!-- PRO versions: [EE, UE, TE] start -->
+<!-- PRO versions: [EE, UE] start -->
 
 #### Tableau charts
 
@@ -337,4 +337,4 @@ To access and use Tableau charts, follow these steps:
 
   ![](images/ug/dashboards/tableau-charts.png)
 
-<!-- PRO versions: [EE, UE, TE] end -->
+<!-- PRO versions: [EE, UE] end -->

@@ -2,10 +2,14 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using Explain Query using AI](#using-explain-query-using-ai)
 <!-- END doctoc -->
 
 You can use **Explain Query using AI** to quickly understand what your SQL query does. The LLM translates your SQL into
 plain language, helps you catch mistakes, and makes it easier to understand complex logic.
+
+## Using Explain Query using AI
 
 To use it:
 
@@ -16,5 +20,5 @@ To use it:
 
     ![](images/ai/explain-query-using-ai.png)
 
-    > This opens the [AI Chat](AI-chat) with an explanation of the selected query. You can continue the conversation,
-    > ask follow-up questions, and iterate on the query with help from the LLM.
+5. In the [AI chat](AI-chat) window that opens you will see an explanation of the selected query. You can continue
+   the conversation, ask follow-up questions, and iterate on the query with help from the LLM.

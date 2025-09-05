@@ -2,16 +2,18 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI error explanation](#using-ai-error-explanation)
 <!-- END doctoc -->
 
 AI error explanation helps you understand and fix SQL errors using AI.
 
-To get help with a SQL error:
+## Using AI error explanation
 
 1. After running a query, if an error occurs, the **Explain and Fix** button appears below the error message in the
    Results panel.
 
-    > **Note**: AI features must be activated first. [Learn how to enable them](AI-Smart-Assistance#ai-assistant-setup).
+    > **Note**: AI assistant must be activated first. [Learn how to enable it](AI-Smart-Assistance#ai-assistant-setup).
 
     ![](images/ai/ai-explain-and-fix.png)
 

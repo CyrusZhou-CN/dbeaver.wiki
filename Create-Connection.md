@@ -135,11 +135,11 @@ connection. Here's what you can configure:
 | **Kubernetes** ![](images/commercial.png) | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster. |
 | **AWS SSM** ![](images/commercial.png)    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 #### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 #### Connection Details
 

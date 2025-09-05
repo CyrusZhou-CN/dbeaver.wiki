@@ -59,4 +59,4 @@ This feature allows you to browse and manage your Azure resources directly from 
 instances, along with other Azure resources, in a structured tree view.
 
 ![](images/database/cosmosdb/cosmosdb-cloud-explorer.png)
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->

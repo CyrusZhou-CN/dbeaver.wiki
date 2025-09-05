@@ -51,7 +51,7 @@ driver must be selected:
 
 <!-- PRO versions: [UE, TE] start -->
 > **Tip**: DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 
 #### Redshift specialty
 
@@ -143,7 +143,7 @@ You can customize the Redshift driver in DBeaver via the **Edit Driver** page, a
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Redshift database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Redshift database connections via ODBC/JDBC drivers. This
@@ -152,7 +152,7 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### Secure Connection Configurations
 

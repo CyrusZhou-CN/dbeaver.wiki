@@ -37,7 +37,7 @@ You can open and work with files stored in your [Cloud Storage](Cloud-Storage) d
 create a temporary connection. Files opened during a session appear in the **File databases** folder in [Database
 Navigator](Database-Navigator). These temporary connections are removed when you close DBeaver.
 
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 
 ### Multi Source driver connection settings
 

@@ -74,7 +74,7 @@ This subsection outlines the settings to establish a connection to encrypted SQL
 | **Password**          | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                         |
 | **Cipher parameters** | These parameters are read-only and change according to the chosen Cipher. You can customize them only if you select **Custom** in the Cipher field.                                                                                                                                                                                        |
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 
 #### SQLite extensions
 
@@ -95,7 +95,7 @@ To import an SQLite extension, do the following:
 > **Note**: Make sure the extension you are importing matches your operating system and CPU architecture to ensure
 > compatibility.
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 ##### Extensions in Community Edition
 
 To enable and load SQLite extensions in the Community Edition, follow these steps:
@@ -159,7 +159,7 @@ You can customize the SQLite driver in DBeaver via the **Edit Driver** page, acc
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 SQLite database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 
 ### ODBC and JDBC Driver Configuration
 
@@ -171,7 +171,7 @@ This process is similar across most databases that support ODBC/JDBC drivers. Fo
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### Secure Connection Configurations
 

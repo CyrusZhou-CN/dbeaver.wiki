@@ -83,7 +83,7 @@ You can customize the ClickHouse driver in DBeaver via the **Edit Driver** page,
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 ClickHouse database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 #### ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing ClickHouse database connections via ODBC/JDBC drivers. This
@@ -93,7 +93,7 @@ specific DBeaver drivers are not available.
 This process is similar across most databases that support ODBC/JDBC drivers. For a comprehensive, step-by-step guide on
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 #### Secure connection configurations
 

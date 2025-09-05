@@ -170,4 +170,4 @@ Depending on the authentication method selected, DBeaver also compares:
 - This tab allows you to set up SSH tunnels specifically for cloud connections.
 - The configuration here is similar to the standard SSH setup, but it's integrated within your cloud service provider's
   settings.
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->

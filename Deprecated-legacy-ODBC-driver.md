@@ -21,13 +21,13 @@ The Legacy ODBC driver was removed in DBeaver Community Edition **23.1**.
 ### How to connect via ODBC
 
 If you want to connect to the databases via ODBC, you have the following options:
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 #### Use ODBC driver in PRO versions
 
 The new ODBC JDBC driver developed by the DBeaver team supports most new database drivers, works on Linux and macOS, and will be supported by the DBeaver team.
 
 [Learn more about the PRO ODBC driver](ODBC-JDBC-Driver)
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 #### Download Legacy ODBC from GitHub
 
 This driver is deprecated and not recommended for use because of many issues. It is based on Java 7, which prevents us from improving it. The DBeaver team does not support this driver and is not responsible for its work, but you can use it at your own risk.

@@ -43,14 +43,15 @@ DBeaver allows you to export query results or tables. This guide explains the ex
 
     ![](images/dt/dt-options-extract.png)
 
-    | Setting name               | Description                                                                                                                                |
-    |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
-    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
-    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
-    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
-    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
-    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
+    | Setting name               | Description                                                                                                                                                                   |
+    |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                                                   |
+    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                                                                 |
+    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                                                      |
+    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process.                                    |
+    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                                                                 |
+    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                                                           |
+    | **Log SELECT queries**     | Records all `SELECT` queries in the [Query Manager](Query-Manager) (disabled by default). This may slow data transfer and increase the size of the Query Manager database. |
 
     > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
     the number of threads to match the number of cores in your computer for optimal performance.

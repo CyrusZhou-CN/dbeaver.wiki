@@ -68,7 +68,7 @@ Depending on the selected format, importing allows you to:
 - Use advanced options like multi-sheet imports or specifying a timezone.
 - Save import configurations as tasks for repeated use.
 
-<!-- PRO versions: [CE, EE, UE, TE] start -->
+<!-- PRO versions: [CE, EE, UE] start -->
 ### Transfer data between database tables
 
 DBeaver provides data migration capabilities, allowing you to both export and import data between database
@@ -76,4 +76,4 @@ tables. You can transfer data from one table to another within the same database
 more detailed instructions, see [Data Migration](Data-migration).
 
 ![](images/dt/dt_migration/data-transfer-export-target.png)
-<!-- PRO versions: [CE, EE, UE, TE] end -->
+<!-- PRO versions: [CE, EE, UE] end -->

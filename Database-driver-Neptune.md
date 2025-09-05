@@ -29,7 +29,7 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a>
 > editions of DBeaver can connect to their AWS Neptune databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 #### Neptune specialty
 
 AWS Neptune, as a graph database service, is specialized for use cases involving highly connected data, such as social

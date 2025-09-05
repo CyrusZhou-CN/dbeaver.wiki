@@ -68,7 +68,7 @@ Sample URL (Oracle Cloud):
 
 The Oracle driver gets user information from the current OS user.  
 You do not need to explicitly specify any credentials.
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 ### Oracle Wallet
 
 A more secure way to connect is to use the Oracle Wallet. Wallet is a directory with security keys and some other
@@ -100,7 +100,7 @@ Kerberos is the most complicated authentication in Oracle.
  KDC server    | KDC server address                    | krb5.your-domain.com 
  Password      | Kerberos user password                |
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ## Oracle Cloud connections
 

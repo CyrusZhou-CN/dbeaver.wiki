@@ -29,7 +29,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 <!-- PRO versions: [UE, TE] start -->
 > **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Spanner
 > databases using the [Cloud Explorer](Cloud-Explorer).
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 
 #### Google Spanner specialty
 

@@ -34,7 +34,7 @@ You can open and work with CSV files stored in your [Cloud Storage](Cloud-Storag
 create a temporary connection. Files opened during a session appear in the **File databases** folder in [Database
 Navigator](Database-Navigator). These temporary connections are removed when you close DBeaver.
 
-<!-- PRO versions: [UE, TE] end -->
+<!-- PRO versions: [UE] end -->
 
 #### Legacy CSV driver
 

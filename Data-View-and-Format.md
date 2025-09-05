@@ -94,14 +94,14 @@ To toggle hints:
 | **Keys information** | Displays information about imported and exported keys in column headers.                                                                                |
 | **Column status**    | Highlights read-only columns in column headers. For more details on table status indicators, see [Data Editor](Data-Editor#table-status-indicators). |  
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 For foreign key hints, you can customize what is displayed. Right-click a cell with primary key, go to **Hints ->
 Dictionary title for {column name} referenced row ...**, where you can:
 
 - Select specific columns to show in the hint.
 - Set a custom expression for descriptions.
 - Define a delimiter to separate values.
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 > **Note**: Hints perform additional queries to display detailed information. For databases where minimizing
 > resource usage is important, you can disable metadata reading. For more details,

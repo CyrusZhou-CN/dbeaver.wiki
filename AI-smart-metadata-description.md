@@ -11,7 +11,7 @@ It uses AI to generate a short, human-readable description based on object metad
 
 ![](images/ai/ai-describe-db-object.png)
 
-### Describe an object
+## Describe an object
 
 To use the Metadata description:
 
@@ -19,13 +19,13 @@ To use the Metadata description:
 2. Open the [Database Navigator](Database-Navigator) or [Properties Editor](Properties-Editor).
 3. Right-click a supported object:
 
-      - Schemas  
-      - Tables  
-      - Views  
-      - Indexes  
-      - Triggers  
+      - Schemas
+      - Tables
+      - Views
+      - Indexes
+      - Triggers
       - Procedures
 
 4. Select **Describe database object** from the context menu.
-
-5. The AI generates A pop-up with a short description.
+5. In the [AI chat](AI-chat) window that opens you will see a short description. You can continue
+   the conversation, ask follow-up questions, and iterate on the query with help from the LLM.

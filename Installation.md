@@ -11,7 +11,7 @@
 <!-- END doctoc -->
 
 
-### Overview
+## Overview
 
 
 The installation process depends on the distribution type and your operating system.
@@ -35,7 +35,7 @@ For downloading the product, please visit the appropriate links below:
 > - With the **Install New Software** wizard - from the Eclipse main menu, select **Help -> Install New Software**,
     paste `https://dbeaver.com/update/ee/latest/` into the **Work with** field, and press **Enter**.
 
-### Windows and MacOS installer
+## Windows and MacOS installer
 
 The installer distribution is the recommended method for installing DBeaver on Windows and MacOS. It includes all
 necessary dependencies. Additionally, the installer automatically upgrades DBeaver to the new version if a previous
@@ -48,7 +48,7 @@ version is already installed. To install DBeaver, run the installer executable a
 > - DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to purchase a separate
     Java license to use DBeaver.
 
-### ZIP archive
+## ZIP archive
 
 To install DBeaver manually without using an installer:
 
@@ -62,14 +62,14 @@ To install DBeaver manually without using an installer:
 
 2. Run the **dbeaver** executable.
 
-### Debian Package
+## Debian Package
 
 To install DBeaver using a Debian package:
 
 1. Run `sudo dpkg -i dbeaver-<version>.deb`.  
 2. Execute `dbeaver &`.  
 
-### RPM Package
+## RPM Package
 
 To install DBeaver using an RPM package:
 
@@ -78,7 +78,7 @@ To install DBeaver using an RPM package:
 
 > **Note**: To upgrade DBeaver to a newer version, use the `-Uvh` parameter. For
 > instance: `sudo rpm -Uvh dbeaver-<version>.rpm`.
-### Automatic updates
+## Automatic updates
 
 This feature is available only on Windows and macOS.
 

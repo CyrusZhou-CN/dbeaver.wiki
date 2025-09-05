@@ -85,7 +85,7 @@ Here are three options for committing the changes:
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 ## Creating Partitions in Oracle
 
 Partitions in Oracle are useful for managing large tables by dividing them into smaller, more manageable pieces. For a detailed guide
@@ -169,7 +169,7 @@ After setting up the partitions, save the table to finalize the creation process
 
 ![](images/database/oracle/partitions/persist-changes-partition.png)
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ## Working with partitioned tables
 

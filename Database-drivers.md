@@ -31,12 +31,12 @@ DBeaver supports many types of databases, including SQL, NoSQL, and others, by u
 establish connections. If a specific database is not supported by default, you can manually add its JDBC driver through
 the Driver Manager.
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 
 > **Tip**: DBeaver also supports ODBC drivers for users who prefer this standard. For more information on integrating
 > ODBC drivers, see [ODBC driver](ODBC-JDBC-Driver).
 
-<!-- PRO versions: [LE, EE, UE, TE] end -->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### Obtaining a JDBC driver
 

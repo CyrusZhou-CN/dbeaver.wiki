@@ -2,67 +2,130 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Configure a proxy for drivers download](#configure-a-proxy-for-drivers-download)
-- [Configure network for license activation](#configure-network-for-license-activation)
-- [Configure a proxy for external databases access](#configure-a-proxy-for-external-databases-access)
-- [Configure proxy using system files](#configure-proxy-using-system-files)
+- [Configure a proxy](#configure-a-proxy)
+  - [Global proxy](#global-proxy)
+    - [Network access](#network-access)
+      - [Active provider](#active-provider)
+      - [Manual proxy configuration](#manual-proxy-configuration)
+    - [Drivers download](#drivers-download)
+  - [Connection proxy](#connection-proxy)
+      - [Automatic proxy configuration](#automatic-proxy-configuration)
+      - [SOCKS](#socks)
+  - [Configure proxy using system files](#configure-proxy-using-system-files)
 <!-- END doctoc -->
 
 
-Sometimes DBeaver needs to access external internet resources for tasks such as:
+If you’re behind a corporate firewall or use a restricted network, you may need to configure a proxy to:
 
-- 3rd party JDBC drivers download
-- Information about a new DBeaver version
-- Connect to remote databases outside of your corporate network
-- Subscription license activation (commercial version)
-- License information update (commercial version)
+- download 3rd party JDBC drivers
+- check for product updates
+- connect to external databases
+- activate or update a commercial license
 
+## Configure a proxy
 
-If you are behind some corporate firewall which restricts access to external internet resources then it may become a real problem.  
-Sometimes corporate firewalls allow access to external resources using a web browser but restricts this for all other applications.  
+DBeaver supports two types of proxy settings:
 
-### Configure a proxy for drivers download
+- **Global proxy** – applies to all network features in the application  
+- **Connection proxy** – used for database connections
 
-You need to ask your network administrator about proxy parameters.  
-Then go to **Window -> Preferences -> Connections -> Drivers**.
+### Global proxy
 
-![](images/ug/network/drivers-proxy.png)
+#### Network access
 
-You can enter a proxy host/port and (optionally) user/password here. It will be used for drivers download only.  
-Drivers are usually downloaded from maven.org web site. You may also ask your network admin to add `maven.org` to the list of allowed external domains.
+If your access to license services or other online features is restricted, configure a proxy in **Network
+Connections** preferences.
 
-### Configure network for license activation
+> **Tip**: If you cannot activate your subscription license then you first need to use a trial version to start DBeaver and configure a proxy.
 
-You need to configure a global proxy server.  
-If you cannot activate your subscription license then you first need to use a trial version to start DBeaver and configure a proxy.  
-
-Go to **Preferences -> Connections -> Network Connections**:
+Go to **Preferences -> Connections -> Network Connections**.
 
 ![](images/ug/network/global-proxy.png)
 
-Switch to Manual or Native proxy (native proxy settings will use an active web browser proxy configuration).
+##### Active provider
 
-> **Note**: in order to activate/update a license DBeaver only needs to access the website `dbeaver.com`. You
-> may ask your network administrator to add `dbeaver.com` to the white list.
+The **Active Provider** setting controls how proxy settings are applied:
 
-### Configure a proxy for external databases access
+| Option     | Description                                                                    | Default behavior                                                                                                                          |
+|------------|--------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| **Direct** | Connects directly to the internet without using a proxy.                       | Use your system’s normal internet connection.                                                                                             |
+| **Manual** | Lets you enter proxy details manually in the **Proxy entries** section.        | Select **Manual** and enter the [proxy settings](#manual-proxy-configuration).                                                            |
+| **Native** | Uses the proxy configuration from your operating system or active web browser. | Select **Native** to use OS or browser settings. [See how to set browser proxy settings](https://www.wikihow.com/Change-Proxy-Settings).  |
 
-You can configure proxy settings for an individual connection.  
+##### Manual proxy configuration
 
-1. Start [creating a new connection](Create-Connection).
-2. Click on the plus (![](images/plus-button.png)) button and select **Proxy**.
+If you choose **Manual**, you’ll need to fill in the proxy details in the **Proxy entries** table.
+
+| Setting          | Description                                                                               | Valid values / defaults                           |
+|------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------|
+| **Schema**       | The connection protocol type for the proxy.                                               | `HTTP` (80), `HTTPS` (443), `SOCKS` (1080)        |
+| **Host**         | The hostname or IP address of the proxy server.                                           | Any valid hostname or IP address                  |
+| **Port**         | The proxy server port number. If left blank, the default for the selected schema is used. | 1-65535; defaults: HTTP=80, HTTPS=443, SOCKS=1080 |
+| **Auth**         | Whether authentication is required for the proxy.                                         | `Yes`, `No`                                       |
+| **User**         | Username for proxy authentication (if `Auth` is set to `Yes`).                            | Any valid username string                         |
+| **Password**     | Password for proxy authentication (if `Auth` is set to `Yes`).                            | Any valid password string                         |
+| **Proxy bypass** | Hosts that should be accessed directly without using the proxy.                           | Any valid hostname or IP address                  |
+
+To activate or update a license, DBeaver only needs to access `dbeaver.com`. You can ask your network
+administrator to add `dbeaver.com` to the whitelist.
+
+> **Tip**: You can add multiple bypass entries for hosts that should be reached without using the proxy.
+
+#### Drivers download
+
+If driver downloads are blocked, configure a proxy in the **Drivers** preferences.
+
+Navigate to **Window -> Preferences -> Connections -> Drivers**.
+
+![](images/ug/network/drivers-proxy.png)
+
+| Setting        | Description                                                                         |
+|----------------|-------------------------------------------------------------------------------------|
+| **Proxy Host** | The hostname or IP address of the proxy server used for driver downloads.           |
+| **Proxy Port** | The port number of the proxy server (commonly `8080` for HTTP or `1080` for SOCKS). |
+| **User**       | The username for proxy authentication (if required).                                |
+| **Password**   | The password for proxy authentication (if required).                                |
+
+> **Note**: These settings apply only to driver downloads. Your main database connection settings must be configured
+> separately.
+
+Drivers are usually downloaded from the `maven.org` website. You may also ask your network administrator to add
+`maven.org` to the list of allowed external domains.
+
+### Connection proxy
+
+If your access to external databases is restricted, configure a proxy directly in the connection settings:
+
+1. Start [creating a new connection](Create-Connection)
+2. Click on the plus (![](images/plus-button.png)) button and select **Proxy**
 
     ![](images/ug/network/add-proxy.png)
 
-3. After selecting, an **SSH** tab will appear in the menu at the top.
+3. The **Proxy** tab will appear at the top. You can configure it manually or use automatic detection
 
     ![](images/ug/network/connection-proxy.png)
 
-2. **Set the Proxy Settings**: After selecting **Proxy**, a **Proxy** tab will appear in the menu at the top. You may set the proxy
-   settings manually or use the active OS/web browser settings from this tab.
+##### Automatic proxy configuration
 
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-> **Note**: Automatic proxy configuration is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
+| Setting                           | Description                                                                                   |
+|-----------------------------------|-----------------------------------------------------------------------------------------------|
+| **Use automatic proxy detection** | Tries to detect and apply proxy settings automatically, based on system or platform settings. |
+| **Use browser proxy settings**    | Uses the proxy settings from your default web browser, if supported.                          |
+| **Use OS settings**               | Uses the proxy settings from your operating system.                                           |
+| **Use environment variables**     | Reads proxy configuration from environment variables (e.g., `HTTP_PROXY`, `HTTPS_PROXY`).     |
+
+##### SOCKS
+
+| Setting                             | Description                                                                                             |
+|-------------------------------------|---------------------------------------------------------------------------------------------------------|
+| **Host**                            | Hostname or IP address of the SOCKS proxy server.                                                       |
+| **Port**                            | SOCKS proxy port number.                                                                                |
+| **User name**                       | Username for SOCKS proxy authentication (if required).                                                  |
+| **Password**                        | Password for SOCKS proxy authentication (if required).                                                  |
+| **Save Password/Passphrase**        | Stores the authentication details securely for future use.                                              |
+| **Open global network preferences** | Opens the [global proxy settings](#global-proxy) page, where you can configure system-wide proxy rules. |
 
 ### Configure proxy using system files
 

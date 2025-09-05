@@ -50,7 +50,6 @@ To schedule a task:
     - start time
    
     ![](images/ug/tools/task_scheduler/task-schedule-settings.png)
-
       > **Note**: macOS and GNU/Linux has some [limitations](#unix-limitations).
 
 4. To save the schedule click **Schedule** button

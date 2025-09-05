@@ -10,9 +10,12 @@
 - [Row Count](#row-count)
 - [Query Export](#query-export)
 - [Parameters and variables](#parameters-and-variables)
-  - [Variables binding](#variables-binding)
+  - [Parameters](#parameters)
+    - [Common](#common)
+    - [Scripts](#scripts)
+    - [Delimiters](#delimiters)
+  - [Variables](#variables)
   - [Dynamic parameters binding](#dynamic-parameters-binding)
-- [Delimiter preferences](#delimiter-preferences)
 - [Miscellaneous](#miscellaneous)
 <!-- END doctoc -->
 
@@ -47,7 +50,7 @@ new results tab.
 To execute the whole script, press <kbd>Alt+X</kbd> or click **Execute** -> **Execute SQL Script** on the context menu or
 **SQL Editor** -> **Execute SQL Script** on the main menu or in the main toolbar. This executes all queries in the current
 editor (or selected queries) as a script. DBeaver parses queries one by one using a statement delimiter (“;” by default)
-and executes them consecutively. For these settings, see the [Delimiter preferences](#delimiter-preferences) section.
+and executes them consecutively. For these settings, see the [Delimiter preferences](#delimiters) section.
 
 To execute the script natively, press <kbd>Alt+N</kbd> or click **Execute** -> **Execute SQL Script natively** on the
 context menu or **SQL Editor** -> **Execute SQL Script natively** on the main menu or in the main toolbar.
@@ -131,13 +134,14 @@ The Data transfer wizard opens. Go through its steps to complete the export of t
 ## Parameters and variables
 
 In DBeaver, parameters are used within SQL queries as placeholders, prompting for user input at query execution.
-Variables, defined with the `@set` command or through the [Variables panel](Variables-panel), substitute placeholders
-with predefined values, enabling scripts to run without manual input each time.
+
+> Variables, defined with the `@set` command or through the [Variables panel](Variables-panel), substitute placeholders
+> with predefined values, enabling scripts to run without manual input each time.
 
 To customize parameter and variable behavior in DBeaver, access the settings
 through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 
-![](images/ug/variables-preferences.png)
+### Parameters
 
 | Setting                                          | Description                                                                                                                                                              |
 |--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -149,14 +153,38 @@ through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 | **Enable parameters in DDL and `$$..$$` blocks** | Permits the use of parameters within DDL statements and `$$..$$` code blocks.                                                                                            |
 | **Enable variables**                             | Activates variable substitution within SQL scripts.                                                                                                                      |
 
-For advanced SQL execution, DBeaver extends functionality with context variables that come from:
+#### Common
 
-- **CLI**: Command-line interface variables, which offer a hands-off approach for setting up environments. See
-  the [Command-line guide](Command-Line#dbeaver-control) for usage details.
-- **Auth properties**: Authentication-related variables that enhance security for credential handling, detailed in
-  the [Authentication properties documentation](Admin-Variables).
+| Setting                                       | Description                                                                                                                                                                                                      |
+|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Invalidate connection before execute**      | Reconnect the session before each execution to clear a stale or dropped connection.                                                                                                                              |
+| **Beep after query finish**                   | Play a short system sound when the current execution finishes.                                                                                                                                                   |
+| **Refresh active schema after SQL execution** | Read active schema contents after each execution. If a query or procedure changes the active schema, the schema objects are updated in the UI. This option doesn’t work if additional metadata read is disabled. |
+| **Clear output log before execution**         | Clear output log before each query/script execution. Suggested if queries produce a very large output log.                                                                                                       |
+| **SQL statement timeout (sec)**               | Maximum execution time for a single query in seconds. `0` means no limit. DBeaver passes this value to the JDBC driver as a query timeout.                                                              |
 
-### Variables binding
+#### Scripts
+
+| Setting                                       | Description                                                                                                                                                                                                                                                                                                                                                                                                                          |
+|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Commit type**                               | Chooses when to commit during script execution: <br>- **At script end** - run everything in one transaction, commit at the end. <br>- **After each query (autocommit)** - commit after every statement. <br>- **After each N-th query** - commit every N statements; when this option is selected, an input field appears to set **N**. <br>- **No commit** - leave the transaction open, so you decide when to commit or roll back. |
+| **Error handling**                            | What to do on the first error: <br>- **Stop + rollback** - stop and roll back the current transaction. <br>- **Stop + commit** - stop and keep successful work. <br>- **Ignore** - continue running the rest of the script.                                                                                                                                                                                                          |
+| **Fetch query results**                       | For `SELECT` queries fetch and show results in a separate tab.                                                                                                                                                                                                                                                                                                                                                                       |
+| **Maximize editor on script execute**         | Maximize the editor when you run the script.                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Show statistics**                           | Defines whether to show a special tab with statistics about query execution: <br>- **Only when no data** <br>- **For multiple queries with results** - statistics will be shown even if `SELECT` statements returned data. If no data is returned, statistics are displayed anyway. <br>- **Always**                                                                                                                                 |
+| **Set selection to Statistics tab**           | Set selection to the tab containing statistics about query execution.                                                                                                                                                                                                                                                                                                                                                                |
+| **Close included script tab after execution** | Close the editor after a script included with `@include` command has executed.                                                                                                                                                                                                                                                                                                                                                       |
+
+#### Delimiters
+
+| Setting                               | Description                                                                                                                                                                                                                                                                                               |
+|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Statements delimiter**              | Character that separates SQL statements. <br>Default: `;`.                                                                                                                                                                                                                                                |
+| **Ignore native delimiter**           | Ignore native delimiter and use the default delimiter value from **Statements delimiter** above.                                                                                                                                                                                                          |
+| **Blank line is statement delimiter** | Use blank line as delimiter when parsing statements. Options: <br>- **Always** - any blank line is treated as a delimiter. <br>- **Never** - blank lines are not treated as delimiters. <br>- **Smart** - the editor checks the following lines to decide whether a blank line should act as a delimiter. |
+| **Remove trailing query delimiter**   | Remove trailing query delimiter when sending statements to the server.                                                                                                                                                                                                                                    |
+
+### Variables
 
 Define the custom variables with the predefined command or add in the [Variables panel](Variables-panel).
 
@@ -172,6 +200,13 @@ value of a variable into the script. For example:
 ```SQL
 SELECT * FROM public.actor WHERE first_name = '${actor_name}';
 ```
+
+> For advanced SQL execution, DBeaver extends functionality with context variables that come from:
+> 
+> - **CLI**: Command-line interface variables, which offer a hands-off approach for setting up environments. See
+>   the [Command-line guide](Command-Line#dbeaver-control) for usage details.
+> - **Auth properties**: Authentication-related variables that enhance security for credential handling, detailed in
+>   the [Authentication properties documentation](Admin-Variables).
 
 ### Dynamic parameters binding
 
@@ -191,22 +226,8 @@ Upon every execution of the parameterized query, DBeaver brings up the **Bind pa
 | **Value**                         | Fill in values for each parameter to ensure correct query execution.                                |
 | **Hide parameters set in script** | If checked, parameters that you have already given values with the `@set` command will not show up. |
 
-> **Tip**: To simplify the process, consider using [variables](#variables-binding) for predefined values before running
+> **Tip**: To simplify the process, consider using [variables](#variables) for predefined values before running
 > the script.
-
-## Delimiter preferences
-
-To customize delimiter settings in SQL Editor, navigate to **Window -> Preferences -> Editors -> SQL Editor -> SQL
-Processing -> Delimiters**.
-
-| Setting                               | Options           | Description                                                                                                                                             |
-|---------------------------------------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Statements delimiter**              | `;` (default)     | Specifies the character that separates SQL statements.                                                                                                  |
-| **Ignore native delimiter**           | Checked/Unchecked | If checked, ignores any delimiter specified within the script, using the default delimiter from "Statements delimiter" above.                           |
-| **Blank line is statement delimiter** | `Always`          | If set to `Always` any blank line in the script will serve as a delimiter, separating SQL statements.                                                   |
-|                                       | `Never`           | If set to `Never` blank lines in the script do not serve as delimiters.                                                                                 |
-|                                       | `Smart`           | When `Smart` is selected, the editor checks the following lines to decide whether a blank line should act as a delimiter based on the script's context. |
-| **Remove trailing query delimiter**   | Checked/Unchecked | If checked, removes the trailing delimiter from SQL statements before they are sent to the server, ensuring cleaner syntax.                             |
 
 ## Miscellaneous
 * To select the current query row count, press <kbd>Ctrl+Alt+Shift+C</kbd>.

@@ -2,66 +2,140 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Expression language](#expression-language)
-- [Column values](#column-values)
-- [Standard functions](#standard-functions)
-  - [math](#math)
-  - [geo](#geo)
-  - [content](#content)
-- [Defining virtual keys](#defining-virtual-keys)
+- [How to use](#how-to-use)
+  - [Functions](#functions)
+    - [math](#math)
+    - [geo](#geo)
+    - [content](#content)
+    - [row](#row)
+    - [table](#table)
+  - [Editing virtual columns](#editing-virtual-columns)
+  - [Defining virtual keys](#defining-virtual-keys)
 <!-- END doctoc -->
 
 
-## Expression language
+Virtual columns in DBeaver let you display calculated values in query results without changing the underlying
+database schema. They use an expression language based on the [Apache Commons JEXL](http://commons.apache.org/proper/commons-jexl/reference/syntax.html) engine, which supports JavaScript-like syntax,
+functions, and variables. Expressions are evaluated in real time when you view data.
 
-![](images/ug/grid_virtual_column_create.png)
+> **Note**: Virtual columns exist only inside DBeaver and are not saved in the database.
 
-You can use standard JavaScript-like expression language. DBeaver uses the Jexl engine to process expressions.  
-Language references and examples can be found here: http://commons.apache.org/proper/commons-jexl/reference/syntax.html
+### How to use
 
-## Column values
+You can access the settings for configuring virtual columns through two different methods:
 
-All columns' values in the current result set can be referred to by name.
-Expression `column1 + column2` will produce the sum of two numeric columns or concatenation of two string columns `column` and `column2`.
+1. **[Properties Editor](Properties-Editor)**: 
+    1. Navigate to the **Properties Editor**.
+    2. Select the **Virtual** tab from the **Tabbed editors**.
+    3. In the **Virtual columns** section, click **Add**
+    4. Enter a name and an expression for the new column
 
-## Standard functions
+     ![](images/ug/virtual-entities/virtual-entities-in-properties-editor.png)
 
-Standard functions are declared in namespaces.  
-You can refer to the functions in the namespaces as variables - `nsName.functionName(parameters`).
+2. **[Data Editor](Data-Editor)**
+    1. Right-click inside the Data Editor
+    2. Select **Logical structure -> Add virtual column**
+    3. Enter a name and an expression
+   
+     ![](images/ug/grid_virtual_column_create.png)
 
-### math
+> Virtual columns are shown alongside other columns in the Data Editor. Their values are calculated dynamically based on
+> your expression.
+
+#### Functions
+
+Functions are grouped into namespaces. You can refer to the functions in the namespaces as variables -
+`nsName.functionName(parameters)`.
+
+##### math
 
 You can access all math functions as `math.function(parameters)`.  
-You can find all supported math functions here: https://docs.oracle.com/cd/E12839_01/apirefs.1111/e12048/functmath.htm
 
-### geo
+> See the full list of supported math functions in
+> the [Oracle documentation](https://docs.oracle.com/cd/E12839_01/apirefs.1111/e12048/functmath.htm).
 
-Function | Parameters | Description
----|---|---
-wktPoint|(longitude, latitude)|Produces WKT (geometry) point out of two coordinates. Default SRID is 4326.
-wktPoint|(longitude, latitude, srid)|Produces WKT (geometry) point out of two coordinates and SRID
+##### geo
 
-### content
+| Function | Parameters                        | Description                                                                   |
+|----------|-----------------------------------|-------------------------------------------------------------------------------|
+| wktPoint | (`longitude`, `latitude`)         | Produces WKT (geometry) point out of two coordinates. Default SRID is `4326`. |
+| wktPoint | (`longitude`, `latitude`, `srid`) | Produces WKT (geometry) point out of two coordinates and SRID                 |
+
+##### content
 
 If you have JSON or XML columns in your table, you can add a virtual column with an expression for these columns.
 
-Use content.json(<columnName>)[parameter1][parameter2] pattern to create expression for JSON column.
+Use `content.json(<columnName>)[parameter1][parameter2]` pattern to create expression for JSON column.
 
-Expression example: `content.json(column1)['glossary']['GlossDiv']['title']`
+> **Example**:
+>  ```
+>  content.json(column1)['glossary']['GlossDiv']['title']
+>  ```
 
-You can read more about JSON parameters in the link on the top. 
+Use `content.xml(columnName, "expression")` or `content.xml(columnName, "returnType", "expression")` patterns to create
+an expression for an XML column. The quotation is important for parsing processes. The `"expression"` parameter is
+an [XPath](https://en.wikipedia.org/wiki/XPath) query used to select data from the XML. 
 
-Use content.xml(columnName, "expression") or content.xml(columnName, "returnType", "expression") patterns to create expression for XML column.
-The quotation is important for parsing processes.
-XML expression can return types: string, number, boolean, node, nodeset - all these types can be used (!in quotes) for return data type clarification. content.xml(columnName, "expression") returns string by default
+XML expression can return types:
+- `string`
+- `number`
+- `boolean`
+- `node`
+- `nodeset`
 
-Expression example: `content.xml(column1, "nodeset", "/Employees/Employee[gender='Female']/name/text()")`
+All these types can be used without quotes in the return type parameter. `content.xml(columnName, "expression")` returns `string` by default.
 
-You can read more about XPath here: https://en.wikipedia.org/wiki/XPath
+> **Example**:
+>  ```
+>  content.xml(column1, "nodeset", "/Employees/Employee[gender='Female']/name/text()")
+>  ```
 
-![](images/ug/grid_virtual_column_expression.png)
+##### row
 
-## Defining virtual keys
+`row` is a map of all columns in the current row, where keys are column names and values are column values.
+Use quotes or backticks for names with spaces, punctuation, or digits.
+
+> **Example**:
+> 
+> ```
+> row['First Name'] + ' ' + row['Last Name']
+> ```
+
+You can also refer to columns without `row` if their names are simple (no spaces or special characters).
+
+> **Example**:
+> 
+> ```
+> FirstName + ' ' + LastName
+> ```
+
+##### table
+
+`table` contains metadata about the current table. Supports:
+
+- `name`
+- `schema`
+- `container`
+
+> **Example**:
+> 
+> ```
+> table.name
+> ```
+
+#### Editing virtual columns
+
+To modify or delete an existing virtual column:
+
+1. [Access the settings](#how-to-use) for configuring virtual columns.
+2. Select the column you want to change.
+
+   * To edit, click **Edit** and update the name or expression.
+   * To delete, click **Remove**.
+
+> **Note**: Changes apply only in DBeaver and don’t affect the database schema.
+
+#### Defining virtual keys
 
 In cases where a table lacks a unique key, DBeaver provides the functionality to define a virtual key. This feature
 allows the creation of a custom set of columns that act as a unique identifier for table rows, facilitating the saving
