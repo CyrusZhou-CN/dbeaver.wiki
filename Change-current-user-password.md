@@ -2,18 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
+  - [How to change the user password](#how-to-change-the-user-password)
 - [Changing expired user password](#changing-expired-user-password)
-- [How to change the user password](#how-to-change-the-user-password)
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver can change credentials for the current database user. 
 
-### Supported databases
+## Supported databases
 
 - Cockroach
 - Exasol
@@ -26,12 +23,6 @@ DBeaver can change credentials for the current database user.
 - [Snowflake](Snowflake) ![](images/commercial.png)
 - [SQL Server](Database-driver-Microsoft-SQL-Server)
 - Vertica
-
-### Changing expired user password
-
-Different databases perform password management for users in different ways. For some of them, you can change the user password after the expiration date. It works for Oracle, PostgreSQL, and Netezza databases.
-
-For the rest, database users must change the password before the expiration. Otherwise, it will be impossible to do it in DBeaver.
 
 ### How to change the user password
 
@@ -51,4 +42,11 @@ You can change the current user password in the Navigation Tree according to the
 
     ![](images/ug/Change-User-Password-Save-Settings.png)
 
-The password has been changed.
+## Changing expired user password
+
+In DBeaver, you can change an expired password for the following databases:
+
+- [DB2](Database-driver-IBM-Db2).
+- [Netezza](Database-driver-Netezza)
+- [Oracle](Oracle)
+- [PostgreSQL](Database-driver-PostgreSQL)

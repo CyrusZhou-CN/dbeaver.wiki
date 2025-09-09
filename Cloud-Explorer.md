@@ -59,8 +59,9 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 | **Microsoft Azure**       | Microsoft SQL Server       | 
 |                           | PostgreSQL                 |
 |                           | MySQL                      |
-|                           | CosmosDB (MongoDB)         |
-|                           | CosmosDB (Cassandra)       |
+|                           | Azure Cosmos DB (MongoDB)   |
+|                           | Azure Cosmos DB (Cassandra) |
+|                           | Azure Cosmos DB for NoSQL   |
 
 ### Cloud configuration
 

@@ -76,5 +76,4 @@ Some functionalities of **Cloud Storage** are accessible through the integration
 
 If you run into connection errors or SSL trust issues when connecting to cloud databases or services, the problem may be
 caused by missing certificate authorities (CAs).
-
 For details, see [Managing truststore settings](Managing-Truststore-Settings#extended-cloud-certificates).

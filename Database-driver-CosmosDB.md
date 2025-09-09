@@ -8,7 +8,7 @@
 - [Setting Up](#setting-up)
   - [Secure Connection Configurations](#secure-connection-configurations)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
-- [Differences between CosmosDB and MongoDB in DBeaver](#differences-between-cosmosdb-and-mongodb-in-dbeaver)
+- [Differences between Cosmos DB and MongoDB in DBeaver](#differences-between-cosmos-db-and-mongodb-in-dbeaver)
   - [Session Manager](#session-manager)
   - [Azure Connection](#azure-connection)
 <!-- END doctoc -->
@@ -19,16 +19,16 @@ DBeaver offers extensive support for CosmosDB, a globally distributed, multimode
 Before you start, you must create a connection in DBeaver and select CosmosDB. If you have not done this, please refer to
 our [Database Connection](Create-Connection) article.
 
-CosmosDB is similar to MongoDB in many ways, and DBeaver's support for CosmosDB includes collections browsing, data
+Cosmos DB is similar to MongoDB in many ways, and DBeaver's support for Cosmos DB includes collections browsing, data
 viewing, and SQL queries execution. For a detailed guide, refer to the [MongoDB article](MongoDB).
 
 ## Setting Up
 
-Setting up CosmosDB in DBeaver is also similar to setting up MongoDB.
+Setting up Cosmos DB in DBeaver is also similar to setting up MongoDB.
 
 ### Secure Connection Configurations
 
-DBeaver supports secure connections to your CosmosDB database. Guidance on configuring such connections, specifically
+DBeaver supports secure connections to your Cosmos DB database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
 refer to these articles:
 
@@ -44,11 +44,11 @@ refer to these articles:
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-## Differences between CosmosDB and MongoDB in DBeaver
+## Differences between Cosmos DB and MongoDB in DBeaver
 
 ### Session Manager
 
-Unlike MongoDB, CosmosDB does not have a [Session Manager](Session-Manager-Guide) in DBeaver. This means that you would not be able to manage server
+Unlike MongoDB, Cosmos DB does not have a [Session Manager](Session-Manager-Guide) in DBeaver. This means that you would not be able to manage server
 sessions directly within DBeaver when using CosmosDB.
 
 <!-- PRO versions: [UE, TE] start -->

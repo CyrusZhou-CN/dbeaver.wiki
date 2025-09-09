@@ -63,7 +63,7 @@ Before configuring a secret provider in DBeaver, ensure that:
     | **Authentication Type** | Select an [authentication type](#authentication-types) (`Token`, `OAuth2`, `Password`). |
 
 2. Click **OK** and **Apply and Close** to save the configuration
-3. [Import certificate](Managing-Truststore-Settings#import-certificates) if required
+3. [Import certificate](Managing-Truststore-Settings) if required
 
 ##### CyberArk
 
@@ -82,7 +82,7 @@ Before configuring a secret provider in DBeaver, ensure that:
      > For more details on authentication, policy structure, and SSL configuration, [CyberArk official documentation](https://docs.cyberark.com/portal/latest/en/docs.htm).
 
 2. Click **OK** and **Apply and Close** to save the configuration
-3. If required, [import the certificate](Managing-Truststore-Settings#import-certificates)
+3. If required, [import the certificate](Managing-Truststore-Settings)
 
 #### Authentication types
 
