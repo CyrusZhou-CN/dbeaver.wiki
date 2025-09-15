@@ -2,8 +2,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Databricks specialty](#databricks-specialty)
+- [Databricks specialty](#databricks-specialty)
 - [Setting up](#setting-up)
 - [Databricks connection settings](#databricks-connection-settings)
   - [Connection details](#connection-details)
@@ -16,8 +15,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide provides instructions on how to set up and use Databricks with DBeaver.
 
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
@@ -26,7 +23,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/databricks/databricks-drivers.png)
 
-#### Databricks specialty
+## Databricks specialty
 
 Azure Databricks, based on Apache Spark, is a distributed computing system primarily used for machine learning and
 big data analytics. Its architecture is specially optimized for handling large-scale data processing and advanced 
@@ -39,12 +36,12 @@ Azure Databricks, please refer to the [official documentation](https://learn.mic
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH and proxies for Databricks.
 
-### Databricks connection settings
+## Databricks connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Databricks database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Databricks database.
@@ -61,7 +58,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#databricks-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with a Databricks database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -75,7 +72,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### Databricks driver properties
+### Databricks driver properties
 
 The settings for Databricks **Driver properties** enable you to adjust the performance of Databricks JDBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Databricks database.
@@ -88,7 +85,7 @@ You can customize the Databricks driver in DBeaver via the **Edit Driver** page,
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Databricks database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-#### Secure connection configurations
+### Secure connection configurations
 
 DBeaver supports secure connections to your Databricks database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -102,16 +99,16 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Databricks with DBeaver
+## Powering Databricks with DBeaver
 
 DBeaver provides a host of features designed for Databricks databases. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Databricks database objects
+### Databricks database objects
 
 DBeaver lets you view and manipulate a wide range of Databricks database objects. DBeaver has extensive support for
 various Databricks metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -125,7 +122,7 @@ various Databricks metadata types, allowing you to interact with a wide variety 
     - Views
     - Procedures
 
-### Databricks features in DBeaver
+## Databricks features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Databricks,
 but not exclusive to it:

@@ -17,12 +17,12 @@
 Command line parameters can be passed directly to the DBeaver executable. The way to do this depends on your operating
 system.
 
-### Windows
+## Windows
 
 You can use the `dbeaverc.exe [parameters]` executable. This version doesn’t spawn a new window, so you can see output
 messages in the same terminal.
 
-### MacOS
+## MacOS
 
 Parameters can be passed in two ways:
 
@@ -40,7 +40,7 @@ Parameters can be passed in two ways:
 
     This method **does** redirect logs, `stdout`, and `stderr` to the terminal.
 
-### Linux
+## Linux
 
 Pass parameters directly to the DBeaver executable in the terminal.
 
@@ -48,7 +48,7 @@ Pass parameters directly to the DBeaver executable in the terminal.
 
 This method redirects logging messages, `stdout`, and `stderr` to the terminal.
 
-### Using dbeaver.ini
+## Using dbeaver.ini
 
 Parameters can also be added in the `dbeaver.ini` configuration file. These should be written at the beginning of the
 file, with each parameter on its own line.
@@ -56,9 +56,9 @@ file, with each parameter on its own line.
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
-### Command line parameters
+## Command line parameters
 
-#### DBeaver control
+### DBeaver control
 
 | Name                         | Value                                                                                                                           | Example                                                   |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
@@ -77,7 +77,7 @@ file, with each parameter on its own line.
 | `-vars`                      | Path to a property file with variables.                                                                                                                                                                                                                                                                | `-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file) |
 | `-license` ![](images/commercial.png) | Path to the license file.                                                                                                                                                                                                                                                                              | `-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.                                                                             |
 
-#### System parameters
+### System parameters
 
 | Name        | Value                                                                                                                                                      | Example                                   |
 |-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
@@ -90,7 +90,7 @@ file, with each parameter on its own line.
 > **Important**: The `-data` parameter only affects the **workspace** location. Other folders are created in
 > the [default location](Workspace-Location#default-location-of-the-workspace).
 
-##### VM parameters
+#### VM parameters
 
 You can pass any advanced Java parameters supported by your local JVM.
 Parameters supported by HotSpot JVM (21): `https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html`
@@ -102,7 +102,7 @@ Parameters supported by all JVMs:
 | `-Xms` | Sets initial memory available for DBeaver. | `-Xmx1000m` |
 | `-Xmx` | Sets maximum memory available for DBeaver. | `-Xmx4000m` |
 
-##### Connection parameters
+#### Connection parameters
 
 Use the `-con` argument to open a database connection in the DBeaver UI.
 

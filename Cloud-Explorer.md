@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported Databases](#supported-databases)
 - [Cloud configuration](#cloud-configuration)
   - [First-time setup](#first-time-setup)
@@ -17,8 +15,6 @@
 - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
 
-### Overview 
-
 **Cloud Explorer** offers deep integration with popular cloud service providers. As of the latest version, it supports
 Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure.
 
@@ -30,7 +26,7 @@ Authentication is centralized. You use your cloud account to access your cloud d
 Explorer**, you need to set up your cloud provider access. This setup includes access credentials, availability zones for
 database search, and other cloud-specific settings.
 
-### Supported Databases
+## Supported Databases
 
 The **Cloud Explorer** allows you to easily connect with and manage various databases. Here is the list of databases it supports:
 
@@ -63,12 +59,12 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 |                           | Azure Cosmos DB (Cassandra) |
 |                           | Azure Cosmos DB for NoSQL   |
 
-### Cloud configuration
+## Cloud configuration
 
 To start configuring, click the **Cloud Explorer** button
 ![](images/ug/cloud-explorer/cloud-explorer-button.png) in the [Toolbar](Application-Window-Overview#toolbar).
 
-#### First-time setup
+### First-time setup
 
 If this is your first time, the **Create Cloud Configuration** dialog opens automatically. Use it to:
 
@@ -80,12 +76,12 @@ Once completed, **Cloud Explorer** will display your cloud databases.
 
 > **Note**: Cloud configuration steps differ for each cloud provider.
 
-#### Add a new configuration
+### Add a new configuration
 
 To create an additional setup, click the **New** button
 ![](images/plus-button.png) in the **Cloud Explorer** dialog.
 
-#### Amazon Web Services
+### Amazon Web Services
 
 | Name                     | Description                                                                                                                                                                                            | Additional article                                                |
 |--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
@@ -96,7 +92,7 @@ To create an additional setup, click the **New** button
 
 > **Tip**: For more details, see [how to connect an AWS database using Cloud Explorer](AWS-Cloud-Explorer). About permissions, read [AWS managed policies](AWS-Permissions) article. 
 
-#### Google Cloud Platform
+### Google Cloud Platform
 
 | Name                       | Description                                                                                                           | Additional article                                                |
 |----------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
@@ -106,19 +102,19 @@ To create an additional setup, click the **New** button
 
 > **Tip**: For more details, see [how to connect Google database using Cloud Explorer](Google-Cloud-Explorer). 
 
-#### Microsoft Azure
+### Microsoft Azure
 
 There are several environment variables available for Microsoft Entra ID. For detailed information on Entra ID
 authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID#application-credentials).
 
 > **Tip**: For more details, see [how to connect Azure database using Cloud Explorer](Azure-Cloud-Explorer).
 
-#### Configuring SSH Tunnels
+### Configuring SSH Tunnels
 
 DBeaver supports SSH tunnel connections for enhanced security when accessing cloud databases. Detailed instructions for
 setting up SSH tunnels in DBeaver are available in the [SSH Tunnel Configuration](SSH-Configuration#configuring-cloud-ssh-tunnels) article.
 
-### Explorer
+## Explorer
 
 Once you've configured your cloud provider access, open the **Cloud Explorer** dialog and add database
 connections. In the top drop-down of the explorer dialog, you can select the active cloud configuration or click
@@ -139,7 +135,7 @@ Explorer**. To do this, click on the database you want to add. Once selected, cl
 **Cloud Explorer** dialog, or right-click on the database and select **Add to Project** from the context menu.
 This will add the selected database to your project, making it easier to manage and navigate your databases within specific projects.
 
-### Database cloud information
+## Database cloud information
 
 You can access your cloud database configuration directly from the **Database Navigator**. To do this, right-click on
 the database you are interested in and select **Edit Connection**. This action opens a special tab in the connection

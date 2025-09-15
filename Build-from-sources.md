@@ -8,7 +8,7 @@
 <!-- END doctoc -->
 
 
-### Prerequisites
+## Prerequisites
 
 Before proceeding with building DBeaver, ensure that your system meets the following prerequisites:
 
@@ -24,7 +24,7 @@ license to use DBeaver.
    the [official Git website](https://git-scm.com/) for download and installation instructions.
 * **Internet Access**: Required for downloading dependencies and other necessary components during the build process.
 
-### Build steps
+## Build steps
 
 1. Clone the DBeaver repository:
    ```sh
@@ -46,7 +46,7 @@ license to use DBeaver.
 
 After the build process completes, the binaries can be found in the `product/community/target/products` directory.
 
-### Dependencies
+## Dependencies
 
 DBeaver has the following external Java dependencies:
 - https://download.eclipse.org/releases/${eclipse-version} - Eclipse P2 repository

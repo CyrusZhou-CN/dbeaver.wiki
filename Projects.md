@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Projects benefits](#projects-benefits)
 - [Creating a project](#creating-a-project)
 - [Deleting Project](#deleting-project)
@@ -12,12 +11,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 Projects in DBeaver offer a flexible way to organize and manage your database connections, scripts, diagrams, and other
 resources.
 
-### Projects benefits
+## Projects benefits
 
 Projects help you organize connections, resources, and workflows. Here are some scenarios where you might want to use
 them:
@@ -27,7 +24,7 @@ them:
 - Manage different credentials for the same database, such as switching between read-only and admin access easily.
 - Group multiple connections, scripts, and diagrams by context, making your workspace simpler to navigate.
 
-### Creating a project
+## Creating a project
 
 1. To create a project, go to the [Projects view](Projects-View), and click **Create Project**
 button ![](images/ug/Create-project-icon.png) in the toolbar. This opens the Project Create Wizard.
@@ -41,7 +38,7 @@ button ![](images/ug/Create-project-icon.png) in the toolbar. This opens the Pro
 
 > **Note**: You can’t rename or delete an active project.
 
-### Deleting Project
+## Deleting Project
 
 To delete a project, in the Projects view, right-click its name in the tree and click **Delete** on the context menu. Two confirmation dialog boxes will appear one after another:
 
@@ -55,17 +52,17 @@ confirmation dialog:
   box before confirming.
 
 > **Note**: If you have deleted a project and then re-create it with the same name, the new project picks up all the database connections of the deleted project.
-### Exporting and importing projects
+## Exporting and importing projects
 
 To transfer projects between environments, you can use export and import functionality.
 
-### Export
+## Export
 
 1. Go to **File -> Export -> DBeaver**.
 2. Select the **Projects**.
 3. Follow the steps in the export wizard to save the Project.
 
-### Import
+## Import
 
 1. On the target machine, go to **File -> Import -> DBeaver**.
 2. Choose the **Projects**.

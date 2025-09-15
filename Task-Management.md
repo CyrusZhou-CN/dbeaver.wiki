@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, EE, UE, TE] -->
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Database Tasks view](#database-tasks-view)
   - [Toolbar actions](#toolbar-actions)
   - [Context menu actions](#context-menu-actions)
@@ -24,13 +22,11 @@
     - [Delete a folder](#delete-a-folder)
 <!-- END doctoc -->
 
-### Overview
-
 Use tasks to save and reuse configurations for database tools like data transfer or import/export. Tasks help you
 automate routine actions and run them with one click. You can create tasks from tool wizards or from the main menu,
 group them in folders, and manage them in a dedicated view.
 
-### Database Tasks view
+## Database Tasks view
 
 All your tasks are stored in the **Database Tasks** view. Use it to review, organize, and run tasks when you need them.
 
@@ -48,7 +44,7 @@ To open it:
 - Go to **Database -> Tasks -> Database Tasks**,
 - Or click **Open Tasks view** (![](images/ug/tools/task_manager/open-database-tasks-button.png)) from the task creation wizard.
 
-#### Toolbar actions
+### Toolbar actions
 
 The toolbar includes quick-access buttons:
 
@@ -63,7 +59,7 @@ The toolbar includes quick-access buttons:
 
 > **Tip**: You can also right-click a task in the list to access these actions.
 
-#### Context menu actions
+### Context menu actions
 
 Right-click any task in the **Database Tasks** view to access task actions:
 
@@ -83,7 +79,7 @@ Right-click any task in the **Database Tasks** view to access task actions:
 | **Configure columns**       | Choose which columns to display in the view. |
 | **Auto-size columns**       | Adjust column widths to fit content.         |
 
-### Create tasks
+## Create tasks
 
 You can create a new task from:
 
@@ -100,7 +96,7 @@ Alternatively, you can save tasks directly from tools
 like [Data Transfer](Data-transfer), [Data Compare](Data-compare), [Back up and Restore](Backup-Restore), [Mock Data generator](Mock-Data-Generation-in-DBeaver).
 Just configure the tool, click **Save task**, fill in the task details, and save.
 
-#### Task setup
+### Task setup
 
 1. Open the task creation wizard.
 
@@ -125,13 +121,13 @@ Just configure the tool, click **Save task**, fill in the task details, and save
 4. Complete the task-specific configuration wizard.
 5. Save the task when you're done.
 
-### Manage tasks
+## Manage tasks
 
 To manage tasks open the [Database Tasks](#database-tasks-view) view.
 
 ![](images/ug/tools/task_manager/task-view.png)
 
-#### Add, edit, or delete tasks
+### Add, edit, or delete tasks
 
 You can manage tasks using the toolbar or by right-clicking a task in the **Database Tasks** view.
 
@@ -145,14 +141,14 @@ Available actions:
 
 > **Warning**: Deleted tasks can’t be restored.
 
-#### Run a task
+### Run a task
 
 1. Select a task in the **Database Tasks** view.
 2. Right-click it to open the context menu.
 3. Click **Run task**.
     - Alternatively, use **Run task** button (![](images/ug/tools/task_manager/run-task-button.png)) on the view’s toolbar.
 
-##### Run tasks from the command line
+#### Run tasks from the command line
 
 You can run saved tasks using the DBeaver [command line](Command-Line) interface. Use the `-runTask`
 parameter like this: 
@@ -169,7 +165,7 @@ On Windows, use the `dbeaverc` executable (or the legacy name `dbeaver-cli`) to 
 
 > **Tip**: Add the `-nosplash` [parameter](Command-Line#system-parameters) to skip the splash screen.
 
-#### Adjusting task configurations
+### Adjusting task configurations
 
 The process of editing a task is similar to the process of creating a task.
 
@@ -183,18 +179,18 @@ By double-clicking on a task or right-click and choose **Edit task**, the task e
 After modifying the task settings, click the **Save task** button. This button is located on the left side of the task
 configuration wizard.
 
-#### Scheduling tasks
+### Scheduling tasks
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can schedule tasks for later/regular execution. See the [Task Scheduler](Task-Scheduler) article.
 
-### Customize the Database Tasks view
+## Customize the Database Tasks view
 
 You can personalize how tasks are displayed in the **Database Tasks** view. Group them by type or category, and choose
 which columns are visible.
 
-#### Group tasks
+### Group tasks
 
 To organize your task list:
 
@@ -203,7 +199,7 @@ To organize your task list:
 
 > **Tip**: You can enable both grouping options at the same time.
 
-#### Configure columns
+### Configure columns
 
 To show or hide columns:
 
@@ -213,21 +209,21 @@ To show or hide columns:
 
     ![](images/ug/tools/task_manager/task-view-configure-dialog.png)
 
-#### Folders
+### Folders
 
 You can organize tasks into folders. To create one: 
 
 1. Right-click in the **Database Tasks** view and select **Create new task folder**.
 2. Enter a unique name and choose a project.
 
-##### Move tasks between folders
+#### Move tasks between folders
 
 You can:
 
 - Open a task for editing, click **Back**, and change the folder.
 - Drag and drop tasks between folders directly in the view.
 
-##### Delete a folder
+#### Delete a folder
 
 To remove a folder, right-click it and select **Delete**.
 

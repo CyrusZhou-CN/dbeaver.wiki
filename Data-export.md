@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Steps to export data](#steps-to-export-data)
 - [Export parameters](#export-parameters)
   - [CSV](#csv)
@@ -18,14 +17,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver allows you to export query results or tables. This guide explains the export process using `CSV` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats). 
 
 > **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 
-### Steps to export data
+## Steps to export data
 
 1. Select the table or tables you want to export. In the context menu, choose **Export Data**.  
 
@@ -93,12 +90,12 @@ DBeaver allows you to export query results or tables. This guide explains the ex
 
     ![](images/dt/dt_message-success.png)
 
-### Export parameters
+## Export parameters
 
 In this section, you will find specific configuration settings for each supported export format. These settings allow
 you to customize the export process according to the requirements of the data format you choose.
 
-#### CSV
+### CSV
 
 | Setting name      | Description                                                                           | Available options                                                  |
 |-------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------|
@@ -115,7 +112,7 @@ you to customize the export process according to the requirements of the data fo
 | Quote never       | Do not quote cell values. Cannot be used with "Quote Always".                         | `true`/`false`                                                     |
 | Row delimiter     | Row delimiter. Default is system-specific line feed delimiter.                        | `default`/`\n`/`\r`/`\r\n`/`\n\r`                                  |
 
-#### DBUnit
+### DBUnit
 
 | Setting name                  | Description                                            | Available options |
 |-------------------------------|--------------------------------------------------------|-------------------|
@@ -125,7 +122,7 @@ you to customize the export process according to the requirements of the data fo
 | Include NULL values in export | Include NULL values in the exported data.              | `true`/`false`    |
 | Replace NULL values with      | Specify a string to replace NULL values in the export. |                   |
 
-#### JSON
+### JSON
 
 | Setting name             | Description                                       | Available options |
 |--------------------------|---------------------------------------------------|-------------------|
@@ -134,7 +131,7 @@ you to customize the export process according to the requirements of the data fo
 | Print table name         | Include the table name in the exported file.      | `true`/`false`    |
 | Export JSON values as    | Export values as text or as JSON objects.         | `string`/`JSON`   |
 
-#### Markdown
+### Markdown
 
 | Setting name          | Description                                        | Available Options |
 |-----------------------|----------------------------------------------------|-------------------|
@@ -144,7 +141,7 @@ you to customize the export process according to the requirements of the data fo
 | NULL string           | String to represent NULL values in the export.     |                   |
 | Show header separator | Include a separator line below the header.         | `true`/`false`    |
 
-#### Source code
+### Source code
 
 | Setting name             | Description                                                     | Available options                     |
 |--------------------------|-----------------------------------------------------------------|---------------------------------------|
@@ -154,7 +151,7 @@ you to customize the export process according to the requirements of the data fo
 | Quote character          | Character which will be used to quote strings.                  | `"`, `'`                              |
 | Row delimiter            | Row delimiter. Default is system-specific line feed delimiter.  | `default`, `\n`, `\r`, `\r\n`, `\n\r` |
 
-#### SQL
+### SQL
 
 | Setting name              | Description                                                                                          | Available options                                                                                      |
 |---------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
@@ -170,7 +167,7 @@ you to customize the export process according to the requirements of the data fo
 | Target table name         | Allows specification of the target table name to generate an INSERT statement.                       |                                                                                                        |
 | Upsert keyword            | Allows selection of different upsert keywords.                                                       | `INSERT`/`INSERT ALL`/`UPDATE OR`/`UPSERT INTO`/`REPLACE INTO`/`ON DUPLICATE KEY UPDATE`/`ON CONFLICT` |
 
-#### TXT
+### TXT
 
 | Setting name            | Description                                                                                     | Available options |
 |-------------------------|-------------------------------------------------------------------------------------------------|-------------------|
@@ -185,14 +182,14 @@ you to customize the export process according to the requirements of the data fo
 | Show NULLs              | Controls the display of NULL values in the output.                                              | `true`/`false`    |
 | Show trailing delimiter | Adds a pipe character at the end of the row.                                                    | `true`/`false`    |
 
-#### XML
+### XML
 
 | Setting name                 | Description                                                                   | Available options |
 |------------------------------|-------------------------------------------------------------------------------|-------------------|
 | File extension               | Specifies the file type for output.                                           | `xml`             |
 | Include DOCTYPE declaration  | Specifies whether to include the DOCTYPE declaration in the XML file export.  | `true`/`false`    |
 
-#### XLSX 
+### XLSX 
 
 | Setting name         | Description                                                                                              | Available options                                                                                                |
 |----------------------|----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
@@ -212,7 +209,7 @@ you to customize the export process according to the requirements of the data fo
 | Split SQL Text       | Splits exported SQL into rows by CR (Carriage Return) in the exported file.                              | `true`/`false`                                                                                                   |
 | Trim strings         | Removes extra leading and trailing spaces from all string values in the exported file.                   | `true`/`false`                                                                                                   |
 
-#### HTML
+### HTML
 
 | Setting name          | Description                                                              | Available options |
 |-----------------------|--------------------------------------------------------------------------|-------------------|

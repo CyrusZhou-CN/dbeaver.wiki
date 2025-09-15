@@ -1,11 +1,9 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Couchbase specialty](#couchbase-specialty)
+- [Couchbase specialty](#couchbase-specialty)
 - [Setting Up](#setting-up)
   - [Couchbase connection configuration](#couchbase-connection-configuration)
     - [Couchbase version 4 and below](#couchbase-version-4-and-below)
@@ -20,8 +18,6 @@
   - [Executing Couchbase queries](#executing-couchbase-queries)
 <!-- END doctoc -->
 
-### Overview
-
 This guide provides instructions on how to set up and use Couchbase with DBeaver.
 
 Before you start, you must create a connection in DBeaver and select `Couchbase`. If you have not done this, please refer to
@@ -33,7 +29,7 @@ and later.
 
 ![](images/database/couchbase/couchbase-drivers.png)
 
-#### Couchbase specialty
+## Couchbase specialty
 
 Couchbase is a NoSQL database that diverges from traditional relational databases by storing data in JSON documents instead of
 tables. It employs N1QL, an SQL-like language specifically designed for querying JSON. In Couchbase, the concept typically 
@@ -43,14 +39,14 @@ For a more comprehensive understanding of Couchbase, please refer to the [offici
 
 DBeaver that are compatible with Couchbase.
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, SSL, proxies, and Kubernetes.
 
-#### Couchbase connection configuration
+### Couchbase connection configuration
 
-##### Couchbase version 4 and below
+#### Couchbase version 4 and below
 
 In this subsection, we will outline the settings for establishing a direct connection to a Couchbase version 4 and below
 database using DBeaver. 
@@ -69,14 +65,14 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                 |
 | **Driver Settings**    | Specify [additional driver settings](#couchbase-driver-properties), such as Timeouts and SSL properties.                                                                                                                                                                                                                                                                                                           |
 
-##### Couchbase version 5 and above
+#### Couchbase version 5 and above
 
 The connection settings for these versions are similar to those for version 4 and below, with the notable exception that
 the **Bucket** setting is not used.
 
 ![](images/database/couchbase/couchbase-latest-connection-main.png)
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Couchbase database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -91,7 +87,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
 
-#### Couchbase driver properties
+### Couchbase driver properties
 
 Couchbase is a NoSQL database system integrated into DBeaver through its API. While configuring connections to Couchbase
 in DBeaver, there are specific custom properties available, such as Timeouts and SSL settings.
@@ -113,7 +109,7 @@ in DBeaver, there are specific custom properties available, such as Timeouts and
 
 > **Tip**: All timeout settings are specified in milliseconds.
 
-#### Secure Connection Configurations
+### Secure Connection Configurations
 
 DBeaver supports secure connections to your Couchbase database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -132,11 +128,11 @@ refer to these articles:
 > **Note**: For SSL configuration, the required properties are set within the
 > DBeaver [Driver settings](#couchbase-driver-properties).
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Couchbase with DBeaver
+## Powering Couchbase with DBeaver
 
 DBeaver provides a host of features designed for Couchbase databases. Couchbase uses a document-oriented approach, which
 means each piece of data, or "document" can have a unique structure.
@@ -145,7 +141,7 @@ In DBeaver, you have the flexibility to view and edit the data within Couchbase 
 how you would interact with tables in a traditional database, either through a grid view or as plain text. You can also
 work directly with JSON documents, making it easier to handle the different data formats that Couchbase supports.
 
-#### Couchbase database objects
+### Couchbase database objects
 
 DBeaver lets you view and manipulate a few Couchbase database objects. DBeaver has extensive support for
 various Couchbase metadata types, allowing you to interact with:
@@ -155,7 +151,7 @@ various Couchbase metadata types, allowing you to interact with:
 - Cluster
     - Users
 
-#### Couchbase features in DBeaver
+### Couchbase features in DBeaver
 
 DBeaver also includes additional features compatible with Couchbase, but not exclusive to it:
 
@@ -165,7 +161,7 @@ DBeaver also includes additional features compatible with Couchbase, but not exc
 | Data Visualization | [ERD Guide](ER-Diagrams)                       |
 | Data Management    | [Working with JSON](Working-with-XML-and-JSON) |
 
-#### Executing Couchbase queries
+### Executing Couchbase queries
 
 Couchbase uses N1QL (Non-First Normal Form Query Language), a query language similar to SQL, it lets you search through
 JSON documents with complex queries. For further details on N1QL, refer to

@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, EE, UE, TE] -->
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Dashboard Types](#dashboard-types)
   - [Connection Dashboards](#connection-dashboards)
   - [Project Dashboards](#project-dashboards)
@@ -35,8 +33,6 @@
   - [Tableau charts](#tableau-charts)
 <!-- END doctoc -->
 
-### Overview 
-
 **Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of
 connections, and other important KPIs associated with a single [database connections](Create-Connection).
 
@@ -53,11 +49,11 @@ By default, DBeaver comes equipped with predefined charts sets for several popul
 In addition to these predefined charts, DBeaver also supports the creation of custom charts. For more
 information on customizing a dashboard panel, refer to the [Managing Dashboards](#managing-dashboard-panel) section.
 
-### Dashboard Types
+## Dashboard Types
  
 You can create and open two types of dashboards: Connection dashboards and Project dashboards.
 
-#### Connection Dashboards
+### Connection Dashboards
 
 Connection dashboards are specific to individual database connections. These dashboards allow you to monitor
 performance, disk space, the number of connections, and other critical metrics related to the connected database. Any
@@ -65,18 +61,18 @@ changes or customizations made to a connection dashboard are temporary and speci
 connection.
 
 For instructions on managing dashboards, see the [Managing Dashboard panel](#managing-dashboard-panel) section.
-#### Project Dashboards
+### Project Dashboards
 
 Project dashboards can include web-based dashboards and are saved within the active [Project](Projects).
 
 For instructions on adding and configuring these dashboards, refer to
 the [Managing web-based dashboards](#managing-web-based-dashboards) section.
-### Managing Dashboard panel
+## Managing Dashboard panel
 
 The Dashboards panel aggregates a collection of real-time displays that update continuously. Each display consists of
 ongoing SQL `SELECT` queries and dynamically generated charts, ensuring that data visualizations are always current.
 
-#### Opening Dashboard panel
+### Opening Dashboard panel
 
 To open the Dashboards panel:
 
@@ -99,7 +95,7 @@ Once you open the Dashboards panel, the following controls are available on the 
 | **Show charts catalog** | ![](images/ug/dashboards/show-charts-catalog-button.png) | Opens the side menu displaying available charts.                                                                                                                                                   |
 | **Delete dashboards**   | ![](images/ug/dashboards/Dashboard_Delete_icon.png)      | Deletes the Dashboard panel. Default dashboards cannot be permanently deleted and will be restored automatically if removed; however, custom dashboards, once deleted, must be manually recreated. |
 
-#### Adding charts
+### Adding charts
 
 To add a chart to the Dashboards panel:
 
@@ -113,14 +109,14 @@ To add a chart to the Dashboards panel:
   the Dashboards panel's toolbar to open the side menu displaying available charts. From this menu, you can add a chart
   to the dashboard by dragging it to the Dashboard panel, double-clicking on it, or press <kbd>Enter</kbd>.
 
-#### Removing charts
+### Removing charts
 
 To remove a chart from the Dashboards panel:
 
 - Press the **Remove chart** button ![](images/ug/dashboards/Dashboard_Remove_icon.png) located on the chart panel's toolbar.
 - Select the **Remove chart** option from the chart's context menu.
 
-#### Resetting charts
+### Resetting charts
 
 If you want to restart a chart's calculations, you can reset it.
 
@@ -130,7 +126,7 @@ To reset a chart:
   option ![](images/ug/dashboards/Dashboard_Reset_icon.png).
 - Left-click on the chart and press the **Reset dashboards** button on the chart panel's toolbar.
 
-#### Changing chart representation
+### Changing chart representation
 
 To adjust chart representation settings:
 
@@ -153,7 +149,7 @@ Then, in the opened dialog, change the parameters you want.
 | **Show domain axis**   | If this check-box is selected, the domain axis will be displayed on the chart.                                               |
 | **Show range axis**    | If this check-box is selected, the range axis will be displayed on the chart.                                                |
 
-#### Adjusting chart configuration
+### Adjusting chart configuration
 
 To adjust a chart's configuration settings:
 
@@ -187,7 +183,7 @@ The following chart parameters can be configured:
 > templates to create new charts with any query and other settings. To learn about creating new charts, see the
 > [Managing charts](#managing-charts) section.
 
-#### Setting connection preferences
+### Setting connection preferences
 
 By default, if there is no active connection to the database and you open its Dashboards panel, all the charts on
 the panel will be empty.
@@ -195,7 +191,7 @@ the panel will be empty.
 You can force a database connection on the Dashboard panel's activation by pressing the **Settings**
 button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel's toolbar and then selecting the **Connect to database on activation** checkbox.
 
-#### Detaching charts
+### Detaching charts
 
 If you have several monitors and would like to place a chart on a separate screen, you can either detach the whole
 Dashboards panel or a single chart, and drag-and-drop them to any place you want.
@@ -206,7 +202,7 @@ Dashboards panel or a single chart, and drag-and-drop them to any place you want
   - Double left-click over it. 
   - Select the **View in popup** button ![](images/ug/dashboards/view-in-popup-button.png).
 
-#### Changing chart view
+### Changing chart view
 
 You can change the representation of a dashboard and view it as a **Pie**, **Bar**, or **Time series**. To change the
 dashboard view: 
@@ -215,22 +211,22 @@ dashboard view:
 - Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's
   toolbar and select the **View** menu option.
 
-#### Copying chart to clipboard
+### Copying chart to clipboard
 
 To copy a chart onto the clipboard, right-click on the chart and use the **Copy to Clipboard** menu option. The
 screenshot of the dashboard will be placed onto the clipboard.
 
-#### Saving charts
+### Saving charts
 
 If you want to save a screenshot of a chart locally in `PNG` format, right-click on it and select the **Save as...**
 option in the context menu displayed.
 
-#### Printing charts
+### Printing charts
 
 If you want to print out a screenshot of a dashboard, right-click the dashboard to be printed and select the 
 **Print...** option.
 
-#### Zooming
+### Zooming
 
 For **Time series** and **Bar** chart representations, the following zooming options are available on the dashboard's
 context menu:
@@ -239,16 +235,16 @@ context menu:
 * Zoom Out
 * Zoom Reset
 
-### Managing charts
+## Managing charts
 
 You can extend the list of predefined default dashboards by creating your own custom dashboards. This section describes
 dashboards' list management.
 
-#### Creating charts
+### Creating charts
 
 You can create a new custom dashboard either from scratch or from any existing dashboards.
 
-##### To create a chart from scratch
+#### To create a chart from scratch
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
@@ -260,41 +256,41 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 ![](images/ug/dashboards/New_dashboard_from_scratch.png)
 
-##### To create a chart from a template
+#### To create a chart from a template
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the existing charts from the list and click **Copy**.
 4. Adjust all configuration parameters as required and press **OK**.
 
-#### Editing charts
+### Editing charts
 
 If you need to change the chart's name, ID, or any other configuration setting, you can edit a chart.
 
 > **Note**: Only custom charts can be edited.
 
-##### To edit a chart's configuration
+#### To edit a chart's configuration
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Edit...**.
 4. Adjust all configuration parameters as required and press **OK**.
 
-#### Deleting Dashboards
+### Deleting Dashboards
 
 > **Note**: Predefined charts cannot be deleted, but any custom dashboards can be deleted.
 
 If you want to delete a dashboard, follow the steps described below.
 
-##### To delete a dashboard
+#### To delete a dashboard
 
 1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Delete**.
 
-### Managing web-based dashboards
+## Managing web-based dashboards
 
-#### Web charts
+### Web charts
 
 DBeaver allows the integration of custom web-based charts into your dashboards, enabling a flexible way to
 display data from any accessible URL.
@@ -319,7 +315,7 @@ To add a web chart to a dashboard, follow these steps:
 
 <!-- PRO versions: [EE, UE] start -->
 
-#### Tableau charts
+### Tableau charts
 
 DBeaver supports integrating Tableau charts for enhanced data visualization. 
 

@@ -21,9 +21,9 @@ DBeaver offers you the ability to use most of its features with a keyboard and s
   - [Diagrams](#diagrams)
 <!-- END doctoc -->
 
-### General
+## General
 
-#### Screen readers support
+### Screen readers support
 
 DBeaver provides support for various screen readers:
 
@@ -33,7 +33,7 @@ DBeaver provides support for various screen readers:
 
 To change the screen reader in DBeaver, navigate to **Window -> Preferences -> User Interface -> Accessibility**.
 
-#### Structure and navigation
+### Structure and navigation
 
 DBeaver is an application consisting of many parts, so-called Views, such as [**Database Navigator**](Database-Navigator), [**SQL Editor**](SQL-Editor), [**Data Editor**](Data-Editor), etc.
 A [**Toolbar**](Application-Window-Overview#toolbar) with many buttons inside each [**View**](Application-Window-Overview#workspace) and horizontal and vertical tabs allows you to switch between **Views** and inside them.
@@ -51,13 +51,13 @@ When you focus on any interface object, such as a table, column, tab, or cell, y
 
 To open the Context menu, use <kbd>Shift</kbd> + <kbd>F10</kbd> | <kbd>⇧F10</kbd>.
 
-#### Shortcuts
+### Shortcuts
 
 Most of DBeaver's functions are accessible through special shortcuts. You can find them in **Window -> Preferences –> User Interface –> Keys**. If you mostly use the keyboard, you can switch to the **DBeaver Keyboard Only** scheme, which has additional shortcuts.
 
 [Learn more about DBeaver shortcuts](Shortcuts)
 
-#### Colors and fonts
+### Colors and fonts
 
 **Themes**: DBeaver supports theme customization to enhance your user experience. Among the available options, DBeaver provides integration for the High-Contrast theme native to Windows systems. For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
 
@@ -65,11 +65,11 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 **Data Colorization**: You can [color rows in the **Data Grid**](Data-View-and-Format#coloring-rows-by-data-types) by following some rules or even by [selecting colors for particular data types](Data-View-and-Format#coloring-rows-by-data-types).
 
-### DBeaver Views and Wizards
+## DBeaver Views and Wizards
 
 Let's see some comments on using the most popular **Views** in DBeaver with the keyboard and screen reader.
 
-#### Database Navigator
+### Database Navigator
 
 In the **Database Navigator**, you can view and open all the database connections and objects inside them. You can move between database objects and open nodes using arrows.
 
@@ -78,14 +78,14 @@ In the **Database Navigator**, you can view and open all the database connection
 
 [See all **Database Navigator** shortcuts](Shortcuts#database-navigator)
 
-#### New Connection
+### New Connection
 
 To [create a new connection](Create-Connection), open the **Wizard window** using <kbd>Ctrl+N</kbd> | <kbd>⌘N</kbd>, then type **connect** and select **Database connection**.
 
 [See **Connection** shortcuts](Shortcuts#connection)
 
 
-#### Object Properties
+### Object Properties
 
 The [**Properties Editor**](Properties-Editor) is used to see all the information about database objects. When you focus on the first row of the table, NVDA reads the contents of the row with the corresponding column names.
 
@@ -94,14 +94,14 @@ The [**Properties Editor**](Properties-Editor) is used to see all the informatio
 
 [See **Properties Editor** shortcuts](Shortcuts#properties-entity-editor)
 
-#### SQL Editor
+### SQL Editor
 
 The [**SQL Editor**](SQL-Editor) allows you to create and execute SQL scripts associated with a database connection. To open the **SQL Editor**, focus on the connection or table in the **Database Navigator** and press <kbd>F3</kbd>. To execute the SQL script under the cursor, press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 
 - [See **SQL Editor** shortcuts](Shortcuts#sql-editor)
 
 
-#### Result Set
+### Result Set
 
 When you place your focus on the first cell in the data table, the NVDA screen reader says the table name and the name of a column consisting of this cell. If you move from one cell to another, the screen reader announces the column names when you change focus.
 
@@ -109,7 +109,7 @@ If you need to work with columns using the keyboard, you can select an entire co
 
 [See Result Set shortcuts](Shortcuts#result-set)
 
-#### Diagrams
+### Diagrams
 
 [**Diagrams**](ER-Diagrams) are fully accessible with the keyboard and the NVDA screen reader. You can move inside the table, move or resize it, and listen to the screen reader pronounce the table name and column names inside that table.
 

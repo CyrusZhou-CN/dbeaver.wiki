@@ -3,11 +3,8 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
-
-## Overview
 
 DBeaver offers a feature for setting up authentication profiles. This DBeaver Profile authentication type streamlines
 database management by allowing the creation of unique profiles for each authentication method. It effectively reduces

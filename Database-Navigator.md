@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Navigation](#navigation)
   - [Browse database objects](#browse-database-objects)
   - [Filter database objects](#filter-database-objects)
@@ -19,8 +18,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 **Database Navigator** is the main tool in DBeaver for working with database structure and data.
 It shows a tree of objects - like connections, schemas, tables, and views - based on your database type.
 
@@ -28,16 +25,16 @@ It shows a tree of objects - like connections, schemas, tables, and views - base
 
 > **Tip**: If you don’t see Database Navigator, go to **Window -> Database Navigator** to open it.
 
-### Navigation
+## Navigation
 
-#### Browse database objects
+### Browse database objects
 
 Use the tree in **Database Navigator** to view and explore databases.
 Each connection shows its own set of objects - schemas, tables, views, procedures, and more.
 Expand a connection to access its contents.
 Click any object to open it in the appropriate editor or viewer.
 
-#### Filter database objects
+### Filter database objects
 
 Use the filter bar above the navigator tree to search and filter database objects.
 
@@ -49,7 +46,7 @@ You can also filter using the view options or context menu.
 
 > **Tip**: The filter applies only to expanded nodes. For details, see [Filter database objects](Filter-Database-Objects).
 
-#### Group database objects in folders
+### Group database objects in folders
 
 Use folders to organize connections:
 
@@ -60,7 +57,7 @@ Use folders to organize connections:
 
 > **Tip**: You can also create subfolders within existing folders to further organize your database objects.
 
-#### Simple and advanced view
+### Simple and advanced view
 
 Switch between **Simple**, **Advanced**, or **Custom** view to control how much detail is shown in **Database Navigator**.
 
@@ -70,7 +67,7 @@ Use this option to simplify the tree or show all available objects, depending on
 
 > For details, see [Simple and advanced view](Simple-and-Advanced-View).
 
-#### Highlight object from editor
+### Highlight object from editor
 
 Use **Link with editor** button ![](images/ug/Link-with-Editor-icon.png) to highlight the object currently opened in
 the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor) in **Database Navigator**.
@@ -81,7 +78,7 @@ Toggle this option from the top toolbar of the **Database Navigator**.
 
 ![](images/ug/link-with-editor.png)
 
-#### Show all databases
+### Show all databases
 
 Enable **Show all databases** in the connection settings to display all databases in **Database Navigator**.
 
@@ -90,7 +87,7 @@ of schemas by default.
 
 ![](images/ug/show-all-databases.png)
 
-### Toolbar
+## Toolbar
 
 The toolbar contains buttons for the most basic and frequently used commands:
 
@@ -102,7 +99,7 @@ The toolbar contains buttons for the most basic and frequently used commands:
 | ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Read more](Filter-Database-Objects) |
 | ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Read more](#view-menu)                                                                                      |
 
-### View menu
+## View menu
 
 Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the **Database Navigator** panel to open additional options.
 
@@ -120,7 +117,7 @@ Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-
 > **Tip**: Use the **View Menu** for project-level actions and layout options - it’s different from the context menu,
 > which changes based on the selected object.
 
-### Context menu
+## Context menu
 
 Right-click an object in the **Database Navigator** tree to open its context menu. The menu shows different items depending on the database type and selected object.
 
@@ -153,9 +150,9 @@ Right-click an object in the **Database Navigator** tree to open its context men
 
 > **Tip**: The available menu items change depending on the selected object and database.
 
-### Additional capabilities
+## Additional capabilities
 
-#### Drag and drop from Database Navigator
+### Drag and drop from Database Navigator
 
 You can drag objects from **Database Navigator** into the **SQL Editor** to quickly add their names to a query.
 
@@ -163,7 +160,7 @@ You can drag objects from **Database Navigator** into the **SQL Editor** to quic
 > runs - which often causes an error because it's not a complete query. Click in the editor to deselect the object before
 > running the query.
 
-#### Shortcuts
+### Shortcuts
 
 You can navigate, filter, and edit objects faster with keyboard shortcuts.
 

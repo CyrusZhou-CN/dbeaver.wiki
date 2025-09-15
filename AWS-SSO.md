@@ -2,15 +2,12 @@
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
 - [AWS CLI](#aws-cli)
 - [AWS SSO configuration](#aws-sso-configuration)
 - [Connection configuration](#connection-configuration)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
-### Overview
 
 [AWS Single Sign-On](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html) is a cloud-based single sign-on (SSO) service that makes it easy to centrally manage SSO access to AWS resources.  
 You do not need to specify any user credentials explicitly in DBeaver connections configuration. All authorization is performed in a web browser in a 3rd party SSO provider, e.g. Google workspace, Microsoft AD portal, Facebook, etc.

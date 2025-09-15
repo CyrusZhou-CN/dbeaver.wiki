@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Enterprise Edition features](#enterprise-edition-features)
   - [Subscription model](#subscription-model)
   - [Integrated database drivers](#integrated-database-drivers)
@@ -12,8 +11,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 [DBeaver Enterprise Edition](https://dbeaver.com/dbeaver-enterprise/) is ideal for users who need a powerful set of
 tools for complex data environments. This edition goes beyond simple database tasks, enhancing data visualization, query
 development, security features, and administrative tasks. It is a vital tool for professionals looking to improve their
@@ -21,7 +18,7 @@ productivity and manage data more effectively.
 
 > **Note**: The DBeaver Enterprise Edition is designed for individual use only.
 
-### Enterprise Edition features
+## Enterprise Edition features
 
 The Enterprise Edition provides specialized tools and features that cater to the needs of businesses:
 
@@ -89,14 +86,14 @@ The Enterprise Edition provides specialized tools and features that cater to the
     - **Git integration**: Supports integration with Git for version control, and change
       tracking. [Learn more](Project-team-work).
 
-#### Subscription model
+### Subscription model
 
 The DBeaver Enterprise Edition is offered as an annual subscription, which should be renewed to continue receiving updates and
 support.
 
 [Discover more about the DBeaver Enterprise Edition and subscribe](https://dbeaver.com/dbeaver-lite/).
 
-#### Integrated database drivers
+### Integrated database drivers
 
 The Enterprise Edition has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
 separate downloads and configurations. Additionally, a versatile ODBC driver is supported for broader database
@@ -104,7 +101,7 @@ compatibility.
 
 > For additional details on utilizing the ODBC driver, please consult the [ODBC-JDBC driver](ODBC-JDBC-Driver) article.
 
-#### Supported databases
+### Supported databases
 
 The Enterprise Edition provides support for a wide range of databases. Below are tables listing the databases available and
 specifying whether the Enterprise Edition offers enhanced features compared to the Community Edition.
@@ -114,7 +111,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 > handling **Sequences** in Netezza. These features also cover various advanced authentication methods, and numerous other
 > functionalities designed to improve security and data management.
 
-##### Relational databases
+#### Relational databases
 
 | Database name                                                                        | Enhanced features<sup>*</sup> compared to the Community Edition |
 |--------------------------------------------------------------------------------------|:---------------------------------------------------------------:|
@@ -214,7 +211,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
-##### Non-Relational databases
+#### Non-Relational databases
 
 | Database name                                                               | Enhanced features<sup>*</sup> compared to the Community Edition |
 |-----------------------------------------------------------------------------|:---------------------------------------------------------------:|

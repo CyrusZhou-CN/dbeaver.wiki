@@ -2,22 +2,19 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Netezza specialty](#netezza-specialty)
+- [Netezza specialty](#netezza-specialty)
 - [Setting Up](#setting-up)
-  - [Netezza connection settings](#netezza-connection-settings)
-    - [Connection details](#connection-details)
-  - [Netezza driver properties](#netezza-driver-properties)
-  - [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Netezza connection settings](#netezza-connection-settings)
+  - [Connection details](#connection-details)
+- [Netezza driver properties](#netezza-driver-properties)
+- [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Netezza with DBeaver](#powering-netezza-with-dbeaver)
-  - [Netezza database objects](#netezza-database-objects)
-  - [Netezza features in DBeaver](#netezza-features-in-dbeaver)
+- [Netezza database objects](#netezza-database-objects)
+- [Netezza features in DBeaver](#netezza-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use Netezza with DBeaver.
 
@@ -27,7 +24,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/netezza/netezza-drivers.png)
 
-### Netezza specialty
+## Netezza specialty
 
 Netezza is a high-performance data warehousing appliance that excels in delivering fast data analytics and warehousing
 solutions through its massively parallel processing (MPP) architecture. This system is tailored for complex analytics on
@@ -42,7 +39,7 @@ facilitates the easy management and scaling of data warehousing capabilities.
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, Kubernetes, SSL, and the setup of ODBC/JDBC drivers for Netezza.
 
-### Netezza connection settings
+## Netezza connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Netezza database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Netezza database.
@@ -66,7 +63,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**                                           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                   |
 | **Driver Settings**                                       | If there are any [specific driver settings](#netezza-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                        |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Netezza connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -80,7 +77,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Netezza driver properties
+## Netezza driver properties
 
 The settings for Netezza **Driver properties** enable you to adjust the performance of the Netezza JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Netezza database.
@@ -94,7 +91,7 @@ Settings** button on the first page of the driver settings. This page offers a r
 Netezza database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### ODBC and JDBC driver configuration
+## ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing Netezza database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your Netezza database using native ODBC drivers, offering an alternative when
@@ -104,7 +101,7 @@ You can find a comprehensive, step-by-step guide on how to install the driver ma
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Netezza database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -118,7 +115,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -127,7 +124,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Netezza databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Netezza database objects
+## Netezza database objects
 
 DBeaver lets you view and manipulate a wide range of Netezza database objects. DBeaver has extensive support for
 various Netezza metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -146,7 +143,7 @@ various Netezza metadata types, allowing you to interact with a wide variety of 
 - Users ![](images/commercial.png)
 - Data types
 
-### Netezza features in DBeaver
+## Netezza features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Netezza,
 but not exclusive to it:

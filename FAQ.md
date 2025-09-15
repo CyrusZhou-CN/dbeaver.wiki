@@ -9,7 +9,7 @@
 <!-- END doctoc -->
 
 
-### How to check driver version
+## How to check driver version
 
 The easiest way to check your driver version.
 
@@ -19,7 +19,7 @@ The easiest way to check your driver version.
 4. In the pop-up, check the **Driver** field - that’s your driver version.
 
 
-### How to update driver version
+## How to update driver version
 
 To update a driver version:
 
@@ -38,7 +38,7 @@ To update a driver version:
 > **Note**: DBeaver uses two types of drivers: built-in and downloadable (Maven-based).  
 > You can only change the version for downloadable drivers. To update a built-in driver, update it manually.
 
-### How to update driver version manually
+## How to update driver version manually
 
 To update a driver version manually:
 
@@ -64,7 +64,7 @@ To update a driver version manually:
 
 > For details, see [Driver Manager guide](Database-drivers)
 
-### How to get logs
+## How to get logs
 
 To check logs for errors or connection issues navigate to **Window -> Show View -> Error Log**.
 

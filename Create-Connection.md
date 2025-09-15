@@ -21,12 +21,12 @@
 <!-- END doctoc -->
 
 
-### Creating a new database connection
+## Creating a new database connection
 
 DBeaver provides a wizard that guides you through the steps to create a connection. To create a connection, do
 one of the following:
 
-#### Use the New Connection Wizard
+### Use the New Connection Wizard
 
 - Click the **New Connection Wizard** button ![](images/ug/new-connection-wizard-button.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
   the [**Database Navigator**](Database-Navigator) view toolbar.
@@ -42,7 +42,7 @@ To quickly find the needed driver for your database connection, you can:
 
 After selecting the required driver, click **Next**.
 
-#### Use the Menu Bar
+### Use the Menu Bar
 
 - Click **Database** -> **New Database Connection** in the menu bar.
 - Press <kbd>Ctrl+N</kbd> -> **DBeaver**. Then, in the wizard, click **Database connection** and then
@@ -50,11 +50,11 @@ After selecting the required driver, click **Next**.
 - Click **File** -> **New** -> **DBeaver** and then, in the wizard, click **Database connection** and then
   click **Next**.
 
-#### Use the Database Navigator
+### Use the Database Navigator
 
 - Right-click in the **Database Navigator** window area and select **Create** -> **Connection**.
 
-#### Connection states overview
+### Connection states overview
 
 Database connections in DBeaver might have the following states, each represented by a unique icon:
 
@@ -65,7 +65,7 @@ Database connections in DBeaver might have the following states, each represente
 | ![](images/ug/DB-icon-connected.png)     | Marks a successfully established connection.                                   |
 | ![](images/ug/Connection-error-icon.png) | Reflects a connection error.                                                   |
 
-#### Tips
+### Tips
 
 * If you cannot find a driver for your database, then probably there is no suitable driver, and you need to create one.
 Please see the [Database Drivers](Database-drivers) article.
@@ -82,7 +82,7 @@ see [Disable multiple connections opening for MFA authentication](Separate-Conne
 > **Important**: DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
 > purchase a separate Java license to use DBeaver.
 
-### Connection management
+## Connection management
 
 In DBeaver, connections are managed within the **Database Navigator** and **Projects** views. Here, you can:
 
@@ -90,7 +90,7 @@ In DBeaver, connections are managed within the **Database Navigator** and **Proj
 - **Rename/Delete**: Manage connections via context menu ([Database Navigator](Database-Navigator)).
 - **Connect/Disconnect**: Engage or disengage database connections ([Connect to Database](#creating-a-new-database-connection) | [Disconnect from Database](Disconnect-from-Database)).
 
-### Configuring Connection Settings
+## Configuring Connection Settings
 
 In the Connection Settings screen, on the **Main** tab, you need to set all primary connection settings. Here's what you
 typically need to configure:
@@ -109,23 +109,23 @@ However, the number and type of connection properties are very dependent on the 
 more detailed information about the settings specific to each driver, you can refer to the driver documentation articles
 available in the DBeaver documentation.
 
-#### Additional Settings
+### Additional Settings
 
 If necessary, you can specify advanced settings. See the [Advanced Settings](#advanced-settings) section below for more details.
 
-#### Testing and Finalizing the Connection
+### Testing and Finalizing the Connection
 
 - **Test the Connection**: Click **Test Connection** to verify if the connection works.
 - **Finish**: Click **Finish**. The connection appears in the connections tree in the **Database Navigator**.
 
 By following these instructions, you can configure and establish a connection to your desired database within DBeaver.
 
-### Advanced Settings
+## Advanced Settings
 
 The Advanced Settings tab in the connection configuration process provides additional options to fine-tune your
 connection. Here's what you can configure:
 
-#### Network Settings
+### Network Settings
 
 | Setting                          | Description                                                                                                          |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------|
@@ -136,12 +136,12 @@ connection. Here's what you can configure:
 | **AWS SSM** ![](images/commercial.png)    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
 
 <!-- PRO versions: [LE, EE, UE] start -->
-#### Secure Storage with Secret Providers  
+### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 <!-- PRO versions: [LE, EE, UE] end -->
 
-#### Connection Details
+### Connection Details
 
 ![](images/ug/Connection-details.png)
 
@@ -155,7 +155,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 
 > **Tip**: Read more about variables in our [article](Pre-configured-Variables)
 
-#### Additional options
+### Additional options
 
 | Setting                                | Description                                                                                                                                               |
 |----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -169,7 +169,7 @@ These advanced settings allow you to tailor the connection to fit specific requi
 consult your database documentation or system administrator if you need guidance on the appropriate settings for your
 particular database and use case.
 
-### Driver Properties
+## Driver Properties
 
 Each driver has its own set of additional properties. Refer to the driver documentation to get information about
 available properties and their values. Understanding and configuring these properties can help you optimize the

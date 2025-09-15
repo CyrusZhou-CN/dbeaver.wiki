@@ -1,24 +1,20 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Firestore specialty](#firestore-specialty)
+- [Firestore specialty](#firestore-specialty)
 - [Setting Up](#setting-up)
-  - [Firestore connection settings](#firestore-connection-settings)
-    - [Connection details](#connection-details)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Firestore connection settings](#firestore-connection-settings)
+  - [Connection details](#connection-details)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Firestore with DBeaver](#powering-firestore-with-dbeaver)
-  - [Working with Collections and Subcollections](#working-with-collections-and-subcollections)
-    - [Creating a Subcollection](#creating-a-subcollection)
-    - [Viewing Subcollections](#viewing-subcollections)
-  - [Firestore features in DBeaver](#firestore-features-in-dbeaver)
+- [Working with Collections and Subcollections](#working-with-collections-and-subcollections)
+  - [Creating a Subcollection](#creating-a-subcollection)
+  - [Viewing Subcollections](#viewing-subcollections)
+- [Firestore features in DBeaver](#firestore-features-in-dbeaver)
 <!-- END doctoc -->
-
-## Overview
 
 This guide provides instructions on how to set up and use Firestore with DBeaver.
 
@@ -32,7 +28,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 > **Tip**: DBeaver can connect to the Firestore databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-### Firestore specialty
+## Firestore specialty
 
 Firestore is a flexible, scalable database for mobile, web, and server development from Firebase and Google Cloud
 Platform. Firestore is a NoSQL database that stores data in documents, which are organized into collections. Each
@@ -49,7 +45,7 @@ to the official [Firestore documentation](https://cloud.google.com/firestore#doc
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, and Kubernetes.
 
-### Firestore connection settings
+## Firestore connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Firestore database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Firestore database.
@@ -67,7 +63,7 @@ The connection settings page requires you to fill in specific fields to establis
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                        |
 | **Driver Settings**    | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                           |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Firestore connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -81,7 +77,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Firestore database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -95,7 +91,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -103,7 +99,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 
 DBeaver provides support for Firestore, focusing on facilitating the management of collections and subcollections. 
 
-### Working with Collections and Subcollections
+## Working with Collections and Subcollections
 
 Firestore organizes data into collections, which are containers for documents. Additionally, collections can contain
 subcollections, enabling a hierarchical structure for data organization.
@@ -111,7 +107,7 @@ subcollections, enabling a hierarchical structure for data organization.
 The process for managing Firestore collections mirrors the familiar experience of creating and handling objects in the
 [Database Navigator](Database-Navigator).
 
-#### Creating a Subcollection
+### Creating a Subcollection
 
 To work with Firestore subcollections, follow these instructions:
 
@@ -125,7 +121,7 @@ To work with Firestore subcollections, follow these instructions:
 4. After setting up the subcollection's name, it is ready to be filled with data, structured according to your application's
    requirements.
 
-#### Viewing Subcollections
+### Viewing Subcollections
 
 To view subcollections:
 
@@ -137,7 +133,7 @@ To view subcollections:
 
 > **Tip**: To view data in `JSON` format, click the corresponding button in the [left sidebar](Data-Editor#left-side-bar).
 
-### Firestore features in DBeaver
+## Firestore features in DBeaver
 
 In addition to facilitating the management of collections and subcollections, DBeaver's integration with Firestore
 includes a range of features designed to enhance the user experience and efficiency when working with Firestore

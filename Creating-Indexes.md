@@ -26,7 +26,7 @@ This article will guide you through the process of creating, modifying, and dele
 also discuss the restrictions you need to be aware of when working with indexes, such as the impact on performance,
 storage considerations, and restrictions related to null values and certain data types.
 
-### Create
+## Create
 
 1. You can start the process of creating a new index in three ways:
 
@@ -62,7 +62,7 @@ composite index to maximize its efficiency.
 3. After you've chosen the column(s) for your index and configured any additional settings, you can finalize the creation
 of the index by clicking **OK**. 
 
-#### Saving changes
+### Saving changes
 
 Once you have configured the index properties, it is essential to save these changes to the database. Until you
 commit your modifications, the new index will only exist within DBeaver and will not be added to the actual database
@@ -75,7 +75,7 @@ Here are three options for committing the changes:
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
-### Modify
+## Modify
 
 As your database evolves, there might be a need to modify the properties of your indexes. This could involve changing
 the indexed columns, adjusting the uniqueness constraint, or renaming the index. DBeaver provides the flexibility to
@@ -91,7 +91,7 @@ make these modifications as required. Here's the process:
 
    ![](images/tutorial_images/14b_View_Index.png)
 
-### Delete
+## Delete
 
 1. You can delete an index either through the **Properties Editor** or the **Database Navigator**:
 
@@ -110,7 +110,7 @@ make these modifications as required. Here's the process:
    the correct index for deletion.
 4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
-### Restrictions
+## Restrictions
 
 * Unique indexes created due to a primary key or unique constraint can't be deleted. Instead, remove the constraint.
   This action removes the uniqueness requirement for column values involved in the constraint expression and deletes the

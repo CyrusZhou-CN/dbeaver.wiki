@@ -9,18 +9,18 @@
   - [Put the license file to the predefined locations](#put-the-license-file-to-the-predefined-locations)
   - [Passing license file through command line](#passing-license-file-through-command-line)
 <!-- END doctoc -->
-### Manual license import
+## Manual license import
 
 Commercial versions of DBeaver ask the user to import the license file if they cannot find it locally.
 It is the most simple and convenient way to import the product license for individual users.
 
 ![](images/license-not-found.png)
 
-### License management automation
+## License management automation
 
 There are several ways to automate the license management process. It makes sense for a multi-user environment.
 
-#### Put the license file to the predefined locations
+### Put the license file to the predefined locations
 
 1. Install DBeaver
 2. Save license text to a file. It should be named as `.dbeaver-%PRODUCT_PREFIX%-license.dat` or `.dbeaver-%PRODUCT_PREFIX%-license.txt`.
@@ -45,7 +45,7 @@ DBeaver Lite | le
 DBeaver Ultimate | ue
 
 
-#### Passing license file through command line
+### Passing license file through command line
 
 You can add the command line parameter `license <license-path>` to the DBeaver EE shortcut.
 Also, you can add this parameter to the `dbeaver.ini` config file.

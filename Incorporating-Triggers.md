@@ -23,9 +23,9 @@ salary value is negative and raise an exception. This function can be used in a 
 However, triggers come with restrictions and can impact performance, so their use should be optimized. The behavior of
 triggers can vary based on the database system in use, so always refer to the specific documentation for your system.
 
-### Create
+## Create
 
-#### Function
+### Function
 
 1. To create a trigger, start by creating a function. Here are three ways you can do it:
 
@@ -77,7 +77,7 @@ $function$ language plpqsql
 ```
 
 
-#### Trigger
+### Trigger
 
 1. Creating a trigger is a process that mirrors the creation of a function. Once your function is defined, you can move on
 to create the trigger. This can be done through the **Properties Editor** or the **Database Navigator**.
@@ -116,7 +116,7 @@ salary is negative, it throws an exception with an error message. Then, a `check
 to run this function before any `INSERT` operations on the "salary" table. Should the salary value be negative,
 an exception is triggered and the operation is stopped.
 
-#### Saving changes
+### Saving changes
 
 Once you have configured the trigger and function properties, it is essential to save these changes to the database. Until you
 commit your modifications, the new trigger and function will only exist within DBeaver and will not be added to the actual database.
@@ -129,7 +129,7 @@ Here are three options for committing the changes:
   **Properties editor** and press **Persist** to save the changes.
 
 
-### Modify
+## Modify
 
 In the realm of database management, the need to modify existing functions or triggers is a common occurrence. Whether
 it's to correct an error, optimize performance, or adapt to new requirements, the ability to modify these elements is
@@ -148,7 +148,7 @@ The DBeaver interface provides multiple pathways to access and modify functions 
 
    ![](images/tutorial_images/17_View_Function_Trigger.png)
 
-### Delete
+## Delete
 
 You can delete an index either through the **Properties Editor** or the **Database Navigator**:
 
@@ -167,7 +167,7 @@ You can delete an index either through the **Properties Editor** or the **Databa
    the correct trigger or function for deletion.
 4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
-### Restrictions
+## Restrictions
 
 * **Recursive Triggers**: Some databases allow recursive triggers, where a trigger can call itself. This can lead to
   infinite loops and excessive system load if not handled correctly.

@@ -2,30 +2,27 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Locating preference files](#locating-preference-files)
-  - [Importing and Exporting workspace configuration](#importing-and-exporting-workspace-configuration)
-  - [Reading and modifying preference files](#reading-and-modifying-preference-files)
+- [Locating preference files](#locating-preference-files)
+- [Importing and Exporting workspace configuration](#importing-and-exporting-workspace-configuration)
+- [Reading and modifying preference files](#reading-and-modifying-preference-files)
 - [Preferences](#preferences)
-  - [Default navigator view for new connections](#default-navigator-view-for-new-connections)
-  - [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
-  - [Default transaction settings](#default-transaction-settings)
-  - [Metadata settings](#metadata-settings)
-  - [Query manager settings](#query-manager-settings)
-  - [Database Navigator settings](#database-navigator-settings)
-  - [Error Logs settings](#error-logs-settings)
-  - [User Interface settings](#user-interface-settings)
-  - [SQL Editor settings](#sql-editor-settings)
-  - [Data Editor settings](#data-editor-settings)
+- [Default navigator view for new connections](#default-navigator-view-for-new-connections)
+- [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
+- [Default transaction settings](#default-transaction-settings)
+- [Metadata settings](#metadata-settings)
+- [Query manager settings](#query-manager-settings)
+- [Database Navigator settings](#database-navigator-settings)
+- [Error Logs settings](#error-logs-settings)
+- [User Interface settings](#user-interface-settings)
+- [SQL Editor settings](#sql-editor-settings)
+- [Data Editor settings](#data-editor-settings)
 - [Drivers settings](#drivers-settings)
 <!-- END doctoc -->
 
 
-## Overview
-
 This guide describes how to set up an application preferences through configuration files without even booting it up.
 
-### Locating preference files
+## Locating preference files
 
 Preference files have the extension `.prefs` and can be found in the [workspace](Workspace-Location) directory under the
 following path:
@@ -33,7 +30,7 @@ following path:
 
 You might not find a preference file you are interested in, if it has not been created yet. In this case, you will need to create one yourself. See the examples below to figure out which preference file you need.
 
-### Importing and Exporting workspace configuration
+## Importing and Exporting workspace configuration
 
 You can easily import and export your workspace configuration. Follow the steps below to perform these actions:
 
@@ -49,7 +46,7 @@ You can easily import and export your workspace configuration. Follow the steps 
 4. If you are importing, DBeaver will prompt you to restart the application to apply the changes. Confirm the restart to
   complete the import process.
 
-### Reading and modifying preference files
+## Reading and modifying preference files
 
 Preference files consist of key-value pairs glued together with `=` and separated with a line break:
 
@@ -63,7 +60,7 @@ some.other.key=value2
 
 You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` file:  
 
-### Default navigator view for new connections
+## Default navigator view for new connections
 
 | Name                                          | Type    | Default Value | Allowed Values       | Description                                                                                                                       |
 |-----------------------------------------------|---------|---------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -75,7 +72,7 @@ You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` fi
 
 For more information, please see [Simple and Advanced View](Simple-and-Advanced-View).
 
-### Miscellaneous navigator settings
+## Miscellaneous navigator settings
 
 | Name                                         | Type    | Default Value      | Allowed Values            | Description                                                                                                       |
 |----------------------------------------------|---------|--------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -84,7 +81,7 @@ For more information, please see [Simple and Advanced View](Simple-and-Advanced-
 | navigator.sort.case.insensitive              | boolean | `true`             | `true`, `false`           | Sorts items in case-insensitive mode.                                                                             |
 | navigator.sort.forlers.first                 | boolean | `true`             | `true`, `false`           | Shows folders first.                                                                                              |
 
-### Default transaction settings
+## Default transaction settings
 
 Name|Type|Default Value|Allowed Values|Description
 ----|----|-------------|--------------|-----------
@@ -94,7 +91,7 @@ transaction.auto.close.enabled | boolean | `false` | `true`, `false` | Automatic
 transaction.auto.close.ttl | integer | `900` | integer value | Timeout before transaction close.
 transaction.show.notifications | boolean | `true` | `true`, `false` | Shows transaction and notification.
 
-### Metadata settings
+## Metadata settings
 
  Name                              | Type    | Default Value | Allowed Values    | Description                                                                                                                               
 -----------------------------------|---------|---------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------
@@ -103,7 +100,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  database.props.expensive          | boolean | `true`          | `true`, `false`   | Enables display of row count for tables.                                                                                                  
  database.meta.server.side.filters | boolean | `true`          | `true`, `false`   | Enables filtering on the server side.                                                                                                                                                  
 
-### Query manager settings
+## Query manager settings
 
  Name            | Type    | Default Value | Allowed Values                                                     | Description                                           
 -----------------|---------|---------------|--------------------------------------------------------------------|-------------------------------------------------------
@@ -116,7 +113,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
 
 > For more details on Query Manager, see [our article](Query-Manager).
 
-### Database Navigator settings
+## Database Navigator settings
 
  Name                                  | Type    | Default Value   | Allowed Values                                                                                                                       | Description                                                    
 ---------------------------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------
@@ -139,7 +136,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  navigator.long.list.fetch.size        | integer | `5000`            | integer values                                                                                                                       | Determines nodes limit for Navigator tree.                              
  navigator.restore.state.depth         | integer | `0`               | integer values                                                                                                                       | Restores the navigator expanded state up to a certain depth. 
 
-### Error Logs settings
+## Error Logs settings
 
  Name                       | Type    | Default Value                              | Allowed Values  | Description                                 
 ----------------------------|---------|--------------------------------------------|-----------------|---------------------------------------------
@@ -148,7 +145,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  logs.files.output.maxSize  | integer | `10485760`                                   | integer values  | Maximum log file size (KB).     
  logs.files.output.maxCount | integer | `3`                                          | integer values  | Maximum backup log files count. 
 
-### User Interface settings
+## User Interface settings
 
  Name                     | Type    | Default Value | Allowed Values                                                                    | Description                                     
 --------------------------|---------|---------------|-----------------------------------------------------------------------------------|-------------------------------------------------
@@ -158,7 +155,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  notifications.enabled    | boolean | `true`          | `true`, `false`                                                                   | Determines whether notification popups are allowed to appear.                     
  notifications.closeDelay | integer | `3000`          | integer values                                                                    | Defines the timeout (in ms) before a notification will disappear. 
 
-### SQL Editor settings
+## SQL Editor settings
 
  Name                                                  | Type    | Default Value | Allowed Values                         | Description                                                                    
 -------------------------------------------------------|---------|---------------|----------------------------------------|--------------------------------------------------------------------------------
@@ -190,7 +187,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  script.auto.folders                                   | boolean | `false`         | `true`, `false`                        | Creates script folder for each connection.                      
  com.dbeaver.ee.vqb.disabled                           | boolean | `false`         | `true`, `false`                        | Disables the Visual Query Builder in the SQL Editor.             
 
-### Data Editor settings
+## Data Editor settings
 
 | Name                                       | Type    | Default Value                 | Allowed Values                                                                                   | Description                                                                                                                                                                                                                                                                   |
 |--------------------------------------------|---------|-------------------------------|--------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

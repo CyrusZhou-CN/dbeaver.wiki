@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [How to Work with Shell Commands](#how-to-work-with-shell-commands)
   - [Events](#events)
   - [Command Window](#command-window)
@@ -12,8 +11,6 @@
   - [Example 2 - Run a Script After Connect](#example-2---run-a-script-after-connect)
 <!-- END doctoc -->
 
-
-## Overview
 
 DBeaver offers the ability to execute shell commands. This feature allows you to automate various database tasks, such
 as running scripts or [backing up data](Backup-Restore), based on specific events. This article provides an insight into how to work with

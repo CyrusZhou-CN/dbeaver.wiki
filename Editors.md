@@ -1,7 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- DOCTOC SKIP -->
-Editors:
+
+## Editors
 
 - [Property Editor](Properties-Editor)
 - [Data Editor](Data-Editor)

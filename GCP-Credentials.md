@@ -11,7 +11,7 @@
 DBeaver is integrated with Google Cloud IAM authentication.  
 Thus it provides the possibility to authenticate in GCP to access your cloud databases. 
 
-### Default credentials
+## Default credentials
 
 When you use Default Credentials, Google Cloud will then try to determine credentials by using the standard credential providers chain:
 
@@ -24,13 +24,13 @@ Using default credentials is essentially the simplest way to integrate with vari
 
 Please read the [GCP authentication documentation](https://cloud.google.com/docs/authentication) for a detailed explanation.  
 
-### Access key file
+## Access key file
 
 You can provide the path to your service credentials or user credentials file in the "Configuration" field.
 
 You can read more about User and Service authentication [here](https://cloud.google.com/docs/authentication#principals)
 
-### Web browser or Single Sign On
+## Web browser or Single Sign On
 
 Google Cloud Shell will be used for authentication.
 If your GCP account has a configured SSO portal, you can use a web-based SSO authorization.

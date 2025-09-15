@@ -1,20 +1,16 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Password authentication](#password-authentication)
 - [OAuth authentication](#oauth-authentication)
 <!-- END doctoc -->
 
-### Overview
-
 DBeaver is fully compatible with the Salesforce password and OAuth authentication methods, offering you a
 secure ways to access your [Salesforce](Database-driver-Salesforce) databases.
 
-### Password authentication
+## Password authentication
 
 Here are the steps to configure Salesforce authentication:
 
@@ -35,7 +31,7 @@ Here are the steps to configure Salesforce authentication:
 
 ![](images/auth_methods/Salesforce/salesforce-password-authentication-configuration.png)
 
-### OAuth authentication
+## OAuth authentication
 
 Follow these steps to configure Salesforce OAuth authentication:
 

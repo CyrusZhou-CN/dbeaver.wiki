@@ -2,12 +2,9 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
 
-
-## Overview
 
 DBeaver includes support for Database Native authentication, enabling secure connections to your databases.
 

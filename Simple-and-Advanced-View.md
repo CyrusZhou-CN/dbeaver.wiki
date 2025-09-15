@@ -2,14 +2,11 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Accessing Connection view modes](#accessing-connection-view-modes)
 - [View modes features](#view-modes-features)
 - [Additional settings](#additional-settings)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Database Navigator in DBeaver displays various database objects by default, including system objects, schemas,
 tables, indexes, utilities, and more.
@@ -23,7 +20,7 @@ modes:
 
 ![](images/ug/Simple-and-advanced-views-overview.png)
 
-### Accessing Connection view modes
+## Accessing Connection view modes
 
 To access these settings:
 
@@ -39,7 +36,7 @@ For the **Custom** view:
 > **Important**: Changing the view modes settings affects the currently selected database. To customize the display of
 > objects in each database individually, you must select a specific view mode for each one.
 
-### View modes features
+## View modes features
 
 Each view mode offers a unique set of features:
 
@@ -64,7 +61,7 @@ configurable options available in the **Custom View**:
 | **Show all tables in a single list** |     No      |      No       |           Yes/No           | Consolidates all tables into one list, regardless of their schema.                      |
 | **Hide folders**                     |     Yes     |      No       |           Yes/No           | Hides all intermediate logical folders, displaying objects directly.                    |
 
-### Additional settings
+## Additional settings
 
 In addition to selecting a view mode, there are other settings accessible via the **Connection view** context menu.
 These settings provide additional information about the database objects and enhance your experience:

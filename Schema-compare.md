@@ -1,7 +1,6 @@
 <!-- frontmatter client=Desktop description="A guide to using the Schema Compare feature to compare database schemas." keywords="dbeaver compare two databases, dbeaver schema compare" headline="DBeaver Documentation | Schema Compare" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Databases supporting schema comparison](#databases-supporting-schema-comparison)
@@ -19,7 +18,8 @@
 - [Save operation as a task](#save-operation-as-a-task)
 - [Using schema compare with Liquibase PRO key](#using-schema-compare-with-liquibase-pro-key)
 <!-- END doctoc -->
-### Databases supporting schema comparison
+
+## Databases supporting schema comparison
 
 | ----------------------- | ----------------------- |
 |-------------------------|-------------------------|
@@ -35,7 +35,7 @@
 | 	Netezza		              | 	YugabyteDB	            |
 | 	DB2i		                 | 	         	             |
 
-### How it works
+## How it works
 
 You can compare two schema/database structures and generate a report in the following formats:
 
@@ -44,15 +44,15 @@ You can compare two schema/database structures and generate a report in the foll
 - Liquibase changelog
 - Liquibase change report (JSON, YAML, or plaintext)
 
-### What is possible to compare
+## What is possible to compare
 
 In most cases, you can compare **schemas, databases, or tables**. However, some databases (such as SQLite and Firebird) do not have catalogs and schemes that can be compared. In this case (and only for these databases), it is possible to compare the entire **datasources**.
 
 Usually, you can compare the following database objects: **columns, primary keys, foreign keys, indexes**, and so on (it depends on your database). If you want to compare more objects, such as **check constraints, procedures, functions, triggers**, you need to enable [Liquibase PRO](#using-schema-compare-with-liquibase-pro-key).
 
-### How to use schema compare
+## How to use schema compare
 
-#### Step1. Select two entities to compare
+### Step1. Select two entities to compare
 
 1. Select the two objects (schemas, databases, or tables) you want to compare in the **Database Navigator**.
 2. Open the context menu.
@@ -60,7 +60,7 @@ Usually, you can compare the following database objects: **columns, primary keys
 
 ![](images/ug/tools/schema_compare/schema_compare_navigator.png)
 
-#### Step 2. Check the selected entities
+### Step 2. Check the selected entities
 
 Re-validate that you have chosen the correct objects to compare. You can change target and source containers by clicking the **Swap sources**. 
 
@@ -80,7 +80,7 @@ Re-validate that you have chosen the correct objects to compare. You can change 
 
 If everything is correct, click **Next**. You'll see the comparison settings.
 
-#### Step 3. Specify compare settings
+### Step 3. Specify compare settings
 
 1. If you want to export the comparison result in a file, select **Export result to the file** option, then specify the folder and file name. You can use variables in the file name. Click on the field with a file name to see a list of available variables.  
 
@@ -96,16 +96,17 @@ For example, it is possible not to show sequences, views, or external keys in th
 
 ![](images/ug/tools/schema_compare/schema_compare_settings_types.png)
 
+<!-- PRO versions: [UE] start -->
 > **Tip**: You can export the results of a schema compare operation to a remote file system
 > via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
-> button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively available to users of the
-> Ultimate Edition, Team Edition, and CloudBeaver versions.
+> button ![](images/dt/Browser-remote-file-system-button.png).
+<!-- PRO versions: [UE] end -->
 
-#### Step 4. Look at the comparison results and save the report
+### Step 4. Look at the comparison results and save the report
 
 Click **Proceed** to generate a diff report.  
 
-#### Step 4. Comparison results
+### Step 4. Comparison results
 
 By default, DDL diff is generated. It contains a series of creating, altering, and/or dropping statements that will
 modify the schema on the right side. Thus, it will make it identical to the schema on the left side.
@@ -126,13 +127,13 @@ This comparison interface provides a suite of options to manage your results eff
 | **Open in Editor** | Opens the current diff report in the SQL Editor for further editing or review.               |
 | **Migrate**        | Executes the generated SQL statements on the target database, applying all selected changes. |
 
-### Quote objects names in the report
+## Quote objects names in the report
 
 For the objects in the report to be dressed in quotation marks, select the `Quote all objects names` option in Preferences.
 
 ![](images/ug/tools/schema_compare/schema_compare_preferences.png)
 
-### Compare logs
+## Compare logs
 
 To get acquainted with the comparison logs, you first specify the logging level on the **Preferences-> Editors-> Schema Compare** preference page. Specify one of the logging levels and click on **Apply**. By default, the logging level is the OFF level. To get complete information, you can choose the DEBUG level.
 
@@ -142,7 +143,7 @@ After comparing operations, click the `Show log` button. A log will be open in t
 
 ![](images/ug/tools/schema_compare/schema_compare_show_logs.png)
 
-### Liquibase Changelog generation
+## Liquibase Changelog generation
 
 Suppose you want to create a report about the objects in your table container (similar to the metadata dump operation).
 In that case, you can select in the navigator tree on your container **Compare/Migrate** -> **Liquibase changelog** command.
@@ -155,7 +156,7 @@ report in the future to restore the structure of your database.
 
 ![](images/ug/tools/schema_compare/schema_changelog_result.png)
 
-### Save operation as a task
+## Save operation as a task
 
 If you plan to constantly use the comparison or generation changelog/schema comparison, exporting the result as a file, you can save this as a task. The task can be completed anytime and put on the [schedule](Task-Scheduler). 
 
@@ -165,7 +166,7 @@ Also, generating a changelog or schema comparison can be part of the [composite 
 
 ![](images/ug/tools/schema_compare/schema_compare_as_composite_task.png)
 
-### Using schema compare with Liquibase PRO key
+## Using schema compare with Liquibase PRO key
 
 With a Liquibase Pro key, you can unlock advanced schema comparison features in DBeaver, including support for
 functions, procedures, and extended [Pro objects](Using-Liquibase-in-DBeaver#object-types-being-compared-by-liquibasepro).

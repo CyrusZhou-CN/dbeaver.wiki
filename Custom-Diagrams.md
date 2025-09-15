@@ -1,10 +1,17 @@
 <!-- frontmatter client=Desktop description="Learn how to to create custom ER diagrams. Custom diagrams can contain any tables, relations, and notes." keywords="create er diagram, generate er diagram" headline="DBeaver Documentation | Custom Diagrams" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Create a custom diagram](#create-a-custom-diagram)
+<!-- END doctoc -->
+
 
 You can create custom Diagrams that can contain any tables, relations and notes.  
 However, even custom diagrams may contain only real existing database entities (tables). 
 
 ![](images/ug/Custom-diagram.png)
+
+## Create a custom diagram
 
 You can create a custom diagram in one of the ways:
 

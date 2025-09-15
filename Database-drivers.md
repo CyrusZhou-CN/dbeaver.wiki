@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Obtaining a JDBC driver](#obtaining-a-jdbc-driver)
 - [Driver Manager](#driver-manager)
   - [Add a new driver](#add-a-new-driver)
@@ -25,8 +24,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver supports many types of databases, including SQL, NoSQL, and others, by using pre-configured drivers to
 establish connections. If a specific database is not supported by default, you can manually add its JDBC driver through
 the Driver Manager.
@@ -38,7 +35,7 @@ the Driver Manager.
 
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Obtaining a JDBC driver
+## Obtaining a JDBC driver
 
 A JDBC driver is a Java library that lets you connect and work with a specific database. It includes everything needed
 to use all the features of the database. These drivers are usually provided by the companies that create the databases.
@@ -48,7 +45,7 @@ use the driver. To add a new driver to DBeaver, you first need to get these `.ja
 with your database server or download them from the database provider’s website. If you are not sure where to find them,
 ask your database administrator.
 
-### Driver Manager
+## Driver Manager
 
 To begin adding a new JDBC driver, first open the Driver Manager. You can find it by navigating to **Databases -> Driver
 Manager** from the main menu.
@@ -63,12 +60,12 @@ Manager** from the main menu.
 | **Delete**    | Removes the selected driver configuration from DBeaver. |
 | **Un-delete** | Restores recently deleted driver configurations.        |
 
-#### Add a new driver
+### Add a new driver
 
 Click the **New** button to start adding a new driver. In the driver edit dialog, you will need to fill all the
 necessary details to configure the driver.
 
-#### Main parameters
+### Main parameters
 
 ![](images/ug/drivers/driver-manager-settings.png)
 
@@ -85,7 +82,7 @@ necessary details to configure the driver.
 | **ID**                | A system-generated unique identifier for the driver. This is usually auto-filled.                                                                                                                                                                                                            |
 | **Description**       | A brief description of the driver.                                                                                                                                                                                                                                                           |
 
-#### Generic driver
+### Generic driver
 
 The **Generic** driver allows you to connect to databases that do not have a predefined JDBC driver. It works with any
 database that supports JDBC, giving you control to manually load the required JDBC library.
@@ -94,7 +91,7 @@ This driver is useful for connecting to custom or uncommon databases. It ensures
 parameters, but you must ensure that the JDBC driver you provide is fully compatible with the database to avoid issues
 with connections or queries.
 
-#### URL template
+### URL template
 
 JDBC drivers use URLs to connect to databases, similar to web URLs. These URLs typically follow the
 format `jdbc:vendor:host:port/database`. For example, a PostgreSQL database might
@@ -107,7 +104,7 @@ be: `jdbc:postgresql://{host}:{port}/{database}`
 
 > For more information on the available variables, see [Pre-configured variables](Pre-configured-Variables).
 
-#### Libraries
+### Libraries
 
 The Libraries tab displays a list of `.jar` files, binary libraries (such as `.dll` or `.so` files), and other files necessary
 for the driver. Typically, you only need to add `.jar` files here.
@@ -131,7 +128,7 @@ Click the **Find Class** button, and DBeaver will list all available driver clas
 there is only one driver class per driver, but if multiple classes are listed, you should consult the driver's
 documentation to identify the correct one.
 
-##### Maven artifacts
+#### Maven artifacts
 
 DBeaver can download driver `.jars` from the Maven repository, a global collection of Java libraries. If your database
 driver is listed in this public repository, you can use this feature. Maven artifacts are useful because they let you
@@ -140,7 +137,7 @@ see all driver versions and change the driver version during runtime without rec
 > For additional information,
 > see [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver).
 
-#### Driver properties
+### Driver properties
 
 The Driver Properties tab displays default connection properties related to the JDBC driver once a driver
 file is loaded. This tab allows for the configuration and customization of various driver-specific settings necessary
@@ -148,14 +145,14 @@ for establishing and managing database connections.
 
 ![](images/ug/drivers/driver-manager-properties.png)
 
-#### Advanced parameters
+### Advanced parameters
 
 For most JDBC drivers, the default advanced properties suffice. However, you may find it beneficial to adjust these
 settings for performance optimization or to correct structural issues.
 
 ![](images/ug/drivers/driver-manager-advanced-parameters.png)
 
-##### Main parameters
+#### Main parameters
 
 | Parameter                                      | Description                                                                                      |
 |------------------------------------------------|--------------------------------------------------------------------------------------------------|
@@ -185,7 +182,7 @@ settings for performance optimization or to correct structural issues.
 | **Driver supports structure cache**            | Uses cache for database structure such as columns and keys.                                      |
 | **Driver supports TRUNCATE operation**         | Enables use of the `TRUNCATE` command, faster than using `DELETE`.                               |
 
-##### Queries
+#### Queries
 
 | Parameter                               | Description                                                                       |
 |-----------------------------------------|-----------------------------------------------------------------------------------|
@@ -199,7 +196,7 @@ settings for performance optimization or to correct structural issues.
 | **Quote reserved words**                | Automatically quotes SQL reserved words when they conflict with identifier names. |
 | **Escape LIKE masks in search queries** | Escapes special characters in `LIKE` clauses during metadata searches.            |
 
-##### DDL
+#### DDL
 
 | Parameter                                   | Description                                                     |
 |---------------------------------------------|-----------------------------------------------------------------|
@@ -208,7 +205,7 @@ settings for performance optimization or to correct structural issues.
 | **Use legacy SQL dialect for DDL**          | Uses a traditional SQL dialect for DDL operations.              |
 | **Add COLUMN keyword in alter table query** | Adds the `COLUMN` keyword in `ALTER TABLE` queries for clarity. |
 
-##### Formatting
+#### Formatting
 
 | Parameter            | Description                               |
 |----------------------|-------------------------------------------|
@@ -219,12 +216,12 @@ settings for performance optimization or to correct structural issues.
 > For more information on a date/time format pattern,
 > see [DateTimeFormatter documentation](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns).
 
-#### Saving the driver and adding a connection
+### Saving the driver and adding a connection
 
 Once you have completed configuring your driver, click the **Ok** button to save the settings. You are now ready to
 [Create a connection](Create-Connection).
 
-### Edit driver
+## Edit driver
 
 Editing an existing driver can be done through several access points:
 
@@ -233,7 +230,7 @@ Editing an existing driver can be done through several access points:
   Connection** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
   This method allows you to modify the driver settings linked specifically to that connection.
 
-#### Change connection driver
+### Change connection driver
 
 You can change the driver version for an existing connection:
 
@@ -246,7 +243,7 @@ You can change the driver version for an existing connection:
 > **Note**: DBeaver uses two types of drivers: built-in and downloadable (Maven-based).  
 > You can only change the version for downloadable drivers. To update a built-in driver, update it manually.
 
-#### Update driver manually
+### Update driver manually
 
 To update a driver version manually:
 
@@ -270,7 +267,7 @@ To update a driver version manually:
 
 7. Click **OK**, then **Test Connection** to verify it works.
 
-#### Update driver automatically
+### Update driver automatically
 
 You can configure your drivers to update automatically on startup.
 

@@ -3,16 +3,16 @@
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-    - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
-    - [Windows Task Scheduler](#windows-task-scheduler)
-      - [Excluding legacy Scheduler](#excluding-legacy-scheduler)
-      - [Windows Task Scheduler - incorrect date format](#windows-task-scheduler---incorrect-date-format)
-        - [Applicable to legacy Scheduler](#applicable-to-legacy-scheduler)
+  - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
+  - [Windows Task Scheduler](#windows-task-scheduler)
+    - [Excluding legacy Scheduler](#excluding-legacy-scheduler)
+    - [Windows Task Scheduler - incorrect date format](#windows-task-scheduler---incorrect-date-format)
+      - [Applicable to legacy Scheduler](#applicable-to-legacy-scheduler)
 - [You can specify a single password for all projects:](#you-can-specify-a-single-password-for-all-projects:)
 - [Otherwise, you can specify a list of passwords for given projects:](#otherwise-you-can-specify-a-list-of-passwords-for-given-projects:)
 <!-- END doctoc -->
 
-### User Authentication and Corporate Security
+## User Authentication and Corporate Security
 
 When you:
 
@@ -32,7 +32,7 @@ To enable OS-specific encryption:
 
 > For more details on configuring security, see [Security](Security).
 
-### Windows Task Scheduler
+## Windows Task Scheduler
 
 There are two implementations of the Windows scheduler present:
 
@@ -41,7 +41,7 @@ There are two implementations of the Windows scheduler present:
 
 COM-based implementation is used by default, starting from the 21.1 version of DBeaver EE.
 
-#### Excluding legacy Scheduler
+### Excluding legacy Scheduler
 
 If you encounter an error in Windows which contains the following text: `com.sun.jna.platform.win32.COM.COMException`,
 
@@ -54,9 +54,9 @@ do the following:
 
 2. Place the line `-Ddbeaver.scheduler.windows.legacy=true` below the `-vmargs` line. 
 
-#### Windows Task Scheduler - incorrect date format
+### Windows Task Scheduler - incorrect date format
 
-##### Applicable to legacy Scheduler
+#### Applicable to legacy Scheduler
 
 If you encounter an error in Windows which looks like this:
 
@@ -69,9 +69,9 @@ do the following:
 
 This flag is available starting from the 7.3.4 EA version of DBeaverEnterprise and might be removed in the future.
 
-### MacOS
+## MacOS
 
-#### Unable to read or write to crontab
+### Unable to read or write to crontab
 
 When scheduling tasks on macOS 10.15 or newer versions, the OS will prompt you to elevate DBeaver's permissions to administer your computer.
 If you do not grant these permissions, DBeaver will fail to schedule your tasks with an error `Unable to read or write to crontab`.
@@ -88,7 +88,7 @@ If macOS never prompted to do that in the first place, you could grant `Full dis
 8. Click `Open`
 9. Close the lock
 
-### Tasks from password protected projects cannot be run
+## Tasks from password protected projects cannot be run
 
 You need to pass a password for one or more projects via the command-line interface.
 
@@ -106,7 +106,7 @@ The syntax for a single entry is `@ <name of the project> : <password of the pro
 
 > **Note**: `@` and `:` symbols are mandatory.
 
-### Console task execution without password interruptions
+## Console task execution without password interruptions
 
 For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)
 setting. This setting allows for uninterrupted task performance, preventing continuous password prompts during

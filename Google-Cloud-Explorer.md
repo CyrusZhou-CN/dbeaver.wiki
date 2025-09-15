@@ -1,21 +1,18 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Requirements for Google Cloud Platform connection](#requirements-for-google-cloud-platform-connection)
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
-### Overview
 
 DBeaver offers enhanced capabilities for managing and connecting to Google Cloud Platform (GCP) databases directly from the DBeaver
 interface. The processes for creating and modifying connections are comprehensively detailed in
 the [Cloud Explorer article](Cloud-Explorer). This guide explains the essential steps and requirements to connect
 to a GCP databases using DBeaver.
 
-### Requirements for Google Cloud Platform connection
+## Requirements for Google Cloud Platform connection
 
 Before initiating a connection to a Google Cloud Platform (GCP) database using DBeaver, ensure that you meet the
 following pre-requisites:
@@ -27,7 +24,7 @@ following pre-requisites:
    database. For detailed instructions on setting up authentication, refer to Google
    Cloud's [authentication documentation](https://cloud.google.com/docs/authentication).
 
-### Connection setup
+## Connection setup
 
 1. Click on the Cloud Explorer button ![Cloud Explorer Button](images/ug/cloud-explorer/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.

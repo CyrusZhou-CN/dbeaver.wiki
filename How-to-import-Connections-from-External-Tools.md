@@ -2,13 +2,10 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [How to import connections](#how-to-import-connections)
   - [Custom connections format](#custom-connections-format)
 <!-- END doctoc -->
 
-
-### Overview
 
 DBeaver provides the capability to import your connection settings from several commercial tools, making it easy to
 switch whether you are working simultaneously with multiple tools or planning a full move to DBeaver.
@@ -31,7 +28,7 @@ You can import connection settings from the following tools:
 > **Note**: Import functionality from DBVisualizer is supported only for versions up to version 7. Versions newer are
 > not currently supported for import.
 
-### How to import connections
+## How to import connections
 
 To import your database connections from the tools above into DBeaver, follow these steps:
 
@@ -42,7 +39,7 @@ To import your database connections from the tools above into DBeaver, follow th
 
 ![](images/import-connections-wizard.png)
 
-#### Custom connections format
+### Custom connections format
 
 If you need to import connections from `CSV`/`XML` format, follow these steps:
 

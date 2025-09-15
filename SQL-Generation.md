@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Generate SQL Scripts](#generate-sql-scripts)
   - [From Data Editor](#from-data-editor)
   - [From Database Navigator](#from-database-navigator)
@@ -12,14 +11,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver provides the functionality to automatically generate SQL scripts, streamlining your SQL scripting process. This
 feature is accessible from two main areas within the application: the [Data Editor](Data-Editor) and
 the [Database Navigator](Database-Navigator).
 
-### Generate SQL Scripts
-#### From Data Editor
+## Generate SQL Scripts
+### From Data Editor
 
 You can automatically generate SQL statements based on the selected database object in the Data Editor. To do this:
 
@@ -33,7 +30,7 @@ You can automatically generate SQL statements based on the selected database obj
 
 ![](images/ug/Generate-SQL-from-Data-Editor.png)
 
-#### From Database Navigator
+### From Database Navigator
 You can also generate SQL scripts directly from the Database Navigator. To do this:
 
 1. Right-click on a database object in the Database Navigator.
@@ -46,7 +43,7 @@ You can also generate SQL scripts directly from the Database Navigator. To do th
 
 ![](images/ug/Generate-SQL-from-Database-Navigator.png)
 
-#### Additional Settings
+### Additional Settings
 
 In the opened window, you have options to further customize your generated SQL script.
 
@@ -66,7 +63,7 @@ In the opened window, you have options to further customize your generated SQL s
 
 **Note**: The availability of these settings may vary depending on the database you are using.
 
-### Read Data in SQL Console
+## Read Data in SQL Console
 
 DBeaver streamlines your database navigation tasks with its capability to automatically generate and execute `SELECT`
 statements. This functionality is especially useful when you are working in the [Database Navigator](Database-Navigator).
@@ -80,7 +77,7 @@ To read data in SQL Console:
 3. Select **Read data in SQL console**.
 4. A **SQL console** opens, executing the query and fetching all relevant rows.
 
-#### Save Your Scripts
+### Save Your Scripts
 
 DBeaver offers two methods for saving the SQL queries you've executed:
 

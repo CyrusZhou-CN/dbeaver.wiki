@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Usage](#usage)
 - [Settings](#settings)
 - [Producer settings](#producer-settings)
@@ -21,8 +20,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This article describes supported settings by the `@export` command, their purpose, and allowed values.
 Generally, this article contains every setting accessible in the data transfer wizard.
 Settings are written in the order they appear in the wizard, so you can always look at the wizard to quickly locate any
@@ -33,7 +30,7 @@ The `@export` command allows you to open the data transfer wizard with prefilled
 It may be helpful in case you're editing several SQL queries and want to quickly perform the export
 of the produced results without creating any additional data transfer tasks.
 
-### Usage
+## Usage
 
 The body of the command consists of JSON text, which looks like this:
 
@@ -68,7 +65,7 @@ SELECT * FROM Album;
 
 You can either execute each line separately, or execute the entire script at once.
 
-### Settings
+## Settings
 
 Here's the description of each attribute:
 
@@ -79,7 +76,7 @@ Here's the description of each attribute:
 | `consumer`  | Settings that affect how the data is transformed before processing.<br>See the full table of supported settings in [the main section](#consumer-settings).                                                                                                                   |
 | `processor` | Settings that affect how the data is processed. This includes formatting, transformations, etc.<br>These settings are specific to the processor specified by the `type` attribute.<br>See the full table of supported processors in [the main section](#processor-settings). |
 
-### Producer settings
+## Producer settings
 
 | Id                   | Name                   | Description                                                                                                                                            | Type    | Default Value  | Allowed Values             |
 |----------------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------|----------------------------|
@@ -89,7 +86,7 @@ Here's the description of each attribute:
 | `openNewConnections` | Open new connection(s) | Open new physical connection for data reading.<br>Makes great sense if you are going to continue to work with your database during the export process. | Boolean | `true`         | *Any*                      |
 | `queryRowCount`      | Select row count       | Query row count before performing export.<br>This will let you track export progress but may cause performance faults in some cases.                   | Boolean | `true`         | *Any*                      |
 
-### Consumer Settings
+## Consumer Settings
 
 | Id                         | Name                         | Description                                                                                                                                                                                                                                                                                                | Type    | Default Value           | Allowed Values                            |
 |----------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------------------|-------------------------------------------|
@@ -109,7 +106,7 @@ Here's the description of each attribute:
 | `splitOutFiles`            | Split output file            | Specifies whether the output file should be split using the `maxOutFileSize` threshold. If size exceeds this threshold, a separate file is created and so on.                                                                                                                                              | Boolean | `false`                 | *Any*                                     |
 | `maxOutFileSize`           | Maximum file size            | Maximum size of a single file.<br>See `splitOutFiles`                                                                                                                                                                                                                                                      | Integer | `10000000`              | *Any*                                     |
 
-### Processor Settings
+## Processor Settings
 
 In this section, we will explore the variety of processor settings available in DBeaver. Navigate through the links
 provided in the **Options** column for detailed instructions on using each processor type.
@@ -127,7 +124,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `xml`            | XML         | Export to XML file(s)                     | [Navigate to XML](#xml-processor)                 |
 | `xlsx`           | XLSX        | Export to XLSX (Excel spreadsheet) format | [Navigate to XLSX](#xlsx-processor)               |
 
-#### CSV processor
+### CSV processor
 
 | Id              | Name              | Description                                                                                             | Type    | Default Value   | Allowed Values                                                   |
 |-----------------|-------------------|---------------------------------------------------------------------------------------------------------|---------|-----------------|------------------------------------------------------------------|
@@ -143,7 +140,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `nullString`    | NULL string       | String which will be used instead of NULL values                                                        | String  | *&lt;empty&gt;* | *Any*                                                            |
 | `formatNumbers` | Format numbers    | Format numeric values using locale settings                                                             | Boolean | `false`         | *Any*                                                            |
 
-#### DbUnit processor
+### DbUnit processor
 
 | Id                     | Name                          | Description | Type    | Default Value | Allowed Values |
 |------------------------|-------------------------------|-------------|---------|---------------|----------------|
@@ -153,7 +150,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `includeNullValues`    | Include NULL values in export | &nbsp;      | Boolean | `true`        | *Any*          |
 | `nullValueString`      | Replace NULL values with      | &nbsp;      | String  | `[NULL]`      | *Any*          |
 
-#### HTML processor
+### HTML processor
 
 | Id              | Name                  | Description                                                | Type    | Default Value | Allowed Values |
 |-----------------|-----------------------|------------------------------------------------------------|---------|---------------|----------------|
@@ -162,7 +159,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `columnHeaders` | Output column headers | Output column names as extra row in generated table        | Boolean | `true`        | *Any*          |
 | `extractImages` | Images                | Extract images to graphic files                            | Boolean | `true`        | *Any*          |
 
-#### JSON processor
+### JSON processor
 
 | Id               | Name                     | Description | Type    | Default Value | Allowed Values |
 |------------------|--------------------------|-------------|---------|---------------|----------------|
@@ -170,7 +167,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `formatDateISO`  | Format dates in ISO 8601 | &nbsp;      | Boolean | `true`        | *Any*          |
 | `extension`      | File extension           | &nbsp;      | String  | `json`        | *Any*          |
 
-#### Markdown processor
+### Markdown processor
 
 | Id                    | Name                  | Description                                                            | Type    | Default Value   | Allowed Values |
 |-----------------------|-----------------------|------------------------------------------------------------------------|---------|-----------------|----------------|
@@ -180,7 +177,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `showHeaderSeparator` | Show header separator | Print header separator (---). Required for GitHub markdown.            | Boolean | `true`          | *Any*          |
 | `confluenceFormat`    | Confluence format     | Use Confluence format (special format of header and no separator line) | Boolean | `false`         | *Any*          |
 
-#### SQL processor
+### SQL processor
 
 | Id                     | Name                      | Description                                                                                                                                                                                                                                                                                   | Type    | Default Value   | Allowed Values                                                                                               |
 |------------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------|
@@ -196,7 +193,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `upsertKeyword`        | Upsert keyword            | You can choose different upsert keywords                                                                                                                                                                                                                                                      | String  | `INSERT`        | `INSERT`, `INSERT ALL`, `UPDATE OR`, `UPSERT INTO`, `REPLACE INTO`, `ON DUPLICATE KEY UPDATE`, `ON CONFLICT` |
 | `insertOnConflict`     | On conflict expression    | Expression for the end of the statement. Enter the required value in this field.<br>This is database specific setting                                                                                                                                                                         | String  | *&lt;empty&gt;* | *Any*                                                                                                        |
 
-#### Source code processor
+### Source code processor
 
 | Id                 | Name                     | Description                                                                                                 | Type    | Default Value  | Allowed Values                        |
 |--------------------|--------------------------|-------------------------------------------------------------------------------------------------------------|---------|----------------|---------------------------------------|
@@ -206,7 +203,7 @@ provided in the **Options** column for detailed instructions on using each proce
 | `quoteChar`        | Quote character          | Character which will be used to quote strings                                                               | String  | `"`            | `"`, `'`                              |
 | `rowDelimiter`     | Row delimiter            | Row delimiter. Default is system-specific line feed delimiter.<br> You can use special characters \ + t,n,r | String  | `default`      | `default`, `\n`, `\r`, `\r\n`, `\n\r` |
 
-#### TXT processor
+### TXT processor
 
 | Id                | Name                    | Description                                                                                                                 | Type    | Default Value | Allowed Values |
 |-------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------|---------|---------------|----------------|
@@ -221,14 +218,14 @@ provided in the **Options** column for detailed instructions on using each proce
 | `delimBetween`    | In-between delimiter    | Will add the chosen custom character (ex. pipe, space, or nothing) between data values.                                     | String  | `             | `              |*Any*|
 | `showHeader`      | Print header            | Print column names on the top.<br>You can disable this setting for the multi-export along with the header delimiter setting | Boolean | `true`        | *Any*          |
 
-#### XML processor
+### XML processor
 
 | Id               | Name                        | Description | Type    | Default Value | Allowed Values |
 |------------------|-----------------------------|-------------|---------|---------------|----------------|
 | `extension`      | File extension              | &nbsp;      | String  | `xml`         | *Any*          |
 | `includeDoctype` | Include DOCTYPE declaration | &nbsp;      | Boolean | `false`       | *Any*          |
 
-#### XLSX processor
+### XLSX processor
 
 | Id                | Name                 | Description                                                                          | Type    | Default Value       | Allowed Values                                                                                           |
 |-------------------|----------------------|--------------------------------------------------------------------------------------|---------|---------------------|----------------------------------------------------------------------------------------------------------|

@@ -21,7 +21,7 @@ After purchasing the DBeaver license or getting the Trial/Academic license, you 
 It will also be available in your personal account on our [site](https://dbeaver.com/).
 This License text will contain your License ID e. g. DB-841MRZHY-ZH54, the start date and license owner’s name and company name. It is very important to import your License correctly.
 
-### Import from email
+## Import from email
 
 You can just copy-paste the License Key to import the license into the License Manager. Please note that you need to copy-paste the full license text (not just the license ID). The license text starts with “–” and ends with “==” characters.
 
@@ -33,7 +33,7 @@ Sometimes an email client can corrupt the formatting of the License Key that can
 
 Therefore, you need to import your License Key from your personal account on our site https://dbeaver.com/.
 
-### Import from the personal account
+## Import from the personal account
 
 Firstly, you need to [Sign in](https://dbeaver.com/signin/).
 
@@ -66,7 +66,7 @@ There are two options how to copy your License Key from the personal account:
 
 Then you need to insert the copied License Key to License Manager in DBeaver.
 
-### Insert the License key into the License Manager
+## Insert the License key into the License Manager
 
 To start using commercial versions of DBeaver with your License Key you need to open License Manager in DBeaver:
 Help -> DBeaver License Info
@@ -91,7 +91,7 @@ Then press the Import button and your license will be added to the License Manag
 
 You have successfully imported your license. Now you can close the License Manager and start using DBeaver.  
 
-### Import of Monthly Subscription license
+## Import of Monthly Subscription license
 
 A monthly subscription requires internet access on the workstation for the first activation and each prolongation.
 
@@ -108,7 +108,7 @@ In this case, you need to check that DBeaver has internet access. If you're behi
 configure a proxy. The UI option might not be available in such cases. For instructions,
 see [Configure proxy using system files](Proxy-configuration#configure-proxy-using-system-files).
 
-### License extension
+## License extension
 
 > **Note**: The perpetual license is no longer available for new purchases after version `23.3`.
 
@@ -117,7 +117,7 @@ After the perpetual license expires, customers can purchase a license extension 
 If the customer buys the DBeaver license extension and DBeaver has internet access, the license in DBeaver will be
 updated automatically. Otherwise, the customer must again import the license key from the personal account.
 
-### Update license information  
+## Update license information  
 
 If your license has been updated, you can refresh it in DBeaver without re-importing the license file.
 
@@ -125,7 +125,7 @@ If your license has been updated, you can refresh it in DBeaver without re-impor
 2. Go to **DBeaver license info -> License Manager**.  
 3. Click **Refresh from server**.
 
-### License Manager
+## License Manager
 
 License Manager provides you with the following information about your licenses:
 

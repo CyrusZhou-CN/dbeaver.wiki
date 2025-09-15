@@ -1,20 +1,17 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-  - [BigQuery specialty](#bigquery-specialty)
-  - [Setting up](#setting-up)
-  - [BigQuery connection settings](#bigquery-connection-settings)
-    - [Connection details](#connection-details)
-  - [Secure connection configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [BigQuery specialty](#bigquery-specialty)
+- [Setting up](#setting-up)
+- [BigQuery connection settings](#bigquery-connection-settings)
+  - [Connection details](#connection-details)
+- [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering BigQuery with DBeaver](#powering-bigquery-with-dbeaver)
-  - [BigQuery database objects](#bigquery-database-objects)
-  - [BigQuery additional features in DBeaver](#bigquery-additional-features-in-dbeaver)
+- [BigQuery database objects](#bigquery-database-objects)
+- [BigQuery additional features in DBeaver](#bigquery-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 This documentation details the steps for configuring and utilizing BigQuery with DBeaver. The integration in DBeaver
 supports distinctive BigQuery functionalities, accommodating its serverless infrastructure, robust scalability, and
@@ -26,7 +23,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/bigquery/bigquery-drivers.png)
 
-### BigQuery specialty
+## BigQuery specialty
 
 BigQuery is a fully managed, serverless data warehouse built for large-scale analytics. It’s optimized for fast SQL
 queries across massive datasets and supports both structured and semi-structured data. BigQuery separates storage and
@@ -40,12 +37,12 @@ features, see the [BigQuery docs](https://cloud.google.com/bigquery/docs/introdu
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, Proxies, and Kubernetes.
 
-### BigQuery connection settings
+## BigQuery connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a BigQuery database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your BigQuery database.
@@ -68,7 +65,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                       |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your BigQuery connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -82,7 +79,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Secure connection configurations
+## Secure connection configurations
 
 DBeaver supports secure connections to your BigQuery database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -96,7 +93,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -105,7 +102,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for BigQuery databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### BigQuery database objects
+## BigQuery database objects
 
 DBeaver lets you view and manipulate a range of BigQuery database objects, such as:
 
@@ -120,7 +117,7 @@ DBeaver lets you view and manipulate a range of BigQuery database objects, such 
     - Procedures
     - ML Models
 
-### BigQuery additional features in DBeaver
+## BigQuery additional features in DBeaver
 
 DBeaver provides additional features compatible with BigQuery, but not exclusive to it:
 

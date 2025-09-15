@@ -2,19 +2,16 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [What data is shared](#what-data-is-shared)
 - [How is the data sent](#how-is-the-data-sent)
 - [User Control](#user-control)
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver collects usage statistics to enhance the user experience and improve the application's features. This article
 explains the purpose behind the data collection, the type of data collected, and how it aligns with privacy policies.
 
-### What data is shared
+## What data is shared
 
 The data shared includes:
 
@@ -30,13 +27,13 @@ DBeaver does not collect:
 - Personal information.
 - Sensitive details such as database connection configurations, executed queries, or database information.
 
-### How is the data sent
+## How is the data sent
 
 The data is transmitted securely at the application's shutdown or during startup. To ensure transparency, you may
 review the collected data types in the DBeaver source code, available
 at [DBeaver's GitHub repository](https://github.com/dbeaver/dbeaver).
 
-### User Control
+## User Control
 
 You have the authority to manage your data sharing preferences. To modify these settings:
 

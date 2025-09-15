@@ -1,20 +1,16 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Creating a Composite task](#creating-a-composite-task)
 - [Editing a Composite task](#editing-a-composite-task)
 <!-- END doctoc -->
 
-### Overview
-
 DBeaver allows you to create composite tasks that incorporate multiple other tasks. For example, you can group various
 data export tasks into a composite task, making managing and running them together at a set time simpler.
 
-### Creating a Composite task
+## Creating a Composite task
 
 1. To start creating a composite task, open the **Create a task** dialog. You can do this by:
     - Right-clicking in the database navigator and selecting **Tools -> Create new task...**
@@ -44,7 +40,7 @@ data export tasks into a composite task, making managing and running them togeth
 
 3. After setting up the tasks, click **Proceed** to save and start the composite task.
 
-### Editing a Composite task
+## Editing a Composite task
 
 To edit a composite task, go to **Database -> Tasks -> Database Tasks**. Here, you can edit, delete, or rearrange tasks
 in your composite task.

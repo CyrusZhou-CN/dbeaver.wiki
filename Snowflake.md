@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Snowflake specialty](#snowflake-specialty)
 - [Setting Up](#setting-up)
   - [Snowflake connection settings](#snowflake-connection-settings)
@@ -16,7 +15,6 @@
 
 > **Important**: If your Snowflake connection stopped working after updating to version `25.0`, check the driver version.  
 > If it’s `3.13.30` or older, please [update it](FAQ#how-to-update-driver-version) to the latest stable release manually.
-### Overview
 
 This guide provides instructions on how to set up and use Snowflake with DBeaver.
 
@@ -26,7 +24,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/snowflake/snowflake-drivers.png)
 
-### Snowflake specialty
+## Snowflake specialty
 
 Snowflake is a cloud-native data platform designed for fast, scalable analytics on large datasets. Its architecture
 separates storage and compute, so you can scale each independently. Snowflake handles structured and semi-structured
@@ -38,12 +36,12 @@ performance. For details, see the [Snowflake documentation](https://docs.snowfla
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, AWS SSM and Kubernetes.
 
-#### Snowflake connection settings
+### Snowflake connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Snowflake database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Snowflake database.
@@ -65,7 +63,7 @@ The page of the connection settings requires you to fill in specific fields to e
 
 > **Tip**: Click the **Test Connection** button to load the list of available warehouses/schemas from the server.
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Snowflake database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -79,7 +77,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### Secure Connection Configurations
+### Secure Connection Configurations
 
 DBeaver supports secure connections to your Snowflake database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, and **AWS SSM** connections, can be found in various referenced articles. For a
@@ -93,16 +91,16 @@ comprehensive understanding, please refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-#### Secure Storage with Secret Providers  
+### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Snowflake
+## Powering Snowflake
 
 DBeaver provides a host of features designed for Snowflake databases. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Snowflake database objects
+### Snowflake database objects
 
 DBeaver lets you view and manipulate a wide range of Snowflake database objects. DBeaver has extensive support for
 various Snowflake metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -125,7 +123,7 @@ various Snowflake metadata types, allowing you to interact with a wide variety o
     - Tasks ![](images/commercial.png)
   - Data types
 
-#### Snowflake features
+### Snowflake features
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for Snowflake.
 Beyond regular SQL operations, DBeaver provides a range of Snowflake-specific capabilities, such as:

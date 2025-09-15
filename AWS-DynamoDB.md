@@ -2,13 +2,13 @@
 <!-- META products: [EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-  - [Supported features](#supported-features)
+- [Supported features](#supported-features)
 - [DynamoDB connection](#dynamodb-connection)
-  - [Database navigation](#database-navigation)
-  - [Viewing table data](#viewing-table-data)
-  - [Viewing data in JSON document format](#viewing-data-in-json-document-format)
-  - [Executing queries](#executing-queries)
-  - [Exporting and importing data](#exporting-and-importing-data)
+- [Database navigation](#database-navigation)
+- [Viewing table data](#viewing-table-data)
+- [Viewing data in JSON document format](#viewing-data-in-json-document-format)
+- [Executing queries](#executing-queries)
+- [Exporting and importing data](#exporting-and-importing-data)
 <!-- END doctoc -->
 
 > **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
@@ -17,7 +17,7 @@
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Supported features
+## Supported features
 - Table data view
 - Table data edit in document (json) mode
 - Data filters
@@ -38,7 +38,7 @@ For 3rd-party account access you must specify the 3rd party account ID (12-digit
 
 Press "Test Connection" to validate your connection settings.
 
-### Database navigation
+## Database navigation
 
 DynamoDB has a simple metadata structure. Basically, you can only access Table and Global tables.  
 Table has primary attributes (a kind of primary key) and indexes.  
@@ -46,7 +46,7 @@ DynamoDB is a document-oriented database. Each table may have its own set of att
 
 ![](images/database/dynamodb/database-structure.png)
 
-### Viewing table data
+## Viewing table data
 
 You can open table editor and see the table data.  
 You may need to switch to the "Data" tab.
@@ -54,12 +54,12 @@ DBeaver converts DynamoDB documents into a table format by default, but you can 
 You can use data filters in order to find documents.  
 ![](images/database/dynamodb/data-view.png)
 
-### Viewing data in JSON document format
+## Viewing data in JSON document format
 
 You view, search and edit JSON documents. Double-click on a document to activate the editor.  
 ![](images/database/dynamodb/data-view-json.png)
 
-### Executing queries
+## Executing queries
 
 DBeaver supports simple SQL dialect for DynamoDB.  
 You can use the WHERE clause in the same fashion as in regular SQL in order to find or filter documents.  
@@ -68,6 +68,6 @@ You can also use JSON requests syntax to query documents. See [Amazon DynamoDB q
 
 ![](images/database/dynamodb/sql-query-simple.png)
 
-### Exporting and importing data
+## Exporting and importing data
 
 You can export data from a DynamoDB table in different file formats (CSV, XLSX, XML, JSON, etc,) or export data directly to another table.  

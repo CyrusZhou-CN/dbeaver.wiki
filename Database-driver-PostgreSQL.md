@@ -2,21 +2,18 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
-  - [PostgreSQL connection settings](#postgresql-connection-settings)
-    - [Connection details](#connection-details)
-  - [PostgreSQL driver properties](#postgresql-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [PostgreSQL connection settings](#postgresql-connection-settings)
+  - [Connection details](#connection-details)
+- [PostgreSQL driver properties](#postgresql-driver-properties)
+- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering PostgreSQL with DBeaver](#powering-postgresql-with-dbeaver)
-  - [PostgreSQL database objects](#postgresql-database-objects)
-  - [PostgreSQL features in DBeaver](#postgresql-features-in-dbeaver)
+- [PostgreSQL database objects](#postgresql-database-objects)
+- [PostgreSQL features in DBeaver](#postgresql-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use PostgreSQL with DBeaver.
 
@@ -39,7 +36,7 @@ DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for PostgreSQL.
 
-### PostgreSQL connection settings
+## PostgreSQL connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a PostgreSQL database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your PostgreSQL database.
@@ -80,7 +77,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                                                          |
     | **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                                                     |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your PostgreSQL connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -94,7 +91,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### PostgreSQL driver properties
+## PostgreSQL driver properties
 
 The settings for PostgreSQL **Driver properties** enable you to adjust the performance of the PostgreSQL JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your PostgreSQL database.
@@ -108,7 +105,7 @@ Settings** button on the first page of the driver settings. This page offers a r
 PostgreSQL database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### ODBC and JDBC Driver Configuration
+## ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing PostgreSQL database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your PostgreSQL database using native ODBC drivers, offering an alternative when
@@ -118,7 +115,7 @@ You can find a comprehensive, step-by-step guide on how to install the driver ma
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your PostgreSQL database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -134,7 +131,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -143,7 +140,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for PostgreSQL databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### PostgreSQL database objects
+## PostgreSQL database objects
 
 DBeaver lets you view and manipulate a wide range of PostgreSQL database objects. DBeaver has extensive support for
 various PostgreSQL metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -182,7 +179,7 @@ various PostgreSQL metadata types, allowing you to interact with a wide variety 
 For a practical guide on creating new tables and working with various database objects in PostgreSQL, check out our
 [tutorial](New-Table-Creation).
 
-### PostgreSQL features in DBeaver
+## PostgreSQL features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for PostgreSQL.
 Beyond regular SQL operations, DBeaver provides a range of PostgreSQL-specific capabilities, such as:

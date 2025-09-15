@@ -7,10 +7,10 @@
     - [Network access](#network-access)
       - [Active provider](#active-provider)
       - [Manual proxy configuration](#manual-proxy-configuration)
-    - [Drivers download](#drivers-download)
+  - [Drivers download](#drivers-download)
   - [Connection proxy](#connection-proxy)
-      - [Automatic proxy configuration](#automatic-proxy-configuration)
-      - [SOCKS](#socks)
+    - [Automatic proxy configuration](#automatic-proxy-configuration)
+    - [SOCKS](#socks)
   - [Configure proxy using system files](#configure-proxy-using-system-files)
 <!-- END doctoc -->
 
@@ -71,7 +71,7 @@ administrator to add `dbeaver.com` to the whitelist.
 
 > **Tip**: You can add multiple bypass entries for hosts that should be reached without using the proxy.
 
-#### Drivers download
+### Drivers download
 
 If driver downloads are blocked, configure a proxy in the **Drivers** preferences.
 
@@ -105,7 +105,7 @@ If your access to external databases is restricted, configure a proxy directly i
 
     ![](images/ug/network/connection-proxy.png)
 
-##### Automatic proxy configuration
+#### Automatic proxy configuration
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
@@ -116,7 +116,7 @@ If your access to external databases is restricted, configure a proxy directly i
 | **Use OS settings**               | Uses the proxy settings from your operating system.                                           |
 | **Use environment variables**     | Reads proxy configuration from environment variables (e.g., `HTTP_PROXY`, `HTTPS_PROXY`).     |
 
-##### SOCKS
+#### SOCKS
 
 | Setting                             | Description                                                                                             |
 |-------------------------------------|---------------------------------------------------------------------------------------------------------|

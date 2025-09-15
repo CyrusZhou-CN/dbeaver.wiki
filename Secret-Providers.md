@@ -12,7 +12,7 @@
     - [Password authentication](#password-authentication)
     - [Token authentication](#token-authentication)
     - [OAuth2 configuration](#oauth2-configuration)
-      - [Configuring JWT authentication](#configuring-jwt-authentication)
+    - [Configuring JWT authentication](#configuring-jwt-authentication)
 - [Creating a connection](#creating-a-connection)
 <!-- END doctoc -->
 
@@ -26,20 +26,20 @@ DBeaver supports external secret managers to securely store and access credentia
 
 > **Note**: AWS Secrets is available for [Ultimate](Ultimate-Edition) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-### Configuring secret provider
+## Configuring secret provider
 
 Before configuring a secret provider in DBeaver, ensure that:
 
 - secret provider is set up
 - You have the necessary access permissions
 
-#### Add a secret provider
+### Add a secret provider
 
 1. Open **Window -> Preferences -> Connections -> Secret providers**
 2. Click **Add** button (![](images/ug/tasks/add-task-button.png))
 3. Select a provider from the dropdown menu and click **OK**
 
-##### AWS secrets
+#### AWS secrets
 
 1. Fill in the required fields
 
@@ -51,7 +51,7 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 2. Click **OK** and **Apply and Close** to save the configuration
 
-##### Vault secrets
+#### Vault secrets
 
 1. Fill in the required fields
 
@@ -65,7 +65,7 @@ Before configuring a secret provider in DBeaver, ensure that:
 2. Click **OK** and **Apply and Close** to save the configuration
 3. [Import certificate](Managing-Truststore-Settings) if required
 
-##### CyberArk
+#### CyberArk
 
 1. Fill in the required fields
 
@@ -84,9 +84,9 @@ Before configuring a secret provider in DBeaver, ensure that:
 2. Click **OK** and **Apply and Close** to save the configuration
 3. If required, [import the certificate](Managing-Truststore-Settings)
 
-#### Authentication types
+### Authentication types
 
-##### Password authentication
+#### Password authentication
 
 Use a username and password to authenticate with the Vault server.
 
@@ -95,7 +95,7 @@ Use a username and password to authenticate with the Vault server.
 | **Username** | Username for authentication. |
 | **Password** | Password for authentication. |
 
-##### Token authentication
+#### Token authentication
 
 Use an authentication token to access the Vault server.
 
@@ -103,7 +103,7 @@ Use an authentication token to access the Vault server.
 |-----------|------------------------------------------------------------|
 | **Token** | Authentication token required to access the Vault server.  |
 
-##### OAuth2 configuration
+#### OAuth2 configuration
 
 When you select `OAuth2`, Vault uses a JWT (JSON Web Token) issued by the OAuth2 provider after the user logs in.
 
@@ -125,7 +125,7 @@ When you select `OAuth2`, Vault uses a JWT (JSON Web Token) issued by the OAuth2
 > see [Configuring JWT authentication](#configuring-jwt-authentication).
 
 
-###### Configuring JWT authentication
+#### Configuring JWT authentication
 
 JWT authentication requires an external **Single Sign-On (SSO) provider** (e.g., Okta) because Vault does not generate
 JWTs internally. It works with any **OpenID Connect (OIDC) provider** that issues JWT tokens.
@@ -157,7 +157,7 @@ mappings.
 
 > See the [Vault documentation](https://developer.hashicorp.com/vault/docs/auth/jwt) for more details.
 
-### Creating a connection  
+## Creating a connection  
 
 1. Start [creating a connection](Create-Connection)
 2. In the **Create Connection** wizard, go to the **Main** tab, choose secret provider configuration and enter the

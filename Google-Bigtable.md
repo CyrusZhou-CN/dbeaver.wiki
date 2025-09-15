@@ -1,11 +1,11 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Bigtable connection](#bigtable-connection)
 <!-- END doctoc -->
+
 Supported features:
   - Table data view
   - Table data edit in document (json) mode

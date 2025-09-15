@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Db2 connection settings](#db2-connection-settings)
     - [Connection details](#connection-details)
@@ -16,8 +15,6 @@
   - [Db2 features in DBeaver](#db2-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use IBM DB2 with DBeaver.
 

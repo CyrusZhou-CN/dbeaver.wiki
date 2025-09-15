@@ -2,13 +2,10 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Execute scripts](#execute-scripts)
 - [Use commands](#use-commands)
 <!-- END doctoc -->
 
-
-### Overview
 
 For Oracle database users, DBeaver supports script execution through Oracle **SQL Plus**.
 
@@ -22,14 +19,14 @@ To use this feature:
 - Ensure your local client configuration is correct to avoid connection issues. For more information on a Local client,
   see [Local client configuration](Local-Client-Configuration).
 
-### Execute scripts
+## Execute scripts
 
 1. In the [Database Navigator](Database-Navigator), select a schema within your Oracle database.
 2. Right-click to open the context menu and choose **Tools -> Execute in SQL Plus**.
 3. A wizard opens, prompting you to select the path to your script.
 4. After selecting your script, click **Start** and wait for the script execution to complete.
 
-### Use commands
+## Use commands
 
 DBeaver supports several [commands](Client-Side-Scripting#oracle) for Oracle compatibility.
 

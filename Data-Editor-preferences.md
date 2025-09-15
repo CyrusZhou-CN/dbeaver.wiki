@@ -51,7 +51,7 @@ Customize general behavior of the Data Editor::
 | Mark occurrences of the selected cell's value | Highlights instances of the selected cell's value within the data set                                                                                                                                                                                                                                                                                                                          |
 | Show images in web browser                    | Controls whether image data (e.g., PNG, JPEG stored as BLOBs) is displayed in the Value panel using an embedded browser. When disabled, images are shown as raw binary or hex.                                                                                                                                                                                                                 |
 
-### Appearance
+## Appearance
 
 Customize how data looks in different modes.
 
@@ -67,11 +67,11 @@ Customize how data looks in different modes.
 | Right-justify date/time values                               | Aligns date and time values to the right side of their respective cells or columns                                                                                                                                                                                         |
 | Enable auto-completion in data filter text                   | Activates the auto-completion feature in the data filter text field                                                                                                                                                                                                        |
 
-#### Grid
+### Grid
 
 Configure **Grid** view options.
 
-##### Grid appearance
+#### Grid appearance
 
 | Setting                     | Description                                                                                                                                                                                                                     |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -86,7 +86,7 @@ Configure **Grid** view options.
 | Value display format        | Controls how values are shown in the Value panel:<br>- `Display (default)` shows formatted read-only values,<br>- `Editable` shows raw editable content<br>- `Database native` shows the exact value as stored in the database. |
 | Max auto size column %      | Determines the maximum percentage of width a column can occupy                                                                                                                                                                  |
 
-##### Grid behavior
+#### Grid behavior
 
 | Setting                            | Description                                                                                                                                            |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -97,7 +97,7 @@ Configure **Grid** view options.
 | Double-click behavior              | Defines the action taken when a cell is double-clicked (`None`, `Editor`, `Inline editor`, `Copy selected cell`, `Paste cell value into editor`)       |
 | Row color batch size               | Number of consequent rows with the same background color                                                                                               |
 
-#### JSON
+### JSON
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
@@ -111,7 +111,7 @@ Collapse large `JSON` objects or `arrays` to simplify viewing.
 
 > Read more on [working with JSON](Working-with-XML-and-JSON).
 
-#### Plain text
+### Plain text
 
 Adjust text data formatting.
 
@@ -128,7 +128,7 @@ Adjust text data formatting.
 | Bottom delimiter      | Enables bottom delimiter                                                                                                                                                                                                        |
 | Extra spaces          | Enables extra spaces                                                                                                                                                                                                            |
 
-### Binary editor
+## Binary editor
 
 Configure how binary and LOB data is handled.
 
@@ -148,13 +148,13 @@ Configure how binary and LOB data is handled.
 | Commit session on value edit apply        | Automatically commits the transaction after applying edited scalar values                    |
 | Commit session on content edit apply      | Automatically commits the transaction after editing and saving `LOB` or large content fields |
 
-### Data formats
+## Data formats
 
 Change how numbers, dates, and times are formatted in the Data Editor.
 
 > For details, see [Managing data formats](Managing-Data-Formats).
 
-### Dictionaries
+## Dictionaries
 
 Define how DBeaver recognizes description columns.
 
@@ -163,7 +163,7 @@ Define how DBeaver recognizes description columns.
 | Keywords for dictionary description columns           | Defines which column names are considered descriptive or label columns |
 | Maximum amount of elements on a dictionary panel page | Determines how many dictionary values are shown per page               |
 
-### GIS viewer
+## GIS viewer
 
 Adjust spatial data viewer settings.
 

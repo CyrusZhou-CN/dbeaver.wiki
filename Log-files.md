@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [DBeaver log files](#dbeaver-log-files)
   - [Standard log file paths](#standard-log-file-paths)
   - [Log files for Team Edition](#log-files-for-team-edition)
@@ -12,17 +11,15 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 There is an Error Log view (main menu **Window -> Show View -> Error Log**) which contains all errors which occur during the DBeaver runtime.  
 You can double click on the warning/error in the log viewer and see the error stacktrace. Please attach it to the bug report.  
 Also, you can open the full log (all error messages) if you need:  
 
 ![](images/error-log-export.png)
 
-### DBeaver log files
+## DBeaver log files
 
-#### Standard log file paths
+### Standard log file paths
 
 DBeaver writes different log files. Most of them are Eclipse logs. Log files usually reside in the 
 `[your_workspace_location]/.metadata`.  
@@ -50,7 +47,7 @@ cannot start and there is no workspace. Two typical places to find emergency log
 - `<install-path>/configuration`
 - `${HOME}/.eclipse/org.jkiss.dbeaver.product_<dbeaver-version>`
 
-#### Log files for Team Edition
+### Log files for Team Edition
 
 Log files usually reside in the `[your_workspace_location]/team-workspace/.metadata`. 
 
@@ -62,7 +59,7 @@ Log files usually reside in the `[your_workspace_location]/team-workspace/.metad
 - On macOS, open path `~/Library/DBeaverData/team-workspace/.metadata` in Finder. To view hidden folders, press <kbd>
   Cmd+Shift+.</kbd>.
 
-#### Customizing log files
+### Customizing log files
 
 You can customize the settings for your `dbeaver-debug.log` file. Follow these steps to configure the log file settings:
 
@@ -78,7 +75,7 @@ You can customize the settings for your `dbeaver-debug.log` file. Follow these s
 
 > **Note**: These settings take effect after DBeaver is restarted.
 
-#### Gathering log files for error reporting
+### Gathering log files for error reporting
 
 When encountering an issue with DBeaver, providing log files is essential for diagnosis. To gather the logs:
 
@@ -87,7 +84,7 @@ When encountering an issue with DBeaver, providing log files is essential for di
 > **Important**: Diagnostic info may contain sensitive information. You can disable sensitive data in the
 > logs by following the guidelines in [our guide](Admin-Preference-Restrictions#configuration-file-parameters). Be
 > cautious when sharing logs with third parties.
-### Java fatal logs
+## Java fatal logs
 
 On the rare occasion that the DBeaver process dies, it does not leave any valuable logs. This is caused by a Java VM crash.  
 JVM creates a fatal log file for each crash (log gile `hs_err_PID.log`). This log usually resides in the same directory where the DBeaver launcher is (e.g. dbeaver.exe).  

@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [General properties](#general-properties)
 - [CSV driver properties](#csv-driver-properties)
 - [XLSX driver properties](#xlsx-driver-properties)
@@ -12,13 +11,11 @@
 - [Parquet driver properties](#parquet-driver-properties)
 <!-- END doctoc -->
 
-### Overview
-
 File drivers allow you to interact with various file formats, like **CSV**, **Excel**, **JSON**, **XML**, and
 **Parquet**, as if they were databases. Each driver comes with customizable properties to control how data is read
 and processed.
 
-### General properties
+## General properties
 
 | Property                    | Description                                                              | Default value |
 |-----------------------------|--------------------------------------------------------------------------|---------------|
@@ -31,7 +28,7 @@ and processed.
 | `internalDbTransactionSize` | A number of batches in a single transaction.                             | `10`          |
 | `useInternalDb`             | Use internal database for complex queries.                               | `true`        |
 
-### CSV driver properties
+## CSV driver properties
 
 | Property                  | Description                                                                      | Default value      |
 |---------------------------|----------------------------------------------------------------------------------|--------------------|
@@ -47,7 +44,7 @@ and processed.
 | `sampleRows`              | Number of rows to extract metadata from.                                         | `5`                |
 | `wildcard`                | Wildcard for file names.                                                         | `**.{csv,tcv,txt}` |
 
-### XLSX driver properties
+## XLSX driver properties
 
 | Property         | Description                                                                                                                        | Default value       |
 |------------------|------------------------------------------------------------------------------------------------------------------------------------|---------------------|
@@ -58,21 +55,21 @@ and processed.
 |                  | - `RELATIVE_DIR_PATH`: Uses the concatenated relative path of the directory, and the table name is `$file_name + _ + $sheet_name`. |                     |
 |                  | - `RELATIVE_FILE_PATH`: Uses the relative file path to generate the schema name. Each sheet in the file becomes a table.           |                     |
 
-### JSON driver properties
+## JSON driver properties
 
 | Property     | Description                              | Default value  |
 |--------------|------------------------------------------|----------------|
 | `sampleRows` | Number of rows to extract metadata from. | `5`            |
 | `wildcard`   | Wildcard for file names.                 | `**.{json}`    |
 
-### XML driver properties
+## XML driver properties
 
 | Property     | Description                              | Default value  |
 |--------------|------------------------------------------|----------------|
 | `sampleRows` | Number of rows to extract metadata from. | `5`            |
 | `wildcard`   | Wildcard for file names.                 | `**.{xml}`     |
 
-### Parquet driver properties
+## Parquet driver properties
 
 | Property    | Description                                                                                    | Default value   |
 |-------------|------------------------------------------------------------------------------------------------|-----------------|

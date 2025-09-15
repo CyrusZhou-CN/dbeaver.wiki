@@ -2,16 +2,13 @@
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Required permissions](#required-permissions)
 <!-- END doctoc -->
 
 
-### Overview
-
 To use DBeaver with AWS, certain permissions are required for different actions. Below is a summary of the necessary permissions and their purposes.
 
-### Required permissions
+## Required permissions
 
 Service | Read Policy | Write Policy
 ---|---|---

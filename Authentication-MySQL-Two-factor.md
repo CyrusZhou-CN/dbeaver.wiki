@@ -2,25 +2,23 @@
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 - [How to Use](#how-to-use)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-### Overview
 
 In addition to Database Native authentication, DBeaver also provides an option for Two-Factor Authentication (2FA). This
 feature requires a secondary password, offering enhanced security for database connections.
 
 ![](images/auth_methods/Two_factor/mysql-twofactor-authentication-configuration.png)
 
-### Settings
+## Settings
 
 To set up Two-Factor Authentication with a secondary password, please refer to the official MySQL
 documentation: [Multi-Factor Authentication](https://dev.mysql.com/doc/refman/8.0/en/multifactor-authentication.html).
 
-### How to Use
+## How to Use
 
 When Two-Factor Authentication is enabled, you need to enter the secondary password along with your primary credentials:
 

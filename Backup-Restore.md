@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop description="Learn how to backup and restore your database in DBeaver. See supported databases for these features." keywords="dbeaver backup, dbeaver restore, database backup and restore, sql server backup and restore" headline="DBeaver Documentation |  Backup and Restore Your Databases" -->
 <!-- META products: [CE, EE, UE, TE] -->
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Database specific settings](#database-specific-settings)
   - [MySQL](#mysql)
     - [Backup MySQL database](#backup-mysql-database)
@@ -18,7 +16,6 @@
   - [Extra command arguments](#extra-command-arguments)
   - [Dump and restore operations as tasks](#dump-and-restore-operations-as-tasks)
 <!-- END doctoc -->
-### Overview
 
 This article provides an in-depth guide to the Backup and Restore features available in DBeaver. DBeaver supports a wide range of databases for backup and restore operations:
 
@@ -41,14 +38,14 @@ The native backup and restore differs from the standard DBeaver [Data Transfer](
 
 These functions can be accessed from the Context Menu's **Tools** or the Main Menu's **Database** -> **Tools**.
 
-### Database specific settings
+## Database specific settings
 
 Different database systems possess distinct settings for backup and restore processes. This section presents the
 settings specific to MySQL and PostgreSQL.
 
-#### MySQL
+### MySQL
 
-##### Backup MySQL database
+#### Backup MySQL database
 
 To initiate a backup:
 
@@ -92,7 +89,7 @@ To initiate a backup:
 
 7. The backup file can be found in the folder specified during the **Export configuration** step.
 
-##### Restore MySQL database
+#### Restore MySQL database
 
 To initiate a restore:
 
@@ -123,16 +120,16 @@ To initiate a restore:
     
     > **Tip**: In the input field for specifying the path to the SQL file, you can choose a file from a local directory or
     > use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a file
-    > from a remote file system. This functionality is accessible > to users of the Ultimate Edition, Team Edition, and
+    > from a remote file system. This functionality is accessible to users of the Ultimate Edition, Team Edition, and
     > CloudBeaver.
 
 4. After configuring the settings, click **Start**.
 
 5. Upon successful completion, a notification will appear with information about the process.
 
-#### PostgreSQL
+### PostgreSQL
 
-##### Backup PostgreSQL database
+#### Backup PostgreSQL database
 
 To initiate a backup:
 
@@ -182,7 +179,7 @@ To initiate a backup:
 
 7. The backup file can be found in the folder specified during the **Backup settings** step.
 
-##### Global PostgreSQL database backup
+#### Global PostgreSQL database backup
 
 When performing a Global PostgreSQL database Backup, the entire database is dumped, including roles and tablespaces.
 This differs from standard backup procedures where only specific schemas and their contents can be selected.
@@ -224,7 +221,7 @@ To initiate a global backup:
 
 7. The backup file can be found in the folder specified during the **Global backup settings** step.
 
-##### Restore PostgreSQL database
+#### Restore PostgreSQL database
 
 To initiate a restore:
 
@@ -254,9 +251,9 @@ To initiate a restore:
 
 4. Upon successful completion, a notification will appear with information about the process.
 
-### Additional features
+## Additional features
 
-#### Execute Script Command
+### Execute Script Command
 
 In DBeaver, besides the standard backup and restore operations, there's an additional capability to run scripts directly
 through the **Execute script** command. This functionality uses native database clients.
@@ -269,14 +266,15 @@ Steps to use the **Execute script** command:
 2. Navigate to **Tools** -> **Execute script**.
 3. A window will appear prompting you to provide the path to your script.
 
+<!-- PRO versions: [UE] start -->
 > **Tip**: In the input field for specifying the path to the SQL file, you can choose a file from a local directory or
 > use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a file
-> from a remote file system. This functionality is accessible > to users of the Ultimate Edition, Team Edition, and
-> CloudBeaver.
+> from a remote file system.
+<!-- PRO versions: [UE] end -->
 
 The **Execute script** command provides an alternative way to perform database operations that may not be covered by the traditional restore functionality. This includes running complex scripts or batch operations that require direct execution in the database's native environment.
 
-#### Extra command arguments
+### Extra command arguments
 
 The **Extra command args** field allows you to input additional command-line arguments to further customize the dump
 process. This offers more specific control over the operation.
@@ -290,7 +288,7 @@ By doing this, the resulting process won't contain any data or structure from th
 > **Note**: Always consult the database's official documentation for a comprehensive list and explanation of available
 > command-line arguments.
 
-#### Dump and restore operations as tasks
+### Dump and restore operations as tasks
 
 You can set up both restore and dump operations as tasks. To save an operation as a task, click the **Save
 task** button ![](images/ug/tools/backup-restore/save-task-button.png) during the dump/restore process. For detailed

@@ -1,5 +1,12 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Project explorer](#project-explorer)
+<!-- END doctoc -->
+
+
+## Project explorer
 
 The **Project Explorer** view displays detailed contents of the currently active project. To open the **Project Explorer**, click **Window** -> **Project Explorer**.
 

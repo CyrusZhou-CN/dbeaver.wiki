@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Parameters](#parameters)
   - [For install](#for-install)
   - [For uninstall](#for-uninstall)
@@ -10,12 +9,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 It is possible to install/uninstall DBeaver in silent mode using the Windows Installer command line parameters.  
 This might be beneficial for mass install automation (SSCM and other similar systems).  
 
-### Parameters 
+## Parameters 
 
 Command line parameters supported by DBeaver installer/uninstaller:
 
@@ -26,7 +23,7 @@ Command line parameters supported by DBeaver installer/uninstaller:
 | `/allusers`    | Installs or uninstalls the software for all users. Case-insensitive.                                               |
 | `/currentuser` | Installs or uninstalls the software for the current user only. Case-insensitive.                                   |
 
-#### For install
+### For install
 
 To install DBeaver, navigate to the directory where the installer is located and append the desired parameters to
 the command:
@@ -38,7 +35,7 @@ C:\Program Files\DBeaver> [parameters]
 
 > **Note**: To install with the `/allusers` parameter the current user must have the administrator's permission.
 
-#### For uninstall
+### For uninstall
 To uninstall DBeaver, use the `Uninstaller.exe` from the DBeaver directory with the required parameters:
 
 For instance:
@@ -46,7 +43,7 @@ For instance:
 C:\Program Files\DBeaver>Uninstaller.exe [parameters]
 ```
 
-### Installer return codes
+## Installer return codes
 
 | Code     | Meaning                                                    |
 |----------|------------------------------------------------------------|

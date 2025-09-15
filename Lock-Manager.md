@@ -2,21 +2,18 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [How to use](#how-to-use)
 - [Managing locks](#managing-locks)
 <!-- END doctoc -->
 
 
-### Overview
-
 In DBeaver, you can use the Lock Manager to monitor and manage database locks. It helps
 identify blocking queries, and deadlocks, allowing you to resolve issues directly.
 
 ![](images/ug/tools/lock_manager/lock-manager.png)
 
-### Supported databases
+## Supported databases
 
 - AlloyDB
 - Altibase
@@ -26,7 +23,7 @@ identify blocking queries, and deadlocks, allowing you to resolve issues directl
 - [Oracle](Oracle)
 - [PostgreSQL](Database-driver-PostgreSQL)
 
-### How to use
+## How to use
 
 To see the processes causing the blocks and their queries:
 
@@ -37,7 +34,7 @@ To see the processes causing the blocks and their queries:
 
 > **Tip**: Fields in the Lock Manager vary by database. Refer to your database's documentation for specifics.  
 
-### Managing locks
+## Managing locks
 
 To manage locks and resolve conflicts, use the options available bottom toolbar of the **Lock Manager**:
 

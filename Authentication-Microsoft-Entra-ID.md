@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Pre-requisites for connecting to Azure](#pre-requisites-for-connecting-to-azure)
 - [Application credentials](#application-credentials)
 - [Set environment variables for authentication](#set-environment-variables-for-authentication)
@@ -15,8 +14,6 @@
   - [Group-based authentication fails](#group-based-authentication-fails)
 <!-- END doctoc -->
 
-### Overview
-
 DBeaver comes with Microsoft Entra ID (formerly Azure AD) authentication support, 
 allowing secure access to your databases.
 
@@ -24,7 +21,7 @@ allowing secure access to your databases.
 
 ![](images/auth_methods/Entra_ID/entra-id-authentication-configuration.png)
 
-### Pre-requisites for connecting to Azure
+## Pre-requisites for connecting to Azure
 
 - To initiate a connection with Azure, you need to obtain your application credentials.
 - Ensure your Azure account is assigned the right roles and permissions. Properly setting up
@@ -32,7 +29,7 @@ allowing secure access to your databases.
 
     > See our [Azure permissions](Azure-Permissions) article for more details.
 
-### Application credentials
+## Application credentials
 
 DBeaver supports the following variables:
 
@@ -47,11 +44,11 @@ DBeaver supports the following variables:
 > configuration. To do this, right-click your database in the **Database Navigator**, then select **Edit Connection**.
 > In the dialog that opens, go to the **Connection Settings** tab and enter your **AD group** name in the required field.
 
-### Set environment variables for authentication
+## Set environment variables for authentication
 
 To use the credentials listed above, you need to set them as environment variables in your system.
 
-#### On macOS
+### On macOS
 
 1. Open a terminal.
 2. Run:
@@ -62,7 +59,7 @@ To use the credentials listed above, you need to set them as environment variabl
    ```
 3. Restart DBeaver.
 
-#### On Linux
+### On Linux
 
 1. Open a terminal.
 2. Add the following lines to your shell profile (`~/.bashrc`, `~/.zshrc`, or similar):
@@ -77,7 +74,7 @@ To use the credentials listed above, you need to set them as environment variabl
    ```
 4. Restart DBeaver.
 
-#### On Windows
+### On Windows
 
 1. Open **System Properties -> Environment Variables**.
 2. Add user or system variables:
@@ -86,16 +83,16 @@ To use the credentials listed above, you need to set them as environment variabl
      - `AZURE_CLIENT_SECRET`
 3. Restart DBeaver.
 
-### Troubleshooting
+## Troubleshooting
 
-#### Authentication fails
+### Authentication fails
 
 - Check that the **Client ID** and **Tenant ID** match the [registered application in Azure](https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-add-app-roles-in-azure-ad-apps#find-the-application-id-and-directory-tenant-id).
 - Make sure the user is assigned in the [Azure portal](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/assign-user-or-group-access-portal).
 - Confirm the app has the required [API permissions or roles](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent).
 - Make sure required [tenant-wide admin consent](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/grant-admin-consent) was granted by the user or an admin.
 
-#### Group-based authentication fails
+### Group-based authentication fails
 
 If you're using an Entra ID security group to connect to Azure Database for PostgreSQL and see an error like:
 

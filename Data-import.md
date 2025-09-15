@@ -2,21 +2,18 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Steps to import data](#steps-to-import-data)
 - [Import parameters](#import-parameters)
 - [Patterns for data and time format](#patterns-for-data-and-time-format)
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver enables you to import data into tables. This guide explains the import process using `XLSX` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats).
 
 > **Note**: Each format may have [specific configuration settings](#import-parameters) that can be
 > adjusted to meet your needs.
 
-### Steps to import data
+## Steps to import data
 
 1. Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
    the **Database Navigator** section and then clicking on **Import Data**.
@@ -59,7 +56,7 @@ DBeaver enables you to import data into tables. This guide explains the import p
 
     ![](images/dt/xml/dt-xml-complete.png)
 
-### Import parameters
+## Import parameters
 
 |  Setting name             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +70,7 @@ DBeaver enables you to import data into tables. This guide explains the import p
 | **Minimum column length** | This value is used when creating a new column and, if necessary, specifying its type. It indicates the minimum number of characters or digits expected in the column. This information helps determine the appropriate data type and size for the column during the creation process.                                                                                                                                                                               |
 | **Save task**             | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the data transfer process. This window provides options and settings for creating and configuring a task related to the data transfer operation.                                                                                                                                                                                                                           |
 
-### Patterns for data and time format
+## Patterns for data and time format
 
 When specifying the date/time format for data import, ensure that you use the correct format specifiers. A common issue
 involves confusing format codes, such as using `MM` (for months) when `mm` (for minutes) is intended.

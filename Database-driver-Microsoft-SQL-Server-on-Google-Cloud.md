@@ -1,23 +1,20 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-  - [Feature Highlights](#feature-highlights)
-  - [Setting Up](#setting-up)
-  - [Google Cloud SQL Server connection settings](#google-cloud-sql-server-connection-settings)
-    - [Connection details](#connection-details)
-    - [Driver properties](#driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Feature Highlights](#feature-highlights)
+- [Setting Up](#setting-up)
+- [Google Cloud SQL Server connection settings](#google-cloud-sql-server-connection-settings)
+  - [Connection details](#connection-details)
+  - [Driver properties](#driver-properties)
+- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Google Cloud SQL Server with DBeaver](#powering-google-cloud-sql-server-with-dbeaver)
-  - [Google Cloud SQL Server database objects](#google-cloud-sql-server-database-objects)
-  - [Google Cloud SQL Server additional features in DBeaver](#google-cloud-sql-server-additional-features-in-dbeaver)
+- [Google Cloud SQL Server database objects](#google-cloud-sql-server-database-objects)
+- [Google Cloud SQL Server additional features in DBeaver](#google-cloud-sql-server-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 Google Cloud SQL for SQL Server is a managed database service provided
 by [Google Cloud](https://cloud.google.com/sql/sqlserver?hl=en), offering the robust capabilities of Google Cloud SQL Server with
@@ -30,12 +27,11 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/gcp_sqlserver/gcp-sql-server-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for SQL Server
-> databases using the [Cloud Explorer](Cloud-Explorer).
+<!-- PRO versions: [UE] start -->
+> **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-### Feature Highlights
+## Feature Highlights
 
 DBeaver extends beyond standard SQL tasks, offering a suite of SQL Server-specific features. These capabilities enhance the
 functionality and management of Google Cloud SQL Server databases, catering to specific needs and advanced use cases.
@@ -55,7 +51,7 @@ functionality and management of Google Cloud SQL Server databases, catering to s
   support for Agent Jobs, empowering users to schedule and automate various tasks, enhancing the efficiency of database
   operations and maintenance.
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for Google Cloud SQL Server.
@@ -63,7 +59,7 @@ configuration of secure connections using SSH, proxies, SSL, and the setup of OD
 > **Note**: The connection process in DBeaver utilizes the standard SQL Server driver, tailored to interact with the Google Cloud
 > SQL for SQL Server service, highlighting its cloud-based characteristics.
 
-### Google Cloud SQL Server connection settings
+## Google Cloud SQL Server connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Google Cloud SQL Server database using DBeaver.
 
@@ -85,7 +81,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**              | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Driver Settings**          | If there are any [specific driver settings](#driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                                                                |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Google Cloud SQL Server database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -99,7 +95,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### Driver properties
+### Driver properties
 
 While managing Google Cloud SQL Server databases hosted on Google Cloud with DBeaver, it's important to understand that the underlying
 driver is the standard SQL Server JDBC and ODBC driver.
@@ -116,7 +112,7 @@ Settings** button on the first page of the driver settings. This window offers a
 Google Cloud SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### ODBC and JDBC Driver Configuration
+## ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Google Cloud SQL Server database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your Google Cloud SQL Server database using native ODBC drivers, offering an alternative when
@@ -126,7 +122,7 @@ You can find a comprehensive, step-by-step guide on how to install the driver ma
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Google Cloud SQL Server database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -142,7 +138,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -151,7 +147,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Google Cloud SQL Server databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Google Cloud SQL Server database objects
+## Google Cloud SQL Server database objects
 
 DBeaver lets you view and manipulate a wide range of Google Cloud SQL Server database objects. DBeaver has extensive support for
 various SQL Server metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -178,7 +174,7 @@ various SQL Server metadata types, allowing you to interact with a wide variety 
 - Agent
     - Jobs
 
-### Google Cloud SQL Server additional features in DBeaver
+## Google Cloud SQL Server additional features in DBeaver
 
 DBeaver provides additional features compatible with Google Cloud SQL Server, but not exclusive to it:
 

@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Top toolbar](#top-toolbar)
 - [Left side bar](#left-side-bar)
 - [Right side bar](#right-side-bar)
@@ -14,8 +13,6 @@
   - [Disable metadata queries](#disable-metadata-queries)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Data editor appears:
 
@@ -31,7 +28,8 @@ The central part of the Data editor is the data grid. The editor also provides [
 
 > **Tip**: To learn about ways to navigate data in the table data, see [Navigation](Navigation) article.
 
-### Top toolbar
+## Top toolbar
+
 The top toolbar contains the following buttons:
 
 | Button                                                                       | Name                                               | Description                                                                                                                                                                |
@@ -41,7 +39,7 @@ The top toolbar contains the following buttons:
 | ![](images/filters/data_filters/Save-filter-settings-for-current-object.png) | **Save filter settings**                           | See [Save filter settings](Data-Filters#save-filter-settings) for more details.                                                                                         |
 | ![](images/ug/History-navigation.png)                                        | Forward and backward -  history navigation buttons | Navigate forward and backward in the Data Editor history, see the [history section](Navigation#history) of our article for more information.                            |
 
-### Left side bar
+## Left side bar
 The left side bar contains the following tabs:
 
 |  Button                           | Name        | Description                                                                                                                                                                                                                                                                           |
@@ -52,7 +50,7 @@ The left side bar contains the following tabs:
 | ![](images/ug/Chart_button.png)   | **Chart**   | Switches to the  chart view. For more details on charts, see the [Managing Charts](Managing-Charts) article.                                                                                                                                                                       |
 | ![](images/ug/Record-button.png)  | **Record**  | - Same as pressing <kbd>Tab</kbd><br/>- Switches the positions of rows and columns so that the columns appear as rows, and the rows hide in one **Value** column. See details in the [Table vs. Record Views section](Data-View-and-Format#table-and-record-views) of our article. |
 
-### Right side bar
+## Right side bar
 The right side bar contains the following tabs (see the [Panels](Panels) for more information):
 
 | Button                                   | Name                               | Description                                                              |
@@ -69,7 +67,7 @@ The right side bar contains the following tabs (see the [Panels](Panels) for mor
 > as [BigQuery](Database-driver-BigQuery), while the **Query Trace** panel is available for [Cassandra](Cassandra)
 > and Yugabyte CQL. For guidance on enabling **Query Trace**, see [Panels article](Panels#query-trace-panel).
 
-### Bottom toolbar
+## Bottom toolbar
 The bottom toolbar provides the following buttons:
 
 | Button                                                | Name                                          | Description                                                                                                                                                                                          |
@@ -96,7 +94,7 @@ The number of rows appears in a status field next to the button: ![](images/ug/C
 > **Note**: Some of these buttons may be disabled and may not work if you are using a read-only connection, connecting to
 > a read-only database or if you see the result of a complex query, such as joining two or more tables.
 
-### Table status indicators
+## Table status indicators
 
 When working in the Data Editor grid, you might notice icons in the top left corner of each table. These icons are tools
 to help you quickly understand why you may encounter limitations while attempting to edit data in specific tables. Here
@@ -112,12 +110,12 @@ is a guide to understanding what each icon means and how it can help you:
 
 > **Tip**: In addition to table status indicators, you can highlight column headers. See [Hints](Data-View-and-Format#hints) for details.
 
-### Column context menu
+## Column context menu
 Each column has a context menu, accessed by clicking the downward arrow button ![](images/ug/downward-arrow.png), providing different filter options.
 
 ![](images/ug/column-submenu.png)
 
-### Cell context menu
+## Cell context menu
 Every cell in the table data also has a context menu – right-click the cell to open the menu. The context menu provides the
 following items:
 
@@ -142,9 +140,9 @@ following items:
 | **Toggle result panel** | Opens Value Viewer panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Refresh**             | Refreshes the whole results set including all items that are not visible on the screen.                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### Additional features
+## Additional features
 
-#### Disable metadata queries
+### Disable metadata queries
 
 If you want to improve performance and save money in databases where you pay for each query, you can stop reading the
 metadata queries in the Data Editor. This means the editor would not automatically ask for information about tables and 

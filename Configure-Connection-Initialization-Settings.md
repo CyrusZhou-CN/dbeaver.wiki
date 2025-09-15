@@ -2,13 +2,10 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Accessing Connection Initialization Settings](#accessing-connection-initialization-settings)
 - [Settings](#settings)
 <!-- END doctoc -->
 
-
-### Overview
 
 During the initialization of a new database session, the Connection Initialization Settings provide a customizable set 
 of parameters. These settings ensure that every time you connect to the database, certain predefined behaviors are 
@@ -21,7 +18,7 @@ automatically initialized. This feature allows you to set the:
 
 ![](images/ug/Connection-initialization-settings-page.png)
 
-### Accessing Connection Initialization Settings
+## Accessing Connection Initialization Settings
 
 To configure the Initialization Settings for your database connections, follow these steps:
 
@@ -40,7 +37,7 @@ To configure the Initialization Settings for your database connections, follow t
 
 3. In the edit menu, navigate to the **Initialization** tab where you can adjust the settings.
 
-### Settings
+## Settings
 
 | Setting                          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

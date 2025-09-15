@@ -2,18 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [How to use](#how-to-use)
 <!-- END doctoc -->
 
 
-### Overview
-
 The Session Manager in DBeaver provides you with control and visibility into your sessions, allowing you to terminate,
 disconnect, view and search for sessions, as well as perform several other actions.
 
-### Supported databases
+## Supported databases
 
 - Altibase
 - [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)
@@ -33,7 +30,7 @@ disconnect, view and search for sessions, as well as perform several other actio
 - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
 - [Microsoft SQL Server on Google Cloud](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)
 
-### How to use
+## How to use
 
 To open the Session Manager:
 

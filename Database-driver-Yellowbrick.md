@@ -2,21 +2,18 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Yellowbrick specialty](#yellowbrick-specialty)
+- [Yellowbrick specialty](#yellowbrick-specialty)
 - [Setting Up](#setting-up)
-  - [Yellowbrick connection settings](#yellowbrick-connection-settings)
-    - [Connection details](#connection-details)
-  - [Yellowbrick driver properties](#yellowbrick-driver-properties)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Yellowbrick connection settings](#yellowbrick-connection-settings)
+  - [Connection details](#connection-details)
+- [Yellowbrick driver properties](#yellowbrick-driver-properties)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Yellowbrick with DBeaver](#powering-yellowbrick-with-dbeaver)
-  - [Yellowbrick database objects](#yellowbrick-database-objects)
-  - [Yellowbrick features in DBeaver](#yellowbrick-features-in-dbeaver)
+- [Yellowbrick database objects](#yellowbrick-database-objects)
+- [Yellowbrick features in DBeaver](#yellowbrick-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use Yellowbrick with DBeaver.
 
@@ -25,7 +22,7 @@ this yet, see our [Create Connection](Create-Connection) article.
 
 ![](images/database/yellowbrick/yellowbrick-driver.png)
 
-### Yellowbrick specialty
+## Yellowbrick specialty
 
 Yellowbrick is a high-performance, cloud-native data warehouse built for complex analytics at scale. It’s optimized for
 fast SQL execution on large volumes of data, making it ideal for enterprise workloads that demand speed and concurrency.
@@ -45,7 +42,7 @@ enterprise-grade security.
 This section explains how to configure a direct connection in DBeaver and set up secure connections using SSH,
 proxies, SSL, and other available [network configurations](Network-configuration).
 
-### Yellowbrick connection settings
+## Yellowbrick connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Yellowbrick database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Yellowbrick database.
@@ -85,7 +82,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                                                                         |
     | **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                                                                  |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Yellowbrick connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -99,7 +96,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Yellowbrick driver properties
+## Yellowbrick driver properties
 
 The settings for Yellowbrick **Driver properties** enable you to adjust the performance of the Yellowbrick JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Yellowbrick database.
@@ -108,7 +105,7 @@ You can customize the Yellowbrick driver in DBeaver via the **Edit Driver** page
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Yellowbrick database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Yellowbrick database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -124,7 +121,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -133,7 +130,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Yellowbrick databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Yellowbrick database objects
+## Yellowbrick database objects
 
 DBeaver lets you view and manipulate a wide range of Yellowbrick database objects. DBeaver has extensive support for
 various Yellowbrick metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -159,7 +156,7 @@ various Yellowbrick metadata types, allowing you to interact with a wide variety
     - Session Manager
     - Lock Manager
 
-### Yellowbrick features in DBeaver
+## Yellowbrick features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also supports advanced features available in Yellowbrick, many of which extend PostgreSQL compatibility. These include:
 

@@ -15,7 +15,7 @@ available in the **Edit Attribute** window in the data type selection dropdown w
 The representation of these array data types in DBeaver requires a specific notation. An underscore `_` is placed before
 the data type, distinguishing array data types from scalar ones.
 
-### Creating Array column
+## Creating Array column
 
 You have the flexibility to create an array column either via the [**Properties Editor**](Properties-Editor) or the
 [**SQL Editor**](SQL-Editor) in DBeaver.
@@ -32,7 +32,7 @@ For example, the following command will add a new integer array column called 'r
 ALTER TABLE film ADD ratings _int4 NULL;
 ```
 
-### Creating Array Data
+## Creating Array Data
 
 Once the table is created, you can use the SQL script in the **SQL Editor** to insert data into the array column. For example, this
 script utilizes the array constructor with nested arrays:
@@ -46,7 +46,7 @@ This script, "Inception" has received three sets of ratings. Each set could repr
 platform or group of users, for example. Each set contains two ratings, in this case.
 
 
-### Modifying and Querying Array Data
+## Modifying and Querying Array Data
 
 Once you've established an array column, DBeaver allows you to modify and query the array data just like you would
 perform any other operations in PostgreSQL. You can use standard SQL commands like `UPDATE`, `INSERT`, and `SELECT` to

@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [JSON Files driver connection settings](#json-files-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
@@ -11,8 +10,6 @@
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
 <!-- END doctoc -->
-
-### Overview
 
 This guide provides instructions on how to set up and use JSON files with DBeaver. The **JSON** driver supports
 standard JSON files and allows you to work with JSON data as if it were in a database. You can retrieve data and apply
@@ -32,7 +29,7 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 <!-- PRO versions: [UE] end -->
 
-### JSON Files driver connection settings
+## JSON Files driver connection settings
 
 This section describes how to set up a connection using the **JSON** driver. The connection settings page
 requires the following fields:
@@ -50,9 +47,9 @@ requires the following fields:
 > more information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in
 > schemas based on their directory structure.
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **JSON** driver supports the full range of SQL queries:
 
@@ -61,7 +58,7 @@ The **JSON** driver supports the full range of SQL queries:
   first time, the driver imports the entire JSON file into an [internal database](#internal-database) to enable advanced SQL
   functions. Subsequent queries run faster because the data is already imported into an internal database.
 
-#### Folder structure
+### Folder structure
 
 When working with a folder containing multiple JSON files, DBeaver organizes them as follows:
 
@@ -89,7 +86,7 @@ DBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on a **JSON** file for the first
 time, the **JSON** driver processes the data by importing it into a temporary internal SQLite database.
@@ -102,7 +99,7 @@ the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the process
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
-#### Additional features
+### Additional features
 
 DBeaver provides additional features compatible with **JSON** driver, but not exclusive to it:
 

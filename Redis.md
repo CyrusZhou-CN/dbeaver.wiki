@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Redis specialty](#redis-specialty)
 - [Setting Up](#setting-up)
   - [Redis connection settings](#redis-connection-settings)
@@ -16,8 +14,6 @@
   - [Executing commands](#executing-commands)
 <!-- END doctoc -->
 
-### Overview
-
 This guide provides instructions on how to set up and use Redis with DBeaver.
 
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
@@ -26,7 +22,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/redis/redis-drivers.png)
 
-### Redis specialty
+## Redis specialty
 
 Redis is an open-source, in-memory data structure store, used as a database, cache, and message broker. It supports
 various data structures such as strings, hashes, lists, sets, sorted sets with range queries, bitmaps, hyperloglogs,
@@ -38,12 +34,12 @@ Redis is particularly well-suited for real-time applications like leaderboards, 
 geospatial services due to its fast performance and support for complex data types and operations. For detailed
 information on Redis and its features, please refer to the [official documentation](https://redis.io/documentation).
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, Kubernetes and SSL.
 
-#### Redis connection settings
+### Redis connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Redis database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Redis database.
@@ -84,7 +80,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Max cache read**    | Specifies the number of keys to read with pattern (cache).        | `100000`      |
     | **Key filters**       | Allows you to define patterns to include or exclude certain keys. | `*`           |
 
-##### Connection details
+#### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Redis database.
 This includes
@@ -99,7 +95,7 @@ database operations and workflow. For detailed guides on these settings, please 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-##### Secure Connection Configurations
+#### Secure Connection Configurations
 
 DBeaver supports secure connections to your Redis database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -115,11 +111,11 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-##### Secure Storage with Secret Providers  
+#### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Redis features in DBeaver
+## Redis features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Redis,
 but not exclusive to it:
@@ -130,7 +126,7 @@ but not exclusive to it:
 |                 | [Data Export](Data-export)      |
 | Task Management | [Task Management](Task-Management)            |
 
-#### Browsing keys
+### Browsing keys
 
 Redis keys are often viewed and edited as a simple list. However, when dealing with a large number of keys, which can
 run into millions or billions, a list view is not always practical or possible.
@@ -144,7 +140,7 @@ The key browser feature is useful, but for databases with a large key count, loc
 navigator might be challenging. In such cases, using the SQL editor with Redis commands is
 the most effective method to manage keys.
 
-#### Executing commands
+### Executing commands
 
 Redis operates differently from traditional SQL databases. It uses built-in commands and LUA scripting for operations.
 

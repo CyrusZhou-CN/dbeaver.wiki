@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Selection of Elements in Diagrams](#selection-of-elements-in-diagrams)
 - [Generate SQL](#generate-sql)
 - [Structure Adjustment](#structure-adjustment)
@@ -25,8 +24,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 When you open the **Diagrams** tab of the [Database Object Editor](Database-Object-Editor), you can visually
 explore, analyze, and customize your database structure. The interface includes:
 
@@ -40,14 +37,14 @@ depend on your product edition. For more, see [Database Structure Diagrams](Data
 
 > **Tip**: Create custom diagrams to tailor visualizations. See [Custom Diagrams](Custom-Diagrams).
 
-### Selection of Elements in Diagrams
+## Selection of Elements in Diagrams
 You can use one of the two tools to select elements in diagrams:
 
 * Select – supports both, single and multi-select modes. To select a single element (table, connection, entity inside a table) in a diagram, just click that element. To select multiple elements, similar to using the Marquee tool, click outside the first element and draw until all elements you need are in focus:  
 
     ![](images/ug/ERD-Select-tool.png)
 
-### Generate SQL
+## Generate SQL
 
 Diagrams in DBeaver support generating SQL for various commands, including `SELECT`, `INSERT`, `UPDATE`,
 `DELETE`, `MERGE`, `JOIN`, and some database-specific commands such as `INSERT ON CONFLICT`, `UPDATE FROM`, and
@@ -59,7 +56,7 @@ Diagrams in DBeaver support generating SQL for various commands, including `SELE
 - Right-click the selected tables and choose **Generate SQL** to create the query automatically.
 - To generate a **JOIN** statement, [select multiple tables](#selection-of-elements-in-diagrams) in the diagram. 
 
-### Structure Adjustment
+## Structure Adjustment
 
 > **Note**: All changes to existing database schemas cannot be saved and are intended for exploration purposes only.  
 You can do the following structural changes in the diagrams.
@@ -78,7 +75,7 @@ You can do the following structural changes in the diagrams.
 > a [virtual foreign key](Virtual-Keys#creating-a-virtual-foreign-key). This can be useful for managing data
 > relationships in environments where physical constraints are not defined.
 
-### View Adjustment
+## View Adjustment
 
 You can adjust the view of any diagram in the following ways:
 
@@ -98,15 +95,15 @@ You can adjust the view of any diagram in the following ways:
 * For elements located in front of/behind others, bring an element to the front or send it to the back: Right-click the element and then click **Bring to front** / **Send to back** on the context menu.
 * Zoom the diagram in/out: Click the **Zoom In**/**Zoom Out** buttons or choose the scaling value in the dropdown list in the toolbar: ![](images/ug/ERD-zoom.png)
 
-### Refresh
+## Refresh
 To see changes made by others to the database schema, you might need to refresh the diagram: click **Refresh Diagram** (![](images/ug/Refresh-projects-icon.png)) in the toolbar.
 
-### Diagram Notations and Routing types
+## Diagram Notations and Routing types
 
 DBeaver offers a variety of notations and routing types for Diagrams, allowing you to customize database
 structure representations to suit your needs.
 
-#### Notations
+### Notations
 
 - **IDEF1X** (default): Highly recommended for designing relational databases. It places a strong emphasis on detailing
   entity relationships and constraints. For more information, see [IDEF1X Notation](https://www.softwaregems.com.au/Documents/Documentary%20Examples/IDEF1X%20Notation.pdf).
@@ -128,7 +125,7 @@ structure representations to suit your needs.
 
     ![](images/ug/Crows-foot-notation-sample.png)
 
-#### Routing types
+### Routing types
 
 - **Shortest paths** (default): Calculate and display the shortest possible lines connecting entities, ensuring a compact and
   efficient diagram representation.
@@ -144,7 +141,7 @@ structure representations to suit your needs.
 
 > **Note**: Orthogonal paths are available in [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition) and 
 <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions only.
-#### Setting Notation and Routing type
+### Setting Notation and Routing type
 
 To set notation or routing type in an Diagram:
 
@@ -158,30 +155,30 @@ Alternatively, adjust these settings through the Diagram toolbar:
 2. In the **Advanced** section, find the **Notation type** or **Routing type** dropdown menu.
 3. Choose your preferred setting.
 
-### Notes
+## Notes
 You can create notes only in [Custom Diagrams](Custom-Diagrams). To create a note, click the **Show Palette** button (![](images/ug/Show-pallette-icon.png)) in the upper-left corner of the diagram tab. Then, in the Palette panel, click **Note** and click anywhere in the diagram tab. Now you can double-click the **Note** box to enter the note text:
 
 ![](images/ug/ERD-Notes.png)
 
-### Search in Diagram Entities
+## Search in Diagram Entities
 To search among entities of a diagram, click the **Search items** button (![](images/ug/Search-icon.png)) in the toolbar, then type in the search combination. The entities that contain the search combination are highlighted in the diagram.
 To remove the filter, click the cross icon next to the search field.
 
-### Bindings
+## Bindings
 
-#### Navigation and selection
+### Navigation and selection
 
 * Use `ARROWS` to navigate between tables.
 * Press `SHIFT`|`⇧` + `ARROWS` to select multiple tables.
 * Press `CTRL`|`⌃` + `ARROWS` to select additional tables using `SPACEBAR`.
 * Press `SPACEBAR` to select the current table.
 
-#### Table Manipulation
+### Table Manipulation
 * Press `.` (period) to change the mode to move/resize tables, then use `ARROWS` and `ENTER`|`↩` to move/resize tables.
 
 > **Note**: To use this feature on macOS, you may need to enable accessibility permissions for DBeaver. This can be done in `System Preferences -> Security & Privacy -> Accessibility`.
 
-#### Focus
+### Focus
 
 * Press `ENTER`|`↩` to focus on attributes in the table.
 * Press `BACKSPACE`|`⌫` to leave the focus.
@@ -191,16 +188,16 @@ To remove the filter, click the cross icon next to the search field.
 * Press `ALT/FN + 3`|`⌥/FN + 3` to focus/open the outline.
 * Press `ALT/FN + 4`|`⌥/FN + 4` to focus on the parameter view.
 
-#### Other Functions
+### Other Functions
 
 * Press `CTRL + SHIFT + ENTER` |`⌃ + SHIFT + ↩` to open the selected table diagram.
 
 
-### Diagram Export
+## Diagram Export
 You can export (save) a diagram as an image (PNG, GIF, BMP formats) or as a file in GraphML format. To export a diagram, click **Save diagram in external format** (![](images/ug/ERD-Export.png)) in the toolbar.
 
-### Diagram Printing
+## Diagram Printing
 To print a diagram, press <kbd>CTRL+P</kbd> or click **Print Diagram** (![](images/ug/Print-icon.png)) on the toolbar.
 
-### Settings
+## Settings
 To modify the diagram settings, click **Configuration** (![](images/ug/Configure-columns-visibility-icon.png)) on the toolbar.

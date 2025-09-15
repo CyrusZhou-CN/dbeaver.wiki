@@ -7,11 +7,11 @@
 <!-- END doctoc -->
 
 
-### Release cycles
+## Release cycles
 
 DBeaver releases updates on a structured schedule, providing users with regular enhancements, new features, and fixes.
 
-### Release schedule
+## Release schedule
 
 - **Regular releases**: DBeaver releases a new stable version every three months, resulting in four major updates
   annually. For detailed information, please refer to [DBeaver's official release schedule](https://dbeaver.com/future-releases/).

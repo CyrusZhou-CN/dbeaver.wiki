@@ -8,14 +8,14 @@
 - [Step 3 Tables mapping](#step-3-tables-mapping)
   - [Available options](#available-options)
     - [Target container and target table](#target-container-and-target-table)
-      - [Specify target container](#specify-target-container)
-      - [Define a target table](#define-a-target-table)
+    - [Specify target container](#specify-target-container)
+    - [Define a target table](#define-a-target-table)
     - [Mapping](#mapping)
     - [Transform column values](#transform-column-values)
     - [Configure](#configure)
-      - [Column mapping](#column-mapping)
-      - [Table properties](#table-properties)
-      - [Target DDL](#target-ddl)
+    - [Column mapping](#column-mapping)
+    - [Table properties](#table-properties)
+    - [Target DDL](#target-ddl)
     - [Mapping Rules](#mapping-rules)
   - [Keyboard Shortcuts](#keyboard-shortcuts)
 - [Step 4 Extraction settings](#step-4-extraction-settings)
@@ -29,9 +29,9 @@
 **Data Migration** in DBeaver provides the functionality to transfer data between different databases or between tables
 within the same database.
 
-### Data migration process
+## Data migration process
 
-### Step 1 Define the data source
+## Step 1 Define the data source
 
 To initiate the data migration, you need to select your data source. Follow the steps below:
 
@@ -45,14 +45,14 @@ To initiate the data migration, you need to select your data source. Follow the 
 > **Tip**: You can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
 > context menu.
 
-### Step 2 Define data transfer target type
+## Step 2 Define data transfer target type
 
 After selecting the data source, the next step is to specify the type of destination for the data transfer. Choose 
 **Database** type as the data transfer target and press **Next**. 
 
 ![](images/dt/dt_migration/data-transfer-export-target.png)
 
-### Step 3 Tables mapping
+## Step 3 Tables mapping
 
 Once you have chosen **Database** as the transfer target type, the next step involves mapping data. This process
 includes specifying options, selecting the target container, and setting other configurations. 
@@ -60,7 +60,7 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 ![](images/dt/dt_migration/data-transfer-tables-mapping.png)
 
-#### Available options
+### Available options
 
 Buttons:
 
@@ -85,14 +85,14 @@ Fields:
 | **Mapping**          | Lists the available actions for data transfer. For more details, see the [Mapping](#mapping) section.                                             |
 | **Transform**        | Allows for the transformation of column values during the data transfer. For more details, see the [Transform](#transform-column-values) section. |
 
-##### Target container and target table
+#### Target container and target table
 
-###### Specify target container
+#### Specify target container
 
 In the mapping table, click the **Target** cell for the desired **Source** row, then click the three dots button (![](images/dt/dt_migration/target-button.png)) to select the
 container where the data will be transferred.
 
-###### Define a target table
+#### Define a target table
 
 ![](images/dt/dt_migration/data-transfer-tables-mapping-target.png)
 
@@ -111,7 +111,7 @@ You can specify the target table where the data will be transferred in multiple 
 
     ![](images/dt/dt_migration/choose-target-table.png)
 
-##### Mapping
+#### Mapping
 
 To change the mapping type, click a cell in the **Mapping** column of **Table mapping dialog box** and select the required mapping type. 
 
@@ -127,7 +127,7 @@ To change the mapping type, click a cell in the **Mapping** column of **Table ma
 > **Tip**: If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table, there are no
 > columns with matching names, otherwise the names will be filled in automatically.
 
-##### Transform column values
+#### Transform column values
 
 You may also want to transform the values of some columns during the transfer. To do that, define column transformers by
 clicking on corresponding cells in the **Transform** column. You can choose one of three options:
@@ -140,12 +140,12 @@ clicking on corresponding cells in the **Transform** column. You can choose one 
 | **Constant**    | Sets column value to a constant value.                    |
 | **Expression**  | Uses `JEXL` expressions to calculate the column's value.  |
 
-##### Configure
+#### Configure
 
 Click the **Configure** button to open the **Configure metadata structure** window. This window allows you to delve into
 additional settings are distributed across the following tabs:
 
-###### Column mapping
+#### Column mapping
 
 By navigating to the **Column mapping**, you can explore detailed mapping between the source and target columns.
 
@@ -163,7 +163,7 @@ By navigating to the **Column mapping**, you can explore detailed mapping betwee
 > **Important**: Data types that are supported in the source database may not be supported in the target, and vice versa.
 > To set a data type for a target column, click the cell in the **Target Type** column and choose from the dropdown list.
 
-###### Table properties
+#### Table properties
 
 By selecting the **Table properties** tab, you can modify properties of the target table, such as:
 
@@ -175,14 +175,14 @@ By selecting the **Table properties** tab, you can modify properties of the targ
 
 > **Note**: The availability of these settings may vary depending on the database you are using.
 
-###### Target DDL
+#### Target DDL
 
 By selecting the **Target DDL** tab, you can view the SQL script that will be executed during the data transfer.
 
 If you're exporting data to a new table or recreating an existing one, the tab will display the necessary SQL
 statements. If not, the DDL tab will remain empty.
 
-##### Mapping Rules
+#### Mapping Rules
 
 Clicking the **Mapping Rules** button opens a window that provides options for customizing how new tables and column
 names are transformed during the data transfer.
@@ -205,7 +205,7 @@ In addition to using the Global settings button, you can also access these setti
 > **Important**: After modifying the **Mapping Rules** settings, you will be prompted to confirm your changes. Modifying the
 > **Mapping Rules** may result in the loss of names that were already changed.
 
-#### Keyboard Shortcuts
+### Keyboard Shortcuts
 
 The following keyboard shortcuts for easy navigation within the mapping table area of the **Tables mapping** tab are
 supported:
@@ -219,7 +219,7 @@ supported:
 | <kbd>Space</kbd> | Auto-assigns the target.               |
 | <kbd>Del</kbd>   | Sets mapping type to skip.             |
 
-### Step 4 Extraction settings
+## Step 4 Extraction settings
 
 After setting up your table mappings, the next step is to define how the data will be extracted from the source. The 
 **Extraction settings** tab offers various options to optimize this process. Configure these settings to suit your
@@ -235,7 +235,7 @@ specific data transfer requirements and press **Next**.
 | **Select row count**       | Enables a progress bar to display data migration status.                                                                                              |
 | **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                         |
 
-### Step 5 Data load settings
+## Step 5 Data load settings
 
 ![](images/dt/dt_migration/data-transfer-data-load-settings.png)
 
@@ -264,7 +264,7 @@ according to your needs and then press **Next**.
 | **Show finish message**                                      | If selected, a notification message will be shown when the transfer is finished.                                                                                                                                                                                     |
 | **Send results by E-Mail**                                   | Sends data transfer results by E-Mail on finish. Read our guide to [using email to transfer data](Data-transfer-email) to learn more.                                                                                                                             |
 
-### Step 6 Confirm
+## Step 6 Confirm
 
 ![](images/dt/dt_migration/data-transfer-confirm.png)
 
@@ -290,7 +290,7 @@ start the data transfer.
 
 Upon clicking **Proceed**, the data transfer process will initiate.
 
-### Step 7 Export completion notification
+## Step 7 Export completion notification
 
 If there are no errors, you will see a notification window indicating the successful completion of
 the export task. You can continue working with your database during the export process, as it will be performed in the

@@ -3,15 +3,12 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Project password management](#project-password-management)
   - [Setting a Project password](#setting-a-project-password)
   - [Disabling a Project password](#disabling-a-project-password)
   - [Resetting a forgotten Project password](#resetting-a-forgotten-project-password)
 - [Master password](#master-password)
 <!-- END doctoc -->
-
-### Overview
 
 DBeaver provides strong security features to help you manage and protect sensitive connection data within your projects.
 This includes safely storing credentials and settings for:
@@ -27,11 +24,11 @@ third parties to decrypt the file using external software.
 
 > **Tip**: For more secure options, you can read the [Security in DBeaver PRO](Security-in-DBeaver-PRO) article.
 
-### Project password management
+## Project password management
 
 You can secure your DBeaver project by setting a Project password, which encrypts the project's configuration.
 
-#### Setting a Project password
+### Setting a Project password
 
 To enable a Project password:
 
@@ -49,7 +46,7 @@ To enable a Project password:
 
 3. After setting the password, be sure to click on **Apply** or **Apply and Close** to save the changes.
 
-#### Disabling a Project password
+### Disabling a Project password
 
 To disable your Project password:
 
@@ -58,7 +55,7 @@ To disable your Project password:
 3. Click on **Apply** or **Apply and Close** to save the changes.
 4. In the confirmation dialog that appears, click **Yes** to finalize the removal of the project password.
 
-#### Resetting a forgotten Project password
+### Resetting a forgotten Project password
 
 If you forget your Project password, you can reset it during the login process.
 
@@ -68,7 +65,7 @@ If you forget your Project password, you can reset it during the login process.
 > reconfiguration.
 
 
-### Master password
+## Master password
 
 It is possible to set a Master password for all Projects in a local workspace. The Master password provides an
 additional layer of security by storing credentials in a secure local storage.

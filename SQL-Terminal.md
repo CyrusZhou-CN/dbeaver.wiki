@@ -2,19 +2,16 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [SQL Terminal](#sql-terminal)
   - [Context menu](#context-menu)
 - [Preferences](#preferences)
 <!-- END doctoc -->
 
 
-### Overview
-
 SQL Terminal allows you to display the results of executed SQL queries in a text-based format within
 the [SQL Editor](SQL-Editor).
 
-### SQL Terminal
+## SQL Terminal
 
 To open the **SQL Terminal**, press the corresponding button ![](images/sql_terminal/SQL-Terminal-button.png) on the 
 **SQL Editor** toolbar.
@@ -27,7 +24,7 @@ text of the executed query.
 
 ![](images/sql_terminal/execution.png)
 
-#### Context menu
+### Context menu
 
 A context menu is available by right-clicking within the **SQL Terminal** area. This menu provides quick access to
 various commands.
@@ -42,7 +39,7 @@ various commands.
 | **Find/Replace...**  | Opens the find/replace dialog.               |
 | **Clear**            | Clears the contents of the **SQL Terminal**. |
 
-### Preferences
+## Preferences
 
 To configure SQL Terminal settings, go to **Window -> Preferences -> Editors -> SQL Editor -> SQL Terminal**.
 

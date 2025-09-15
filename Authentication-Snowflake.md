@@ -1,21 +1,17 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Database native authentication](#database-native-authentication)
 - [SSO authentication](#sso-authentication)
 - [Private key authentication](#private-key-authentication)
 <!-- END doctoc -->
 
-### Overview
-
 DBeaver supports Snowflake's password, SSO ![](images/commercial.png), and private key ![](images/commercial.png) authentication methods, giving you secure access to your [Snowflake](Snowflake) databases.
 
 > For more details on Snowflake authentication, see [Snowflake documentation](https://docs.snowflake.com/en/user-guide).
 
-### Database native authentication
+## Database native authentication
 
 To connect using your Snowflake username and password:
 
@@ -28,7 +24,7 @@ To connect using your Snowflake username and password:
 
 5. Click the **Test Connection** button to verify your settings.
 
-### SSO authentication
+## SSO authentication
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
@@ -39,7 +35,7 @@ To connect using Snowflake SSO:
 3. (Optional) Enter a **Role** if you use RBAC.
 4. Click the **Test Connection** button to verify your settings.
 
-### Private key authentication
+## Private key authentication
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

@@ -2,8 +2,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Legacy CSV driver](#legacy-csv-driver)
+- [Legacy CSV driver](#legacy-csv-driver)
 - [CSV Files driver connection settings](#csv-files-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
@@ -15,8 +14,6 @@
   - [Additional features](#additional-features)
 <!-- END doctoc -->
 
-
-### Overview
 
 This guide provides instructions on how to set up and use CSV files with DBeaver. The **CSV Pro** driver allows you 
 to work with CSV data as if it were in a database. You can retrieve data and apply filters, sorting, and other
@@ -36,11 +33,11 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 <!-- PRO versions: [UE] end -->
 
-#### Legacy CSV driver
+## Legacy CSV driver
 
 In the **Community Edition**, a legacy **CSV Basic** driver is available. It supports only simple operations.
 
-### CSV Files driver connection settings
+## CSV Files driver connection settings
 
 This section describes how to set up a connection using the **CSV Pro** driver. The connection
 settings page requires the following fields:
@@ -58,9 +55,9 @@ settings page requires the following fields:
 > information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in schemas
 > based on their directory structure.
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **CSV Pro** driver supports the full range of SQL queries:
 
@@ -69,12 +66,12 @@ The **CSV Pro** driver supports the full range of SQL queries:
   first time, the driver imports the entire CSV file into an [internal database](#internal-database) to enable advanced SQL functions.
   Subsequent queries run faster because the data is already imported into internal database.
 
-#### Structuring CSV files with a schema
+### Structuring CSV files with a schema
 
 CSV files don’t include metadata about their structure, such as column names or data types. To enhance how DBeaver
 interprets these files, you can define a schema using a DDL (Data Definition Language) file.
 
-##### Why use a DDL file
+#### Why use a DDL file
 
 A DDL file helps DBeaver interpret your data more accurately by defining:
 
@@ -82,7 +79,7 @@ A DDL file helps DBeaver interpret your data more accurately by defining:
 - Data types
 - Optional indexes for better performance
 
-##### How to create a DDL file
+#### How to create a DDL file
 
 1. Create a `.ddl` file with the same name as your CSV file, placing it in the same directory (e.g., `employees.csv` and
    `employees.csv.ddl`).
@@ -101,7 +98,7 @@ CREATE TABLE employees (
 > **Important**: If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
 > types will be inferred from the data.
 
-#### Folder structure
+### Folder structure
 
 When working with a folder containing multiple CSV files, DBeaver organizes them as follows:
 
@@ -129,7 +126,7 @@ DBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on an **CSV** file for the first
 time, the **CSV Pro** driver processes the data by importing it into a temporary internal SQLite database.
@@ -142,7 +139,7 @@ restarts. To speed up queries on the same file in future sessions, you can speci
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
-#### Additional features
+### Additional features
 
 DBeaver provides additional features compatible with **CSV Pro** driver, but not exclusive to it:
 

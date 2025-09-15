@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Properties](#properties)
   - [Query log storage and display settings](#query-log-storage-and-display-settings)
   - [Filters](#filters)
@@ -11,8 +10,6 @@
 - [Clearing query history](#clearing-query-history)
 <!-- END doctoc -->
 
-
-### Overview
 
 The **Query Manager** provides a comprehensive view of all SQL queries executed in DBeaver. It logs queries
 along with execution details such as execution time, duration, affected rows, and errors.
@@ -36,7 +33,7 @@ To access the **Query Manager**:
 - Go to **Window -> Show View -> Query Manager** in the DBeaver's [menu bar](Application-Window-Overview#menu-bar).
 - Alternatively, click the arrow next to the [Transaction Log](Transaction-Log) button in the DBeaver's [toolbar](Application-Window-Overview#toolbar), then select **Query Manager** from the dropdown.
 
-### Properties
+## Properties
 
 To customize the **Query Manager** view, open the **context menu** in the **Query Manager** view or go to **Window ->
 Preferences -> Query Manager**.
@@ -58,7 +55,7 @@ Preferences -> Query Manager**.
 > **Tip**: Click the **Refresh** button ![](images/ug/Refresh-projects-icon.png) in the toolbar to update the **Query
 Manager** and see the latest queries.
 
-#### Query log storage and display settings
+### Query log storage and display settings
 
 To store query logs in a file and control how many entries appear in the **Query Manager**, configure the settings in 
 **Window -> Preferences -> Query Manager**.
@@ -74,7 +71,7 @@ To store query logs in a file and control how many entries appear in the **Query
 
 <!-- PRO versions: [EE, AWS] start -->
 
-#### Filters
+### Filters
 
 To filter queries in the **Query Manager** by time range, connection, catalog, or schema, open the filter settings:  
 
@@ -94,7 +91,7 @@ Once you've selected the filters, use the following buttons:
 - **Apply Filters** – Applies the selected filters and updates the query list.  
 - **Reset Filters** – Clears all selected filters and restores the default view.  
 
-#### SQL history database
+### SQL history database
 
 By default, DBeaver stores query history in a local database file. You can check its location in **Window ->
 Preferences -> Query Manager -> SQL History Database** or by clicking the **Database settings** button in the
@@ -105,7 +102,7 @@ Preferences -> Query Manager -> SQL History Database** or by clicking the **Data
 
 > **Note**: Modifying or deleting this file may result in losing the query history.
 
-##### Cleanup old records
+#### Cleanup old records
 
 DBeaver provides an option to automatically remove old query history records. To enable this feature:
 
@@ -120,7 +117,7 @@ DBeaver provides an option to automatically remove old query history records. To
 
 <!-- PRO versions: [EE, AWS] end -->
 
-### Clearing query history
+## Clearing query history
 
 You can erase all entries from the **Query Manager** by clicking the **Clear Log** button ![](images/ug/Clear-log-button.png) in the view's toolbar.  
 

@@ -14,7 +14,7 @@
 DBeaver is an Eclipse RCP application, so it may encounter issues with GTK or certain Linux desktop environments. Below
 are common problems and their solutions:
 
-### Screen flickering
+## Screen flickering
 
 To fix screen flickering, add this line to your `~/.profile` file:
 
@@ -22,17 +22,17 @@ To fix screen flickering, add this line to your `~/.profile` file:
 export GTK_IM_MODULE=ibus
 ```  
 
-### Mixed dark and light theme elements
+## Mixed dark and light theme elements
 
 If parts of DBeaver show a mix of light and dark colors when using a system theme, switch to a theme that matches your
 system’s color palette.
 
-### Missing browser functionality
+## Missing browser functionality
 
 If you see an error like `No more handles because there is no underlying browser available`, install the `libwebkit2gtk`
 library.
 
-### Theme parsing errors
+## Theme parsing errors
 
 If you get errors like `GTK-WARNING xxx:Theme parsing error`, try adjusting the GTK program style in your system
 settings:
@@ -40,7 +40,7 @@ settings:
 - Open **System Settings -> Appearance -> Program Style** (the exact location may vary by desktop environment).
 - Pick a style that works better with GTK apps.
 
-### Gtk box gadget distribute error
+## Gtk box gadget distribute error
 
 If you see the error `gtk_box_gadget_distribute: assertion size 'size >= 0' failed in GtkScrollbar`, turn off GTK
 overlay scrolling:
@@ -52,7 +52,7 @@ overlay scrolling:
    gtk-overlay-scrolling = false  
    ```  
 
-### Disabling the AT SPI accessibility bridge
+## Disabling the AT SPI accessibility bridge
 
 The AT-SPI accessibility bridge can sometimes cause crashes, especially on Linux with Cinnamon. To disable it:
 

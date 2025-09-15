@@ -21,7 +21,7 @@ adjust connection settings.
 - A valid **SSL certificate** from a trusted CA
 - **Oracle Wallet Manager** for wallet management
 
-### Create Oracle wallet
+## Create Oracle wallet
 
 1. **Create a wallet folder**
 
@@ -65,7 +65,7 @@ adjust connection settings.
     $ORACLE_HOME/bin/orapki wallet pkcs12_to_jks -wallet /opt/oracle/wallet -pwd YourWalletPassword -jksKeyStoreLoc /opt/oracle/wallet/oracle_keystore.jks -jksKeyStorepwd YourJKSPassword -jksTrustStoreLoc /opt/oracle/wallet/oracle_truststore.jks -jksTrustStorepwd YourJKSPassword
     ```
 
-### Configure Oracle for SSL
+## Configure Oracle for SSL
 
 1. **Edit `listener.ora`**
 
@@ -141,7 +141,7 @@ adjust connection settings.
 
     > **Tip**: Replace `0.0.0.0`, `2484`, and `XE` with your server’s IP, SSL port, and service name.
 
-### Restart services
+## Restart services
 
 1. **Restart the listener**
 
@@ -164,7 +164,7 @@ adjust connection settings.
     docker restart oracle_container_name
     ```
 
-### Connect to Oracle over SSL
+## Connect to Oracle over SSL
 
 1. **Open DBeaver and create a new connection**
 
@@ -190,6 +190,6 @@ adjust connection settings.
 
     Verify that you can connect over SSL.
 
-### Learn more
+## Learn more
 
 For general SSL configuration, see [SSL overview](SSL-Configuration).

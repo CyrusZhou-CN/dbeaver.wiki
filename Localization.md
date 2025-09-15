@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Building and running DBeaver](#building-and-running-dbeaver)
 - [Finding bundles in IntelliJ IDEA](#finding-bundles-in-intellij-idea)
 - [Adding new languages](#adding-new-languages)
@@ -15,24 +14,22 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver uses the standard properties-based i18n model. All translatable resources reside in the `*.properties` file.
 Each plugin (bundle) has its own set of resources. Almost all plugins have at least a `bundles.properties` resource.
 More extensive plugins have additional resources in the `src` folder. `bundle.properties` contains original English
 strings. Translated resources are stored in `bundle_XX.properties` files, where `XX` is a two-letter language code.
 
-### Building and running DBeaver
+## Building and running DBeaver
 
 To set up your environment, follow the instructions in [Develop in IDEA](Develop-in-IDEA).
 
-### Finding bundles in IntelliJ IDEA
+## Finding bundles in IntelliJ IDEA
 
 1. Open your cloned DBeaver project in IntelliJ IDEA.
 2. Use `Find in Files` (<kmd>Ctrl+Shift+F</kmd> for Windows / <kmd>Cmd+Shift+F</kmd> on macOS) to search for `bundle.properties`.
 3. Look for relevant `bundle.properties` files within the `OSGI-INF/l10n/` directory or `src` folders.
 
-### Adding new languages
+## Adding new languages
 
 If you want to add a new language that was not previously supported, you need to register it so it appears in the user
 interface:
@@ -61,9 +58,9 @@ Example of adding Hebrew:
 > - All localization files must use UTF-8 encoding.
 > - Ensure your editor is configured for UTF-8 and disable `native2ascii` if enabled.
 
-### Making localization changes
+## Making localization changes
 
-#### Using placeholders in localization files
+### Using placeholders in localization files
 
 Use text placeholders instead of concatenating strings in code. Placeholders are `{N}` markers, replaced at runtime.
 
@@ -72,14 +69,14 @@ Use text placeholders instead of concatenating strings in code. Placeholders are
 NLS.bind("This is my text: {0} from {1}", "hello", "DBeaver");
 ```
 
-#### Dealing with single quotes
+### Dealing with single quotes
 
 Manually editing properties with single quotes requires doubling them:
 
 - Wrong: `Can't delete '{0}'`
 - Right: `Can''t delete ''{0}''`
 
-### Pushing your changes
+## Pushing your changes
 
 1. Open GitHub Desktop.
 2. Select **Current branch** and click **New Branch**.
@@ -95,11 +92,11 @@ Alternatively, create a Pull Request in the `devel` branch.
 
 > For more details, see [GitHub help](https://help.github.com/articles/creating-a-pull-request-from-a-fork/).
 
-#### Pull request guidelines
+### Pull request guidelines
 
 - Avoid multiple pull requests for the same issue.
 - Don’t force-push commits in the pull request branch to keep commit history readable.
 
-### Changing user interface language
+## Changing user interface language
 
 See [Changing interface language](UI-Language).

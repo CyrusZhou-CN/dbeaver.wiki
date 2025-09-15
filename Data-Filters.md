@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Filtering and sorting data](#filtering-and-sorting-data)
   - [Filter using SQL expressions](#filter-using-sql-expressions)
   - [Filter by cell value](#filter-by-cell-value)
@@ -17,13 +16,11 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver lets you filter data in the [Data editor](Data-Editor) to quickly find what you need. You can filter using SQL expressions, preset filters, specific cell values, or advanced filter settings.
 
-### Filtering and sorting data
+## Filtering and sorting data
 
-#### Filter using SQL expressions
+### Filter using SQL expressions
 
 Filter data directly using custom SQL criteria:
 
@@ -38,7 +35,7 @@ To revert or switch between previously used filters:
 - Use the arrow buttons (![](images/filters/data_filters/filter-history-arrows.png)) to navigate back and forward
   through your filter history. For more details, see [Navigation](Navigation#history).
 
-#### Filter by cell value
+### Filter by cell value
 
 Quickly filter data based on specific values in your columns:
 
@@ -49,7 +46,7 @@ Quickly filter data based on specific values in your columns:
 
     ![](images/filters/data_filters/Filter-via-column-header.png)
 
-#### Apply preset SQL filters or templates
+### Apply preset SQL filters or templates
 
 Use built-in filter expressions or templates to quickly apply common criteria:
 
@@ -82,11 +79,11 @@ Use built-in filter expressions or templates to quickly apply common criteria:
 
     ![](images/filters/data_filters/Filters-menu.png)
 
-#### Clear filters
+### Clear filters
 
 To remove all active filters and sorting at once, click **Remove All Filters/Orderings** (![](images/filters/data_filters/Remove-all-filters-orderings.png)).
 
-#### Save filter settings
+### Save filter settings
 
 To save your current filter settings for future use:
 
@@ -98,7 +95,7 @@ To save your current filter settings for future use:
 
 Saved settings reapply automatically when you reopen the table or query results.
 
-### Result set settings
+## Result set settings
 
 The main way to customize your data table’s appearance is with the **Result Set Order/filter Settings** window.
 
@@ -123,7 +120,7 @@ The **Result Set Order/filter Settings** window provides the following options:
 > **Tip**:  You can also adjust the table directly from column headers. For details,
 > see [Ordering data in columns](#ordering-data-in-columns).
 
-#### Managing display of columns in data table
+### Managing display of columns in data table
 
 1. Open the **Result Set Order/filter Settings** window
 
@@ -143,7 +140,7 @@ You can also quickly manage columns using these toolbar buttons:
 | ![](images/filters/data_filters/Show-None-button.png)  | Hide all columns.   |
 | ![](images/filters/data_filters/Reset-button.png)      | Reset to default.   |
 
-#### Ordering data in columns
+### Ordering data in columns
 
 You can order data in columns three ways:
 
@@ -191,7 +188,7 @@ You can order data in columns three ways:
         | ![](images/filters/data_filters/Move-up-down-buttons.png)       | Move columns up or down |
         | ![](images/filters/data_filters/Reset-button.png)               | Reset to default        |
 
-#### Sorting columns in data table
+### Sorting columns in data table
 
 You can rearrange columns two ways:
 
@@ -201,7 +198,7 @@ You can rearrange columns two ways:
     - Click the column name, then use buttons (![](images/filters/data_filters/Move-up-down-buttons.png)) to move the
       column up or down and click **OK**.
 
-#### Custom filters
+### Custom filters
 
 Use **Custom filters** to manually set `WHERE` and `ORDER BY` conditions.
 

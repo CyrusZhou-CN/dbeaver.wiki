@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Teradata connection settings](#teradata-connection-settings)
     - [Connection details](#connection-details)
@@ -15,8 +14,6 @@
   - [Teradata features in DBeaver](#teradata-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use Teradata with DBeaver. DBeaver enhances your experience with specialized support for Teradata features, including unique data types like Vargraphic and Long Vargraphic, as well as advanced security options through Roles and Profiles.
 

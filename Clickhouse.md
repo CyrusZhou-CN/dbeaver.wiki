@@ -1,9 +1,7 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting up](#setting-up)
 - [ClickHouse connection settings](#clickhouse-connection-settings)
   - [Connection details](#connection-details)
@@ -15,7 +13,6 @@
   - [ClickHouse database objects](#clickhouse-database-objects)
   - [ClickHouse features in DBeaver](#clickhouse-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 This guide provides instructions on how to set up and use ClickHouse with DBeaver.
 
@@ -29,12 +26,12 @@ our [Creating a Connection](Create-Connection) article for guidance.
 
 ![](images/database/clickhouse/clickhouse-drivers.png)
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for ClickHouse.
 
-### ClickHouse connection settings
+## ClickHouse connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a ClickHouse database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your ClickHouse database.
@@ -56,7 +53,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#clickhouse-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with ClickHouse database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -70,7 +67,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### ClickHouse driver properties
+### ClickHouse driver properties
 
 The settings for ClickHouse **Driver properties** enable you to adjust the performance of ClickHouse ClickHouse JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your ClickHouse database.
@@ -84,7 +81,7 @@ Settings** button on the first page of the driver settings. This page offers a r
 ClickHouse database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-#### ODBC and JDBC driver configuration
+### ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing ClickHouse database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your ClickHouse database using native ODBC drivers, offering an alternative when
@@ -95,7 +92,7 @@ how to install the driver manager, set up drivers, configure data sources, and e
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-#### Secure connection configurations
+### Secure connection configurations
 
 DBeaver supports secure connections to your ClickHouse database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -111,16 +108,16 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering ClickHouse with DBeaver
+## Powering ClickHouse with DBeaver
 
 DBeaver provides a host of features designed for ClickHouse databases. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-#### ClickHouse database objects
+### ClickHouse database objects
 
 DBeaver lets you view and manipulate a wide range of ClickHouse database objects. DBeaver has extensive support for
 various ClickHouse metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -131,7 +128,7 @@ various ClickHouse metadata types, allowing you to interact with a wide variety 
   - Views
   - Procedures
 
-#### ClickHouse features in DBeaver
+### ClickHouse features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous unique features specifically for ClickHouse.
 Beyond regular SQL operations, DBeaver provides a range of ClickHouse-specific capabilities, such as:

@@ -2,18 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Changing interface language in preferences](#changing-interface-language-in-preferences)
-  - [Changing interface language in configuration file](#changing-interface-language-in-configuration-file)
-  - [Supported languages](#supported-languages)
+- [Changing interface language in preferences](#changing-interface-language-in-preferences)
+- [Changing interface language in configuration file](#changing-interface-language-in-configuration-file)
+- [Supported languages](#supported-languages)
 <!-- END doctoc -->
 
 
-### Overview
-
 The interface language of DBeaver can be customized to suit your preferences. There are two methods to achieve this:
 
-#### Changing interface language in preferences
+## Changing interface language in preferences
 
 1. Navigate to **Window -> Preferences -> User Interface**.
 
@@ -26,7 +23,7 @@ The interface language of DBeaver can be customized to suit your preferences. Th
 **Note**: If DBeaver is installed in a directory without write permissions, you may not be able to change the language
 directly through the interface. If this occurs, please proceed to modify the configuration file as described below.
 
-#### Changing interface language in configuration file
+## Changing interface language in configuration file
 
 1. Locate the `dbeaver.ini` file.
 
@@ -44,7 +41,7 @@ XX
 
 Replace `XX` with the language code from the list below:
 
-#### Supported languages
+## Supported languages
 
 | Language                | Code    |
 |-------------------------|---------|

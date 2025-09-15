@@ -1,7 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [SMTP profile configuration](#smtp-profile-configuration)
@@ -10,7 +9,7 @@
 <!-- END doctoc -->
 DBeaver offers a way to send data exported via [Data Transfer](Data-transfer) by email.
 
-### SMTP profile configuration
+## SMTP profile configuration
 
 First, you'll need to add an SMTP profile to send the email. Go to <kbd>Window</kbd> &rArr; <kbd>Preferences</kbd> &rArr; <kbd>General</kbd> &rArr; <kbd>Mail</kbd> and create a new profile.
 
@@ -22,7 +21,7 @@ Then you can use the <kbd>Test connection</kbd> button to verify that the host a
 
 Please take a look at the [troubleshooting](#authorization-troubleshooting) section for more information on resolving common authorization problems.
 
-### Setting up data transfer
+## Setting up data transfer
 
 After configuring at least one [SMTP profile](#smtp-profile-configuration), you are able to set up the email
 notification for data transfer. To do this, follow these steps:
@@ -47,7 +46,7 @@ Within the email configuration, define the following settings:
 Once the task runs, the recipients you configure will receive an email. The email will contain the exported file in the
 selected format if the appropriate options are enabled.
 
-### Authorization troubleshooting
+## Authorization troubleshooting
 
 You may face various problems while setting up a new SMTP profile.
 

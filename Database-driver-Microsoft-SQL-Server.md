@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [SQL Server connection settings](#sql-server-connection-settings)
     - [Connection details](#connection-details)
@@ -15,8 +14,6 @@
   - [SQL Server features in DBeaver](#sql-server-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use SQL Server with DBeaver.
 

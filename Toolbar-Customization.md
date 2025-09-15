@@ -26,7 +26,7 @@ Both toolbars are designed for ease of use and can be customized to fit your spe
 operations to advanced debugging and transaction controls, these toolbars can be tailored to streamline your database
 management activities.
 
-### Top toolbar customization
+## Top toolbar customization
 
 To access toolbar customization, navigate to **Window** -> **Customize Perspective** -> **Toolbar Visibility** tab.
 
@@ -54,7 +54,7 @@ specific needs. Below is a table summarizing the sections available for customiz
 > **Note**: Some toolbar sections may not be visible because all their child elements are in an unavailable action set. To make
 > them available, go to the **Action Set Availability** tab and check the checkbox next to the required section.
 
-### SQL Editor toolbar customization
+## SQL Editor toolbar customization
 
 The SQL Editor toolbar in DBeaver can be customized to streamline your SQL development workflow. To access toolbar
 customization options, follow one of these methods:
@@ -75,7 +75,7 @@ available sections:
 > **Note**: For detailed explanations of the button functionalities in the SQL Editor, consult
 > our [SQL Editor](SQL-Editor) article.
 
-### Data Editor toolbar customization
+## Data Editor toolbar customization
 
 Access the [Data Editor](Data-Editor) toolbar customization options through the following steps:
 

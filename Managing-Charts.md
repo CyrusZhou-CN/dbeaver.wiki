@@ -1,7 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Creating Charts In SQL Editor](#creating-charts-in-sql-editor)
@@ -16,6 +15,7 @@
     - [Printing Charts](#printing-charts)
     - [Zooming and Viewing Options](#zooming-and-viewing-options)
 <!-- END doctoc -->
+
 The default grid view of query results may look unremarkable. Use DBeaver's Charts feature to transform your `SELECT`
 queries into colorized charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
 
@@ -112,11 +112,11 @@ You can copy a chart to a clipboard by selecting the **Copy to clipboard** optio
 
 #### Exporting Charts
 
-You can export а chart into `PNG` format by selecting the **Save as...** option in the chart's context menu.
+You can export a chart into `PNG` format by selecting the **Save as...** option in the chart's context menu.
 
 #### Printing Charts
 
-You can print а chart by selecting the **Print...** option in the chart's context menu.
+You can print a chart by selecting the **Print...** option in the chart's context menu.
 
 #### Zooming and Viewing Options
 In the chart's context menu, you will find additional options for interacting with the chart:

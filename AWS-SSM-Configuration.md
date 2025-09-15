@@ -12,7 +12,7 @@ operations. DBeaver offers a way to configure AWS SSM settings to facilitate thi
 
 Before proceeding, ensure that you have the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and [Session Manager Plugin for the AWS CLI](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html) installed on your local machine.
 
-### Configuring AWS CLI and Session Manager Plugin paths
+## Configuring AWS CLI and Session Manager Plugin paths
 
 Before you can use AWS SSM with DBeaver, you need to specify the paths for the AWS CLI executable and the Session
 Manager Plugin. Follow these steps to configure the paths:
@@ -32,7 +32,7 @@ Manager Plugin. Follow these steps to configure the paths:
 
 4. After entering the paths, click the **Apply and Close** to apply the changes.
 
-### Setting up AWS SSM
+## Setting up AWS SSM
 
 To configure AWS SSM, follow these steps:
 

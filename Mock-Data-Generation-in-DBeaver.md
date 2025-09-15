@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Key features](#key-features)
 - [Generating mock data](#generating-mock-data)
 - [Data generators](#data-generators)
@@ -17,8 +15,6 @@
   - [Special data](#special-data)
 <!-- END doctoc -->
 
-### Overview
-
 The Mock Data generator in DBeaver automates the process of creating test data, making it much faster and more efficient
 than entering data manually. It is built to support the creation of large amounts of data, making it suitable for
 projects that require generating thousands of data entities.
@@ -26,7 +22,7 @@ projects that require generating thousands of data entities.
 > **Important**: Mock Data is intended for generating test data in development environments and **should not be used in
 > production**. Always ensure you have a [backup](Backup-Restore) of your database before initiating data generation.
 
-### Key features
+## Key features
 
 - **Support across RDBMS**: Compatible with all RDBMS supported by DBeaver including DB2, MS SQL Server, MySQL, Oracle,
   PostgreSQL, SQLite, and others.
@@ -35,7 +31,7 @@ projects that require generating thousands of data entities.
 - **Extensive data generators**: Offers more than 20 data [generators](#data-generators) for various data types with
   customizable parameters.
 
-### Generating mock data
+## Generating mock data
 
 1. To start generating mock data, you can initiate the **Mock Data Wizard** using one of the following methods,
    depending on your current context:
@@ -80,12 +76,12 @@ projects that require generating thousands of data entities.
 
 3. Click the **Proceed** button to start the generation process.
 
-### Data generators
+## Data generators
 
 Mock data generators provide configurable settings to tailor the generated data according to different
 requirements and data types. 
 
-#### Boolean
+### Boolean
 
 | Generator    | Description                                           |
 |--------------|-------------------------------------------------------|
@@ -93,7 +89,7 @@ requirements and data types.
 | **Sequence** | Produces boolean values in a specified sequence.      |
 | **Constant** | Generates boolean values based on specific constants. |
 
-#### Date
+### Date
 
 | Generator    | Description                                                        |
 |--------------|--------------------------------------------------------------------|
@@ -101,7 +97,7 @@ requirements and data types.
 | **Sequence** | Produces dates in a sequence, with options for step and direction. |
 | **Constant** | Generates dates based on specific constants.                       |
 
-#### Numeric
+### Numeric
 
 | Generator      | Description                                                       |
 |----------------|-------------------------------------------------------------------|
@@ -111,7 +107,7 @@ requirements and data types.
 | **Price**      | Generates realistic price values within a specified range.        |
 | **Coordinate** | Produces geographical coordinates.                                |
 
-#### String
+### String
 
 | Generator       | Description                                                                                 |
 |-----------------|---------------------------------------------------------------------------------------------|
@@ -122,7 +118,7 @@ requirements and data types.
 | **Email**       | Generates email addresses with options for gender, surname inclusion, and a numeric suffix. |
 | **Name**        | Produces personal names, configurable by gender and whether to include a surname.           |
 
-##### Templates
+#### Templates
 
 | Directive     | Description                                                                         |
 |---------------|-------------------------------------------------------------------------------------|
@@ -136,7 +132,7 @@ requirements and data types.
 | **Regex**     | Generates values matching a specified regex pattern.                                |
 | **Sequence**  | Generates a sequence of integers starting from a specific value with defined steps. |
 
-#### Regex
+### Regex
 
 | Generator        | Description                                                               |
 |------------------|---------------------------------------------------------------------------|
@@ -150,7 +146,7 @@ requirements and data types.
 | **Postal Code**  | Generates strings that match postal code formats for different countries. |
 | **String Price** | Produces strings representing prices with currency symbols.               |
 
-#### Special data
+### Special data
 
 | Data Type            | Description                                                 |
 |----------------------|-------------------------------------------------------------|

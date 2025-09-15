@@ -2,17 +2,14 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Security restrictions settings](#security-restrictions-settings)
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver allows the configuration of database connections with specific security settings. This can be done during the
 initial setup of a [new connection](Create-Connection#connection-details) or while [editing an existing one](Edit-Connection).
 
-### Security restrictions settings
+## Security restrictions settings
 
 Within the **Security** section of the connection configuration, the following options are provided:
 

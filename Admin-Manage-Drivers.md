@@ -7,7 +7,7 @@
 <!-- END doctoc -->
 
 
-### Configure drivers with pre-installed jars
+## Configure drivers with pre-installed jars
 
 You can customize drivers configuration in the [workspace](Workspace-Location)/.metadata/.plugins/org.jkiss.dbeaver.core/drivers.xml file.
 If you have some pre-installed jar files you can reference them in drivers.xml. 
@@ -51,7 +51,7 @@ Full drivers.xml example:
 </drivers>
 ```
 
-### Provide predefined drivers configuration
+## Provide predefined drivers configuration
 
 In some cases you may need to provide a driver's configuration or driver `jar` files for a number of DBeaver installations automatically.  
 

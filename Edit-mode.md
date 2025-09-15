@@ -1,9 +1,13 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
+#### Table of contents
+- [Edit mode](#edit-mode)
 <!-- END doctoc -->
+
+## Edit mode
+
 Edit mode for Diagrams is a special feature that lets you create database objects while using the visual presentation of ER Diagrams. It can be accessed on the ERD tab of any database object that supports it. Changes made to a diagram in edit mode will generate an SQL script that can be executed to persist all the changes made.
 You can enable Edit mode by either choosing it from the context menu or by clicking a button on the bottom toolbar.
 

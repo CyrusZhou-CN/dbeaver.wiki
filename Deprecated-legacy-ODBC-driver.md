@@ -2,10 +2,10 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-  - [How to connect via ODBC](#how-to-connect-via-odbc)
-    - [Use ODBC driver in PRO versions](#use-odbc-driver-in-pro-versions)
-    - [Download Legacy ODBC from GitHub](#download-legacy-odbc-from-github)
-    - [Use a third-party ODBC driver](#use-a-third-party-odbc-driver)
+- [How to connect via ODBC](#how-to-connect-via-odbc)
+  - [Use ODBC driver in PRO versions](#use-odbc-driver-in-pro-versions)
+  - [Download Legacy ODBC from GitHub](#download-legacy-odbc-from-github)
+  - [Use a third-party ODBC driver](#use-a-third-party-odbc-driver)
 - [How to transfer connections from the old ODBC to the new one in the Community version](#how-to-transfer-connections-from-the-old-odbc-to-the-new-one-in-the-community-version)
 <!-- END doctoc -->
 
@@ -18,23 +18,23 @@ The Legacy ODBC driver was removed in DBeaver Community Edition **23.1**.
 - This ODBC driver is based on the obsolete Java version 7.
 - It does not work on Linux and macOS, and that cannot be improved.
 
-### How to connect via ODBC
+## How to connect via ODBC
 
 If you want to connect to the databases via ODBC, you have the following options:
 <!-- PRO versions: [LE, EE, UE] start -->
-#### Use ODBC driver in PRO versions
+### Use ODBC driver in PRO versions
 
 The new ODBC JDBC driver developed by the DBeaver team supports most new database drivers, works on Linux and macOS, and will be supported by the DBeaver team.
 
 [Learn more about the PRO ODBC driver](ODBC-JDBC-Driver)
 <!-- PRO versions: [LE, EE, UE] end -->
-#### Download Legacy ODBC from GitHub
+### Download Legacy ODBC from GitHub
 
 This driver is deprecated and not recommended for use because of many issues. It is based on Java 7, which prevents us from improving it. The DBeaver team does not support this driver and is not responsible for its work, but you can use it at your own risk.
 
 [Download the legacy ODBC driver](https://github.com/dbeaver/jdbc-odbc-bridge-jre7)
 
-#### Use a third-party ODBC driver
+### Use a third-party ODBC driver
 
 You can look for another ODBC driver that matches your database and try to use it. Follow this instruction to add a driver in DBeaver and configure it.
 

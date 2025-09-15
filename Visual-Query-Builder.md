@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Getting started](#getting-started)
 - [Visual Query Builder interface](#visual-query-builder-interface)
 - [Executing queries](#executing-queries)
@@ -18,7 +16,7 @@
       - [Aliases](#aliases)
       - [Grouping and aggregation](#grouping-and-aggregation)
   - [Where condition](#where-condition)
-      - [Adding and removing conditions](#adding-and-removing-conditions)
+    - [Adding and removing conditions](#adding-and-removing-conditions)
   - [Joins](#joins)
     - [Modifying joins](#modifying-joins)
       - [Context menu](#context-menu)
@@ -28,8 +26,6 @@
   - [Miscellaneous](#miscellaneous)
   - [Disable Visual Query Builder](#disable-visual-query-builder)
 <!-- END doctoc -->
-
-## Overview
 
 The **Visual Query Builder** in DBeaver is a visual tool that helps you build and understand SQL queries in complex
 databases. It lets you work with your database in a visual way, making it easy to see how tables connect and how data
@@ -174,7 +170,7 @@ Select the **Where** tab in the **Query settings**. In this tab, you can specify
 
 ![](images/visual_query_builder/vqb-conditions.png)
 
-##### Adding and removing conditions
+#### Adding and removing conditions
 
 - **Adding a conditional expression**: Click the **Add**
   button ![](images/visual_query_builder/query_builder_add_icon.png) on the right side of the tab. This action will

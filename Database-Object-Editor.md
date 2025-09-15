@@ -2,14 +2,11 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Tabs](#tabs)
 - [Database object path](#database-object-path)
 - [Content area and Toolbar](#content-area-and-toolbar)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Database object editor, or Metadata editor, is a general-purpose tool that provides a comprehensive interface for
 working with various database objects such as tables, views, and schemas. It includes several key components that help
@@ -27,7 +24,7 @@ To open the Metadata editor for an object, in the [Database Navigator](Database-
 
 ![](images/ug/Metadata-editor.png)
 
-### Tabs
+## Tabs
 
 | **Tab**                                | **Description**                                                                              |
 |----------------------------------------|----------------------------------------------------------------------------------------------|
@@ -35,12 +32,12 @@ To open the Metadata editor for an object, in the [Database Navigator](Database-
 | [**Data**](Data-Editor)             | Appears for tables and views, represents the Data Editor.                                    |
 | [**Diagram**](ER-Diagrams)          | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
 
-### Database object path
+## Database object path
 
 The object's path shows the chain of all its parent entities. The entities are clickable: clicking an entity in the
 path, depending on its nature, either shows its children or opens an editor or a settings window.
 
-### Content area and Toolbar
+## Content area and Toolbar
 
 The Content Area and Toolbar are key parts of the Properties tab. The Content Area shows information about a database
 object and things like its sub-parts or DDL. The Toolbar has different tools on each tab to help with different tasks.

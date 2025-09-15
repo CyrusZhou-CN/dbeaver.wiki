@@ -1,24 +1,20 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-    - [Select driver](#select-driver)
-    - [Redshift specialty](#redshift-specialty)
-  - [Setting up](#setting-up)
-  - [Redshift connection settings](#redshift-connection-settings)
-    - [Connection details](#connection-details)
-  - [Redshift driver properties](#redshift-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Select driver](#select-driver)
+- [Redshift specialty](#redshift-specialty)
+- [Setting up](#setting-up)
+- [Redshift connection settings](#redshift-connection-settings)
+  - [Connection details](#connection-details)
+- [Redshift driver properties](#redshift-driver-properties)
+- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Redshift with DBeaver](#powering-redshift-with-dbeaver)
-  - [Redshift database objects](#redshift-database-objects)
-  - [Redshift additional features in DBeaver](#redshift-additional-features-in-dbeaver)
+- [Redshift database objects](#redshift-database-objects)
+- [Redshift additional features in DBeaver](#redshift-additional-features-in-dbeaver)
 <!-- END doctoc -->
-
-### Overview
 
 This section provides guidance on configuring and using AWS Redshift with DBeaver.
 
@@ -30,7 +26,7 @@ the [AWS Redshift documentation](https://aws.amazon.com/redshift/features/).
 Before you start, you must create a connection in DBeaver and select Redshift. If you have not done this, please refer to
 our [Database Connection](Create-Connection) article.
 
-#### Select driver
+## Select driver
 
 DBeaver interacts with the AWS Redshift server using a specific driver. It supports all versions of AWS Redshift, but the correct
 driver must be selected:
@@ -53,7 +49,7 @@ driver must be selected:
 > **Tip**: DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-#### Redshift specialty
+## Redshift specialty
 
 AWS Redshift is an optimized database service designed for large-scale data warehousing and analytics, supporting a wide
 array of SQL operations. Its foundation in PostgreSQL, through a modified version tailored for its query processing, allows
@@ -71,12 +67,12 @@ on [Powering Redshift with DBeaver](#powering-redshift-with-dbeaver).
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, SSL, Proxies, Kubernetes, and the setup of ODBC/JDBC drivers for Redshift.
 
-### Redshift connection settings
+## Redshift connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Redshift database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Redshift database.
@@ -115,7 +111,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Show `$$` quote as**                          | Displays `$$` quotes as code blocks or strings.                                                                                                                                    |
     | **Show `$tagName$` quote as**                   | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                             |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Redshift connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -129,7 +125,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Redshift driver properties
+## Redshift driver properties
 
 The settings for Redshift **Driver properties** enable you to adjust the performance of the Redshift JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Redshift database.
@@ -144,7 +140,7 @@ Settings** button on the first page of the driver settings. This page offers a r
 Redshift database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### ODBC and JDBC Driver Configuration
+## ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Redshift database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your Redshift database using native ODBC drivers, offering an alternative when
@@ -154,7 +150,7 @@ You can find a comprehensive, step-by-step guide on how to install the driver ma
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Redshift database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -170,7 +166,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -179,7 +175,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Redshift databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Redshift database objects
+## Redshift database objects
 
 DBeaver lets you view and manipulate a wide range of Redshift database objects. DBeaver has extensive support for
 various Redshift metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -206,7 +202,7 @@ various Redshift metadata types, allowing you to interact with a wide variety of
     - Objects ![](images/commercial.png)
     - Consumers ![](images/commercial.png)
 
-### Redshift additional features in DBeaver
+## Redshift additional features in DBeaver
 
 DBeaver provides additional features compatible with Redshift, but not exclusive to it:
 

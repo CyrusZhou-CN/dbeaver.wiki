@@ -10,7 +10,7 @@ This extension supports data export in Office formats (XLS).
 
 It is included in the EE version.
 
-### Installation in the CE version
+## Installation in the CE version
 1. Main menu `Help -> Install New Software`
 2. Install Office extension. You can do this from the online Eclipse Marketplace (https://marketplace.eclipse.org/content/dbeaver-office-integration). Or you can do this manually:
   * Paste `https://dbeaver.io/update/office/latest/` into `Work with` field and press <kbd>Enter</kbd>

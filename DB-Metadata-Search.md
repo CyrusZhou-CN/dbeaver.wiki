@@ -1,5 +1,12 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Use metadata search](#use-metadata-search)
+<!-- END doctoc -->
+
+
+## Use metadata search
 
 To search for database metadata, click the arrow next to the **Search** button in the main toolbar and then click **DB Metadata Search** on the dropdown menu:
 

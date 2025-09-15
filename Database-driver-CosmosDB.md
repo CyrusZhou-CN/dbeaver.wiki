@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Secure Connection Configurations](#secure-connection-configurations)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
@@ -12,7 +10,6 @@
   - [Session Manager](#session-manager)
   - [Azure Connection](#azure-connection)
 <!-- END doctoc -->
-## Overview
 
 DBeaver offers extensive support for CosmosDB, a globally distributed, multimodel database service provided by Microsoft Azure.
 

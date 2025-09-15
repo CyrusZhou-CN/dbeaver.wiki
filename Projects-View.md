@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Project Structure](#project-structure)
 - [Toolbar and View Menu](#toolbar-and-view-menu)
   - [View Menu items](#view-menu-items)
@@ -10,8 +9,6 @@
     - [Special Actions](#special-actions)
 <!-- END doctoc -->
 
-
-### Overview
 
 You might need to classify and group database connections into projects. Projects store objects related not to a
 particular database but to all database connections. These are usually files stored on the file system.
@@ -24,7 +21,7 @@ view, on the **Window** menu, click **Projects**.
 For information on how to change the view layout, please see
 the [Application Window Overview](Application-Window-Overview) article.
 
-### Project Structure
+## Project Structure
 
 Projects in the system are displayed in a tree format and all have the same high-level structure:
 
@@ -35,12 +32,12 @@ Projects in the system are displayed in a tree format and all have the same high
 | **Diagrams**    | Contains [Diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                                      |
 | **Scripts**     | Contains [scripts](SQL-Editor) that you can drag-and-drop here from other folders.                                                                        |
 
-### Toolbar and View Menu
+## Toolbar and View Menu
 
 The toolbar is integrated into the title bar at the top of the window and contains buttons that mirror items in the view
 menu.
 
-#### View Menu items
+### View Menu items
 
 To open the view menu, click the **View Menu** button ![View Menu Icon](images/ug/View-menu-icon.png) located in the
 upper-right corner of the window. The view menu contains the following items:
@@ -54,13 +51,13 @@ upper-right corner of the window. The view menu contains the following items:
 | ![](images/ug/Link-with-Editor-icon.png)        | Link with editor        | Highlights the object in the tree that has its editor open <br/> **Note**: Button enabled when at least one editor is open, otherwise disabled. |
 | ![](images/ug/Configure-button.png)             | Preferences             | Opens the Preferences window, allowing you to adjust resource locations settings specific to the Projects view.                                 |
 
-#### Context Menu
+### Context Menu
 
 Right-click an object in the tree to access its context menu. For objects under the **Connections** node, see
 the [Database Navigator](Database-Navigator) documentation. Context menus for other nodes offer basic functionalities
 such as copy-pasting, renaming, and deleting objects, as well as property management and folder creation.
 
-##### Special Actions
+#### Special Actions
 
 * **Set Active Project**: Makes the selected project root node active and visible in the Database Navigator.
 * **Link File** and **Link Folder**: Create links to files and folders within the file system.

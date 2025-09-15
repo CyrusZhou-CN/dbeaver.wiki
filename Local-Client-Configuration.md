@@ -2,15 +2,12 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Local Client configuration for Windows](#local-client-configuration-for-windows)
 - [Local Client configuration for Mac and Linux](#local-client-configuration-for-mac-and-linux)
   - [Find a database installation path](#find-a-database-installation-path)
   - [Configure a local client in DBeaver on Mac and Linux](#configure-a-local-client-in-dbeaver-on-mac-and-linux)
 <!-- END doctoc -->
 
-
-### Overview
 
 This article provides instructions on how to configure a local database client for use with DBeaver.
 
@@ -26,12 +23,12 @@ Key points to consider:
 * Mac and Linux users may need to perform additional steps to configure the local client. The exact procedure will vary
   depending on the system setup.
 
-### Local Client configuration for Windows
+## Local Client configuration for Windows
 
 Upon initial configuration, DBeaver will attempt to automatically identify the paths to local database clients in the
 Windows environment. If this process is unsuccessful, manual path configuration may be necessary.
 
-### Local Client configuration for Mac and Linux
+## Local Client configuration for Mac and Linux
 
 On macOS, DBeaver actively tries to find local database tools automatically, covering a range of installations without
 requiring specific configurations from the user.
@@ -45,7 +42,7 @@ requiring specific configurations from the user.
 If you encounter any issues with automatic detection, or if you're on a Linux system, follow the subsequent manual
 configuration steps below.
 
-#### Find a database installation path
+### Find a database installation path
 
 To find the installation path for the local client of a database in DBeaver, follow these general guidelines:
 
@@ -69,7 +66,7 @@ These instructions are applicable to the most commonly used databases, MySQL and
 
 4. Copy this path for use in the next steps of the configuration process.
 
-#### Configure a local client in DBeaver on Mac and Linux
+### Configure a local client in DBeaver on Mac and Linux
 
 1. Open DBeaver.
 

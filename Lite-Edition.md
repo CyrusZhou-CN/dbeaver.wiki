@@ -2,8 +2,7 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Lite Edition features](#lite-edition-features)
+- [Lite Edition features](#lite-edition-features)
   - [Subscription model](#subscription-model)
   - [Integrated database drivers](#integrated-database-drivers)
   - [Supported databases](#supported-databases)
@@ -12,15 +11,13 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 [DBeaver Lite Edition](https://dbeaver.com/dbeaver-lite/) is tailored for users who need basic tools to work with
 databases. This version offers a streamlined interface that focuses on simple database tasks like viewing data and
 running queries. It is especially useful for business users who need an easy-to-use tool.
 
 > **Note**: The DBeaver Lite Edition is designed for individual use only.
 
-#### Lite Edition features
+## Lite Edition features
 
 Key features included in the Lite Edition are designed to support everyday database tasks with minimal hassle:
 
@@ -50,14 +47,14 @@ Key features included in the Lite Edition are designed to support everyday datab
 - **Comprehensive security support**: Ensures secure access to databases within your environment, even if
   they are protected by Single Sign-On (SSO), Kerberos, SSL, and other security measures.
 
-#### Subscription model
+### Subscription model
 
 The DBeaver Lite Edition is offered as an annual subscription, which should be renewed to continue receiving updates and
 support.
 
 [Discover more about the DBeaver Lite Edition and subscribe](https://dbeaver.com/dbeaver-lite/).
 
-#### Integrated database drivers
+### Integrated database drivers
 
 The Lite Edition has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
 separate downloads and configurations. Additionally, a versatile ODBC driver is supported for broader database
@@ -66,7 +63,7 @@ compatibility.
 > For additional details on utilizing the ODBC driver, please consult the [ODBC-JDBC driver](ODBC-JDBC-Driver)
 > article.
 
-#### Supported databases
+### Supported databases
 
 The Lite Edition provides support for a wide range of databases. Below are tables listing the databases available and
 specifying whether the Lite Edition offers enhanced features compared to the Community Edition.
@@ -76,7 +73,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 > These features also cover various advanced authentication methods, and numerous other functionalities designed to
 > improve security and data management.
 
-##### Relational databases
+#### Relational databases
 
 | Database name                                                                        | Enhanced features<sup>*</sup> compared to the Community Edition |
 |--------------------------------------------------------------------------------------|:---------------------------------------------------------------:|
@@ -176,7 +173,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
-##### Non-Relational databases
+#### Non-Relational databases
 
 | Database name                                                               | Enhanced features<sup>*</sup> compared to the Community Edition |
 |-----------------------------------------------------------------------------|:---------------------------------------------------------------:|

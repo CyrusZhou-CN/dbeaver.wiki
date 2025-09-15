@@ -16,7 +16,7 @@ The default authentication model is `native` - it needs a user name and password
 
 Some database drivers support other database-specific authentications.
 
-### PgPass
+## PgPass
 
 PostgreSQL specific model. Uses local file PGPASS to obtain user name and/or password.  
 It does not have any additional parameters.
@@ -25,7 +25,7 @@ Parameter | Description
 ---|---
 Model ID | postgres_pgpass
 
-### Kerberos
+## Kerberos
 
 Parameter | Description
 ---|---
@@ -38,7 +38,7 @@ krb5.keytab_path | Keytab file path
 krb5.use_kinit | Force kinit utulity usage
 krb5.kdc_over_tcp | Force TCP/IP protocol usage (UDP is used by default)
 
-### Oracle Wallet
+## Oracle Wallet
 
 Oracle Wallet authentication
 
@@ -47,7 +47,7 @@ Parameter | Description
 Model ID | oracle_wallet
 oracle.net.wallet_location | Wallet file location
 
-### Oracle OS auth
+## Oracle OS auth
 
 Oracle native OS authentication
 
@@ -55,7 +55,7 @@ Parameter | Description
 ---|---
 Model ID | oracle_os
 
-### Oracle native database auth
+## Oracle native database auth
 
 Oracle native database authentication
 
@@ -64,7 +64,7 @@ Parameter | Description
 Model ID | oracle_native
 
 
-### AWS IAM auth
+## AWS IAM auth
 
 AWS IAM authentication
 

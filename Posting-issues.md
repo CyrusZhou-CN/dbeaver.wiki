@@ -1,7 +1,12 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Posting issues](#posting-issues)
+<!-- END doctoc -->
 
-A few tips.
+
+## Posting issues
 
 - Check existing issues for your issue (including closed ones). Duplicating an issue is slower for both parties so search through the open and closed issues to see if what you are running into has already been addressed.
 - Be clear about what your problem is: what was the expected outcome, what happened instead? Detail how someone else can recreate the problem.

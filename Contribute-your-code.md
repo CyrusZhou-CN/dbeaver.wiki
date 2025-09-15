@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
 - [Can I fix a bug by myself](#can-i-fix-a-bug-by-myself)
 - [Code guidelines](#code-guidelines)
@@ -19,12 +18,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This document provides guidelines for contributing to the DBeaver repository. It outlines the procedures for
 creating pull requests, fixing bugs, and maintaining consistency in code style within our codebase.
 
-### What types of new features are acceptable
+## What types of new features are acceptable
 
 Generally, you can suggest any feature you think is useful for the database management tool. However, we usually do not
 implement features that are too specific to your development process or specific to your internal company processes.
@@ -45,7 +42,7 @@ You can find code examples of all these features in our [codebase](https://githu
 > the [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition),
 > or [Team](https://dbeaver.com/dbeaver-team-edition) Editions, we may not merge it into the Community Edition.
 
-### Can I fix a bug by myself
+## Can I fix a bug by myself
 
 If you identify a bug on our [board](https://github.com/dbeaver/dbeaver/issues) that needs fixing, and it is not
 scheduled for the nearest milestone, you are welcome to attempt fixing it yourself. It is a good idea to ask in the
@@ -57,7 +54,7 @@ the DBeaver Community Edition.
 
 > For more information in releases, see [DBeaver Release Cycles](DBeaver-release-cycles)
 
-### Code guidelines
+## Code guidelines
 
 The main rule is to use the same code style that is already applied in a particular source file.
 
@@ -70,7 +67,7 @@ The main rule is to use the same code style that is already applied in a particu
 
 > IntelliJ IDEA code style is generated automatically with workspace generation according to the [Develop in IDEA guide](Develop-in-IDEA) .
 
-#### Nullability
+### Nullability
 
 To address nullability issues, we use `@org.jkiss.code.NotNull` and `@org.jkiss.code.Nullable` annotations
 throughout our codebase and annotate all API's return types and parameters with these.
@@ -79,7 +76,7 @@ throughout our codebase and annotate all API's return types and parameters with 
 - Carefully design your APIs to limit the utilization of nullable types.
 - When dealing with a nullable type, you must explicitly check if it is `null` and gracefully handle such situations.
 
-#### Formatting
+### Formatting
 - Line length must be 140 characters maximum.
 - You must use 4-space for standard and continuation indentation.
 - Add space between cast and variable (ex. `(String) object`).
@@ -101,12 +98,12 @@ var result = test
     : opt2;
 ```
 
-#### Conditions
+### Conditions
 - The number of nested conditions should be limited. Ideally, there should be no more than 3.
 - Don't forget about the break keyword in loops if further iteration is unplanned.
 - Use the switch format by default in cases where it is convenient.
 
-#### Code Quality and Readability
+### Code Quality and Readability
 - Avoid copy-pasting in all places.
 - Do not use busy waiting - not to have 100% CPU workload.
 - No magic numbers. 
@@ -123,23 +120,23 @@ var result = test
 - Avoid using `VoidProgressMonitor` if possible.
 - Use static imports only in test classes.
 
-#### Method and Class Design
+### Method and Class Design
 - Carefully change the visibility of methods (`private` -> `public`). Do not forget about security levels.
 - Naming of classes and methods matters.
 - Don't forget about javadocs.
 - If you've added extension points, provide clear and concise description for them.
 
-#### Abstraction and Encapsulation
+### Abstraction and Encapsulation
 - Don't forget about abstraction levels. Don't try adding specific implementations at the wrong levels.
 - Try not to violate encapsulation principles.
 - If you can improve your small task at a more abstract level, and it's not expensive, then do it.
 
-#### Specific Guidelines
+### Specific Guidelines
 - SWT and UI dependencies cannot be added directly to model bundles.
 - Hardcoding colors are not allowed, especially in model plugins.
 - `//$NON-NLS-1$` - use this for strings that do not require localization.
 
-#### Copyright notice
+### Copyright notice
 
 Every file you add or modify must include the following copyright header at the top:
 
@@ -164,7 +161,7 @@ Every file you add or modify must include the following copyright header at the 
 
 > **Tip**: Ensure the copyright header is present and up to date for each file in your pull request.
 
-#### Include changes in the product
+### Include changes in the product
 
 When adding new plugins or making significant changes, ensure they are included in the product build. To do this, list
 your plugin in the following files:
@@ -175,7 +172,7 @@ your plugin in the following files:
 > **Note**: If your changes aren't listed in these files, they'll be excluded from the final product, even if the code
 > is functional.
 
-### Commit message rules
+## Commit message rules
 - You must use the GitHub issue prefix at the start of the commit message (like ```#12345 Add support for super-duper database```).
 - Summarize the changes in a clear and concise manner.
 - Write your commit message as if you are giving a command. For example, use “Add feature” instead of “Added feature” or “Adding feature”.
@@ -183,7 +180,7 @@ your plugin in the following files:
 - Do not end commit message with a period.
 - Do not force-push, if possible. Especially after the code review started.
 
-### Create pull request
+## Create pull request
 Before creating a pull request, you should first create a ticket in our issue tracker if it doesn't exist yet. Leave a comment indicating that
 you intend to implement the feature or fix the bug yourself. Once the DBeaver development or QA team has responded to
 your comment, you may begin your work.
@@ -201,14 +198,14 @@ for this process. Generally, you will need to:
 
 You may make any number of commits. We typically perform a squash merge before integrating changes into the main repository.
 
-#### Pull request guidelines
+### Pull request guidelines
 
 - Please avoid creating multiple pull requests for a single issue.
 - Provide a detailed description of the affected functionality.
 - Avoid force-pushing commits in the PR branch, as this makes reading the commit history more difficult.
 - If the UI is affected, it is recommended to provide screenshots or a video demonstrating the changes made.
 
-### Contribution rewards
+## Contribution rewards
 
 We appreciate your contributions and offer rewards for accepted pull requests. Keep contributing to improve the
 project and receive a reward from the team! For more details,

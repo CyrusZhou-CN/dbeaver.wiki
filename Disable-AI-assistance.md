@@ -7,7 +7,7 @@
 <!-- END doctoc -->
 
 
-### Temporary disable
+## Temporary disable
 
 To hide the **AI smart completion** and **AI Chat**, and disable AI commands in the SQL Editor:
 
@@ -15,7 +15,7 @@ To hide the **AI smart completion** and **AI Chat**, and disable AI commands in 
 2. Deselect **Enable AI integration**.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### Permanent disable
+## Permanent disable
 
 To turn off AI assistant permanently:
 

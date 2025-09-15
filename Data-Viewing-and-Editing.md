@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Inline editing](#inline-editing)
 - [Cell Editor](#cell-editor)
   - [Data format handling](#data-format-handling)
@@ -19,14 +18,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver provides tools for data editing and viewing within its [Data Editor](Data-Editor). It supports inline editing
 in the grid view for quick data changes and a cell editor for more intricate entries, including a multi-line text. Users
 can manage rows by adding, copying, or deleting them and can utilize copy-paste functions for data transfer. Detailed
 information on these features and the steps for saving and reviewing changes are provided in the following sections.
 
-### Inline editing
+## Inline editing
 
 Inline editing refers to the process of modifying content directly within a cell in a table. To initiate inline editing,
 users have several options:
@@ -39,7 +36,7 @@ Once in inline editing mode, the cell becomes editable, allowing the user to mod
 
 > **Tip**: If your table doesn't have unique keys, DBeaver lets you create [virtual keys](Virtual-Keys) to edit data.
 
-### Cell Editor
+## Cell Editor
 
 The Cell Editor in DBeaver is a tool designed for detailed data editing within individual cells. To access the Cell
 Editor, follow either of these methods:
@@ -50,7 +47,7 @@ Editor, follow either of these methods:
 
 > **Note**: The toolbar is customizable. See [Toolbar Customization](Toolbar-Customization) article.
 
-#### Data format handling
+### Data format handling
 
 DBeaver manages a variety of data formats, and for most cells, activating the Cell Editor displays a property window:
 
@@ -62,7 +59,7 @@ This window is divided into two main sections:
 - **Value**: Enables users to modify the cell's value. After making changes, click **Save** to apply them. For
   extended editing, use the **Open Editor** option for a separate editor tab.
 
-#### Specialized handling of CLOB and BLOB data types
+### Specialized handling of CLOB and BLOB data types
 
 In addition to general data formats, DBeaver offers specialized support for `CLOB`/`BLOB` data types:
 
@@ -75,15 +72,15 @@ In addition to general data formats, DBeaver offers specialized support for `CLO
 - **Value View panel**: To efficiently browse images in `BLOB` columns, users can activate the value view panel by
   pressing <kbd>F7</kbd>.
 
-#### Setting cell value to NULL
+### Setting cell value to NULL
 To set a cell's value to `NULL`, right-click on the cell and choose **Edit -> Edit cell -> Set to NULL**.
 
-#### Setting cell value to default
+### Setting cell value to default
 
 To set a cell's value to its default, right-click on the cell and select **Edit -> Set to default** from the context
 menu. The default value for the field, if predefined, will be displayed in parentheses next to this option.
 
-### Rows manipulation
+## Rows manipulation
 
 Refer to the table below for instructions on adding, copying, and deleting rows in DBeaver's Data Editor.
 
@@ -93,17 +90,17 @@ Refer to the table below for instructions on adding, copying, and deleting rows 
 | **Copying rows**  | To duplicate rows, select the rows and click the **Duplicate row** button. The duplicates will appear below the original rows.                                                          | ![Duplicate Row Button](images/ug/Duplicate-current-row-button.png) |
 | **Deleting rows** | For deleting rows, select them and click the **Delete current row** button. Rows marked for deletion turn red and are removed upon saving.                                              | ![Delete Row Button](images/ug/Delete-current-row-button.png)       |
 
-### Copying and pasting cells
+## Copying and pasting cells
 
 This section outlines the procedures for copying and pasting cell data within DBeaver.
 
-#### Basic copy
+### Basic copy
 
 To copy the contents of one or more cells to the clipboard in a TAB-delimited format, you can use the shortcut <kbd>
 Ctrl+C</kbd>. Alternatively, right-click on the cell or selection of cells and select **Copy** from the context menu.
 This copied content can then be pasted into spreadsheet editors like Excel.
 
-#### Advanced copy
+### Advanced copy
 
 For more control over the copy process, DBeaver offers an advanced copy option. This feature allows users to include
 column names and row numbers, configure delimiters, and choose value formats during the copy operation. Activate this
@@ -146,12 +143,12 @@ applications.
 > **Tip**: Admin can disable the ability to copy data using the registry or configuration file. For details, 
 > see [Admin preference restrictions](Admin-Preference-Restrictions#registry-and-configuration-file-parameters).
 
-#### Basic paste
+### Basic paste
 
 To paste copied content, press <kbd>Ctrl+V</kbd> when focusing on a cell. DBeaver intelligently handles the
 pasting process, applying necessary data type conversions to fit the destination cell's format.
 
-#### Advanced paste
+### Advanced paste
 
 DBeaver's **Advanced Paste** feature caters to scenarios requiring the insertion of multiple cells or complex data
 structures. It can be accessed through the context menu or by using the shortcut <kbd>Ctrl+Shift+V</kbd>. When
@@ -167,7 +164,7 @@ activated, the following options are presented in a dialog:
 These settings provide additional control over how data is pasted, ensuring that data is inserted correctly and
 efficiently, especially in bulk operations or when special data considerations are necessary.
 
-### Saving and previewing changes
+## Saving and previewing changes
 
 In DBeaver, data modifications are committed to the database when saved. To confirm changes:
 

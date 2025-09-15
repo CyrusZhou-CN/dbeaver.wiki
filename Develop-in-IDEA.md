@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Instructions](#instructions)
   - [Opening DBeaver in IDEA](#opening-dbeaver-in-idea)
   - [Additional steps for Cloudbeaver](#additional-steps-for-cloudbeaver)
@@ -12,8 +11,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 DBeaver is built on the [Eclipse Platform](https://projects.eclipse.org/projects/eclipse.platform), making
 the [Eclipse IDE](https://www.eclipse.org/downloads) a logical choice for its development. However, many developers 
 prefer the [IntelliJ IDEA](https://www.jetbrains.com/idea/).
@@ -21,13 +18,13 @@ prefer the [IntelliJ IDEA](https://www.jetbrains.com/idea/).
 In this guide, we aim to demonstrate how to open the DBeaver project in IDEA, write and compile code, and, most
 importantly, run and debug the application, leveraging the excellent Java debugger available in IDEA.
 
-### Instructions
+## Instructions
 
 Opening the project and understanding its module structure in IDEA is relatively straightforward. The complexity arises
 when attempting to run or debug the project, as this process requires an Eclipse runtime workspace, a feature exclusive
 to the Eclipse IDE that IntelliJ IDEA does not support.
 
-#### Opening DBeaver in IDEA
+### Opening DBeaver in IDEA
 
 1. Create a folder where you will clone DBeaver repositories.
    > **Note**: all repositories must be located in the same folder. For example, name it `dbeaver-ce`.
@@ -51,15 +48,15 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
 13. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> (or `Rebuild project`) and wait. CloudBeaver requires the following
     additional steps to launch properly
 
-#### Additional steps for Cloudbeaver
+### Additional steps for Cloudbeaver
 1. To launch CloudBeaver, we first need to execute the `build.sh` or `build.bat` script in `cloudbeaver/deploy`.
 2. After the script execution `cloudbeaver` folder will appear. Create the `opt` folder in the root directory and copy it there.
 
-#### Final project structure for DBeaver workspace
+### Final project structure for DBeaver workspace
 The final project structure for the DBeaver workspace should look like this:
    ![](images/development/idea/project-structure.png)
 
-#### Configure code style
+### Configure code style
 
 1. Install the [CheckStyle plugin](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea).
 2. Use the configuration file [`dbeaver-common/.github/dbeaver-checkstyle-config.xml`](https://github.com/dbeaver/dbeaver-common/blob/devel/.github/dbeaver-checkstyle-config.xml) to set up the CheckStyle plugin.
@@ -67,7 +64,7 @@ The final project structure for the DBeaver workspace should look like this:
 3. Import the CheckStyle plugin configuration file into the Code style scheme.
    ![](images/development/idea/code-style-from-check-style-config.png)
 
-### Troubleshooting
+## Troubleshooting
 
 If you encounter problems, do not hesitate to double-check your configuration and try again. If you're still 
 experiencing issues, feel free to ask for help at [tickets](https://github.com/dbeaver/dbeaver/issues).

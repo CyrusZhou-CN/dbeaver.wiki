@@ -29,7 +29,7 @@ Available agent authentication implementations:
 
 > **Note**: You have to run the agent first before connecting to the database in DBeaver.
 
-### Configure SSH tunnels
+## Configure SSH tunnels
 
 To set up **SSH**, you need to configure the following settings:
 
@@ -60,7 +60,7 @@ To set up **SSH**, you need to configure the following settings:
 
 > **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.
 
-#### Configuring Jump servers
+### Configuring Jump servers
 
 DBeaver allows the use of Jump servers, also known as Gateway hosts. This feature is essential when the direct access to
 a target machine is not possible from your local machine, and a gateway server is required for connection.
@@ -77,11 +77,11 @@ To add a jump server:
 
 Repeat step 3 for each additional jump host you need to add, configuring each one within the **Settings** section.
 
-##### Practical use
+#### Practical use
 Imagine you have the following situation: your database is located on remote machine with IP address `100.100.100.100` and which is accessible through SSH. You cannot access this IP directly from your machine because of your network settings or firewall, but you can access other machines with the IP address `200.200.200.200` through SSH and which **is able** to access the desired remote machine.
 You will need to specify `100.100.100.100` as a host in regular SSH configuration and `200.200.200.200` as a host in a gateway configuration to achieve such a "connection order": `localhost` &rarr; `200.200.200.200` &rarr; `100.100.100.100`.
 
-#### Advanced settings
+### Advanced settings
 
 ![](images/ug/network/ssh/advanced-options.png)
 
@@ -93,7 +93,7 @@ You will need to specify `100.100.100.100` as a host in regular SSH configuratio
 | Keep-Alive interval (ms)                 | Sets the interval in milliseconds for sending a keep-alive packet to keep the connection active. A value of 0 disables keep-alive packets.                                                                                                               |
 | Tunnel connect timeout (ms)              | Sets the maximum time in milliseconds to establish a tunnel connection before timing out.                                                                                                                                                                |
 
-##### Port Forwarding
+#### Port Forwarding
 
 Port forwarding is used to expose a socket sitting on a remote port to your local port, allowing you to communicate with
 it. After the SSH connection to the remote machine is established, you need to connect to the database on that machine.
@@ -106,7 +106,7 @@ settings -> Main**
 It is not usually required to change this configuration, but it can be useful, for example, when you want to use a
 particular local port.
 
-##### SSH and URL based connections
+#### SSH and URL based connections
 
 By default DBeaver opens random local port and forwards it to a target database port. It then implicitly replaces port configured in the connection with this random port.  
 So technically DBeaver will connect to something like `localhost:45678` (random port on localhost) instead of `database.server.domain:5432` (default PostgreSQL server port).  
@@ -115,7 +115,7 @@ But if you use URL instead of manual connection configuration then you connect t
 If you use URL connection then you must configure port forwarding manually. In the Advanced Settings set both Local Port and Remote Port to 5432 (database server port, 5432 is the default value for PostgreSQL). It will work in most cases.  
 But it will fail if you have PostgreSQL server on your local machine because port 5432 is already occupied. In this case you can use any random port number for Loca Port (e.g. 15432). Use the same 5432 for Remote Port because it is real port number for remote PostgreSQL server.
 
-#### SSH shared tunnels
+### SSH shared tunnels
 
 By default, DBeaver shares SSH tunnels across connections when the same SSH settings are used. This is particularly
 useful when connecting to several databases on the same remote server, as it avoids the need to establish a separate SSH
@@ -137,7 +137,7 @@ In the **SSH tunnel explorer** view, you will find information about each active
 | **Used by**       | A list of databases that are currently using the tunnel.      |
 | **Port Forwards** | The local and remote ports involved in the tunneling process. |
 
-##### SSH tunnel sharing criteria
+#### SSH tunnel sharing criteria
 
 DBeaver shares SSH tunnels across connections if SSH settings are identical. The application compares the following
 parameters to determine if the SSH settings match:
@@ -159,7 +159,7 @@ Depending on the authentication method selected, DBeaver also compares:
 
 <!-- PRO versions: [UE, TE] start -->
 
-### Configuring Cloud SSH Tunnels
+## Configuring Cloud SSH Tunnels
 
 - To configure Cloud SSH Tunnels, start by navigating to the **Cloud Explorer** button ![](images/ug/cloud-explorer/cloud-explorer-button.png) in the Toolbar.
 - Select **Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) for an existing connection or **New** button ![](images/plus-button.png) to create a new connection.

@@ -19,7 +19,7 @@ DBeaver lets you automate routine tasks - like exporting data or running SQL scr
 at specific times.
 
 
-### Database Tasks view
+## Database Tasks view
 
 Use the **Database Tasks** view to schedule and manage your tasks.
 
@@ -31,7 +31,7 @@ To open the view:
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
-#### Schedule a task
+### Schedule a task
 
 To schedule a task:
 
@@ -50,6 +50,7 @@ To schedule a task:
     - start time
    
     ![](images/ug/tools/task_scheduler/task-schedule-settings.png)
+
       > **Note**: macOS and GNU/Linux has some [limitations](#unix-limitations).
 
 4. To save the schedule click **Schedule** button
@@ -61,13 +62,13 @@ To schedule a task:
     > to allow DBeaver to modify system `cron` settings.
 
 
-#### Update or cancel the schedule
+### Update or cancel the schedule
 
 To update or cancel the schedule:
 
 1. Right-click the task
 2. Select **Scheduler -> Edit scheduled task** to update, or **Remove schedule** to cancel
-### View schedule details
+## View schedule details
 
 You can view and manage scheduled tasks using your system’s built-in scheduler.
 
@@ -76,7 +77,7 @@ You can view and manage scheduled tasks using your system’s built-in scheduler
 > - [Windows Task Scheduler](https://learn.microsoft.com/en-us/windows/win32/taskschd/about-the-task-scheduler) on **Windows**
 > - [cron](https://en.wikipedia.org/wiki/Cron) on **macOS** and **GNU/Linux**
 
-#### Windows
+### Windows
 
 To open **Windows Task Scheduler**, right-click a task in the task view and select **Scheduler → Open scheduler settings**.
 
@@ -84,7 +85,7 @@ To open **Windows Task Scheduler**, right-click a task in the task view and sele
 
 DBeaver stores all scheduled tasks in a folder named `DBeaver`.
 
-#### macOS or Linux
+### macOS or Linux
 
 To view the `cron` entries used for task scheduling, right-click a task and select **Scheduler → Open scheduler settings**.
 
@@ -96,7 +97,7 @@ crontab -l
 
 > **Warning**: While you can edit the crontab using `crontab -e`, we strongly recommend not doing so manually.
 
-### Monitoring task execution
+## Monitoring task execution
 
 You can view task execution logs on the right side of the tasks view.
 
@@ -106,8 +107,8 @@ Double-click a task run entry to see the full log, including detailed output, er
 
 >  DBeaver stores task run logs in the [workspace](Workspace-Location) directory, under `.metadata/task-stats`.
 
-### Limitations
-#### Unix limitations
+## Limitations
+### Unix limitations
 
 macOS and GNU/Linux, which work on `cron` have some limitations:
 
@@ -122,6 +123,6 @@ You can't configure it to run at 1:42:15 PM or only on certain dates.
 > **Warning**: Task start time is not guaranteed. The scheduler will try to run the task at the specified time, but
 > execution may be delayed.
 
-### Troubleshooting
+## Troubleshooting
 
 See [Troubleshooting task scheduler issues](Troubleshooting-task-scheduler-issues) for help with scheduled tasks.

@@ -6,7 +6,7 @@
 <!-- END doctoc -->
 
 
-### Command line parameters
+## Command line parameters
 
 Option | Meaning
 ---|---

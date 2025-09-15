@@ -2,15 +2,12 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported formats](#supported-formats)
 - [Export data](#export-data)
 - [Import data](#import-data)
 - [Transfer data between database tables](#transfer-data-between-database-tables)
 <!-- END doctoc -->
 
-
-### Overview
 
 Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data
 between tables in the same or to different databases.
@@ -19,7 +16,7 @@ between tables in the same or to different databases.
 > during the export or import process. However, try to avoid changing data in the tables that have been selected for
 > export or import until the process is complete.
 
-### Supported formats
+## Supported formats
 
 | **Export**                           | **Import**               |
 |--------------------------------------|--------------------------|
@@ -36,7 +33,7 @@ between tables in the same or to different databases.
 | `Parquet` ![](images/commercial.png)          |                          |
 | `XLSX` ![](images/commercial.png)             |                          |
 
-### Export data
+## Export data
 
 DBeaver allows you to export data from your database to various formats for use in other systems or applications. 
 
@@ -52,7 +49,7 @@ Depending on the selected format, exporting allows you to:
 - Use advanced features like multi-threading for large exports or adding data to existing files (e.g., Excel).
 - Save export configurations as tasks for repeated use.
 
-### Import data
+## Import data
 
 DBeaver enables you to import data from external sources into your database, making it easy to fill tables with new or updated information. 
 
@@ -69,7 +66,7 @@ Depending on the selected format, importing allows you to:
 - Save import configurations as tasks for repeated use.
 
 <!-- PRO versions: [CE, EE, UE] start -->
-### Transfer data between database tables
+## Transfer data between database tables
 
 DBeaver provides data migration capabilities, allowing you to both export and import data between database
 tables. You can transfer data from one table to another within the same database or between different databases. For

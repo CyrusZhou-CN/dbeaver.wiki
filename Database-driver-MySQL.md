@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [MySQL connection settings](#mysql-connection-settings)
     - [Connection details](#connection-details)
@@ -15,8 +14,6 @@
   - [MySQL Features in DBeaver](#mysql-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use MySQL with DBeaver.
 

@@ -25,14 +25,14 @@ editors and tabs:
 
 ![](images/ug/Colored_connections.png)
 
-### Manage connection types
+## Manage connection types
 
 New connections use the **Development** type by default. You can switch to another default type, or create your own with
 custom settings.
 
 > Learn more about [default connection types](#default-connection-types).
 
-#### Change connection type
+### Change connection type
 
 1. In the [Database Navigator](Database-Navigator) or **Projects** view, select a connection
 2. Open the connection properties by pressing <kbd>F4</kbd> or by right-clicking the connection and selecting **Edit
@@ -44,7 +44,7 @@ custom settings.
 
 5. To confirm the change, click **OK**.
 
-#### Create connection type
+### Create connection type
 
 1. Navigate to **Window -> Preferences -> Connections -> Connections types**
 
@@ -72,7 +72,7 @@ custom settings.
 
 4. Click **Apply** to save your changes, or **Apply and Close** to save and exit. Use **Restore Defaults** to undo all edits.
 
-#### Edit connection type
+### Edit connection type
 
 1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
 2. On the **General** page, click **Edit** next to the **Connection type** field
@@ -81,7 +81,7 @@ custom settings.
 
 > **Note**: The [default connection types](#default-connection-types) can't be edited.
 
-#### Delete connection type
+### Delete connection type
 
 1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
 2. On the **General** page, click **Edit** next to the **Connection type** field
@@ -89,7 +89,7 @@ custom settings.
 4. In the confirmation dialog, click **Yes** to delete or **No** to cancel
 5. Click **Apply** or **Apply and Close** to save your changes.
 
-#### Default connection types
+### Default connection types
 
 DBeaver includes three built-in connection types:
 
@@ -102,7 +102,7 @@ and [edit](#edit-connection-type) or [delete](#delete-connection-type) existing 
 
 > **Tip**: Use connection types to clearly separate environments and avoid mistakes in production.
 
-##### Comparison of default types
+#### Comparison of default types
 
 | Setting                      | **Development**           | **Test**                 | **Production**           |
 |------------------------------|---------------------------|--------------------------|--------------------------|

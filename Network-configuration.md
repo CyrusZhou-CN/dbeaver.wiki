@@ -1,10 +1,15 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Options](#options)
+<!-- END doctoc -->
+
 
 To connect to remote databases securely, DBeaver supports several network options. You can create encrypted
 tunnels, route traffic through proxies, or integrate with infrastructure tools like Kubernetes and AWS SSM.
 
-Choose the option that fits your environment:
+## Options
 
 - **[SSH](SSH-Configuration)**
 - **[SSL](SSL-Configuration)**

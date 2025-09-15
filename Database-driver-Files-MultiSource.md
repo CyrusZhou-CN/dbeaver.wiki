@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Multi Source driver connection settings](#multi-source-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
@@ -11,8 +10,6 @@
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
 <!-- END doctoc -->
-
-### Overview
 
 This guide explains how to set up and use the **Multi Source** driver in DBeaver. This driver allows
 you to work with multiple files of different formats within a single connection, including:
@@ -39,7 +36,7 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 <!-- PRO versions: [UE] end -->
 
-### Multi Source driver connection settings
+## Multi Source driver connection settings
 
 This section describes how to set up a connection using the **Multi Source** driver. The connection settings page
 requires the following fields:
@@ -57,9 +54,9 @@ requires the following fields:
 > files. If the folder contains multiple files, DBeaver organizes them into schemas based on their directory
 > structure. For more information, see [folder structure](#folder-structure).
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **Multi Source** driver supports the full range of SQL queries:  
 
@@ -71,7 +68,7 @@ The **Multi Source** driver supports the full range of SQL queries:
 
 > **Note**: If you join data from different files, they must be opened in the same connection.
 
-#### Folder structure
+### Folder structure
 
 When working with multiple files and folders, DBeaver organizes them as follows:  
 
@@ -100,7 +97,7 @@ DBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.  
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.) on multiple files for the first
 time, the **Multi Source** driver processes the data by importing it into a temporary internal SQLite database.
@@ -113,7 +110,7 @@ when DBeaver restarts. To speed up queries on the same files in future sessions,
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
-#### Additional features
+### Additional features
 
 DBeaver provides additional features compatible with **Multi Source** driver, but not exclusive to it:
 

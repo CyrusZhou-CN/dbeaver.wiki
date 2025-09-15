@@ -2,17 +2,14 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Set filters](#set-filters)
 <!-- END doctoc -->
 
 
-### Overview
-
 You can configure custom filters to filter database objects in the [Database Navigator](Database-Navigator)
 and [Database Object Editor](Database-Object-Editor).
 
-### Set filters
+## Set filters
 
 To configure a custom filter:
 

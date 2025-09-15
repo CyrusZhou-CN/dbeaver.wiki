@@ -7,15 +7,12 @@ edition to access **Git** feature, first [install the required extension](#insta
 
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Create and share a Project repository](#create-and-share-a-project-repository)
 - [Cloning Existing Repositories](#cloning-existing-repositories)
 - [Updating remote repository with changes](#updating-remote-repository-with-changes)
 - [Pulling new changes from remote branch](#pulling-new-changes-from-remote-branch)
 - [Installing the Git extension](#installing-the-git-extension)
 <!-- END doctoc -->
-
-### Overview
 
 DBeaver supports full integration with Git, a version control system. This integration allows users to maintain project
 configurations, scripts, diagrams, bookmarks, and other artifacts in a Git repository. It facilitates project management
@@ -27,7 +24,7 @@ committing changes, and pulling updates.
 DBeaver's Git support is built on the Eclipse platform. For advanced Git functionalities like branching, and merging
 conflicts, refer to the [Eclipse EGit documentation](https://github.com/eclipse-egit/egit/wiki/User-Guide).
 
-### Create and share a Project repository
+## Create and share a Project repository
 
 To share an existing project, follow these steps:
 
@@ -62,7 +59,7 @@ To share an existing project, follow these steps:
 
 7. Push changes to the remote repository by using the **Push** button.
 
-### Cloning Existing Repositories
+## Cloning Existing Repositories
 
 To clone an existing repository, ensure you have a GitHub account and follow these steps:
 
@@ -85,7 +82,7 @@ To clone an existing repository, ensure you have a GitHub account and follow the
 7. Select the desired wizard type for the project setup and complete the cloning process. The project will now be
    visible in the [Project Explorer](Project-Explorer).
 
-### Updating remote repository with changes
+## Updating remote repository with changes
 
 After making changes to your project, such as creating, deleting, or modifying connections, scripts, or ERDs, follow
 these steps to update your remote repository:
@@ -104,7 +101,7 @@ these steps to update your remote repository:
    right-clicking on the desired commit and selecting **Push commit**. This updates your git repository with the new
    changes.
 
-### Pulling new changes from remote branch
+## Pulling new changes from remote branch
 
 To incorporate new changes from the remote branch into your local project, follow these steps:
 
@@ -119,7 +116,7 @@ To incorporate new changes from the remote branch into your local project, follo
 This process ensures your project is up to date with the latest changes from the remote branch, facilitating
 collaboration and avoiding potential merge conflicts.
 
-### Installing the Git extension
+## Installing the Git extension
 
 Community Edition users can manually install the Git extension by following these steps:
 

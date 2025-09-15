@@ -22,7 +22,7 @@ This guide will detail the steps involved in creating, modifying, and deleting f
 set up rules for their behavior. It is important to note that the management of foreign keys requires careful
 consideration due to their significant impact on data relationships.
 
-### Create
+## Create
 
 Creating a new foreign key in DBeaver involves a series of steps that guide you through the process. 
 
@@ -65,7 +65,7 @@ Creating a new foreign key in DBeaver involves a series of steps that guide you 
 
    ![](images/tutorial_images/11b_FK_After_Saving.png)
 
-#### Saving changes
+### Saving changes
 
 Once you have configured the foreign key properties, it is essential to save these changes to the database. Until you
 commit your modifications, the new foreign key will only exist within DBeaver and will not be added to the actual database
@@ -78,7 +78,7 @@ Here are three options for committing the changes:
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
-### Modify
+## Modify
 
 Over time, you may need to adjust the properties of your foreign keys. This could involve renaming a foreign key,
 changing its referenced table or unique key, adjusting its columns, or updating its rules for deletion or update.
@@ -94,7 +94,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
 
    ![](images/tutorial_images/11d_FK_Properties.png)
 
-### Delete
+## Delete
 
 1. You can delete a foreign key either through the **Properties Editor** or the **Database Navigator**:
 
@@ -113,7 +113,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
    the correct foreign key for deletion.
 4. After confirming the deletion, you'll need to persist the changes to apply them to the database.
 
-### Restrictions
+## Restrictions
 
 * **Referential Integrity**: Foreign keys enforce referential integrity. The values in the foreign key column must
   match those in the referenced primary key.

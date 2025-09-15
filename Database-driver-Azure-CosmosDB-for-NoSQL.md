@@ -3,16 +3,16 @@
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-  - [Azure Cosmos DB for NoSQL specialty](#azure-cosmos-db-for-nosql-specialty)
+- [Azure Cosmos DB for NoSQL specialty](#azure-cosmos-db-for-nosql-specialty)
 - [Setting Up](#setting-up)
-  - [Connection settings](#connection-settings)
-    - [Connection details](#connection-details)
+- [Connection settings](#connection-settings)
+  - [Connection details](#connection-details)
 - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Azure Cosmos DB for NoSQL with DBeaver](#powering-azure-cosmos-db-for-nosql-with-dbeaver)
-  - [Supported queries](#supported-queries)
-  - [Azure Cosmos DB for NoSQL database objects](#azure-cosmos-db-for-nosql-database-objects)
-  - [Azure Cosmos DB for NoSQL features in DBeaver](#azure-cosmos-db-for-nosql-features-in-dbeaver)
+- [Supported queries](#supported-queries)
+- [Azure Cosmos DB for NoSQL database objects](#azure-cosmos-db-for-nosql-database-objects)
+- [Azure Cosmos DB for NoSQL features in DBeaver](#azure-cosmos-db-for-nosql-features-in-dbeaver)
 <!-- END doctoc -->
 
 This guide shows how to connect Azure Cosmos DB for NoSQL in DBeaver.
@@ -30,7 +30,7 @@ for guidance.
 
 <!-- PRO versions: [UE] end -->
 
-### Azure Cosmos DB for NoSQL specialty
+## Azure Cosmos DB for NoSQL specialty
 
 Azure Cosmos DB for NoSQL is a cloud database from Microsoft. It stores data as `JSON` documents and doesn’t require a
 fixed schema. It’s fast, can scale to handle large workloads, and lets you run SQL-like queries. For
@@ -46,7 +46,7 @@ levels to balance speed and accuracy. For details, see the [official documentati
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies and Kubernetes for Azure Cosmos DB for NoSQL.
 
-### Connection settings
+## Connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Azure Cosmos DB for NoSQL database
 using DBeaver. Correctly configuring your connection ensures seamless interaction between DBeaver and
@@ -64,7 +64,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                          |
 | **Driver Settings**    | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                             |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Azure Cosmos DB for NoSQL connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -92,7 +92,7 @@ comprehensive understanding, please refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup
 instructions, see [Secret Providers](Secret-Providers).
@@ -102,7 +102,7 @@ instructions, see [Secret Providers](Secret-Providers).
 DBeaver provides a host of features designed for Azure Cosmos DB for NoSQL databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Supported queries
+## Supported queries
 
 Azure Cosmos DB for NoSQL in DBeaver supports a subset of SQL-like syntax:
 
@@ -110,7 +110,7 @@ Azure Cosmos DB for NoSQL in DBeaver supports a subset of SQL-like syntax:
 - aliases (`SELECT * FROM c`)
 - `FROM` can use a fully qualified name, a container name, or an alias
 
-### Azure Cosmos DB for NoSQL database objects
+## Azure Cosmos DB for NoSQL database objects
 
 DBeaver lets you view and work with the main Azure Cosmos DB for NoSQL database objects:
 
@@ -118,7 +118,7 @@ DBeaver lets you view and work with the main Azure Cosmos DB for NoSQL database 
     - Containers
         - Tables
 
-### Azure Cosmos DB for NoSQL features in DBeaver
+## Azure Cosmos DB for NoSQL features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous features compatible with Azure
 CosmosDB, but not exclusive to it:

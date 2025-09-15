@@ -2,13 +2,10 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Standard Eclipse templates](#standard-eclipse-templates)
 - [DBeaver specific templates](#dbeaver-specific-templates)
 <!-- END doctoc -->
 
-
-### Overview
 
 Templates let you quickly insert commonly used SQL statements into an SQL script.
 
@@ -29,7 +26,7 @@ Editor -> Templates**.
 
 > **Tip**: For more information on managing templates,
 > see [Eclipse documentation](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Fconcepts%2Fconcept-editor-templates.htm).
-### Standard Eclipse templates
+## Standard Eclipse templates
 
 | Variable            | Description                                                                                                                                                                                             |
 |---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,7 +39,7 @@ Editor -> Templates**.
 | `${word_selection}` | Takes the content of the current text selection.                                                                                                                                                        |
 | `${line_selection}` | Takes content of all currently selected lines.                                                                                                                                                          |
 
-### DBeaver specific templates
+## DBeaver specific templates
 
 | Variable     | Description                                                    |
 |--------------|----------------------------------------------------------------|

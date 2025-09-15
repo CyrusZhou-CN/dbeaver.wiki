@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuring SQL Code Editor settings](#configuring-sql-code-editor-settings)
   - [Miscellaneous settings](#miscellaneous-settings)
   - [Query analysis settings](#query-analysis-settings)
@@ -11,14 +10,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 The SQL Code Editor within DBeaver's SQL Editor provides you with advanced functionalities for SQL script management.
 This includes displaying problem markers, automatic closing of quotes and brackets, semantic analysis, and more. This
 article explores the settings of the SQL Code Editor, focusing on how they enhance
 the [Script panel's](SQL-Editor#script-panel) behavior and ensure efficient management of your SQL code.
 
-### Configuring SQL Code Editor settings
+## Configuring SQL Code Editor settings
 
 To configure the SQL Script panel behavior, navigate to **Window -> Preferences -> Editors -> SQL Editor -> Code
 Editor**.
@@ -27,7 +24,7 @@ Editor**.
 
 Further sections provide descriptions of the SQL Script panel settings.
 
-#### Miscellaneous settings
+### Miscellaneous settings
 
 | Setting                                        | Description                                                                                                                                                                      |
 |------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,7 +34,7 @@ Further sections provide descriptions of the SQL Script panel settings.
 | **Mark occurrences of the selected word**      | Mark occurrences of the selected word in the current SQL file.                                                                                                                   |
 | **Show problem markers**                       | Shows individual problem markers near the failed queries and highlights the problematic segment of it in the editor. If disabled, selects the problematic segment in the editor. |
 
-#### Query analysis settings
+### Query analysis settings
 
 | Setting                                                | Description                                                                                                                                                                                           |
 |--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -65,7 +62,7 @@ Further sections provide descriptions of the SQL Script panel settings.
    
   ![](images/ug/Query-analysis-non-existing-column-error-example.png)
 
-#### Auto close settings
+### Auto close settings
 
 | Setting           | Description                                                                                        |
 |-------------------|----------------------------------------------------------------------------------------------------|
@@ -73,7 +70,7 @@ Further sections provide descriptions of the SQL Script panel settings.
 | **Double quotes** | Automatically closes a double quote mark with another double quote when the first one is typed.    |
 | **Brackets**      | Automatically closes a bracket with the corresponding closing bracket when the first one is typed. |
 
-#### Auto format settings
+### Auto format settings
 
 | Setting                          | Tooltip Description                                                                        |
 |----------------------------------|--------------------------------------------------------------------------------------------|

@@ -24,7 +24,7 @@
 With the SQL Editor in DBeaver, you can write and execute multiple SQL scripts within a single database connection, save
 them as files, and reuse them later.
 
-### Getting started
+## Getting started
 
 To start working with the SQL Editor, you have several options:
 
@@ -48,7 +48,7 @@ To start working with the SQL Editor, you have several options:
 
 You can see all your saved SQL scripts in the [Project Explorer](Project-Explorer) view in the **Scripts** folder.
 
-### SQL Editor overview
+## SQL Editor overview
 
 The SQL Editor contains the Script panel, the Toolbar, and the Result panel.
 
@@ -57,17 +57,17 @@ The SQL Editor contains the Script panel, the Toolbar, and the Result panel.
 > **Tip**: You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd> or right-click and navigate to
 **Preferences**.
 
-#### Script panel
+### Script panel
 
 The Script Panel is the primary area where you can write, edit, and manage your SQL scripts. It provides basic text
 editing features with the added benefits of specialized functionalities tailored for SQL development:
 
-##### Spelling
+#### Spelling
 
 The panel includes a spelling checker to identify and highlight misspelled words, assisting you in
 maintaining the quality of your scripts. For more information check out our [article](Spelling).
 
-##### Hyperlinks
+#### Hyperlinks
 
 You can press and hold <kbd>Ctrl</kbd> and at the same time move the mouse over the SQL text. If DBeaver recognizes some
 identifier as a table/view name, it presents it as a hyperlink. You can click the hyperlink to open this object`s
@@ -75,24 +75,24 @@ editor:
 
 ![](images/ug/SQL-Editor-hyperlink.png)
 
-##### Highlighting
+#### Highlighting
 
 DBeaver uses SQL syntax highlighting which depends on the database associated with the script. Different databases have
 different sets of reserved keywords and system functions. For more information, see the relevant section on highlighting
 settings in our article on [SQL Code Editor](SQL-Code-Editor).
 
-#### Toolbar
+### Toolbar
 
 The toolbar is customizable and contains buttons for commonly used commands. For more information on customization,
 see [our article on toolbar customization](Toolbar-Customization#sql-editor-toolbar-customization).
 
-#### Results Panel
+### Results Panel
 
 The results panel displays tabs with results in various formats. The tabs resulting from script execution represent
 instances of the [Data Editor](Data-Editor). You can create, edit and execute SQL scripts in the script panel and
 then see the results in the result tabs.
 
-##### Multiple results in one tab
+#### Multiple results in one tab
 
 You can view and manage multiple query results within a single tab.
 
@@ -117,9 +117,9 @@ To use the Multiple results feature in the SQL Editor, follow these steps:
 > **Important**: When using two or more queries in parallel, exercise caution as this may lead to client UI freeze, high
 > database server load, or transaction deadlock.
 
-### Additional features
+## Additional features
 
-#### Active Database
+### Active Database
 
 You can change the connection associated with the current SQL editor or change the active database/schema, at the same
 time retaining the SQL text.  
@@ -150,7 +150,7 @@ button ![](images/ug/Configure-columns-visibility-icon.png).
 > focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
 > or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
 
-#### Layout Adjustment
+### Layout Adjustment
 
 You can modify the layout of the SQL Editor by showing/hiding the results panel and changing the horizontal/vertical
 position of the panes.
@@ -167,7 +167,7 @@ To position both panels horizontally, right-click anywhere in the script panel a
 To position both panels vertically, right-click anywhere in the script panel and, on the context menu, click **Layout** ->
 **Vertical**.
 
-#### Outline
+### Outline
 
 You can use the Outline feature in the SQL Editor to get a structured view of your SQL query. 
 
@@ -189,7 +189,7 @@ and SQL Editor is interactive:
 * Alternatively, clicking an item in the Outline tree will highlight the corresponding fragment in the SQL Editor,
   facilitating swift navigation to different parts of your SQL query.
 
-#### Error indication
+### Error indication
 
 The SQL Editor indicates errors during the execution of an incorrect query by displaying an error
 icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hovering over this icon reveals a tooltip.
@@ -204,14 +204,14 @@ icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hov
 
 ![](images/ug/sql-editor-error-highlighting.png)
 
-##### Explain errors with AI
+#### Explain errors with AI
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can use AI to explain and fix errors after query execution.
 
 > For details, see [AI error explanation](AI-error-explanation).
 
-### Features summary
+## Features summary
 
 The SQL Editor offers a variety of advanced features to enhance your scripting experience. 
 

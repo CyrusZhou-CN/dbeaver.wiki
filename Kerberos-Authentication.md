@@ -1,23 +1,19 @@
 <!-- frontmatter client=Desktop description="Learn how to configure Kerberos authentication on the client machine where DBeaver is installed. See the list of supported databases." keywords="dbeaver kerberos authentication, kerberos authentication for oracle, kerberos authentication for postgresql" headline="DBeaver Documentation | Kerberos Authentication" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Supported databases](#supported-databases)
+- [Supported databases](#supported-databases)
 - [Settings](#settings)
-  - [Extra configuration](#extra-configuration)
-    - [Using the kinit](#using-the-kinit)
-    - [Using the keytab file](#using-the-keytab-file)
-      - [Windows specifics](#windows-specifics)
-    - [Local Kerberos configuration file](#local-kerberos-configuration-file)
-  - [Additional settings](#additional-settings)
-  - [Troubleshooting](#troubleshooting)
-    - [Oracle JDBC driver and Kerberos authentication](#oracle-jdbc-driver-and-kerberos-authentication)
+- [Extra configuration](#extra-configuration)
+  - [Using the kinit](#using-the-kinit)
+  - [Using the keytab file](#using-the-keytab-file)
+    - [Windows specifics](#windows-specifics)
+  - [Local Kerberos configuration file](#local-kerberos-configuration-file)
+- [Additional settings](#additional-settings)
+- [Troubleshooting](#troubleshooting)
+  - [Oracle JDBC driver and Kerberos authentication](#oracle-jdbc-driver-and-kerberos-authentication)
 <!-- END doctoc -->
-
-## Overview
 
 DBeaver includes support for Kerberos authentication, enabling secure connections to your databases.
 
@@ -31,7 +27,7 @@ This guide is designed to help you configure Kerberos authentication on the clie
 It assumes that the Kerberos Key Distribution Center (KDC) and the necessary server configurations have already been
 completed.
 
-### Supported databases
+## Supported databases
 
 - [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)
 - Cockroach
@@ -82,13 +78,13 @@ Below are additional Kerberos authentication settings for advanced configuration
 > **Note**: Some settings may be stored in a session cache. If you have updated the settings and still encounter
 > connection issues, restarting DBeaver might be necessary to apply the changes effectively.
 
-### Extra configuration
+## Extra configuration
 
 The **Extra configuration** section within DBeaver's connection settings offers advanced options for customizing the
 Kerberos. This section allows users to specify detailed settings, such as the use of a keytab file, `kinit` commands, or
 a custom `krb5.conf`/`krb5.ini` file.
 
-#### Using the kinit
+### Using the kinit
 
 The `kinit` command is a utility Kerberos provides to obtain and cache an initial ticket-granting ticket (TGT).
 
@@ -106,7 +102,7 @@ To configure Kerberos authentication using `kinit` command, follow these steps:
 
 ![](images/auth_methods/Kerberos/kerberos-kinit-settings.png)
 
-#### Using the keytab file
+### Using the keytab file
 
 A keytab is a file containing pairs of Kerberos principals and encrypted keys derived from the Kerberos password. It
 enables authentication to various remote systems using Kerberos without entering a password.
@@ -125,7 +121,7 @@ To configure Kerberos authentication using a keytab file, follow these steps:
 
 ![](images/auth_methods/Kerberos/kerberos-keytab-settings.png)
 
-##### Windows specifics
+#### Windows specifics
 
 On Linux and macOS, `kinit` and keytab files are supported natively. However, Windows does not support these
 functionalities natively. To enable these features, Windows users need to install additional software.
@@ -134,7 +130,7 @@ A key tool for Windows users is [MIT Kerberos](https://ist.mit.edu/mit-apps/kerb
 of `kinit` and provides utilities for managing keytab files, bridging the gap between Windows and Kerberos
 authentication standards.
 
-#### Local Kerberos configuration file
+### Local Kerberos configuration file
 
 If you have a custom Kerberos configuration file (`krb5.conf`/`krb5.ini`), input the complete file path in the **Custom
 krb5.conf** field.
@@ -144,7 +140,7 @@ realms, default values for the current Realm, and hostname to Kerberos realm map
 is provided, it is not necessary to fill in the standard authentication fields, as the configuration file contains all
 the required information.
 
-### Additional settings
+## Additional settings
 
 When configuring PrestoSQL and Trino connections, especially in environments that utilize Kerberos authentication and SSL, certain
 additional settings might be necessary for connection:
@@ -155,9 +151,9 @@ additional settings might be necessary for connection:
 | **Use SSL from JKS** | Check this setting and manually add the file path to your `.jks` file if you need an SSL certificate from a JKS file. This is useful when the server's SSL certificate is not automatically trusted. If your JKS file is password-protected, add the password to the **SSL JKS Password** field to allow database to access the keystone. |
 | **SSL JKS Password** | For additional security, the JKS file is password-protected. Add the password to the "SSL JKS" field to allow database to access the keystone.                                                                                                                                                                                            |
 
-### Troubleshooting
+## Troubleshooting
 
-#### Oracle JDBC driver and Kerberos authentication
+### Oracle JDBC driver and Kerberos authentication
 
 When configuring Kerberos authentication for Oracle databases, it is important to be aware of compatibility issues with
 certain JDBC driver versions. Specifically, Oracle JDBC driver version 21 has been known to cause issues with

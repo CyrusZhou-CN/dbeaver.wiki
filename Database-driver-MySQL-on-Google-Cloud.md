@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Feature highlights](#feature-highlights)
 - [Setting Up](#setting-up)
   - [Google Cloud MySQL connection settings](#google-cloud-mysql-connection-settings)
@@ -17,7 +15,6 @@
   - [Google Cloud MySQL database objects](#google-cloud-mysql-database-objects)
 - [MySQL additional features in DBeaver](#mysql-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 Google Cloud SQL for MySQL is a managed database service provided
 by [Google Cloud](https://cloud.google.com/sql/mysql?hl=en), offering the robust capabilities of MySQL with the added
@@ -30,12 +27,11 @@ in DBeaver, please refer to our [Creating a Connection](Create-Connection) artic
 
 ![](images/database/gcp_mysql/gcp-mysql-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Cloud SQL for MySQL
-> databases using the [Cloud Explorer](Cloud-Explorer).
+<!-- PRO versions: [UE] start -->
+> **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-### Feature highlights
+## Feature highlights
 
 DBeaver extends beyond standard SQL tasks, offering a suite of MySQL-specific features. These capabilities enhance the
 functionality and management of Google Cloud MySQL databases, catering to specific needs and advanced use cases.
@@ -54,7 +50,7 @@ functionality and management of Google Cloud MySQL databases, catering to specif
   the management of MySQL Events and Stored Procedures, allowing for automation and efficient management of routine
   database tasks.
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for Google Cloud MySQL.
@@ -62,7 +58,7 @@ configuration of secure connections using SSH, proxies, SSL, and the setup of OD
 > **Note**: The connection process in DBeaver utilizes the standard MySQL driver, tailored to interact with the Google Cloud
 SQL for MySQL service, highlighting its cloud-based characteristics.
 
-#### Google Cloud MySQL connection settings
+### Google Cloud MySQL connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Google Cloud MySQL database
 using DBeaver. Correctly configuring your connection ensures seamless interaction between DBeaver and your Google Cloud
@@ -87,7 +83,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**       | If there are any [specific driver settings](#driver-properties), configure them here.                                                                                                                                                                                                                                                                                                 |
 
-##### Connection details
+#### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Google Cloud MySQL database. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -101,7 +97,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### Driver properties
+### Driver properties
 
 While managing MySQL databases hosted on Google Cloud with DBeaver, it's important to understand that the underlying
 driver is the standard MySQL JDBC and ODBC driver.
@@ -117,7 +113,7 @@ You can customize the MySQL driver in DBeaver via the **Edit Driver** page, acce
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Google Cloud MySQL database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-#### ODBC and JDBC Driver Configuration
+### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Google Cloud MySQL database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your Google Cloud MySQL database using native ODBC drivers, offering an alternative when
@@ -127,7 +123,7 @@ This process is similar across most databases that support ODBC/JDBC drivers. Fo
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 
-#### Secure Connection Configurations
+### Secure Connection Configurations
 
 DBeaver supports secure connections to your Google Cloud MySQL database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -143,16 +139,16 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Google Cloud MySQL with DBeaver
+## Powering Google Cloud MySQL with DBeaver
 
 DBeaver offers an array of features specifically tailored for MySQL databases, including those hosted on Google Cloud. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Google Cloud MySQL database objects
+### Google Cloud MySQL database objects
 
 DBeaver lets you view and manipulate a wide range of database objects. DBeaver has extensive support for
 various MySQL metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -174,7 +170,7 @@ various MySQL metadata types, allowing you to interact with a wide variety of da
 - Administer
     - Session Manager
 
-### MySQL additional features in DBeaver
+## MySQL additional features in DBeaver
 
 DBeaver provides additional features compatible with Google Cloud MySQL, but not exclusive to it:
 

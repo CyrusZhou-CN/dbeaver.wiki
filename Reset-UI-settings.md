@@ -8,7 +8,7 @@
 <!-- END doctoc -->
 
 
-### Reset settings
+## Reset settings
 
 You might want to reset settings in the following cases:
 
@@ -33,7 +33,7 @@ You can perform a reset using the <kbd>Help</kbd> &rArr; <kbd>Reset Settings...<
 
 After choosing the appropriate options, DBeaver will restart and greet you with a fresh workspace.
 
-### Manual reset
+## Manual reset
 
 If you cannot launch DBeaver, you can reset the workspace manually.
 
@@ -48,7 +48,7 @@ To do so, do the following:
 You can try deleting the file `workbench.xmi` located in the `org.eclipse.e4.workbench` directory.
 If it didn't help, try deleting all files in the `.plugins` directory or that directory itself.
 
-### Clear History
+## Clear History
 
 You can clean up the workspace by deleting redundant files that accumulate as you use DBeaver.
 

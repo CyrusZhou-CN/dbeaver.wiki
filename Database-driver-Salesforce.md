@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop description="Learn how to easily set up a Salesforce connection with DBeaver using a built-in database driver. " keywords="dbeaver salesforce" headline="DBeaver Documentation | Salesforce" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Salesforce connection settings](#salesforce-connection-settings)
     - [Connection details](#connection-details)
@@ -20,7 +18,6 @@
     - [Select with Filtering](#select-with-filtering)
     - [Select with Grouping](#select-with-grouping)
 <!-- END doctoc -->
-## Overview
 
 This guide provides instructions on how to set up and use Salesforce with DBeaver.
 

@@ -17,7 +17,6 @@ nav:
       - License administration:
           - License administration: License-Administration.md
           - How to reassign license: How-to-Reassign-License.md
-          - Differences between license types: Differences-between-license-types.md
   - Security:
       - Security in DBeaver PRO: Security-in-DBeaver-PRO.md
       - Password secure storage:
@@ -62,17 +61,8 @@ nav:
       - Database authentication models:
           - Database native: Authentication-Database-Native.md
           - DBeaver profile: Authentication-DBeaver-profile.md
-          - Kerberos: Kerberos-Authentication.md
-          - LDAP in Teradata: Authentication-LDAP-Mechanism.md
           - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
-          - MongoDB authentication: Authentication-MongoDB.md
-          - PostgreSQL pgpass: Authentication-PostgreSQL-Pgpass.md
-          - PostgreSQL SSPI (Windows SSO): Authentication-PostgreSQL-SSPI.md
-          - Oracle authentication: Connecting-to-Oracle-databases.md
-          - Oracle authentication using JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
-          - Salesforce authentication: Authentication-Salesforce.md
-          - MySQL two-factor authentication: Authentication-MySQL-Two-factor.md
-          - Snowflake authentication: Authentication-Snowflake.md
+          - Kerberos: Kerberos-Authentication.md
       - Driver settings:
           - Driver manager: Database-drivers.md
           - ODBC JDBC driver: ODBC-JDBC-Driver.md
@@ -92,14 +82,28 @@ nav:
           - InfluxDB: InfluxDB.md
           - Microsoft SQL Server: Database-driver-Microsoft-SQL-Server.md
           - MariaDB: Database-driver-MariaDB.md
-          - MongoDB: MongoDB.md
-          - MySQL: Database-driver-MySQL.md
+          - MongoDB:
+              - MongoDB: MongoDB.md
+              - MongoDB native authentication: Authentication-MongoDB.md
+          - MySQL:
+              - MySQL: Database-driver-MySQL.md
+              - Two-factor authentication: Authentication-MySQL-Two-factor.md
           - Netezza: Database-driver-Netezza.md
-          - Oracle: Oracle.md
-          - PostgreSQL: Database-driver-PostgreSQL.md
+          - Oracle:
+              - Oracle: Oracle.md
+              - Authentication: Connecting-to-Oracle-databases.md
+              - JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
+          - PostgreSQL:
+              - PostgreSQL: Database-driver-PostgreSQL.md
+              - pgpass: Authentication-PostgreSQL-Pgpass.md
+              - SSPI (Windows SSO): Authentication-PostgreSQL-SSPI.md
           - Redis: Redis.md
-          - Salesforce: Database-driver-Salesforce.md
-          - Teradata: Database-driver-Teradata.md
+          - Salesforce:
+              - Salesforce: Database-driver-Salesforce.md
+              - Salesforce native authentication: Authentication-Salesforce.md
+          - Teradata:
+              - Teradata: Database-driver-Teradata.md
+              - LDAP: Authentication-LDAP-Mechanism.md
           - Trino: Database-driver-Trino.md
           - Yellowbrick: Database-driver-Yellowbrick.md
       - Cloud:
@@ -123,7 +127,9 @@ nav:
               - Cloud SQL for SQL Server: Database-driver-Microsoft-SQL-Server-on-Google-Cloud.md
               - Firestore: Database-driver-Firestore.md
               - Spanner: Database-driver-Google-Cloud-Spanner.md
-          - Snowflake: Snowflake.md
+          - Snowflake:
+              - Snowflake: Snowflake.md
+              - Snowflake native authentication: Authentication-Snowflake.md
       - Embedded:
           - SQLite: Database-driver-SQLite.md
       - File drivers:
@@ -289,11 +295,12 @@ nav:
     - Windows silent install: Windows-Silent-Install.md
     - Snap installation: Snap-installation.md
   - About DBeaver:
-    - DBeaver editions:
+    - Editions:
       - Enterprise edition: Enterprise-Edition.md
       - Lite edition: Lite-Edition.md
       - Ultimate edition: Ultimate-Edition.md
     - Release cycles: DBeaver-release-cycles.md
+    - License types: Differences-between-license-types.md
     - Statistics collection: Statistics-Collection.md
+    - Customer technical support: Customer-technical-support-information.md
   - FAQ: FAQ.md
-  - Technical support information: Customer-technical-support-information.md

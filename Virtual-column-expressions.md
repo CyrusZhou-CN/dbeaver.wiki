@@ -20,7 +20,7 @@ functions, and variables. Expressions are evaluated in real time when you view d
 
 > **Note**: Virtual columns exist only inside DBeaver and are not saved in the database.
 
-### How to use
+## How to use
 
 You can access the settings for configuring virtual columns through two different methods:
 
@@ -42,26 +42,26 @@ You can access the settings for configuring virtual columns through two differen
 > Virtual columns are shown alongside other columns in the Data Editor. Their values are calculated dynamically based on
 > your expression.
 
-#### Functions
+### Functions
 
 Functions are grouped into namespaces. You can refer to the functions in the namespaces as variables -
 `nsName.functionName(parameters)`.
 
-##### math
+#### math
 
 You can access all math functions as `math.function(parameters)`.  
 
 > See the full list of supported math functions in
 > the [Oracle documentation](https://docs.oracle.com/cd/E12839_01/apirefs.1111/e12048/functmath.htm).
 
-##### geo
+#### geo
 
 | Function | Parameters                        | Description                                                                   |
 |----------|-----------------------------------|-------------------------------------------------------------------------------|
 | wktPoint | (`longitude`, `latitude`)         | Produces WKT (geometry) point out of two coordinates. Default SRID is `4326`. |
 | wktPoint | (`longitude`, `latitude`, `srid`) | Produces WKT (geometry) point out of two coordinates and SRID                 |
 
-##### content
+#### content
 
 If you have JSON or XML columns in your table, you can add a virtual column with an expression for these columns.
 
@@ -90,7 +90,7 @@ All these types can be used without quotes in the return type parameter. `conten
 >  content.xml(column1, "nodeset", "/Employees/Employee[gender='Female']/name/text()")
 >  ```
 
-##### row
+#### row
 
 `row` is a map of all columns in the current row, where keys are column names and values are column values.
 Use quotes or backticks for names with spaces, punctuation, or digits.
@@ -109,7 +109,7 @@ You can also refer to columns without `row` if their names are simple (no spaces
 > FirstName + ' ' + LastName
 > ```
 
-##### table
+#### table
 
 `table` contains metadata about the current table. Supports:
 
@@ -123,7 +123,7 @@ You can also refer to columns without `row` if their names are simple (no spaces
 > table.name
 > ```
 
-#### Editing virtual columns
+### Editing virtual columns
 
 To modify or delete an existing virtual column:
 
@@ -135,7 +135,7 @@ To modify or delete an existing virtual column:
 
 > **Note**: Changes apply only in DBeaver and don’t affect the database schema.
 
-#### Defining virtual keys
+### Defining virtual keys
 
 In cases where a table lacks a unique key, DBeaver provides the functionality to define a virtual key. This feature
 allows the creation of a custom set of columns that act as a unique identifier for table rows, facilitating the saving

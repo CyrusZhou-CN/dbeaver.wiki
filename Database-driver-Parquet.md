@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Parquet Files driver connection settings](#parquet-files-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
@@ -12,8 +11,6 @@
   - [Additional features](#additional-features)
 - [Supported compression formats](#supported-compression-formats)
 <!-- END doctoc -->
-
-### Overview
 
 This guide provides instructions on how to set up and use Parquet files with DBeaver. The **Parquet** driver
 allows you to work with Parquet data as if it were in a database. You can retrieve data and apply filters, sorting, and
@@ -33,7 +30,7 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 <!-- PRO versions: [UE] end -->
 
-### Parquet Files driver connection settings
+## Parquet Files driver connection settings
 
 This section describes how to set up a connection using the **Parquet** driver. The connection settings page
 requires the following fields:
@@ -51,9 +48,9 @@ requires the following fields:
 > more information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in
 > schemas based on their directory structure.
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **Parquet** driver supports the full range of SQL queries:
 
@@ -62,7 +59,7 @@ The **Parquet** driver supports the full range of SQL queries:
   first time, the driver imports the entire Parquet file into an [internal database](#internal-database) to enable advanced SQL
   functions. Subsequent queries run faster because the data is already imported into internal database.
 
-#### Folder structure
+### Folder structure
 
 When working with a folder containing multiple Parquet files, DBeaver organizes them as follows:
 
@@ -90,7 +87,7 @@ DBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on a **Parquet** file for the first
 time, the **Parquet** driver processes the data by importing it into a temporary internal SQLite database.
@@ -103,7 +100,7 @@ the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the process
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
-#### Additional features
+### Additional features
 
 DBeaver provides additional features compatible with **Parquet** driver, but not exclusive to it:
 
@@ -113,7 +110,7 @@ DBeaver provides additional features compatible with **Parquet** driver, but not
 | Data Visualization | [Visual Query Builder](Visual-Query-Builder) |
 |                    | [Charts](Managing-Charts)                    |
 
-### Supported compression formats
+## Supported compression formats
 
 DBeaver supports the following compression formats for Parquet files:
 

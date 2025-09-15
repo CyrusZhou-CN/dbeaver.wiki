@@ -12,12 +12,12 @@
 Welcome to DBeaver, a powerful and user-friendly database management tool. This guide will help you get started with
 DBeaver, from installation to basic database operations.
 
-### Introduction
+## Introduction
 
 DBeaver is an open-source universal database tool that supports a wide variety of databases including SQL, NoSQL, and
 more. It provides an intuitive interface for database management, development, and analysis.
 
-### First steps
+## First steps
 
 To ensure a smooth start with DBeaver, we have outlined the initial steps you need to take. These steps will guide you
 from download and installation to basic database operations, helping you to become familiar with DBeaver's environment and its
@@ -38,7 +38,7 @@ powerful features.
 - **[Basic operations](Basic-operations)**
   <br>Walk through the basic steps for your first use of DBeaver.
 
-### DBeaver essentials
+## DBeaver essentials
 
 Refer to these resources for comprehensive support in your database operations.
 
@@ -69,7 +69,7 @@ Refer to these resources for comprehensive support in your database operations.
 - **[Backup and Restore databases](Backup-Restore)**
   <br>Protect and recover your database data efficiently.
 
-### Additional resources
+## Additional resources
 
 Here are some resources for additional support and information:
 

@@ -15,7 +15,7 @@ authenticated and encrypted links between networked computers.
 
 > **Note**: SSL parameters are optional and should only be specified if required by your server configuration. 
 
-### Setting up SSL configuration
+## Setting up SSL configuration
 
 To set up **SSH**, you need to configure the following settings:
 
@@ -54,7 +54,7 @@ To set up **SSH**, you need to configure the following settings:
 
 > **Tip**: Use [network profiles](Network-profiles) to save and reuse your settings across multiple connections.
 
-### Setting up SSL configuration via Driver properties
+## Setting up SSL configuration via Driver properties
 
 For some databases, an alternative method to configure SSL settings is available through the **Driver properties** tab.
 This approach allows access to additional or driver-specific SSL options that may not be present in the main SSL tab:
@@ -69,18 +69,18 @@ This approach allows access to additional or driver-specific SSL options that ma
 3. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
    configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
 
-### Troubleshooting SSL issues
+## Troubleshooting SSL issues
 
 If you encounter a `Pkix path building failed` error, it may be due to incorrect SSL configurations. A common resolution
 is to consider ignoring host name validation, an option available for some databases in the **SSL** tab of the Connection
 settings, which can help bypass common SSL errors.
 
-### Import custom certificates
+## Import custom certificates
 
 Learn how to import custom root and certificate authority (CA) certificates into DBeaver.
 See [Import custom certificates](Import-SSL-Certificates) for detailed instructions.
 
-### Oracle SSL configuration
+## Oracle SSL configuration
 
 Learn how to set up SSL connections for Oracle databases, including wallet creation and configuration steps.
 See [SSL for Oracle](SSL-Configuration-Oracle) for the full guide.

@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration options](#configuration-options)
   - [Environment variable](#environment-variable)
   - [Password file](#password-file)
@@ -11,8 +10,6 @@
   - [Remove the environment variable](#remove-the-environment-variable)
   - [Delete the password file](#delete-the-password-file)
 <!-- END doctoc -->
-
-### Overview
 
 Automation security in DBeaver allows [scheduled tasks](Task-Scheduler) to run without manual password entry. This
 is useful for automating processes such as sending emails or executing database queries in the background.
@@ -28,11 +25,11 @@ To use automation security:
 > **Warning**: Automation security is less secure, as local credentials can be decrypted by anyone with access to the
 > machine. Only enable it on controlled machines where task execution is critical.
 
-### Configuration options
+## Configuration options
 
 You can provide a password in one of the following ways:
 
-#### Environment variable
+### Environment variable
 
 Store the password in memory by setting the `DBEAVER_MASTER_PASSWORD` environment variable. To configure:
 
@@ -47,7 +44,7 @@ Store the password in memory by setting the `DBEAVER_MASTER_PASSWORD` environmen
      export DBEAVER_MASTER_PASSWORD="your_password"
      ```
 
-#### Password file
+### Password file
 
 Store the password in a file and reference it using `DBEAVER_MASTER_PASSWORD_PATH`. To configure:
 
@@ -69,11 +66,11 @@ Store the password in a file and reference it using `DBEAVER_MASTER_PASSWORD_PAT
    chmod 600 /path/to/password_file
    ```
 
-### Removing automation security
+## Removing automation security
 
 To remove stored automation security credentials, follow these steps:
 
-#### Remove the environment variable
+### Remove the environment variable
 
 If you stored the password using an environment variable, delete it:
 
@@ -86,7 +83,7 @@ If you stored the password using an environment variable, delete it:
   unset DBEAVER_MASTER_PASSWORD
   ```
 
-#### Delete the password file
+### Delete the password file
 
 If you stored the password in a file, delete it securely:
 

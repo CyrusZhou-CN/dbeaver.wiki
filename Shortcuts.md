@@ -35,7 +35,7 @@ row**.
 If you mostly use keyboard, to get more shortcuts you can switch default key scheme to **DBeaver Keyboard Only** key
 scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 
-### Connection
+## Connection
 
 | Shortcut for Windows/Linux      | Shortcut for macOS | Action                                                                    |
 |---------------------------------|--------------------|---------------------------------------------------------------------------|
@@ -55,7 +55,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+9                          | ⌃9                 | Select connection for current editor                                      |
 | Alt+Shift+Down/Up               | Alt+⌥+Down/Up      | Switch vertical tabs                                                      |
 
-### Result Set
+## Result Set
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                   |
 |-----------------------|--------------------|----------------------------------------------------------|
 | Alt+Insert            | ⌥Insert            | Add new row                                              |
@@ -95,7 +95,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Alt+9                 | ⌘+⌥+9              | Zoom out (decrease default font size)                    |
 | Alt+0                 | ⌘+⌥+0              | Zoom in (increase default font size)                     |
 
-### Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)
+## Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Alt+Shift+Right||Move column(s) right|
@@ -110,7 +110,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Ctrl+Alt+F3||Show/hide results panel (References)|
 |Ctrl+Alt+F2||Show/hide results panel (Value)|
 
-### Data Editor
+## Data Editor
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Space|⌃Space|Enable autocomplete|
@@ -139,7 +139,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Alt+/|⌃.|Context insensitive completion|
 |Ctrl+Shift+Space|⌃⇧Space|Context insensitive completion (SQL Editor Context)|
 
-### Text Editor
+## Text Editor
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Shift+Y|⇧⌘Y|Changes the selection to lowercase|
@@ -184,7 +184,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Ctrl+=|⌘=|Zoom in text, increase default font size for text editors|
 |Ctrl+-|⌘-|Zoom out text, decrease default font size for text editors|
 
-### SQL Editor
+## SQL Editor
 
 | Shortcut for Windows/Linux | Shortcut for macOS | Action                                                                                                                                             |
 |----------------------------|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -217,11 +217,11 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                                                                                                                   |
 | Alt+Ctrl+→                 | ⌥+⌘+→              | Trigger AI query suggestion. Press <kbd>→</kbd>, <kbd>Tab</kbd>, or <kbd>Enter</kbd> to insert the suggestion. Press <kbd>Esc</kbd> to dismiss it. |
 
-### Diagrams
+## Diagrams
 
 See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
-### Visual Query Builder
+## Visual Query Builder
 
 | Shortcut for Windows/Linux                                | Shortcut for macOS                                      | Action                                         |
 |-----------------------------------------------------------|---------------------------------------------------------|------------------------------------------------|
@@ -237,14 +237,14 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
 > **Important**: The shortcuts <kbd>Alt+1</kbd> through <kbd>Alt+6</kbd> are only effective in the DBeaver Keyboard Scheme.
 
-### Search
+## Search
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+H|⌃H|Open the Search dialog|
 |Ctrl+Alt+G|⌥⌘G|Searches the files in the workspace for specific text|
 |Ctrl+Alt+Shift+F|⌥⇧⌘L|Quick search in Windows|
 
-### Data viewer
+## Data viewer
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Tab|Tab|Cycle through hand tool and previously used tool|
@@ -261,7 +261,7 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Alt+Shift+Q, Y|⌥⌘Q Y|Shows a particular view (Synchronize)|
 |Alt+Shift+Q, V|⌥⌘Q V|Shows a particular view (Variables)|
 
-### Window
+## Window
 | Shortcut for Windows/Linux |Shortcut for macOS|Action|
 |----------------------------|-------|-------|
 | F12                        |⌘F12|Activate Editor|
@@ -286,7 +286,7 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 | Ctrl+_                     |⇧⌘-|Split or join the currently active editor (Horizontal)|
 | Ctrl+_                     |⇧⌘[|Split or join the currently active editor (Vertical)|
 
-### Database Navigator
+## Database Navigator
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Shift+,|⌃⇧,|Link with editor|
@@ -294,14 +294,14 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Enter|↩|Opens task configuration|
 |Ctrl+Shift+A|⌃⇧A|Set as default object|
 
-### Properties Entity Editor
+## Properties Entity Editor
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Alt+Shift+Up|Alt+Shift+Up|Switch to the next entity property left-side tab|
 |Alt+Shift+Down|Alt+Shift+Down|Switch to the previous entity property left-side tab|
 | Ctrl+Alt+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown  |  Ctrl+⌥+PageUP/PageDown </br> Ctrl+Shift+PageUP/PageDown | Switch vertical tabs|
 
-### Navigation tree
+## Navigation tree
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Alt+Left|⌘[|Move backward in the editor navigation history|
@@ -323,7 +323,7 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Ctrl+PageUp|⌃⇞|Switch to the previous tab|
 |Alt+Shift+W|⌥⌘W|Open the Show In menu|
 
-### File
+## File
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |F2|F2|Rename the selected item|
@@ -338,7 +338,7 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Ctrl+P|⌘P|Print|
 |Alt+Enter|⌘I|Display the properties of the selected item|
 
-### Run/Debug
+## Run/Debug
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Alt+M|⌥⌘M|Add memory block|
@@ -362,7 +362,7 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Ctrl+T|⌘T|Toggle visibility of the Memory Monitors Pane|
 |Shift+F5|⇧F5|Toggles enablement of debug step filters|
 
-### Git
+## Git
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Left|⌘←|Collapse Working Tree|
@@ -373,17 +373,17 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 |Ctrl+Shift+K|⌃⇧K|Commit changes to Git|
 |Ctrl+Shift+U|⌃⇧U|Update changes from Git|
 
-### Project
+## Project
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+B|⌘B|Build all projects|
 
-### Oracle
+## Oracle
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+F9|⌃F9|Compile|
 
-### Utility
+## Utility
 
 | Shortcut for Windows&Linux          | Shortcut for macOS | Action                                                                                               |
 |-------------------------------------|--------------------|------------------------------------------------------------------------------------------------------|
@@ -392,12 +392,12 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 | CTRL+ALT+PAGE_UP CTRL+ALT+PAGE_DOWN |                    | Switch between tabs in database object Properties view                                               |
 | Alt+Insert                          | ⌘+N                | Create Object<br/> It is available both in the **Database Navigator** and the **Properties Editor**. |
 
-### Help
+## Help
 |Shortcut for Windows&Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |F1|F1|Open the documentation|
 
-#### References
+### References
 
 <a id="cur_query"></a>`*` - Current query is the query under cursor or the selected text. Query is separated from other script queries by delimiter   (; by default) or by empty lines.  
 <a id="cur_script"></a>`**` - Current script is a set of all queries in the current SQL file. If there is a text selection then only queries in this selection are processed. Queries are separated from each other with a delimiter (; by default).  

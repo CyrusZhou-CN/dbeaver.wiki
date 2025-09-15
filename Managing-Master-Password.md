@@ -3,18 +3,15 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Security considerations](#security-considerations)
-  - [Encrypted data](#encrypted-data)
+- [Security considerations](#security-considerations)
+- [Encrypted data](#encrypted-data)
 - [Configure Master Password](#configure-master-password)
-  - [Set up a password hint](#set-up-a-password-hint)
+- [Set up a password hint](#set-up-a-password-hint)
 - [Change the Master password](#change-the-master-password)
 - [Recover the Master Password](#recover-the-master-password)
 - [Delete the Master Password](#delete-the-master-password)
 - [Administrator configuration of Master password policy](#administrator-configuration-of-master-password-policy)
 <!-- END doctoc -->
-
-### Overview
 
 The Master password feature strengthens the security of DBeaver by encrypting credentials and sensitive data using a
 secure storage system.
@@ -28,7 +25,7 @@ When you use the Master password feature:
 - **Project Specificity**: Connections with passwords can't be shared across users in projects because of the secure,
   user-specific storage. For more details, see [Project Security](Project-security) article.
 
-#### Security considerations
+## Security considerations
 
 Secure storage is designed with security prioritization, which has certain trade-offs:
 
@@ -36,7 +33,7 @@ Secure storage is designed with security prioritization, which has certain trade
   developers, which is mainly due to the OS-specific nature of password storage.
 - **User-Specific Encryption**: The Master Password secures data by locking it to your specific device.
 
-#### Encrypted data
+## Encrypted data
 
 DBeaver requires the Master password in these cases:
 
@@ -51,7 +48,7 @@ DBeaver requires the Master password in these cases:
   data to Tableau.
 - **Using [AI features](AI-Smart-Assistance)**: To store and encrypt your AI access token.
 
-### Configure Master Password
+## Configure Master Password
 
 To set up the Master Password in DBeaver:
 
@@ -71,7 +68,7 @@ Once the **Master Password** provider is selected, you can manage secure storage
 > **Important**: DBeaver does not store the Master Password. If both the password
 > and [password hints](#set-up-a-password-hint) are forgotten, the Master Password cannot be recovered or reset.
 
-#### Set up a password hint
+## Set up a password hint
 
 When creating a Master password, it is recommended to set up a password hint. This hint will assist you if you need to
 recover your password.
@@ -84,7 +81,7 @@ recover your password.
 
     ![](images/ug/Password-recovery.png)
 
-### Change the Master password
+## Change the Master password
 
 To change the Master password, follow these steps:
 
@@ -94,7 +91,7 @@ To change the Master password, follow these steps:
 > **Important**: When you change your Master password, the old one cannot be viewed or retrieved after recovery. Ensure
 > you remember your new password or write it down in a secure place.
 
-### Recover the Master Password
+## Recover the Master Password
 
 If you've forgotten your Master Password, you can attempt to recover it by following these steps:
 
@@ -117,7 +114,7 @@ Once recovered, you can:
 - **Change the Master Password** by selecting **Change password**.
 - **Delete the Master Password** by selecting **Delete password**.
 
-### Delete the Master Password
+## Delete the Master Password
 
 > **Warning**: Be aware that deleting the Master password will result in the loss of all saved credentials.
 
@@ -126,7 +123,7 @@ Once recovered, you can:
 3. Confirm the action when prompted.
 4. Restart DBeaver for the changes to take effect.
 
-### Administrator configuration of Master password policy
+## Administrator configuration of Master password policy
 
 Administrators can customize various aspects of the Master password policy. This includes setting the minimum length of
 the password, the minimum count of letters, digits, and symbols required, and the enforcement of mixed case (uppercase

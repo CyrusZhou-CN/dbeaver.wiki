@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [SQLite connection configuration](#sqlite-connection-configuration)
     - [General SQLite connection settings](#general-sqlite-connection-settings)
@@ -20,8 +19,6 @@
   - [SQLite database objects](#sqlite-database-objects)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use SQLite with DBeaver.
 

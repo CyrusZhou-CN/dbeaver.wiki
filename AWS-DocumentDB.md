@@ -2,20 +2,17 @@
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Connections](#connections)
 - [Queries](#queries)
 <!-- END doctoc -->
 
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-### Overview
-
 AWS DocumentDB is based on the [MongoDB](MongoDB) engine.  
 It has several minor differences in the query processing and network configuration.  
 However, most features which work for MongoDB will work for DocumentDB as well. Please refer to the [MongoDB](MongoDB) article. 
 
-### Connections
+## Connections
 
 AWS restricts direct access to DocumentDB clusters from outside of the cloud (region). So you can connect to it directly (using a cluster host name) only when DBeaver is deployed on the EC2 instance.  
 
@@ -23,7 +20,7 @@ In other cases you will need to use the SSH tunnel through a proxy machine to ac
 
 In DBeaver you can use the SSH tab on the connection settings page. Just enter proxy host, user name and specify a private key file (it is provided by AWS as a keypair).
 
-### Queries
+## Queries
 
 DBeaver processes DocDB SQL queries exactly like in [MongoDB](MongoDB). It supports SELECT, UPDATE, INSERT and DELETE queries.  
 SELECT queries support WHERE, ORDER BY, GROUP BY and HAVING clauses.

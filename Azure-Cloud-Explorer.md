@@ -2,19 +2,17 @@
 <!-- META products: [UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-### Overview
 
 DBeaver offers enhanced capabilities for managing and connecting to Azure databases directly from the DBeaver
 interface. The processes for creating and modifying connections are comprehensively detailed in
 the [Cloud Explorer](Cloud-Explorer) article. This guide explains the essential steps to connect
 to an Azure database using DBeaver.
 
-### Connection setup
+## Connection setup
 
 1. Click on the Cloud Explorer button ![](images/ug/cloud-explorer/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.

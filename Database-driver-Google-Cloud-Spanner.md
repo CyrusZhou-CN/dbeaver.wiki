@@ -1,22 +1,19 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-    - [Google Spanner specialty](#google-spanner-specialty)
+- [Google Spanner specialty](#google-spanner-specialty)
 - [Setting Up](#setting-up)
-  - [Google Spanner connection settings](#google-spanner-connection-settings)
-    - [Connection details](#connection-details)
+- [Google Spanner connection settings](#google-spanner-connection-settings)
+  - [Connection details](#connection-details)
 - [Google Spanner driver properties](#google-spanner-driver-properties)
 - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Google Spanner with DBeaver](#powering-google-spanner-with-dbeaver)
-  - [Google Spanner database objects](#google-spanner-database-objects)
-  - [Google Spanner additional features in DBeaver](#google-spanner-additional-features-in-dbeaver)
+- [Google Spanner database objects](#google-spanner-database-objects)
+- [Google Spanner additional features in DBeaver](#google-spanner-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 This guide provides step-by-step instructions on how to set up and manage Google Cloud Spanner databases using DBeaver.
 
@@ -26,12 +23,11 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/spanner/google-cloud-spanner-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-> **Tip**: Users with [Ultimate](Ultimate-Edition) and <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> editions of DBeaver can connect to their Google Spanner
-> databases using the [Cloud Explorer](Cloud-Explorer).
+<!-- PRO versions: [UE] start -->
+> **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-#### Google Spanner specialty
+## Google Spanner specialty
 
 Google Spanner is a distributed database system that combines features from both relational and NoSQL databases. It stands out for its large-scale capabilities, designed to
 manage extensive data across numerous nodes while maintaining high availability and global consistency. 
@@ -51,7 +47,7 @@ and offers a robust solution for strong consistency on a global scale. For a mor
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, and Kubernetes.
 
-### Google Spanner connection settings
+## Google Spanner connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Google Spanner database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Google Spanner database.
@@ -70,7 +66,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                              |
 | **Driver Settings**    | If there are any [specific driver settings](#google-spanner-driver-properties), configure them here.                                                                                                                                                                                                                                                                                            |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Google Spanner connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -110,7 +106,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -119,7 +115,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Google Spanner databases. This includes the ability to view and manage
 databases, along with numerous unique capabilities aimed at optimizing database operations.
 
-### Google Spanner database objects
+## Google Spanner database objects
 
 DBeaver lets you view and manipulate a wide range of Google Spanner database objects. DBeaver has extensive support for
 various Google Spanner metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -134,7 +130,7 @@ various Google Spanner metadata types, allowing you to interact with a wide vari
     - Views
     - Procedures
 
-### Google Spanner additional features in DBeaver
+## Google Spanner additional features in DBeaver
 
 DBeaver provides additional features compatible with Google Spanner, but not exclusive to it:
 

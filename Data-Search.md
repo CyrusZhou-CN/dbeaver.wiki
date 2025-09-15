@@ -1,5 +1,12 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Search](#search)
+<!-- END doctoc -->
+
+
+## Search
 
 To search for data in the result set, press <kbd>CTRL+F</kbd>. The standard Find/Replace search dialog box will open:
 

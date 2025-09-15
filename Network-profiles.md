@@ -16,7 +16,7 @@ They'll help you avoid repeating the same setup every time you create a new conn
 > - switch between environments like staging and production  
 > - need to keep access settings consistent across different connections
 
-#### Create a profile
+## Create a profile
 
 To create a new profile:
 
@@ -43,7 +43,7 @@ To create a new profile:
 
 5. Click **Apply and close**
 
-#### Use a profile
+## Use a profile
 
 To apply a profile:
 

@@ -2,22 +2,19 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Greenplum specialty](#greenplum-specialty)
+- [Greenplum specialty](#greenplum-specialty)
 - [Setting Up](#setting-up)
-  - [Greenplum connection settings](#greenplum-connection-settings)
-    - [Connection details](#connection-details)
-  - [Greenplum driver properties](#greenplum-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure Connection Configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [Greenplum connection settings](#greenplum-connection-settings)
+  - [Connection details](#connection-details)
+- [Greenplum driver properties](#greenplum-driver-properties)
+- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure Connection Configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Greenplum with DBeaver](#powering-greenplum-with-dbeaver)
-  - [Greenplum database objects](#greenplum-database-objects)
-  - [Greenplum Features in DBeaver](#greenplum-features-in-dbeaver)
+- [Greenplum database objects](#greenplum-database-objects)
+- [Greenplum Features in DBeaver](#greenplum-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions on how to set up and use Greenplum with DBeaver.
 
@@ -27,7 +24,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/greeenplum/greenplum-drivers.png)
 
-### Greenplum specialty
+## Greenplum specialty
 
 Greenplum is a highly scalable, multi-node relational database system, primarily used for data warehousing and analytics.
 A key characteristic of Greenplum is its columnar data storage capabilities, making it particularly effective for analytics
@@ -43,7 +40,7 @@ to the [official documentation](https://docs.vmware.com/en/VMware-Greenplum/inde
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, Kubernetes, SSL, and the setup of ODBC/JDBC drivers for Greenplum.
 
-### Greenplum connection settings
+## Greenplum connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Greenplum database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Greenplum database.
@@ -84,7 +81,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                              |
     | **Use prepared statements**                   | Uses prepared statements for SQL execution.                                                                                                                                         |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Greenplum connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -98,7 +95,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Greenplum driver properties
+## Greenplum driver properties
 
 The settings for Greenplum **Driver properties** enable you to adjust the performance of the Greenplum JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Greenplum database.
@@ -112,7 +109,7 @@ Settings** button on the first page of the driver settings. This page offers a r
 Greenplum database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
-### ODBC and JDBC Driver Configuration
+## ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Greenplum database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your Greenplum database using native ODBC drivers, offering an alternative when
@@ -122,7 +119,7 @@ You can find a comprehensive, step-by-step guide on how to install the driver ma
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Secure Connection Configurations
+## Secure Connection Configurations
 
 DBeaver supports secure connections to your Greenplum database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -138,7 +135,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).  
 
@@ -147,7 +144,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for Greenplum databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### Greenplum database objects
+## Greenplum database objects
 
 DBeaver lets you view and manipulate a wide range of Greenplum database objects. DBeaver has extensive support for
 various Greenplum metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -180,7 +177,7 @@ various Greenplum metadata types, allowing you to interact with a wide variety o
     - Session Manager
     - Lock Manager
 
-### Greenplum Features in DBeaver
+## Greenplum Features in DBeaver
 
 DBeaver is not limited to typical SQL tasks. It also includes numerous additional features compatible with Greenplum,
 but not exclusive to it:

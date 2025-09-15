@@ -2,17 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Which databases support replace and insert methods?](#which-databases-support-replace-and-insert-methods?)
-  - [MySQL](#mysql)
-  - [SQLite](#sqlite)
-  - [PostgreSQL](#postgresql)
-  - [FireBird](#firebird)
-  - [Oracle](#oracle)
+- [MySQL](#mysql)
+- [SQLite](#sqlite)
+- [PostgreSQL](#postgresql)
+- [FireBird](#firebird)
+- [Oracle](#oracle)
 <!-- END doctoc -->
 
 
-## Overview
 Sometimes there are situations when you want to ignore the current primary key/unique value when importing into a table.
 
 Some databases have syntax constructs in addition to the INSERT INTO that may help.
@@ -76,7 +74,7 @@ There will be no insertion errors, the first three lines will be replaced and th
 
 ## Which databases support replace and insert methods?
 
-### MySQL
+## MySQL
 <a href="https://dev.mysql.com/doc/refman/8.0/en/insert.html">INSERT IGNORE</a> and <a href="https://dev.mysql.com/doc/refman/8.0/en/replace.html">REPLACE INTO</a>
 
 Insert examples:
@@ -93,7 +91,7 @@ REPLACE INTO language_insert(language_id, name, last_update)
 VALUES(1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-### SQLite
+## SQLite
 <a href="https://sqlite.org/lang_insert.html">Documentation</a>
 <br> "INSERT OR IGNORE" and "INSERT OR REPLACE"
 
@@ -112,7 +110,7 @@ VALUES(1, 'English', '2006-02-15 05:02:19.0');
 ```
 
 
-### PostgreSQL
+## PostgreSQL
 Available for <a href="https://www.postgresql.org/docs/9.5/sql-insert.html">PostgreSQL version 9.5</a>.
 <br/> "ON CONFLICT DO NOTHING" and "ON CONFLICT DO UPDATE SET"
 
@@ -132,7 +130,7 @@ ON CONFLICT (language_id)
 DO UPDATE SET (language_id, name, last_update) = (EXCLUDED.language_id, EXCLUDED.name, EXCLUDED.last_update);
 ```
 
-### FireBird
+## FireBird
 Available for <a href="https://firebirdsql.org/refdocs/langrefupd21-update-or-insert.html">FireBird version 2.1</a>. 
 <br/> "UPDATE OR INSERT INTO"
 
@@ -144,7 +142,7 @@ UPDATE OR INSERT INTO language_insert(language_id, name, last_update)
 VALUES(1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-### Oracle
+## Oracle
 Available for <a href="https://docs.oracle.com/cd/E11882_01/server.112/e41084/sql_elements006.htm#CHDEGDDG">Oracle version 11.2</a>.
 <br/> "INSERT IGNORE ROW INDEX"
 

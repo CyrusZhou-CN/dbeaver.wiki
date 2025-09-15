@@ -31,7 +31,7 @@ This feature is supported for the following data sources:
 * OceanBase
 * Ocient
 
-### Simple plan view
+## Simple plan view
 
 If a database driver supports the visualization of the execution plan, you can see the execution plan of the current query (under cursor) by pressing <kbd>Ctrl+Shift+E</kbd> or clicking **Explain execution plan** on the context menu or in the SQL Editor toolbar: ![](images/ug/Exec-plan.png) (Note: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization#sql-editor-toolbar-customization))
 The execution plan command generates a tree of query execution as one of the result tabs and is convenient in estimating if the query/script is quick/optimal enough: 
@@ -42,7 +42,7 @@ You can click the rows of the execution plan to see their details (statistics) i
 To reevaluate the plan, click the **Reevaluate** button (![](images/ug/Refresh-projects-icon.png)).
 To see the source script on which the plan is based, click the **View Source** button (![](images/ug/View-Source-button.png)).
 
-### Advanced plan view
+## Advanced plan view
 
 In DBeaver [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions you can use an advanced (graph) visualization of the execution plan.  
 This visualization shows the most expensive (cost-based) plan nodes. You can hide all irrelevant nodes (see node details), use horizontal or vertical plan layouts, export it to an image or save it as JSON to send to a colleague.

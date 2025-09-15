@@ -1,23 +1,20 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-  - [Overview](#overview)
-    - [AlloyDB specialty](#alloydb-specialty)
-  - [Setting Up](#setting-up)
-  - [AlloyDB connection settings](#alloydb-connection-settings)
-    - [Connection details](#connection-details)
-    - [Driver properties](#driver-properties)
-  - [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
-  - [Secure connection configurations](#secure-connection-configurations)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+- [AlloyDB specialty](#alloydb-specialty)
+- [Setting Up](#setting-up)
+- [AlloyDB connection settings](#alloydb-connection-settings)
+  - [Connection details](#connection-details)
+  - [Driver properties](#driver-properties)
+- [ODBC and JDBC driver configuration](#odbc-and-jdbc-driver-configuration)
+- [Secure connection configurations](#secure-connection-configurations)
+- [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering AlloyDB with DBeaver](#powering-alloydb-with-dbeaver)
-  - [AlloyDB database objects](#alloydb-database-objects)
-  - [AlloyDB additional features in DBeaver](#alloydb-additional-features-in-dbeaver)
+- [AlloyDB database objects](#alloydb-database-objects)
+- [AlloyDB additional features in DBeaver](#alloydb-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 AlloyDB for PostgreSQL is a fully managed database service, tailored for demanding enterprise workloads. It blends the
 reliability and familiarity of PostgreSQL with Google's advanced technology. This service delivers enhanced performance,
@@ -31,7 +28,7 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 ![](images/database/alloydb/alloydb-drivers.png)
 
-#### AlloyDB specialty
+## AlloyDB specialty
 
 AlloyDB for PostgreSQL is a fully managed database service, tailored for demanding enterprise workloads. It blends
 the reliability and familiarity of PostgreSQL with Google's advanced technology and supports rich metadata structures,
@@ -39,7 +36,7 @@ including tables, views, indexes, sequences, and various data types. Its setup i
 driver configuration. AlloyDB includes support for SQL triggers, stored procedures, and user-defined functions, enhancing 
 its utility for complex data operations. For a more comprehensive understanding of AlloyDB, please refer to the [official documentation](https://cloud.google.com/alloydb/docs).
 
-### Setting Up
+## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, proxies, SSL, and the setup of ODBC/JDBC drivers for AlloyDB.
@@ -47,7 +44,7 @@ configuration of secure connections using SSH, proxies, SSL, and the setup of OD
 > **Note**: The connection process in DBeaver utilizes the standard PostgreSQL driver, tailored to interact with the 
 > AlloyDB service, highlighting its cloud-based characteristics.
 
-### AlloyDB connection settings
+## AlloyDB connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to an AlloyDB database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your AlloyDB database.
@@ -87,7 +84,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **Show `$$` quote as**                        | Displays `$$` quotes as code blocks or strings.                                                                                                                                     |
     | **Show `$tagName$` quote as**                 | Displays `$tagName$` quotes as code blocks or strings.                                                                                                                              |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your AlloyDB connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -101,7 +98,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-#### Driver properties
+### Driver properties
 
 While managing AlloyDB with DBeaver, it's important to understand that the underlying driver is the standard PostgreSQL
 JDBC and ODBC driver.
@@ -117,7 +114,7 @@ You can customize the driver in DBeaver via the **Edit Driver** page, accessible
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 AlloyDB database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-### ODBC and JDBC driver configuration
+## ODBC and JDBC driver configuration
 
 DBeaver provides extensive capabilities for managing AlloyDB database connections via ODBC/JDBC drivers. This
 functionality enables you to connect to your AlloyDB database using native ODBC drivers, offering an alternative when
@@ -126,7 +123,7 @@ specific DBeaver drivers are not available.
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
 
-### Secure connection configurations
+## Secure connection configurations
 
 DBeaver supports secure connections to your AlloyDB database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -142,7 +139,7 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
@@ -151,7 +148,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 DBeaver provides a host of features designed for AlloyDB databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-### AlloyDB database objects
+## AlloyDB database objects
 
 DBeaver lets you view and manipulate a wide range of AlloyDB database objects. DBeaver has extensive support for
 various AlloyDB metadata types, allowing you to interact with a wide variety of database objects, such as:
@@ -187,7 +184,7 @@ various AlloyDB metadata types, allowing you to interact with a wide variety of 
     - Session Manager
     - Lock Manager
 
-### AlloyDB additional features in DBeaver
+## AlloyDB additional features in DBeaver
 
 DBeaver provides additional features compatible with AlloyDB, but not exclusive to it:
 

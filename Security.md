@@ -3,13 +3,10 @@
 > **Note**: This feature is available in Community, [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Changing the password provider](#changing-the-password-provider)
 - [Enabling database secure password storage](#enabling-database-secure-password-storage)
 - [Advanced mode](#advanced-mode)
 <!-- END doctoc -->
-
-### Overview
 
 DBeaver has three password provider options:
 
@@ -26,13 +23,13 @@ DBeaver has three password provider options:
 
 <!-- PRO versions: [LE, EE, UE] start -->
 
-### Changing the password provider
+## Changing the password provider
 
 1. Go to **Window -> Preferences -> General -> Security**.
 2. Select your preferred provider.
 3. Click **Apply** and follow prompts to confirm and update your settings.
 
-### Enabling database secure password storage
+## Enabling database secure password storage
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 
@@ -43,7 +40,7 @@ local [configuration files](Configuration-files-in-DBeaver). To store database c
 2. Check **Database connection credentials**.
 3. Click **Apply**.
 
-### Advanced mode
+## Advanced mode
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 

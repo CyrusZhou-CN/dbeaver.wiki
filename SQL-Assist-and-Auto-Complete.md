@@ -2,14 +2,11 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Completion engines](#completion-engines)
 - [Hippie Engine](#hippie-engine)
 - [Customize](#customize)
 <!-- END doctoc -->
 
-
-### Overview
 
 The SQL Assist feature provides auto-completion of database object names and SQL commands, and other keywords in queries.
 
@@ -22,7 +19,7 @@ Another auto-complete function is that it searches for the last entered identifi
 
 You can also press <kbd>Ctrl+Space</kbd> after the asterisk in the query similar to `SELECT * FROM tableName` or similar to `INSERT INTO tableName (*)` (brackets are important) (you can use ()[]{} brackets) - the asterisk will be replaced with a list of all the table columns.
 
-### Completion engines
+## Completion engines
 
 DBeaver offers three SQL completion engines. You can switch between them in **Window** -> **Preferences** -> **Editor** -> **SQL Editor** -> **Code Completion**.
 
@@ -39,12 +36,12 @@ DBeaver offers three SQL completion engines. You can switch between them in **Wi
 > **Note**: The **Semantic** engine is actively being improved, but if you encounter issues, switching to **Legacy** may
 > provide more stable behavior. We still recommend using **Semantic** for the best overall experience.
 
-### Hippie Engine
+## Hippie Engine
 
 Hippie Engine provides autocompletion based on information from the current script file. It scans files looking for words and adds proposals based on similarity with the given string.
 
 It can be toggled on or off in the **[Code Completion](#customize)** preferences.
 
-### Customize
+## Customize
 
 You can customize your SQL Assist and Auto Complete by navigating to **Window** -> **Preferences** -> **Editor** -> **SQL Editor** -> **Code Completion**, optimizing the performance of the auto-completion feature.

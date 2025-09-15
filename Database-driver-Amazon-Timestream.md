@@ -1,11 +1,9 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Timestream specialty](#timestream-specialty)
+- [Timestream specialty](#timestream-specialty)
 - [Setting up](#setting-up)
 - [Timestream connection settings](#timestream-connection-settings)
   - [Connection details](#connection-details)
@@ -16,8 +14,6 @@
   - [Timestream database objects](#timestream-database-objects)
   - [Timestream features in DBeaver](#timestream-features-in-dbeaver)
 <!-- END doctoc -->
-
-### Overview
 
 This documentation outlines the process of configuring and using AWS Timestream with DBeaver. For more information, visit the
 official [AWS Timestream website](https://aws.amazon.com/timestream/).
@@ -32,7 +28,7 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 > **Tip**: DBeaver can connect to the AWS Timestream databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 <!-- PRO versions: [UE] end -->
 
-#### Timestream specialty
+## Timestream specialty
 
 AWS Timestream, while optimized for time-series data, lacks some features common in traditional relational databases. It
 does not have features like constraints, foreign keys, triggers, views, or complex joins, and sub-queries limit DBeaver's
@@ -50,12 +46,12 @@ on [Powering Timestream with DBeaver](#powering-timestream-with-dbeaver).
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, Proxies, and Kubernetes.
 
-### Timestream connection settings
+## Timestream connection settings
 
 This subsection will outline the settings for establishing a direct connection to a Timestream database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Timestream database.
@@ -72,7 +68,7 @@ The connection settings page requires you to fill in specific fields to establis
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**    | If there are any specific driver settings, configure them here. For a detailed guide on driver properties, please refer to the [official AWS Timestream documentation](https://docs.aws.amazon.com/timestream/latest/developerguide/JDBC.connection-properties.html).                                                                                                    |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Timestream connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -86,7 +82,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Timestream driver properties
+## Timestream driver properties
 
 The settings for Timestream **Driver properties** enable you to adjust the performance of the Timestream JDBC driver.
 
@@ -98,7 +94,7 @@ You can customize the Timestream driver in DBeaver via the **Edit Driver** page,
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
 Timestream database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
 
-### Secure connection configurations
+## Secure connection configurations
 
 DBeaver supports secure connections to your Timestream database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes** and **AWS SSM** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -112,16 +108,16 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Timestream with DBeaver
+## Powering Timestream with DBeaver
 
 DBeaver provides a host of features designed for Timestream databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Timestream database objects
+### Timestream database objects
 
 DBeaver lets you view a few of the Timestream database objects, such as:
 
@@ -129,7 +125,7 @@ DBeaver lets you view a few of the Timestream database objects, such as:
     - Tables
         - Columns
 
-#### Timestream features in DBeaver
+### Timestream features in DBeaver
 
 DBeaver provides the following features compatible with Timestream, but not exclusive to it:
 

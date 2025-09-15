@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [XLSX Files driver connection settings](#xlsx-files-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
@@ -14,8 +13,6 @@
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
 <!-- END doctoc -->
-
-### Overview
 
 This guide provides instructions on how to set up and use XLSX files with DBeaver. The **XLSX** driver allows you 
 to work with XLSX data as if it were in a database. You can retrieve data and apply filters, sorting, and other
@@ -35,7 +32,7 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 <!-- PRO versions: [UE] end -->
 
-### XLSX Files driver connection settings
+## XLSX Files driver connection settings
 
 This section describes how to set up a connection using the **XLSX** driver. The connection settings page
 requires the following fields:
@@ -53,9 +50,9 @@ requires the following fields:
 > information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in schemas
 > based on their directory structure.
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **XLSX** driver supports the full range of SQL queries:
 
@@ -64,12 +61,12 @@ The **XLSX** driver supports the full range of SQL queries:
   first time, the driver imports the entire XLSX file into an [internal database](#internal-database) to enable advanced SQL functions.
   Subsequent queries run faster because the data is already imported into internal database.
 
-#### Structuring XLSX files with a schema
+### Structuring XLSX files with a schema
 
 XLSX files don’t include metadata about their structure, such as column names or data types. To enhance how DBeaver
 interprets these files, you can define a schema using a DDL (Data Definition Language) file.
 
-##### Why use a DDL file
+#### Why use a DDL file
 
 A DDL file helps DBeaver interpret your data more accurately by defining:
 
@@ -77,7 +74,7 @@ A DDL file helps DBeaver interpret your data more accurately by defining:
 - Data types
 - Optional indexes for better performance
 
-##### How to create a DDL file
+#### How to create a DDL file
 
 1. Create a `.ddl` file with the same name as your XLSX file, placing it in the same directory (e.g., `employees.xlsx` and
    `employees.xlsx.ddl`).
@@ -118,7 +115,7 @@ CREATE TABLE sales
 > **Important**: If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
 > types will be inferred from the data.
 
-#### Folder structure
+### Folder structure
 
 When working with a folder containing multiple XLSX files, DBeaver organizes them as follows:
 
@@ -167,7 +164,7 @@ DBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on an **XLSX** file for the first
 time, the **XLSX** driver processes the data by importing it into a temporary internal SQLite database.
@@ -180,7 +177,7 @@ restarts. To speed up queries on the same file in future sessions, you can speci
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
-#### Additional features
+### Additional features
 
 DBeaver provides additional features compatible with **XLSX** driver, but not exclusive to it:
 

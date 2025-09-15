@@ -1,7 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
 - [Master password](#master-password)
@@ -22,11 +21,12 @@
 - [Centralized automatic updates](#centralized-automatic-updates)
 - [License management](#license-management)
 <!-- END doctoc -->
+
 The level of security is one of the key questions for enterprises, and the DBeaver team pays a lot of attention to it. One of the best reasons to use PRO versions is to take advantage of its security tools and features, such as password protection, SSO authentication, teams and roles in Team Edition.
 
 This article briefly describes the most important security options available in DBeaver PRO.
 
-### Master password
+## Master password
 
 You can enhance security in DBeaver with the Master Password, which encrypts credentials and sensitive data
 using a secure storage system. This feature ensures that each user's credentials are individually protected by their own
@@ -34,12 +34,12 @@ Master Password, tying the encryption specifically to their local environment.
 
 > For more details, refer to the [Managing Master Password](Managing-Master-Password) article.
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions,
 see [Secret Providers](Secret-Providers).
 
-### Changing database password
+## Changing database password
 
 Users can change the current database password directly in DBeaver in the following databases:
 
@@ -58,9 +58,9 @@ Users can change the current database password directly in DBeaver in the follow
 
 - [How to change the user password](Change-current-user-password)
 
-### Password protection for Projects
+## Password protection for Projects
 
-#### Master password for all your Projects
+### Master password for all your Projects
 
 You can protect all [Projects](Projects-View) in your local workspace with a Master password.
 
@@ -69,17 +69,17 @@ provider (for instance, OS X Keystore Integration or Windows integration provide
 
 [Learn more about the Master password for Projects](Project-security#master-password)
 
-#### Password for one project
+### Password for one project
 
 You can specify a password for any project to protect all the project's configurations.
 
 [Learn more about project password](Project-security#project-password-management)
 
-### Secure authentication
+## Secure authentication
 
 You can connect to databases using secure authentication via Kerberos or GCP, AWS, and Azure cloud services.
 
-#### Kerberos support
+### Kerberos support
 
 Kerberos is an authentication protocol, the default authentication technology used in Microsoft Windows.
 
@@ -87,7 +87,7 @@ You can connect via Kerberos using keytab, kinit, or a password. Open the connec
 
 [Learn more about authentication via Kerberos](Kerberos-Authentication)
 
-#### SSO authentication
+### SSO authentication
 
 Users can connect to all company services using only one login and password. This is possible if you use SSO - Single Sign-On authentication service.
 
@@ -99,24 +99,24 @@ DBeaver supports the following SSO authentication services:
 - [GCP SSO](GCP-SSO)
 - [Azure](Azure-Cloud-Explorer)
 
-### Predefined connections
-#### Connections import
+## Predefined connections
+### Connections import
 
 You can describe all available database connections in [configuration files](Admin-Manage-Connections#provide-predefined-connections) (in JSON format) or [import from CSV or XML](Admin-Manage-Connections#importing-connections-from-csv-or-xml) DBeaver.
 
-#### Read-only connections
+### Read-only connections
 
 If you want to restrict users from editing connection parameters, you can [protect them with passwords](Admin-Manage-Connections#secure-connections-from-editing).
 
-### Users roles and permissions
+## Users roles and permissions
 
-#### Configuring preferences
+### Configuring preferences
 
 You can customize users preferences before they run DBeaver. For example, you can set the default [simple mode](Simple-and-Advanced-View) for all connections (to show only schemas and tables and hide all system and service objects).
 
 [How to manage preferences](Admin-Manage-Preferences#default-navigator-view-for-new-connections)
 
-#### Roles in Team Edition
+### Roles in Team Edition
 
 The best way to manage user access, restrictions, and permissions is to use  [Team Edition](https://dbeaver.com/dbeaver-team-edition/).
 
@@ -124,13 +124,13 @@ Team Edition allows you to create users and assign them appropriate roles with p
 
 You can add Viewers and Editors to work with prepared data, Managers to prepare data for them, Developers to work with scripts and connections, and administrators to manage everything.
 
-### Centralized automatic updates
+## Centralized automatic updates
 
 If your team works on Microsoft Windows, you can organize DBeaver mass updates in silent mode, without user input, using the Windows Installer command line options.
 
 [Learn more about silent install](Windows-Silent-Install)
 
-### License management
+## License management
 
 You can place the license file in the user's workspace or store it elsewhere, and specify the license path on the command line or in the DBeaver configuration file.
 

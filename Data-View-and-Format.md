@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Data presentation](#data-presentation)
   - [Table and Record views](#table-and-record-views)
   - [Hints](#hints)
@@ -24,11 +23,9 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 In DBeaver you can customize how your data is displayed to suit your needs.
 
-### Data presentation
+## Data presentation
 
 You can switch between data presentations based on your needs.
 
@@ -40,7 +37,7 @@ You can switch between data presentations based on your needs.
 
 > **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 
-#### Table and Record views
+### Table and Record views
 
 By default, data appears in the **Table view**, where rows and columns are organized like a spreadsheet.
 
@@ -61,7 +58,7 @@ A</kbd>), right-click a cell and select **Layout -> Record**.
 > buttons ![Navigation buttons](images/ug/Navigation-buttons.png) at the bottom or the arrow keys on your keyboard. For
 > more details on navigating through rows, see [Navigation](Navigation).
 
-#### Hints
+### Hints
 
 You can use hints to get additional context for data and understand relationships without opening additional panels.
 Hints are available for both **cells** and **column headers**:
@@ -107,11 +104,11 @@ Dictionary title for {column name} referenced row ...**, where you can:
 > resource usage is important, you can disable metadata reading. For more details,
 > see [Disabling metadata queries](Data-Editor#disable-metadata-queries).
 
-### Formatting data
+## Formatting data
 
 You can transform how data is presented in DBeaver.
 
-#### Value display formats
+### Value display formats
 
 | **Format**            | **Description**                                                                                       |
 |-----------------------|-------------------------------------------------------------------------------------------------------|
@@ -125,7 +122,7 @@ To switch between these formats:
 2. Go to **View/Formats -> Value display format**.
 3. Select format.
 
-#### Data transform
+### Data transform
 
 1. Right-click a cell and choose **View/Format -> Set {column name} transform**.
 2. Select a format (e.g., URL, Binary, Numeric, Geometry) and click **OK**.
@@ -148,7 +145,7 @@ To switch between these formats:
 > 1. Right-click any cell and select **View/Format -> Columns transforms...**.  
 > 2. In the window that opens, adjust the formatting settings for multiple columns at the same time.
 
-#### Complex data types
+### Complex data types
 
 For structured data (like objects, structures or arrays), you can expand them into columns.
 
@@ -156,7 +153,7 @@ For structured data (like objects, structures or arrays), you can expand them in
 
 ![](images/ug/Structurize.png)
 
-#### Customizing numeric and date formats
+### Customizing numeric and date formats
 
 You can specify how numeric and time-based data is formatted globally or for a specific database:
 
@@ -167,7 +164,7 @@ You can specify how numeric and time-based data is formatted globally or for a s
 
 > For more details, see [Managing data formats](Managing-Data-Formats).
 
-#### Customizing boolean values
+### Customizing boolean values
 
 You can choose between text-based or icon-based presentations for boolean values.
 
@@ -175,7 +172,7 @@ Go to **Window -> Preferences -> User Interface -> Miscellaneous**.
 
 To toggle between **text-based** and **icon-based** modes, select the desired **Display mode**.
 
-##### Text based mode
+#### Text based mode
 
 You can customize the following options:
 
@@ -186,13 +183,13 @@ You can customize the following options:
 
 ![](images/ug/Data-boolean-presentation-preferences.png)
 
-##### Icon based mode
+#### Icon based mode
 
 In this mode, you can only adjust alignment.
 
-### Row coloring
+## Row coloring
 
-#### Coloring rows by value
+### Coloring rows by value
 
 You can highlight rows with the same value in a specific column:
 
@@ -201,7 +198,7 @@ You can highlight rows with the same value in a specific column:
 
 ![](images/ug/Colored_rows.png)
 
-#### Coloring rows by data types
+### Coloring rows by data types
 
 You can color values based on their data type.
 
@@ -212,7 +209,7 @@ You can color values based on their data type.
 
 > **Note**: Primary key and foreign key columns aren’t colorized.
 
-#### Advanced coloring options
+### Advanced coloring options
 
 For advanced options, choose **View/Format -> Row colors...**. In this window you can set multiple conditions, define
 ranges, or even use regular expressions.
@@ -233,7 +230,7 @@ ranges, or even use regular expressions.
 | **Background**                        | Allows you to choose colors for the cell/s background.                                                                                                               |
 | **Foreground**                        | Sets the text color inside the cells.                                                                                                                                |
 
-##### Gradient coloring
+#### Gradient coloring
 
 You can use gradients to highlight data within a range. For example, you can highlight `Id` values from `1` to `10` with
 a gradient transitioning.
@@ -245,7 +242,7 @@ a gradient transitioning.
 5. Use **Foreground** to set the text color inside the cells, if needed.
 6. Press **OK** to save your settings.
 
-##### Regular expression  
+#### Regular expression  
 
 You can use regular expressions to highlight specific rows.  
 
@@ -256,7 +253,7 @@ You can use regular expressions to highlight specific rows.
 5. Use **Foreground** to set the text color inside the cells, if needed.
 6. Press **OK** to save your settings.
 
-#### Reset coloring
+### Reset coloring
 
 If you want to remove a specific highlight:
 

@@ -2,15 +2,12 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configure proxy](#configure-proxy)
   - [Using system properties](#using-system-properties)
   - [Using environment variable](#using-environment-variable)
   - [Using in-app configuration file](#using-in-app-configuration-file)
 <!-- END doctoc -->
 
-
-### Overview
 
 If you're behind a firewall and can't use the UI to configure proxy, you can configure proxy access using system
 properties, environment variables, or an in-app configuration file:
@@ -19,9 +16,9 @@ properties, environment variables, or an in-app configuration file:
 - with a global environment variable
 - with an in-app configuration file
 
-### Configure proxy
+## Configure proxy
 
-#### Using system properties
+### Using system properties
 
 Edit your `dbeaver.ini` file and add the following lines at the end:
 
@@ -34,7 +31,7 @@ Edit your `dbeaver.ini` file and add the following lines at the end:
 > **Tip**: For more details on finding `dbeaver.ini`,
 > see [Configuration files](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
 
-#### Using environment variable
+### Using environment variable
 
 Set the `JAVA_TOOL_OPTIONS` environment variable:
 
@@ -46,7 +43,7 @@ Set the `JAVA_TOOL_OPTIONS` environment variable:
 
 > **Warning**: This affects all Java applications, not just DBeaver.
 
-#### Using in-app configuration file
+### Using in-app configuration file
 
 The proxy configuration file depends on your installation type.
 

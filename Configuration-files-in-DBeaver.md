@@ -2,15 +2,13 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration files](#configuration-files)
-  - [dbeaver.ini](#dbeaver.ini)
-    - [How to Locate the dbeaver ini](#how-to-locate-the-dbeaver-ini)
-  - [Other configuration files](#other-configuration-files)
-    - [Location of the other configuration files](#location-of-the-other-configuration-files)
+- [dbeaver.ini](#dbeaver.ini)
+  - [How to Locate the dbeaver ini](#how-to-locate-the-dbeaver-ini)
+- [Other configuration files](#other-configuration-files)
+  - [Location of the other configuration files](#location-of-the-other-configuration-files)
 <!-- END doctoc -->
 
-### Overview
 
 DBeaver utilizes several configuration files to tailor the application to user needs. These files include:
 
@@ -18,12 +16,12 @@ DBeaver utilizes several configuration files to tailor the application to user n
 - `data-sources.json`
 - `tasks.json`
 
-### Configuration files
+## Configuration files
 
 Each of the listed files serves a specific purpose, from storing data sources and tasks to overall application settings.
 
 
-#### dbeaver.ini
+## dbeaver.ini
 
 Through modifications to `dbeaver.ini`, you can apply licenses, manage drivers, enhance security, adjust user interface
 settings, and more.
@@ -42,7 +40,7 @@ settings, and more.
 > needs.<br>
 > For detailed information, refer to the [Admin manage preferences](Admin-Manage-Preferences) article.
 
-##### How to Locate the dbeaver ini
+### How to Locate the dbeaver ini
 
 The `dbeaver.ini` file's location varies depending on the operating system and the method of installation. As a general
 rule, you can find `dbeaver.ini` in the directory where DBeaver is installed. For macOS, specifically, it is located in
@@ -60,7 +58,7 @@ Here are the common locations based on the operating system and installation met
 > Edition, `DBeaverLite` for Lite Edition, `DBeaverEE` for Enterprise Edition, and `DBeaverUltimate` for
 > Ultimate Edition.
 
-#### Other configuration files
+## Other configuration files
 
 The `data-sources.json` and `tasks.json` configuration files in DBeaver serve crucial roles, particularly when it comes
 to the portability of database connections and tasks configurations across different DBeaver installations.
@@ -70,7 +68,7 @@ to the portability of database connections and tasks configurations across diffe
 | `data-sources.json` | The value of `data-sources.json` lies in its ability to facilitate the migration of database connections from one DBeaver installation to another. This is particularly useful when moving to a new workstation, setting up a team member with the same database connections, or ensuring consistency across different environments for testing or development purposes. |
 | `tasks.json`        | This file stores the configuration for various tasks, such as SQL scripts execution, data transfer operations, and other automated tasks. Similar to `data-sources.json`, `tasks.json` allows for the easy migration of configured tasks from one DBeaver instance to another.                                                                                           |
 
-##### Location of the other configuration files
+### Location of the other configuration files
 
 The location of `data-sources.json` and `tasks.json` files is consistent across all operating systems, relative to the
 DBeaver workspace:

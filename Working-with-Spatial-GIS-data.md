@@ -44,7 +44,7 @@ DBeaver's support of spatial data covers the following databases:
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.
 
-### Spatial data viewer
+## Spatial data viewer
 
 The Spatial data viewer in DBeaver is a tool designed to visualise and interact with spatial data. It provides a
 graphical representation of your spatial data, enhancing your ability to understand and analyze it.  
@@ -53,7 +53,7 @@ graphical representation of your spatial data, enhancing your ability to underst
 
 ![](images/ug/Data-view-gis-presentation.png) <!--CMD:SKIP-->
 
-#### Differentiating data on the map
+### Differentiating data on the map
 
 Every table column has its own color on the map. This helps you find the information you need on the map if you know
 which column it belongs to.
@@ -63,7 +63,7 @@ If you click on an object on the map the following information will be displayed
 2. Displayable data (strings, numbers, dates etc.) from every other column in the corresponding row
 
 
-#### Tile layer management
+### Tile layer management
 DBeaver has several predefined map tiles. The tiles can be chosen with the combo below the viewer:
 
 ![](images/ug/gis-layer-management.png)
@@ -73,7 +73,7 @@ you can either select a layer or click on the **Manage** option.
 
 The **Manage** option provides the ability to upload your own layers and hide pre-installed layers from the menu.
 
-#### Defining custom tile layer
+### Defining custom tile layer
 At this point, you may be wondering what to put in the Layers definition box. Here is a brief explanation.
 
 DBeaver's spatial data viewer uses Leaflet under the hood. To define a custom tile layer, you wll need to provide
@@ -84,7 +84,7 @@ For more detailed information on how to use the `L.tileLayer()` function, refer 
 the [official Leaflet documentation](https://leafletjs.com/index.html#tilelayer). To get started, you can also look at
 the definition of predefined tiles in DBeaver.
 
-### Viewing string or binary data from any Database on a map 
+## Viewing string or binary data from any Database on a map 
 
 In DBeaver, you can visualize your geodata on the map, regardless of whether it is stored as string or binary data. To do
 this, select the data cell and navigate to the **View/Format** setting. From there, choose the **Set columnName format** option
@@ -98,7 +98,7 @@ data.
 
 ![](images/ug/Data-view-gis-string-to-spatial.png)
 
-### Labels on a map
+## Labels on a map
 
 You can also enable labels on the map using the **Show labels** button. This feature allows you to visualize specific data
 on the map, providing a more detailed view of your spatial data.
@@ -112,7 +112,7 @@ between the data.
 > **Tip**: Once the labels are enabled, the button's name changes to **Hide labels**, allowing you to easily toggle the display of
 > labels on the map.
 
-### Copying the viewport area
+## Copying the viewport area
 
 DBeaver's spatial data viewer also includes a feature that allows you to copy the extent of the current viewport area.
 
@@ -145,15 +145,15 @@ In this query, you replace `<paste bounds here>` with the coordinates you copied
 > **Tip**: If you want to copy the extent of a specific selection, you can use the **Toggle lasso** tool to **Copy selection bounds**,
 > and copy the coordinates.
 
-### Additional features
+## Additional features
 
-#### Copying coordinates
+### Copying coordinates
 
 You can copy coordinates to the clipboard from any point on the map: just right-click anywhere and select **Copy coordinates**. It copies the coordinates formatted as `latitude`, `longitude` to the clipboard.\
 
 > **Note**: The coordinates are copied according to `EPSG:4326 CRS` and are just raw numbers. You may need to remove a comma and switch the `latitude` and `longitude` places to correctly insert it into a database.
 
-#### Miscellaneous buttons
+### Miscellaneous buttons
 
 You can use buttons at the bottom of the view for additional features:
 
@@ -165,7 +165,7 @@ You can use buttons at the bottom of the view for additional features:
   in (`latitude`/`longitude`) format while the Leaflet reads it as (`longitude`, `latitude`). This button does not change anything
   in the source data, it just changes how this data is read to show the accurate information on the map.
 
-#### Viewing Curve Geometries
+### Viewing Curve Geometries
 
 You can now visualize the curve geometries in DBeaver's spatial data viewer. This enhancement allows you to work with
 complex spatial data types such as `CIRCULARSTRING`, `COMPOUNDCURVE`, `CURVEPOLYGON`, `MULTICURVE`, and `MULTISURFACE`. 

@@ -2,14 +2,11 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Key Operations](#key-operations)
   - [Toolbar controls](#toolbar-controls)
   - [Context menu](#context-menu)
 <!-- END doctoc -->
 
-
-## Overview
 
 When you open the **Properties** tab of the [Database Object Editor](Database-Object-Editor), you'll see the
 following interface elements:

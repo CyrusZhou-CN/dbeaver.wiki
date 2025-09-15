@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Finding jstack](#finding-jstack)
   - [For macOS and Linux](#for-macos-and-linux)
   - [For Windows](#for-windows)
@@ -13,8 +12,6 @@
   - [For Windows users](#for-windows-users)
 <!-- END doctoc -->
 
-
-### Overview
 
 Sometimes (due to some bug) DBeaver UI hangs, freezes, or works incorrectly. It is usually impossible to find the reason
 for such an issue without a thread dump. A thread dump is information about the internal execution state of the Java
@@ -29,17 +26,17 @@ locate its directory in the DBeaver installation and execute it from there.
 > DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
 purchase a separate Java license to use DBeaver.
 
-### Finding jstack
+## Finding jstack
 
 The location of `jstack` varies depending on your operating system:
 
-#### For macOS and Linux
+### For macOS and Linux
 
 - Find the directory where DBeaver is installed. On macOS, proceed to the `Contents/Eclipse` subdirectory. Then, in both
   macOS and Linux systems, locate the `jre/bin/jstack` directory. This is the typical location for `jstack` in DBeaver
   installations.
 
-#### For Windows
+### For Windows
 - Find the directory where DBeaver is installed. 
 - Within this directory, go to `jre/bin/jstack.exe`. 
   This is the standard path to find `jstack` in DBeaver installations on Windows systems.
@@ -48,7 +45,7 @@ The location of `jstack` varies depending on your operating system:
 > checkbox), `jstack.exe` will not be present. In this case, you need to install Java separately and locate `jstack.exe`
 > within the Java installation directory.
 
-### Generating a thread dump on Windows
+## Generating a thread dump on Windows
 
 To create a thread dump in DBeaver on Windows, follow these steps:
 
@@ -72,7 +69,7 @@ To create a thread dump in DBeaver on Windows, follow these steps:
     to `dbeaver-thread-dump.txt` in your home directory (e.g., `C:\Users\Username`). This file contains the thread dump
     information that can be attached to a GitHub issue for further analysis.
 
-### Generating a thread dump on Mac and Linux
+## Generating a thread dump on Mac and Linux
 
 To create a thread dump in DBeaver on macOS and Linux systems, you can use the included `jstack` tool via the terminal. The
 following script will generate a thread dump and save it as `dbeaver-thread-dump.txt` in your home directory:
@@ -84,9 +81,9 @@ following script will generate a thread dump and save it as `dbeaver-thread-dump
 > **Tip**: Replace `YOUR-VERSION-OF-DBEAVER.app` with the version of DBeaver you have installed. For example, if you
 > have DBeaver Lite version, the path would be `/Applications/DBeaverLite.app/Contents/Eclipse/jre/Contents/Home/bin/jstack`.
 
-### Generating a thread dump without Java
+## Generating a thread dump without Java
 
-#### For Linux users
+### For Linux users
 
 If you are running DBeaver on Linux using the tar.gz version without Java included, you will need to install the Java
 Development Kit (JDK) to generate a thread dump. Follow these steps:
@@ -110,7 +107,7 @@ jstack $(pgrep dbeaver) > ~/dbeaver-thread-dump.txt
 After running this script, you will find the `dbeaver-thread-dump.txt` file in your home directory, containing the
 necessary thread information for diagnosing issues.
 
-#### For Windows users
+### For Windows users
 
 If you are using DBeaver on Windows without Java, consider installing [Adoptium OpenJDK](https://adoptium.net/).
 

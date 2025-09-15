@@ -2,21 +2,19 @@
 <!-- META products: [UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Requirements for AWS connection](#requirements-for-aws-connection)
   - [Setting up AWS permissions](#setting-up-aws-permissions)
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-### Overview
 
 DBeaver facilitates advanced functionalities for efficiently managing and connecting to Amazon Web Services (AWS) databases
 through its user interface. The process for setting up and altering connections is detailed in
 the [Cloud Explorer article](Cloud-Explorer). This article outlines the key steps and prerequisites for connecting to
 an AWS database using DBeaver.
 
-### Requirements for AWS connection
+## Requirements for AWS connection
 
 Before initiating a connection to an AWS database using Cloud Explorer, ensure that you meet the
 following pre-requisites:
@@ -30,7 +28,7 @@ following pre-requisites:
    - **Default credentials**.
    - **AWS profile**.
 
-#### Setting up AWS permissions
+### Setting up AWS permissions
 
 Before you initiate a connection, ensure your AWS account is configured with the correct roles and permissions.
 
@@ -44,7 +42,7 @@ Before you initiate a connection, ensure your AWS account is configured with the
 For detailed instructions on roles and permissions setup, consult
 the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html).
 
-### Connection setup
+## Connection setup
 
 1. Click on the Cloud Explorer button ![](images/ug/cloud-explorer/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.

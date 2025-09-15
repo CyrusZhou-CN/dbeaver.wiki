@@ -2,15 +2,12 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Filter by object type](#filter-by-object-type)
+- [Filter by object type](#filter-by-object-type)
 - [Filter by connection status](#filter-by-connection-status)
 - [Filter using the context menu](#filter-using-the-context-menu)
 - [Filter multiple objects at once](#filter-multiple-objects-at-once)
 <!-- END doctoc -->
 
-
-### Overview
 
 In the [Database Navigator](Database-Navigator) and [Database Object Editor](Database-Object-Editor), you can
 filter database objects to simplify the tree view. Filters apply to connections, schemas, tables, views, and other objects.
@@ -19,7 +16,7 @@ filter database objects to simplify the tree view. Filters apply to connections,
 > 
 > ![](images/ug/Filtered-object.png)
 
-#### Filter by object type
+## Filter by object type
 
 Use the dropdown next to the filter mode button ![](images/ug/filter-mode-button.png) to choose what types of objects to
 filter in the navigator tree:
@@ -46,7 +43,7 @@ You can use:
 > **Tip**: When filtering catalogs/schemas or tables/procedures, only expanded parts of the tree are included. Collapse
 > unused sections to improve performance.
 
-### Filter by connection status
+## Filter by connection status
 
 Use the toolbar in the **Database Navigator** to control which connections are shown:
 
@@ -57,7 +54,7 @@ Use the toolbar in the **Database Navigator** to control which connections are s
 
 You can switch between these modes by clicking the icon.
 
-### Filter using the context menu
+## Filter using the context menu
 
 Right-click any object and use the **Filter** submenu:
 
@@ -69,7 +66,7 @@ Right-click any object and use the **Filter** submenu:
 | **Clear filter**                 | Removes the filter entirely.                                                                                                          |
 | **Configure `[objects]` filter** | Available on folders like **Tables** or **Indexes**. Opens advanced filtering options. See [Configure Filters](Configure-Filters). |
 
-### Filter multiple objects at once
+## Filter multiple objects at once
 
 1. Select several objects of the same type (use <kbd>Ctrl</kbd> or <kbd>Shift</kbd>).
 2. Right-click -> **Filter** -> Choose an option:

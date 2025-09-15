@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop description="Learn how to compare data in two tables in one or different databases. Identify changes, view differences, and sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" headline="DBeaver Documentation | Data Compare - Compare Table Data" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Steps for comparing data](#steps-for-comparing-data)
   - [Choose a comparison type](#choose-a-comparison-type)
   - [Keys configuration](#keys-configuration)
@@ -16,21 +14,19 @@
   - [Additional tools](#additional-tools)
 <!-- END doctoc -->
 
-### Overview
-
 DBeaver provides functionality to compare two tables or query results, which is useful when you need to identify minor
 differences in datasets that appear almost identical. This capability is essential for tasks such as:
 
 - Quickly visualizing and navigating differences.
 - Exporting data that differs between sources.
 
-### Steps for comparing data
+## Steps for comparing data
 
 First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
 
 ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
 
-#### Choose a comparison type
+### Choose a comparison type
 
 Select what you will compare by choosing the appropriate tab in the **Source** / **Target** windows.
 
@@ -58,7 +54,7 @@ Select what you will compare by choosing the appropriate tab in the **Source** /
 > **Tip**: You can compare objects from the same or different databases, or even between different Relational Database
 > Management Systems (RDBMS), such as PostgreSQL and MySQL.
 
-#### Keys configuration
+### Keys configuration
 
 Select one or more columns that will serve as the **unique key** for the comparison. Choosing the wrong **keys** may
 result in invalid comparison results.
@@ -68,7 +64,7 @@ result in invalid comparison results.
 > **Note**: By default, if the table has a unique key, it will be selected automatically during the initial setup.
 > If the table doesn’t have a primary key, you can manually select one or more columns to define a unique key.
 
-##### Composite keys
+#### Composite keys
 
 When you select multiple columns, they form a **composite key**. Composite keys uniquely identify rows based on a
 combination of values across the selected columns.
@@ -76,7 +72,7 @@ combination of values across the selected columns.
 > **Tip**: Select columns for composite keys that, together, uniquely identify each row. Avoid columns with duplicate or
 > null values, as they may impact comparison accuracy.
 
-#### Column mapping
+### Column mapping
 
 If the objects you are comparing have different ordering, naming, or quantities of columns, you can adjust their
 mappings or skip columns that are not of interest.
@@ -87,7 +83,7 @@ You can use the **Auto assign** button to automatically link columns with the sa
 
 > **Note**: This page will only feature columns that are not used as the primary key configured on the previous page.
 
-#### Compare settings
+### Compare settings
 
 On the final page of the **Data Compare** wizard, configure settings to tailor the data comparison to your needs:
 
@@ -113,7 +109,7 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 > **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png).
 <!-- PRO versions: [UE] end -->
 
-#### Execution log
+### Execution log
 
 Once you have configured all settings and clicked **Proceed**, the Data Compare wizard will perform the comparison
 operation:
@@ -124,7 +120,7 @@ operation:
 
 ![](images/ug/tools/data-compare/execution-log.png)
 
-### Viewing the results
+## Viewing the results
 
 After the comparison process is complete, you can view the results in the viewer. It highlights the differences between
 the datasets in detail, with each row that shows a discrepancy being clearly marked.
@@ -135,7 +131,7 @@ the datasets in detail, with each row that shows a discrepancy being clearly mar
 > wizard. If launched as part of a task, the visual editor will not open. Instead, only statistics will be recorded in
 > the [execution log](Task-Scheduler#monitoring-task-execution).
 
-#### Additional tools
+### Additional tools
 
 The viewer not only displays the differences but also provides tools to manage and interpret these differences
 effectively. Here's what you can do within the compare viewer:

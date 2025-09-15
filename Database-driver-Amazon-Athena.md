@@ -1,10 +1,8 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Athena specialty](#athena-specialty)
+- [Athena specialty](#athena-specialty)
 - [Setting up](#setting-up)
 - [Athena connection settings](#athena-connection-settings)
   - [Connection details](#connection-details)
@@ -14,7 +12,6 @@
   - [Athena database objects](#athena-database-objects)
   - [Athena additional features in DBeaver](#athena-additional-features-in-dbeaver)
 <!-- END doctoc -->
-### Overview
 
 This documentation outlines the process of configuring and using AWS Athena with DBeaver.
 
@@ -30,7 +27,7 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 
 <!-- PRO versions: [UE] end -->
 
-#### Athena specialty
+## Athena specialty
 
 AWS Athena, as an analytical database service, has limitations compared to traditional relational databases. It does
 not support real-time data changes, such as adding or updating data. Also, Athena cannot modify data using `DELETE`
@@ -46,12 +43,12 @@ on [Powering Athena with DBeaver](#powering-athena-with-dbeaver).
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
 > avoid extra costs. For details, see [Disable metadata queries](Data-Editor#disable-metadata-queries).
 
-### Setting up
+## Setting up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the
 configuration of secure connections using SSH, Proxies, and Kubernetes.
 
-### Athena connection settings
+## Athena connection settings
 
 In this subsection, we will outline the settings for establishing a direct connection to a Athena database using DBeaver.
 Correctly configuring your connection ensures seamless interaction between DBeaver and your Athena database.
@@ -71,7 +68,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**    | If there are any specific driver settings, configure them here. For detailed guide on driver properties please refer to the [official AWS Athena documentation](https://s3.amazonaws.com/athena-downloads/drivers/JDBC/SimbaAthenaJDBC-2.0.25.1001/doc/Simba+Athena+JDBC+Connector+Install+and+Configuration+Guide.pdf).                                                                                                              |
 
-#### Connection details
+### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Athena connection. This includes
 options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
@@ -85,7 +82,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
 - [Shell Commands Guide](Working-with-Shell-Commands-in-DBeaver)
 
-### Secure connection configurations
+## Secure connection configurations
 
 DBeaver supports secure connections to your Athena database. Guidance on configuring such connections, specifically
 **SSH**, **Proxy**, **Kubernetes**, **AWS SSM** and **SSL** connections, can be found in various referenced articles. For a comprehensive understanding, please
@@ -101,16 +98,16 @@ refer to these articles:
 
 - [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
 
-### Secure Storage with Secret Providers  
+## Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
-### Powering Athena with DBeaver
+## Powering Athena with DBeaver
 
 DBeaver provides a host of features designed for Athena databases. This includes the ability to view schemas,
 along with numerous unique capabilities aimed at optimizing database operations.
 
-#### Athena database objects
+### Athena database objects
 
 DBeaver lets you view a range of Athena database objects, such as:
 
@@ -121,7 +118,7 @@ DBeaver lets you view a range of Athena database objects, such as:
         - Columns
     - Procedures
 
-#### Athena additional features in DBeaver
+### Athena additional features in DBeaver
 
 DBeaver provides additional features compatible with Athena, but not exclusive to it:
 

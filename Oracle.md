@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting Up](#setting-up)
   - [Oracle connection settings](#oracle-connection-settings)
     - [Connection details](#connection-details)
@@ -14,8 +13,6 @@
   - [Oracle features in DBeaver](#oracle-features-in-dbeaver)
 <!-- END doctoc -->
 
-
-## Overview
 
 This guide provides instructions for setting up and using Oracle with DBeaver.
 

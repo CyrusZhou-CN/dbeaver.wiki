@@ -15,7 +15,7 @@
 This guide describes how to manage/secure the DBeaver database connections.
 It is designed for System administrators. Regular users should check [this](Create-Connection) guide.
 
-### Provide predefined connections
+## Provide predefined connections
 DBeaver keeps connections information in the project folder. By default, all projects reside in the [workspace](Workspace-Location).  
 The default project folder is [workspace](Workspace-Location)\workspace6\General.  
 
@@ -30,13 +30,13 @@ DBeaver keeps information about project connections in the `.dbeaver-data-source
 
 DBeaver can load multiple connection files. Any files in the project folder matching the `.dbeaver-data-sources*.xml` pattern will be loaded on the startup. So you can create a file, for example, `.dbeaver-data-sources-2.xml` in the project folder and DBeaver will see it.
 
-### Importing connections from CSV or XML
+## Importing connections from CSV or XML
 You can import a connection from CSV or XML files.
 
 The CSV file must have a header row (first line of file) with column names (see list of supported columns below).
 The XML file should contain a top-level element and a set of nested elements. The connections config must be specified in the attributes of the nested elements. Attribute names are the same as the CSV column names.
 
-#### Supported names
+### Supported names
 | Name | Meaning |
 -----------|-------------|
 |name|Connection name|
@@ -49,13 +49,13 @@ The XML file should contain a top-level element and a set of nested elements. Th
 You can only specify the URL or the host/port/etc setting.  
 User name/password are optional.
 
-#### Sample CSV
+### Sample CSV
 ```
 name,host,port,server,database,url,user,password,type
 Postgre Import XML 1,localhost,5432,,postgres,jdbc:postgresql://localhost:5432/postgres,postgres,postgres,dev
 Postgre Import XML 2,localhost,5432,,postgres2,jdbc:postgresql://localhost:5432/postgres2,postgres2,postgres2,prod
 ```
-#### Sample XML
+### Sample XML
 ```xml
 <connections>
 	<connection name="Postgre Import XML 1" host="localhost" port="5432" server="" database="postgres" url="jdbc:postgresql://localhost:5432/postgres" user="postgres" password="postgres" type="dev"/>
@@ -63,7 +63,7 @@ Postgre Import XML 2,localhost,5432,,postgres2,jdbc:postgresql://localhost:5432/
 </connections>
 ```
 
-### Secure connections from editing
+## Secure connections from editing
 It is possible to set the connection settings as read-only (protected by password)
 - Generate MD5 hash of your password. You can do it from the command line using Linux utility md5sum (`md5sum <<<"your password"`) or you can do it online - just google "MD5 hash online".
 - Add field`lockPassword` in the connection descriptor (in `.dbeaver/data-sources.json` in `connections` element. So it will look like this:
@@ -84,7 +84,7 @@ It is possible to set the connection settings as read-only (protected by passwor
 
 - If the user will try to change connection settings now, he/she will be asked for a password.
 
-### Using environment variables
+## Using environment variables
 
 You can use references on environment variables in most of connection configuration properties.  
 For example:

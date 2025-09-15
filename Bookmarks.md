@@ -2,18 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [How to create bookmark](#how-to-create-bookmark)
 <!-- END doctoc -->
 
-
-### Overview
 
 Bookmarks are quick access links to objects of a database. They appear in the project tree inside the [Projects](Projects-View) or [Project Explorer](Project-Explorer) views.
 
 ![](images/ug/Bookmarks.png)
 
-### How to create bookmark
+## How to create bookmark
 
 To create a bookmark:
 

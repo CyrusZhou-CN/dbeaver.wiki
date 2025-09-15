@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Modifying the DBeaver configuration file](#modifying-the-dbeaver-configuration-file)
 - [Using Windows Registry](#using-windows-registry)
   - [Configuration options](#configuration-options)
@@ -11,8 +10,6 @@
     - [Master password policy settings](#master-password-policy-settings)
 <!-- END doctoc -->
 
-
-### Overview
 
 This guide outlines the steps for enhancing security and control in DBeaver by restricting specific functionalities. 
 
@@ -23,7 +20,7 @@ For Windows, Mac, and Linux, restrictions in the `dbeaver.ini` file can be imple
 
 Follow the appropriate steps based on your operating system and preference.
 
-### Modifying the DBeaver configuration file
+## Modifying the DBeaver configuration file
 
 1. Navigate to the directory containing the `dbeaver.ini` file.
 2. Use a text editor to open the configuration file.
@@ -33,7 +30,7 @@ Follow the appropriate steps based on your operating system and preference.
 5. Save the edited file.
 6. Restart DBeaver to apply changes.
 
-### Using Windows Registry
+## Using Windows Registry
 
 1. Open the Registry Editor by typing `regedit` in the Run dialog (<kbd>Win + R</kbd>).
 2. Navigate to the following path in the Registry: `HKEY_CURRENT_USER\Software\DBeaver Corp\DBeaver\policy`
@@ -43,12 +40,12 @@ Follow the appropriate steps based on your operating system and preference.
 
 > **Important**: Editing the Windows Registry can significantly affect your system. Always make sure to back up the registry before making any changes. For more information on how to work with the Windows Registry, refer to the [Microsoft Documentation on Registry Editing](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry).
 
-#### Configuration options
+### Configuration options
 
 This section consolidates the configuration options, applicable through Windows Registry keys and as settings in the
 DBeaver configuration file.
 
-##### Registry and configuration file parameters
+#### Registry and configuration file parameters
 
 This section outlines the parameters that can be configured either through the Windows Registry or directly in the
 `dbeaver.ini`.
@@ -61,7 +58,7 @@ This section outlines the parameters that can be configured either through the W
 | `policy.software.update.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |
 | `connection.credentials.save.restricted` | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles. |
 
-##### Configuration file parameters
+#### Configuration file parameters
 
 This section details the parameters that can be set only in the `dbeaver.ini`.
 
@@ -70,7 +67,7 @@ This section details the parameters that can be set only in the `dbeaver.ini`.
 | `dbeaver.disable.secure.masking` | `false`       | `false`, `true` | Disables the masking of sensitive information in log files. |
 
 <!-- PRO versions: [LE, EE, UE] start -->
-##### Master password policy settings
+#### Master password policy settings
 
 | Registry key/Variable Name       | Type              | Default value                                                                                               | Allowed values                                                                                                         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |----------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

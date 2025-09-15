@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported commands](#supported-commands)
   - [General commands](#general-commands)
   - [Database-specific commands](#database-specific-commands)
@@ -12,17 +11,15 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 You can use special commands in the [SQL Editor](SQL-Editor).  
 
 > These commands are executed on DBeaver's side, not on the server-side.
 
-### Supported commands
+## Supported commands
 
 DBeaver supports the following commands:
 
-#### General commands
+### General commands
 
 | Command                            | Description                                                                                                                                                                                                                  |
 |------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -39,21 +36,21 @@ You can use multiline commands by enclosing them in `@@`.
 
 > **Example**: `@@set var = 'long multiline value' @@`
 
-#### Database-specific commands
+### Database-specific commands
 
-##### MySQL
+#### MySQL
 
 | Command           | Description                                                                                                                                                                              |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `source fileName` | 	Executes a SQL script from a file in MySQL CLI syntax. For details, see [MySQL documentation for `source` command](https://dev.mysql.com/doc/refman/8.4/en/mysql-batch-commands.html).  |
 
-##### Exasol
+#### Exasol
 
 | Command               | Description                                                                                                                                                                                                                            |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `define var = value`  | Declares and assigns a variable in Exasol EXAPlus syntax. For details, see [Exasol documentation for `DEFINE`](https://docs.exasol.com/db/latest/connect_exasol/sql_clients/exaplus_cli/alphabeticallistofexapluscommands/define.htm). |
 
-##### Oracle
+#### Oracle
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

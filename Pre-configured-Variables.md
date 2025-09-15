@@ -2,12 +2,9 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Variables](#variables)
 <!-- END doctoc -->
 
-
-### Overview
 
 DBeaver includes pre-configured variables that facilitate automatic insertion. These variables allow for customization
 by integrating predefined environment or user-specific information. Variables such as `${host}` and `${port}` are used
@@ -17,7 +14,7 @@ operations such as logging.
 > **Tip**: You can create your own custom variables in the [Variables panel](Variables-panel) to suit your specific
 > needs.
 
-### Variables
+## Variables
 
 In the table below, you will find pre-configured variables used in DBeaver for automating and customizing database
 operations.

@@ -1,18 +1,14 @@
 <!-- frontmatter client=Desktop description="An ODBC driver allows you to create a connection to almost any database with that driver in DBeaver. Learn how to create an ODBC connection." keywords="dbeaver odbc, dbeaver odbc connection, dbeaver odbc driver" headline="DBeaver Documentation | ODBC JDBC Driver" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Installing ODBC driver manager](#installing-odbc-driver-manager)
 - [Installing ODBC drivers](#installing-odbc-drivers)
 - [Configuring ODBC data sources](#configuring-odbc-data-sources)
 - [Creating ODBC connections in DBeaver](#creating-odbc-connections-in-dbeaver)
 - [Making existing DBeaver connections use ODBC driver](#making-existing-dbeaver-connections-use-odbc-driver)
 <!-- END doctoc -->
-
-### Overview 
 
 ODBC allows you to create a connection to almost any database in DBeaver by using native ODBC drivers. You can use it as
 an alternative to DBeaver drivers, or if DBeaver does not have a driver for your database.
@@ -36,7 +32,7 @@ compatibility:
 > **Important**: DBeaver does not and will not support 32-bit ODBC drivers due to the technical limitations of the
 64-bit Java Virtual Machine (JVM).
 
-### Installing ODBC driver manager
+## Installing ODBC driver manager
 
 DBeaver works with ODBC drivers using ODBC driver manager. A driver manager is a component is installed in
 your operating system that provides access to drivers written in native programming languages.
@@ -48,7 +44,7 @@ your operating system that provides access to drivers written in native programm
   with DBeaver against Linux and macOS. To install, follow the provided instructions.
   <br>You can access it by typing `iodbcadm-gtk` in the terminal.
 
-### Installing ODBC drivers
+## Installing ODBC drivers
 
 - On **Windows**, it's done by installing a driver using Windows Installer (`.msi`).
   The installation is the same as for any other software.
@@ -56,7 +52,7 @@ your operating system that provides access to drivers written in native programm
   <br>Once a driver is installed, you need to add it to the driver manager. Open the driver manager,
   go to **ODBC Drivers** tab, press **Add a driver** and select required files.
 
-### Configuring ODBC data sources
+## Configuring ODBC data sources
 
 **Note: The process is mostly the same for all operating systems.**
 
@@ -67,7 +63,7 @@ your operating system that provides access to drivers written in native programm
 1. Click **Add** and choose the appropriate driver
 1. Configure data source settings and click **OK**
 
-### Creating ODBC connections in DBeaver
+## Creating ODBC connections in DBeaver
 
 Open the **New Database Connection** dialog and select **ODBC** (Not **ODBC - Legacy**).
 
@@ -86,7 +82,7 @@ configuration:
 |---------------------------------------------|------------------------------------------------------|
 | ![](images/odbc/odbc-connection-manual.png) | ![](images/odbc/odbc-connection-manual-dropdown.png) |
 
-### Making existing DBeaver connections use ODBC driver
+## Making existing DBeaver connections use ODBC driver
 
 DBeaver allows you to replace the underlying database driver of a connection with our ODBC driver.
 This is not the same as creating a new ODBC connection as it keeps all database-specific functionality untouched.

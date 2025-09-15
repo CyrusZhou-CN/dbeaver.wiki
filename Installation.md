@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Windows and MacOS installer](#windows-and-macos-installer)
 - [ZIP archive](#zip-archive)
 - [Debian Package](#debian-package)
@@ -10,8 +9,6 @@
 - [Automatic updates](#automatic-updates)
 <!-- END doctoc -->
 
-
-## Overview
 
 
 The installation process depends on the distribution type and your operating system.

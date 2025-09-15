@@ -2,12 +2,9 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Modes](#modes)
 <!-- END doctoc -->
 
-
-## Overview
 
 DBeaver has the functionality to add and edit artifacts in existing drivers.
 

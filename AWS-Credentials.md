@@ -2,7 +2,6 @@
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 - [Credentials](#credentials)
   - [Default credentials](#default-credentials)
@@ -10,11 +9,10 @@
   - [AWS Profiles](#aws-profiles)
   - [SSO](#sso)
 - [AWS Secrets Manager](#aws-secrets-manager)
-    - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-## Overview
 
 DBeaver is integrated with AWS RDS IAM authentication, providing you with the ability to authenticate in AWS to access
 your cloud databases. There are numerous ways to authorize and authenticate users in DBeaver AWS IAM, and DBeaver
@@ -108,7 +106,7 @@ To use this feature, check the **Use AWS Secrets Manager** box and then fill in 
 
 > **Note**: Make sure that the secret in the same region as the database.
 
-#### Secure Storage with Secret Providers  
+### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup
 instructions, see [Secret Providers](Secret-Providers).

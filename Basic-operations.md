@@ -18,7 +18,7 @@ This guide outlines the essential steps to quickly get started with DBeaver.
 > To begin working with this guide, it is essential that you install the appropriate version of DBeaver for your operating
 > system. Please download it from the official [DBeaver website](https://dbeaver.com/download/).
 
-### First launch
+## First launch
 
 When you launch DBeaver for the first time, you will encounter several initial setup windows designed to enhance your
 experience. This section will guide you through what to expect and how to interact with these prompts.
@@ -41,7 +41,7 @@ experience. This section will guide you through what to expect and how to intera
 > **Tip**: For a detailed understanding of DBeaver interface, refer to
 > the [Application Window Overview](Application-Window-Overview) article.
 
-### Database navigator
+## Database navigator
 
 If you opt to create a sample database, you will see it listed in the Database Navigator.
 
@@ -56,7 +56,7 @@ list of metadata objects available in your database instance.
 > **Tip**: For an extensive understanding of the Database Navigator's capabilities, refer to
 > the [Database Navigator](Database-Navigator) article.
 
-### Object editor
+## Object editor
 
 From the Database Navigator, you can access the Object Editor, where you have the capability to examine database objects
 in detail. To view the contents of a table, or to delve into any database object, simply double-click on the desired
@@ -77,12 +77,12 @@ objects through specialized tabs:
 | **Data**        | Opens the Data Editor for tables and views, facilitating data management.                    | [Data Editor](Data-Editor)             |
 | **Diagram**     | Shows Entity-Relationship Diagrams for tables and schemas, visualizing object relationships. | [Diagrams](ER-Diagrams)                |
 
-### Basic operations
+## Basic operations
 
 Now, let's explore how to work with data. This section will guide you through the essential processes for working with
 database objects.
 
-#### Object creation
+### Object creation
 
 Creating new objects within your database is a fundamental skill in database management. This process allows you to add
 structures like tables, views, or schemas, which are essential for storing and organizing your data effectively.
@@ -114,7 +114,7 @@ structures like tables, views, or schemas, which are essential for storing and o
 4. **Save**: To complete the creation of the object, click the **Save** button ![](images/ug/Save-button-Data-Editor.png).
 
 
-#### Working with data in DBeaver UI
+### Working with data in DBeaver UI
 
 1. **View and Edit Data**: Navigate to your table in the **Database Navigator**, right-click, and select **View Table
    -> Data** to see the table's contents. Here, you can directly edit the data by typing in new values into the
@@ -132,7 +132,7 @@ structures like tables, views, or schemas, which are essential for storing and o
 
     ![](images/tutorial_images/getting_started/Delete-data.png)
 
-##### Additional Resources
+#### Additional Resources
 
 Dive deeper into specific data management topics with these detailed guides:
 
@@ -146,7 +146,7 @@ Dive deeper into specific data management topics with these detailed guides:
 > For more on data management, view our tutorials
 > on [YouTube](https://youtube.com/playlist?list=PLkh7-EMxQiV32HDjqUDgk4yH3Idx0dKmi&si=8npeuefyPWaqNX3u).
 
-#### Executing SQL queries
+### Executing SQL queries
 
 1. **Open SQL Editor**: Navigate to the database or schema in the [Database Navigator](Database-Navigator),
    right-click, and select **SQL Editor -> Open SQL Script**. 

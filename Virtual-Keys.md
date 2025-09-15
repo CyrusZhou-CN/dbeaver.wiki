@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Virtual key management](#virtual-key-management)
   - [Accessing the virtual key configuration window](#accessing-the-virtual-key-configuration-window)
   - [Creating a virtual unique key](#creating-a-virtual-unique-key)
@@ -13,8 +12,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 The virtual key feature in DBeaver allows you to save changes to tables that do not have a primary key or unique
 index. You can define a virtual key, which is a set of columns that form a unique combination of values. This ensures
 each row can be uniquely identified, allowing you to save changes to the table.
@@ -24,11 +21,11 @@ each row can be uniquely identified, allowing you to save changes to the table.
 > **Tip**: All virtual entities are stored in the `data-sources.json` file. For more information,
 > refer to the [Configuration Files](Configuration-files-in-DBeaver#other-configuration-files) article.
 
-### Virtual key management
+## Virtual key management
 
 Use virtual keys to handle data updates and relationships in tables that don't have physical primary or foreign keys.
 
-#### Accessing the virtual key configuration window
+### Accessing the virtual key configuration window
 
 You can access the settings for configuring virtual keys through two different methods:
 
@@ -50,7 +47,7 @@ You can access the settings for configuring virtual keys through two different m
 > **Note**: When creating a connection in the [Connection Details](Create-Connection#connection-details), ensure the
 > checkbox for **Show virtual model Editor** is selected to access virtual key features.
 
-#### Creating a virtual unique key
+### Creating a virtual unique key
 
 Inserting new rows into a table that do not have a primary key or unique index can generally be completed without
 issues, but updating existing data can be tricky. A virtual primary key helps you update data by acting as a
@@ -74,7 +71,7 @@ unique identifier for rows in tables without a physical primary key.
 
 3. Click **OK** to save the virtual key.
 
-##### Error handling during data modification
+#### Error handling during data modification
 
 If you begin modifying data in a table that lacks a primary or unique key, DBeaver will alert you with the following
 error message:
@@ -92,7 +89,7 @@ You can handle the error in one of two ways:
   Key**. For more information on creating a virtual unique key, refer to
   the [Creating a virtual unique key](#creating-a-virtual-unique-key) section.
 
-#### Creating a virtual foreign key
+### Creating a virtual foreign key
 
 Virtual foreign keys are useful in databases where physical foreign key constraints are not present. They allow you to
 define and enforce relationships between tables virtually, ensuring data integrity.
@@ -117,7 +114,7 @@ define and enforce relationships between tables virtually, ensuring data integri
 > columns. This shows the foreign key connections between tables visually, making it easier to see how your database is
 > structured.
 
-#### Editing virtual keys
+### Editing virtual keys
 
 To modify or delete existing virtual keys, follow these steps:
 
@@ -129,7 +126,7 @@ To modify or delete existing virtual keys, follow these steps:
 
 > **Note**: Virtual foreign keys cannot be edited once created; they can only be removed if changes are needed.
 
-### Settings for missing keys
+## Settings for missing keys
 
 To configure how DBeaver handles tables without unique keys, navigate to **Window -> Preferences -> Editors -> Data
 Editor**. Here are the options:

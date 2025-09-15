@@ -41,7 +41,7 @@ To use the variables you need to utilize a special syntax:
 ${variable_name}
 ```
 
-Where `variable_name` is a variable name which you want to use. The window shown above already contains `${` и `}` anchors so you do not need to specify them multiple times.
+Where `variable_name` is a variable name which you want to use. The window shown above already contains `${` a `}` anchors so you do not need to specify them multiple times.
 
 Variables may be a part of something bigger: e.g., a part of a path. For example, if some file lies under the user's root folder, you may want to use variable `home`: `${home}`: `${home}/path/to/file.txt`.
 

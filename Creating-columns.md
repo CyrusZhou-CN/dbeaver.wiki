@@ -23,7 +23,7 @@ so it's essential to be aware of the specific capabilities of your database syst
 
 This guide will walk you through the process of creating, modifying, and deleting columns, as well as customizing their settings to suit your needs. 
 
-### Create
+## Create
 
 Creating a new column in DBeaver involves a series of steps that guide you through the process. Here's how you can do it:
 
@@ -59,7 +59,7 @@ Creating a new column in DBeaver involves a series of steps that guide you throu
 | Type      | Choose the type of key for the column: `Primary Key`, or `Unique Key`.                                                  |
 | Name      | Specify the name of the key, which is useful for identification in constraints and indexing.                            |
 
-#### Saving changes
+### Saving changes
 
 Saving a column in DBeaver is an essential and simple operation. After you've configured the column properties, it's
 vital to persist these changes to the database. Until you save your modifications, your new column only exists within DBeaver and hasn't been added to the actual database table. Here are the three options for committing the changes:
@@ -70,7 +70,7 @@ vital to persist these changes to the database. Until you save your modification
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **[Editor panel](Data-Editor)** and press **Persist** to save the changes.
 
-### Modify
+## Modify
 
 As your database evolves and your needs change, you may find it necessary to modify the properties of your columns.
 Whether it's renaming a column, changing its data type, adjusting its nullability, or updating its permissions, DBeaver
@@ -92,7 +92,7 @@ settings. Right-click the column and select **View Column**.
 > **Note**: Not all databases support all types of column modifications, so always check the specific capabilities of
 > your database system.
 
-### Delete
+## Delete
 
 1. You can delete a column either through the **Properties Editor** or the **Database Navigator**:
 
@@ -123,7 +123,7 @@ and considerations to keep in mind when deleting columns:
  **Referential Integrity** | If the column you want to delete is referenced by other tables in the database (i.e., it's a foreign key), you may not be able to delete the column without first deleting or modifying the referencing tables. This is to maintain referential integrity in the database.           
  **Database Support**      | Not all databases support the ability to delete columns. Always check the specific capabilities of your database system.                                                                                                                                                             
 
-### Restrictions
+## Restrictions
 
 When working with columns in DBeaver, it's important to understand the various restrictions that can be applied to them.
 These restrictions are not limitations but rather rules that help ensure the integrity, accuracy, and reliability of

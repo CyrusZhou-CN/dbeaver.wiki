@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Ultimate Edition features](#ultimate-edition-features)
   - [Advanced Enterprise features in Ultimate Edition](#advanced-enterprise-features-in-ultimate-edition)
   - [Subscription model](#subscription-model)
@@ -14,8 +13,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 [DBeaver Ultimate Edition](https://dbeaver.com/dbeaver-ultimate/) is perfect for users who require a powerful
 set of tools for managing complex data environments and are also seeking enhanced cloud capabilities. This edition
 builds on the features of the Enterprise Edition by adding specialized tools for cloud database management and
@@ -24,7 +21,7 @@ excellent choice for users who need to extend their data handling into the cloud
 
 > **Note**: The DBeaver Ultimate Edition is designed for individual use only.
 
-### Ultimate Edition features
+## Ultimate Edition features
 
 The Ultimate Edition offering unique capabilities designed for complex, multi-platform data management tasks with a
 strong emphasis on enhanced cloud integration:
@@ -40,7 +37,7 @@ strong emphasis on enhanced cloud integration:
 
 - **Kafka support**: Provides integration with Apache Kafka.
 
-#### Advanced Enterprise features in Ultimate Edition
+### Advanced Enterprise features in Ultimate Edition
 
 In addition to its unique features, the Ultimate Edition utilizes all the advanced capabilities from the Enterprise
 Edition, including:
@@ -109,14 +106,14 @@ Edition, including:
     - **Git integration**: Supports integration with Git for version control, and change
       tracking. [Learn more](Project-team-work).
 
-#### Subscription model
+### Subscription model
 
 The DBeaver Ultimate Edition is offered as an annual subscription, which should be renewed to continue receiving updates and
 support.
 
 [Discover more about the DBeaver Ultimate Edition and subscribe](https://dbeaver.com/dbeaver-ultimate/).
 
-#### Integrated database drivers
+### Integrated database drivers
 
 The Ultimate Edition has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
 separate downloads and configurations. Additionally, a versatile ODBC driver is supported for broader database
@@ -129,12 +126,12 @@ This edition also includes the Cloud Explorer feature, which provides access to 
 Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure. Cloud Explorer enables centralized authentication
 and automatic configuration, simplifying the management of cloud database connections.
 
-##### Cloud Explorer databases
+#### Cloud Explorer databases
 
 For a list of supported databases, please refer to the [related section](Cloud-Explorer#supported-databases) in the
 Cloud Explorer guide.
 
-#### Supported databases
+### Supported databases
 
 The Ultimate Edition provides support for a wide range of databases. Below are tables listing the databases available and
 specifying whether the Ultimate Edition offers enhanced features compared to the Community Edition.
@@ -144,7 +141,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 > handling **Sequences** in Netezza. These features also cover various advanced authentication methods, and numerous other
 > functionalities designed to improve security and data management.
 
-##### Relational databases
+#### Relational databases
 
 | Database name                                                                        | Enhanced features<sup>*</sup> compared to the Community Edition | Available through Cloud Explorer |
 |--------------------------------------------------------------------------------------|:---------------------------------------------------------------:|:--------------------------------:|
@@ -244,7 +241,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |                -                 |
 | **YugabyteDB**                                                                       |                                -                                |                -                 |
 
-##### Non-Relational databases
+#### Non-Relational databases
 
 | Database name                                                               | Enhanced features<sup>*</sup> compared to the Community Edition | Available through Cloud Explorer |
 |-----------------------------------------------------------------------------|:---------------------------------------------------------------:|:--------------------------------:|

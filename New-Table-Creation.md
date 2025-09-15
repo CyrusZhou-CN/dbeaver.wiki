@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Create table](#create-table)
   - [Saving changes](#saving-changes)
 - [Modify table](#modify-table)
@@ -10,8 +9,6 @@
 - [Restrictions on table creation](#restrictions-on-table-creation)
 <!-- END doctoc -->
 
-
-### Overview
 
 This guide provides detailed instructions on creating a new table in DBeaver. This is a beginner-friendly guide,
 meaning it is written for individuals who may not have previous experience with databases or DBeaver.
@@ -30,7 +27,7 @@ The rest are optional and can be used to enhance the functionality and integrity
 
 While this guide is designed around PostgreSQL within DBeaver, the processes can vary slightly with other database systems. 
 
-### Create table
+## Create table
 
 In DBeaver, creating a table is a straightforward process. Once you've [connected to your database](Create-Connection), you can
 initiate the table creation process by right-clicking on the Tables folder in the **[Database Navigator](Database-Navigator)** 
@@ -55,7 +52,7 @@ opens, navigate to the **Diagram** tab, right-click on the window, and choose **
 the **Database Navigator**, right-click on the database/table name and click **View Diagram**. In the window that opens,
 you can right-click and choose **Create New Table**.
 
-#### Saving changes
+### Saving changes
 
 Saving a table in DBeaver is a crucial yet straightforward process. Once you have defined the properties of the table,
 it's important to commit these changes to the database. Until you save your changes, your new table exists only within
@@ -69,7 +66,7 @@ DBeaver and hasn't been created in the actual database. Here are the three optio
 
 ![](images/tutorial_images/10_Table_Save.png)
 
-### Modify table
+## Modify table
 
 Modifying a table in DBeaver involves adjusting its structure or properties, such as adding, removing, or changing
 columns, adjusting constraints, or altering table settings. To make adjustments, navigate to the **Properties** editor.
@@ -80,7 +77,7 @@ Access this by right-clicking the table's name in the **Database Navigator** men
 The specific options and capabilities available to you when modifying a table will depend on the database
 system you're working with. Always refer to the documentation of your specific database system for detailed information.
 
-### Delete table
+## Delete table
 
 Deleting a table in DBeaver involves a few simple steps. Firstly, navigate to the table you wish to delete in the
 **Database Navigator**. Once you've located the table, right-click on it and select the **Delete** option from the context
@@ -100,7 +97,7 @@ integrity, it should be used with caution. If not handled properly, it can lead 
 records that you may not have intended to remove. Always ensure you understand the relationships and dependencies in
 your data before using the **Cascade delete** option.
 
-### Restrictions on table creation
+## Restrictions on table creation
 
 DBeaver is a database management tool, and as such, it doesn't impose its own restrictions on table creation. Instead,
 the restrictions that apply when creating tables are determined by the specific database system you're using.

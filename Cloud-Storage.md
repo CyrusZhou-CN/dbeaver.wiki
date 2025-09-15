@@ -1,17 +1,14 @@
 <!-- frontmatter client=Desktop description="Learn how to manage files in your cloud environment using Cloud Storage. Upload, download, and organize cloud files." keywords="cloud storage, cloud" headline="DBeaver Documentation | Cloud Storage" -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Cloud Storage](#cloud-storage)
 - [Capabilities in Cloud Storage](#capabilities-in-cloud-storage)
   - [Direct capabilities in Cloud Storage](#direct-capabilities-in-cloud-storage)
   - [Additional interactions via other features](#additional-interactions-via-other-features)
   - [Trust cloud provider certificates](#trust-cloud-provider-certificates)
 <!-- END doctoc -->
-### Overview
 
 **Cloud Storage** lets you manage files in your cloud environment. This feature simplifies working with cloud-stored files - upload, download, and organize files just like in a local file system. It supports:
 
@@ -22,7 +19,7 @@
 To use **Cloud Storage**, set up a cloud access [configuration](Cloud-Explorer#cloud-configuration) in the Cloud
 Explorer.
 
-### Cloud Storage
+## Cloud Storage
 
 After configuring your cloud provider access, you can start using **Cloud Storage**. To access it:
 
@@ -38,12 +35,12 @@ You can filter and sort your folders and files by their name or region using the
 on the respective column header to organize the displayed folders, according to these criteria, especially useful when
 managing a large number of folders.
 
-### Capabilities in Cloud Storage
+## Capabilities in Cloud Storage
 
 The **Cloud Storage** offers a range of functionalities for managing files within the cloud. Here are the actions
 you can perform:
 
-#### Direct capabilities in Cloud Storage
+### Direct capabilities in Cloud Storage
 
 Some functionalities are directly accessible within the **Cloud Storage** interface:
 
@@ -57,7 +54,7 @@ Some functionalities are directly accessible within the **Cloud Storage** interf
 > **Tip**: In addition to the **Save to Local Disk** and **Load from Local Disk** features, you can also copy files
 > using the drag-and-drop mechanism.
 
-#### Additional interactions via other features
+### Additional interactions via other features
 
 Some functionalities of **Cloud Storage** are accessible through the integration with other features of DBeaver:
 
@@ -72,7 +69,7 @@ Some functionalities of **Cloud Storage** are accessible through the integration
 > it's important to refresh the folder manually. Right-click on the folder and select the refresh option ![](images/ug/Refresh-projects-icon.png) from the context
 > menu.
 
-#### Trust cloud provider certificates
+### Trust cloud provider certificates
 
 If you run into connection errors or SSL trust issues when connecting to cloud databases or services, the problem may be
 caused by missing certificate authorities (CAs).
