@@ -103,7 +103,7 @@ These guide detail each driver's properties and how they can be used to optimize
 
 You can customize the Oracle driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
-Oracle database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
+Oracle database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 ### Secure Connection Configurations
 

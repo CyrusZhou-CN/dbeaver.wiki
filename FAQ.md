@@ -62,7 +62,7 @@ To update a driver version manually:
 
 7. Click **OK**, then **Test Connection** to verify it works.
 
-> For details, see [Driver Manager guide](Database-drivers)
+> For details, see [Driver Manager guide](Driver-Manager)
 
 ## How to get logs
 

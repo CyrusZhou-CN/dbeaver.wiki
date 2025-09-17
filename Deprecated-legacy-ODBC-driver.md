@@ -38,7 +38,7 @@ This driver is deprecated and not recommended for use because of many issues. It
 
 You can look for another ODBC driver that matches your database and try to use it. Follow this instruction to add a driver in DBeaver and configure it.
 
-[How to add a driver in DBeaver](Database-drivers#add-a-new-driver)
+[How to add a driver in DBeaver](Driver-Manager#add-a-new-driver)
 
 ## How to transfer connections from the old ODBC to the new one in the Community version
 

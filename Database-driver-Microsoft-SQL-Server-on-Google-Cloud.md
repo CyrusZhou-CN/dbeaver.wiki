@@ -109,7 +109,7 @@ they can be used to optimize Google Cloud SQL Server database connections.
 
 You can customize the SQL Server driver in DBeaver via the **Edit Driver** window, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This window offers a range of settings that can influence your
-Google Cloud SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
+Google Cloud SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
 ## ODBC and JDBC Driver Configuration

@@ -68,7 +68,7 @@ Database connections in DBeaver might have the following states, each represente
 ### Tips
 
 * If you cannot find a driver for your database, then probably there is no suitable driver, and you need to create one.
-Please see the [Database Drivers](Database-drivers) article.
+Please see the [Driver manager](Driver-Manager) article.
 * Within the **New Connection Wizard**, you can select the [project](Projects-View) where the database
 will be saved.
 * For additional details on handling multiple connections with MFA authentication,

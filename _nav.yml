@@ -64,7 +64,7 @@ nav:
           - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
           - Kerberos: Kerberos-Authentication.md
       - Driver settings:
-          - Driver manager: Database-drivers.md
+          - Driver manager: Driver-Manager.md
           - ODBC JDBC driver: ODBC-JDBC-Driver.md
           - File-based driver properties: File-based-driver-properties.md
           - How to add additional artifacts to the driver: How-to-add-additional-artifacts-to-the-driver.md
@@ -72,6 +72,7 @@ nav:
           - JDBC tracing: JDBC-Tracing.md
           - Deprecated legacy ODBC driver: Deprecated-legacy-ODBC-driver.md
   - Databases support:
+      - Database drivers: Database-drivers.md
       - Classic:
           - Apache Hive: Apache-Hive.md
           - Cassandra: Cassandra.md
@@ -117,6 +118,7 @@ nav:
               - Timestream: Database-driver-Amazon-Timestream.md
           - Azure:
               - CosmosDB: Database-driver-CosmosDB.md
+              - CosmosDB for NoSQL: Database-driver-Azure-CosmosDB-for-NoSQL.md
               - Databricks: Database-driver-Azure-Databricks.md
           - Google:
               - AlloyDB for PostgreSQL: Database-driver-AlloyDB-for-PostgreSQL.md

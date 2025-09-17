@@ -90,7 +90,7 @@ For a complete walkthrough on setting up Google Spanner JDBC driver properties, 
 
 You can customize the Google Spanner driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
-Google Spanner database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
+Google Spanner database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 ## Secure Connection Configurations
 

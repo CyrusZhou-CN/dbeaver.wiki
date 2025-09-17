@@ -85,7 +85,7 @@ Focused on usability, DBeaver offers:
       * [AWS credentials](AWS-Credentials) ![](images/commercial.png)
       * [Google Cloud Explorer credentials](GCP-Credentials) ![](images/commercial.png)
   * ### Driver settings 
-    * [Database drivers](Database-drivers)
+    * [Driver manager](Driver-Manager)
     * [File-based driver properties](File-based-driver-properties) ![](images/commercial.png)
     * [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver)
     * [ODBC JDBC driver](ODBC-JDBC-Driver) ![](images/commercial.png)

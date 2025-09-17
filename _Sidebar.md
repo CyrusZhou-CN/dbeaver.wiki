@@ -118,7 +118,7 @@
   - [Transaction Log](Transaction-Log)
   - [Pending transactions](Pending-Transactions)
 - Drivers
-  - [Database drivers](Database-drivers)
+  - [Driver manager](Driver-Manager)
   - [File-based driver properties](File-based-driver-properties) ![](images/commercial.png)
   - [JDBC-ODBC bridge](ODBC-JDBC-Driver) ![](images/commercial.png)
 - Tasks

@@ -89,7 +89,7 @@ operations and workflow. For detailed guides on these settings, please refer to 
 
 You can customize the MongoDB driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
-MongoDB database connections. For a comprehensive guide on these settings, please refer to our [Database drivers](Database-drivers) article.
+MongoDB database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 ### Secure Connection Configurations
 

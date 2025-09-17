@@ -121,4 +121,4 @@ DBeaver supports the following compression formats for Parquet files:
 | `LZ4_RAW`          | No                       | Add the [`aircompressor`](https://mvnrepository.com/artifact/io.airlift/aircompressor) `JAR` to the driver library     |
 
 > For details on adding a `JAR` files to the driver library,
-> see [Driver Manager](Database-drivers#update-driver-manually).
+> see [Driver Manager](Driver-Manager#update-driver-manually).
