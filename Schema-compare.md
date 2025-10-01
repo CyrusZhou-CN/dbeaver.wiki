@@ -97,9 +97,13 @@ For example, it is possible not to show sequences, views, or external keys in th
 ![](images/ug/tools/schema_compare/schema_compare_settings_types.png)
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 > **Tip**: You can export the results of a schema compare operation to a remote file system
 > via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
 > button ![](images/dt/Browser-remote-file-system-button.png).
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ### Step 4. Look at the comparison results and save the report

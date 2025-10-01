@@ -1,5 +1,5 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Temporary disable](#temporary-disable)
@@ -9,21 +9,20 @@
 
 ## Temporary disable
 
-To hide the **AI smart completion** and **AI Chat**, and disable AI commands in the SQL Editor:
+To turn off AI Assistant temporary:
 
 1. Navigate to **Window -> Preferences -> General -> AI**.
 2. Deselect **Enable AI integration**.
 
-<!-- PRO versions: [LE, EE, UE] start -->
 ## Permanent disable
 
-To turn off AI assistant permanently:
+Admins can use this method to turn off AI Assistant by default during installation. Once this feature is permanently
+disabled, it cannot be re-enabled via **Preferences**.
+
+To turn off AI Assistant permanently:
 
 - Use the system variable by setting `DBEAVER_AI_DISABLED` to `true`.
 - Or, add `-Dai.disabled=true` to the `dbeaver.ini` file.
 
 > **Tip**: Detailed instructions on finding `dbeaver.ini` are available
 > in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
-
-Once this feature is permanently disabled, it cannot be re-enabled via **Preferences**.
-<!-- PRO versions: [LE, EE, UE] end -->

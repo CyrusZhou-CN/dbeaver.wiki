@@ -29,10 +29,14 @@ establish connections. If a specific database is not supported by default, you c
 the Driver Manager.
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 
 > **Tip**: DBeaver also supports ODBC drivers for users who prefer this standard. For more information on integrating
 > ODBC drivers, see [ODBC driver](ODBC-JDBC-Driver).
 
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ## Obtaining a JDBC driver

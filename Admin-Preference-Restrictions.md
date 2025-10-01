@@ -7,7 +7,6 @@
   - [Configuration options](#configuration-options)
     - [Registry and configuration file parameters](#registry-and-configuration-file-parameters)
     - [Configuration file parameters](#configuration-file-parameters)
-    - [Master password policy settings](#master-password-policy-settings)
 <!-- END doctoc -->
 
 
@@ -67,6 +66,8 @@ This section details the parameters that can be set only in the `dbeaver.ini`.
 | `dbeaver.disable.secure.masking` | `false`       | `false`, `true` | Disables the masking of sensitive information in log files. |
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 #### Master password policy settings
 
 | Registry key/Variable Name       | Type              | Default value                                                                                               | Allowed values                                                                                                         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -74,4 +75,6 @@ This section details the parameters that can be set only in the `dbeaver.ini`.
 | `policy.master.password.disable` | `DWORD`/`Boolean` | `1`/`true`                                                                                                  | `0`/`false`, `1`/`true`                                                                                                | Disables the requirement for a master password.                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | `policy.master.password.policy`  | `REG_SZ`/`String` | `{"minLength": 8, "minLetterCount": 1, "minNumberCount": 1, "minSymbolCount": 0, "requireMixedCase": true}` | `{"minLength": int, "minLetterCount": int, "minNumberCount": int, "minSymbolCount": int, "requireMixedCase": boolean}` | Specifies the master password policy configuration. This is an optional setting, applicable only when the `policy.master.password.disable` policy is enabled. <br/><br/> `minLength` sets the minimum length,<br> `minLetterCount` determines the minimum number of letters,<br> `minNumberCount` establishes the minimum number of digits,<br> `minSymbolCount` sets the minimum number of symbols,<br> `requireMixedCase` sets if mixed case letters are required. |
 
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->

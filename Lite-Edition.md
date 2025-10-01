@@ -36,7 +36,7 @@ Key features included in the Lite Edition are designed to support everyday datab
       Excel (`XLS`). [Learn more](Data-transfer).
 
 - **Query development**
-    - **AI assistant in SQL Editor**: Integrates an AI assistant and AI Chat to offer guidance and automation within the
+    - **AI Assistant in SQL Editor**: Integrates an AI Assistant and AI Chat to offer guidance and automation within the
       SQL Editor. [Learn more](AI-Smart-Assistance).
     - **Search in query history**: Enables searching through previous queries for easier management and reuse.
     - **Spelling**: Provides spelling verification to improve the quality and accuracy of SQL

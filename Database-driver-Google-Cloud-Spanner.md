@@ -24,7 +24,11 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 ![](images/database/spanner/google-cloud-spanner-drivers.png)
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 > **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ## Google Spanner specialty

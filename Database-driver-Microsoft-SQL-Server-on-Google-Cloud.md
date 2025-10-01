@@ -8,7 +8,6 @@
 - [Google Cloud SQL Server connection settings](#google-cloud-sql-server-connection-settings)
   - [Connection details](#connection-details)
   - [Driver properties](#driver-properties)
-- [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
 - [Secure Connection Configurations](#secure-connection-configurations)
 - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering Google Cloud SQL Server with DBeaver](#powering-google-cloud-sql-server-with-dbeaver)
@@ -28,7 +27,11 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 ![](images/database/gcp_sqlserver/gcp-sql-server-drivers.png)
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 > **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ## Feature Highlights
@@ -112,6 +115,8 @@ Settings** button on the first page of the driver settings. This window offers a
 Google Cloud SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 ## ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing Google Cloud SQL Server database connections via ODBC/JDBC drivers. This
@@ -120,6 +125,8 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ## Secure Connection Configurations

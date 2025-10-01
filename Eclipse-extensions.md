@@ -16,7 +16,6 @@ Most of the extensions can be found on the [Eclipse Marketplace](https://marketp
 - [Office formats support (XLSX)](https://marketplace.eclipse.org/content/dbeaver-office-integration)
 - [Git support](https://marketplace.eclipse.org/content/dbeaver-git-support) - Git version control integration
 - [SQL debugger](https://marketplace.eclipse.org/content/dbeaver-sql-debugger)
-- [AI](https://marketplace.eclipse.org/content/dbeaver-chatgpt)
 
 ## Popular 3rd party extensions for Eclipse and DBeaver
 

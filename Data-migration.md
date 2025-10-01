@@ -73,7 +73,7 @@ Buttons:
 | ![](images/dt/dt_migration/mapp-with-ai-button.png)  | **Map with AI**   | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
 | ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
 
-> **Note**: **Map with AI** button is available only when AI is enabled. For setup instructions, see [AI assistant setup](AI-Smart-Assistance#ai-assistant-setup).
+> **Note**: **Map with AI** button is available only when AI is enabled. For setup instructions, see [AI Assistant setup](AI-Assistance-settings#ai-assistant-setup).
 
 Fields:
 

@@ -1,0 +1,25 @@
+<!-- frontmatter client=Desktop -->
+<!-- META products: [LE, EE, UE, TE] -->
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- START doctoc -->
+<!-- END doctoc -->
+
+To use Azure OpenAI as an AI provider in DBeaver, configure it as follows:
+
+1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).
+2. Navigate to the [Azure Portal](https://portal.azure.com/) and create a new AI service under the AI + Machine Learning section.
+3. Generate and copy the credentials for the newly created service.
+4. Insert these credentials into DBeaver's [Engine Settings](#engine-settings).
+5. Apply the changes.
+
+## Engine settings
+
+| Setting                           | Description                                                                                                                                                                                                                                           | Default  |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| **API token**                     | Input your secret key from the provider platform (generate it in the [Azure portal](https://learn.microsoft.com/azure/ai-services/openai/how-to/create-resource)).                                                                                    |          |
+| **Endpoint**                      | Configure a custom endpoint URL for Azure OpenAI (for example, `https://<RESOURCE>.openai.azure.com/`). For details, see [Azure OpenAI endpoints](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/endpoints?tabs=python).  |          |
+| **Deployment**                    | Specify the deployment name you assigned when deploying a model in Azure. This is required because Azure identifies models by deployment name, not by raw model ID.                                                                                   |          |
+| **Audio Deployment** (Optional)   | Specify the deployment name used for audio transcription (speech-to-text).                                                                                                                                                                            |          |
+| **Context window size**           | A larger number allows the AI to use more data for better answers but may slow down response time.                                                                                                                                                    |          |
+| **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                                                                    | `0.0`    |
+| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                   | disabled |

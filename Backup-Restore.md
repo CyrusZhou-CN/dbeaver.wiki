@@ -267,9 +267,13 @@ Steps to use the **Execute script** command:
 3. A window will appear prompting you to provide the path to your script.
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 > **Tip**: In the input field for specifying the path to the SQL file, you can choose a file from a local directory or
 > use the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png) to select a file
 > from a remote file system.
+
+-->
 <!-- PRO versions: [UE] end -->
 
 The **Execute script** command provides an alternative way to perform database operations that may not be covered by the traditional restore functionality. This includes running complex scripts or batch operations that require direct execution in the database's native environment.

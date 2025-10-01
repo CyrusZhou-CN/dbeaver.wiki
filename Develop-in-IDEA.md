@@ -71,7 +71,6 @@ experiencing issues, feel free to ask for help at [tickets](https://github.com/d
 
 Some Windows users may encounter the following error trying to debug the code.
 ```
-WARNING: Using incubator modules: jdk.incubator.vector
 Connected to the target VM, address: '127.0.0.1:50792', transport: 'socket'
 #
 # A fatal error has been detected by the Java Runtime Environment:

@@ -2,10 +2,6 @@
 <!-- META products: [CE, LE, EE, UE] -->
 > **Note**: This feature is available in Community, [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
-#### Table of contents
-- [Changing the password provider](#changing-the-password-provider)
-- [Enabling database secure password storage](#enabling-database-secure-password-storage)
-- [Advanced mode](#advanced-mode)
 <!-- END doctoc -->
 
 DBeaver has three password provider options:
@@ -22,6 +18,8 @@ DBeaver has three password provider options:
 ![](images/ug/Security-preferences.png)
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 
 ## Changing the password provider
 
@@ -58,4 +56,6 @@ In the opened window:
     - Delete entries if necessary to remove security constraints from the resources.
   - The **Advanced** tab allows you to set the encryption algorithm for new storages.
 
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->

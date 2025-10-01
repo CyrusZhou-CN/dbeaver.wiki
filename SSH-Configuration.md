@@ -10,7 +10,6 @@
     - [SSH and URL based connections](#ssh-and-url-based-connections)
   - [SSH shared tunnels](#ssh-shared-tunnels)
     - [SSH tunnel sharing criteria](#ssh-tunnel-sharing-criteria)
-- [Configuring Cloud SSH Tunnels](#configuring-cloud-ssh-tunnels)
 <!-- END doctoc -->
 
 
@@ -158,6 +157,8 @@ Depending on the authentication method selected, DBeaver also compares:
     and focusing only on the method's selection.
 
 <!-- PRO versions: [UE, TE] start -->
+<!--
+
 
 ## Configuring Cloud SSH Tunnels
 
@@ -170,4 +171,6 @@ Depending on the authentication method selected, DBeaver also compares:
 - This tab allows you to set up SSH tunnels specifically for cloud connections.
 - The configuration here is similar to the standard SSH setup, but it's integrated within your cloud service provider's
   settings.
+
+-->
 <!-- PRO versions: [UE] end -->

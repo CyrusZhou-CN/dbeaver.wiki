@@ -28,7 +28,11 @@ in DBeaver, please refer to our [Creating a Connection](Create-Connection) artic
 ![](images/database/gcp_mysql/gcp-mysql-drivers.png)
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 > **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ## Feature highlights

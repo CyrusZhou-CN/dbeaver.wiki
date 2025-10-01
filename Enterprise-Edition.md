@@ -40,7 +40,7 @@ The Enterprise Edition provides specialized tools and features that cater to the
     - **Additional tools for query creation**:
         - **Visual Query Builder (VQB)**: Provides a graphical interface to construct SQL queries without writing
           code. [Learn more](Visual-Query-Builder).
-        - **AI assistant**: Integrates an AI assistant and AI Chat to offer guidance and automation within the
+        - **AI Assistant**: Integrates an AI Assistant and AI Chat to offer guidance and automation within the
           SQL Editor. [Learn more](AI-Smart-Assistance).
     - **SQL debugger**: Offers an SQL debugger specifically designed for PostgreSQL, aiding in query
       development and troubleshooting. [Learn more](PGDebugger)

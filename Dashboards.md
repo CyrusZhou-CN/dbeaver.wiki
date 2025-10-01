@@ -30,7 +30,6 @@
     - [To delete a dashboard](#to-delete-a-dashboard)
 - [Managing web-based dashboards](#managing-web-based-dashboards)
   - [Web charts](#web-charts)
-  - [Tableau charts](#tableau-charts)
 <!-- END doctoc -->
 
 **Dashboards** tool allows DBAs and programmers to quickly identify performance, disk space issues, the number of
@@ -314,6 +313,8 @@ To add a web chart to a dashboard, follow these steps:
 > see the [Pre-configured variables](Pre-configured-Variables) article.
 
 <!-- PRO versions: [EE, UE] start -->
+<!--
+
 
 ### Tableau charts
 
@@ -333,4 +334,6 @@ To access and use Tableau charts, follow these steps:
 
   ![](images/ug/dashboards/tableau-charts.png)
 
+
+-->
 <!-- PRO versions: [EE, UE] end -->

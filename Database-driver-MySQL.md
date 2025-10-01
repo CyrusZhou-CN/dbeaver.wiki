@@ -6,7 +6,6 @@
   - [MySQL connection settings](#mysql-connection-settings)
     - [Connection details](#connection-details)
   - [MySQL driver properties](#mysql-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering MySQL with DBeaver](#powering-mysql-with-dbeaver)
@@ -86,6 +85,8 @@ Settings** button on the first page of the driver settings. This page offers a r
 MySQL database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing MySQL database connections via ODBC/JDBC drivers. This
@@ -95,6 +96,8 @@ specific DBeaver drivers are not available.
 This process is similar across most databases that support ODBC/JDBC drivers. For a comprehensive, step-by-step guide on
 how to install the driver manager, set up drivers, configure data sources, and establish connections in DBeaver, you can
 refer to our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ### Secure Connection Configurations

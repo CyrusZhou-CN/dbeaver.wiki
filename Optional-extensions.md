@@ -9,7 +9,6 @@
   - [Office integration](#office-integration)
   - [Debugger support](#debugger-support)
   - [Git integration](#git-integration)
-  - [AI integration](#ai-integration)
 <!-- END doctoc -->
 
 
@@ -56,12 +55,4 @@ P2 repository URL: [https://dbeaver.io/update/debug/latest/](https://dbeaver.io/
 Choose Oxygen (or other Eclipse version item) in available items:
   ![](images/p2-install-git.png)
 
-### AI integration
-
-With this extension, you can create working SQL queries using human language in the SQL editor. 
-
-[Learn more about AI integration](AI-Smart-Assistance)
-
-Marketplace URL: https://marketplace.eclipse.org/content/dbeaver-chatgpt  
-P2 repository URL: [https://dbeaver.io/update/ai/latest/](https://dbeaver.io/update/ai/latest/)
 

@@ -14,7 +14,6 @@
   - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
 - [Advanced Settings](#advanced-settings)
   - [Network Settings](#network-settings)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Connection Details](#connection-details)
   - [Additional options](#additional-options)
 - [Driver Properties](#driver-properties)
@@ -136,9 +135,13 @@ connection. Here's what you can configure:
 | **AWS SSM** ![](images/commercial.png)    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 ### Secure Storage with Secret Providers  
 
 DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ### Connection Details

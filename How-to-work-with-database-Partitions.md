@@ -5,12 +5,6 @@
 - [Creating Partitions](#creating-partitions)
 - [Creating Partitions using SQL Editor](#creating-partitions-using-sql-editor)
   - [Saving changes](#saving-changes)
-- [Creating Partitions in Oracle](#creating-partitions-in-oracle)
-  - [Step 1: Create a new table and columns](#step-1--create-a-new-table-and-columns)
-  - [Step 2: Modify a partitioning type](#step-2--modify-a-partitioning-type)
-  - [Step 3: Create a new partition](#step-3--create-a-new-partition)
-    - [Creating a subpartition](#creating-a-subpartition)
-  - [Step 4: Save the table](#step-4--save-the-table)
 - [Working with partitioned tables](#working-with-partitioned-tables)
 - [Deleting Partitions](#deleting-partitions)
   - [Database Navigator](#database-navigator)
@@ -86,6 +80,8 @@ Here are three options for committing the changes:
   **Properties editor** and press **Persist** to save the changes.
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 ## Creating Partitions in Oracle
 
 Partitions in Oracle are useful for managing large tables by dividing them into smaller, more manageable pieces. For a detailed guide
@@ -169,6 +165,8 @@ After setting up the partitions, save the table to finalize the creation process
 
 ![](images/database/oracle/partitions/persist-changes-partition.png)
 
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ## Working with partitioned tables

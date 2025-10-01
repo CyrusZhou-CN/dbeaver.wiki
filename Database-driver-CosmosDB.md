@@ -8,7 +8,6 @@
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Differences between Cosmos DB and MongoDB in DBeaver](#differences-between-cosmos-db-and-mongodb-in-dbeaver)
   - [Session Manager](#session-manager)
-  - [Azure Connection](#azure-connection)
 <!-- END doctoc -->
 
 DBeaver offers extensive support for CosmosDB, a globally distributed, multimodel database service provided by Microsoft Azure.
@@ -49,6 +48,8 @@ Unlike MongoDB, Cosmos DB does not have a [Session Manager](Session-Manager-Guid
 sessions directly within DBeaver when using CosmosDB.
 
 <!-- PRO versions: [UE, TE] start -->
+<!--
+
 ### Azure Connection
 
 Unique to CosmosDB, DBeaver provides the option to connect through the [Cloud Explorer](Cloud-Explorer) feature, specifically for Azure.
@@ -56,4 +57,6 @@ This feature allows you to browse and manage your Azure resources directly from 
 instances, along with other Azure resources, in a structured tree view.
 
 ![](images/database/cosmosdb/cosmosdb-cloud-explorer.png)
+
+-->
 <!-- PRO versions: [UE] end -->

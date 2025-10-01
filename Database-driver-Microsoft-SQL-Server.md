@@ -6,7 +6,6 @@
   - [SQL Server connection settings](#sql-server-connection-settings)
     - [Connection details](#connection-details)
   - [SQL Server driver properties](#sql-server-driver-properties)
-  - [ODBC and JDBC Driver Configuration](#odbc-and-jdbc-driver-configuration)
   - [Secure Connection Configurations](#secure-connection-configurations)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [Powering SQL Server with DBeaver](#powering-sql-server-with-dbeaver)
@@ -85,6 +84,8 @@ Settings** button on the first page of the driver settings. This window offers a
 SQL Server database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
 
 <!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 ### ODBC and JDBC Driver Configuration
 
 DBeaver provides extensive capabilities for managing SQL Server database connections via ODBC/JDBC drivers. This
@@ -93,6 +94,8 @@ specific DBeaver drivers are not available.
 
 You can find a comprehensive, step-by-step guide on how to install the driver manager, set up drivers,
 configure data sources, and establish connections in DBeaver in our [ODBC Driver Configuration](ODBC-JDBC-Driver) article.
+
+-->
 <!-- PRO versions: [LE, EE, UE] end -->
 
 ### Secure Connection Configurations

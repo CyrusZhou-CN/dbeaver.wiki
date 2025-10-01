@@ -92,7 +92,7 @@ nav:
           - Netezza: Database-driver-Netezza.md
           - Oracle:
               - Oracle: Oracle.md
-              - Authentication: Connecting-to-Oracle-databases.md
+              - Oracle native authentication: Connecting-to-Oracle-databases.md
               - JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
           - PostgreSQL:
               - PostgreSQL: Database-driver-PostgreSQL.md
@@ -104,7 +104,7 @@ nav:
               - Salesforce native authentication: Authentication-Salesforce.md
           - Teradata:
               - Teradata: Database-driver-Teradata.md
-              - LDAP: Authentication-LDAP-Mechanism.md
+              - LDAP authentication in Teradata: Authentication-LDAP-Mechanism.md
           - Trino: Database-driver-Trino.md
           - Yellowbrick: Database-driver-Yellowbrick.md
       - Cloud:
@@ -189,7 +189,7 @@ nav:
         - Query execution plan: Query-Execution-Plan.md
         - Script management: Script-Management.md
     - Query development and assistance:
-        - SQL assist and auto complete: SQL-Assist-and-Auto-Complete.md
+        - SQL Assist and Auto Complete: SQL-Assist-and-Auto-Complete.md
         - SQL templates: SQL-Templates.md
         - SQL formatting: SQL-Formatting.md
         - Variables panel: Variables-panel.md
@@ -227,16 +227,31 @@ nav:
             - Google Cloud SSO: GCP-SSO.md
             - Google Cloud credentials: GCP-Credentials.md
   - AI:
-    - AI assistance: AI-Smart-Assistance.md
-    - AI chat: AI-chat.md
-    - AI speech recognition: AI-speech-recognition.md
-    - AI command: AI-command.md
-    - Query suggestion: AI-query-suggestion.md
-    - Explain query with AI: AI-query-explanation.md
-    - Describe object with AI: AI-smart-metadata-description.md
-    - Explain SQL errors: AI-error-explanation.md
-    - AI assistance settings: AI-Assistance-settings.md
-    - Disable AI assistance: Disable-AI-assistance.md
+    - AI Assistant: AI-Smart-Assistance.md
+    - Data privacy: AI-assistance-and-data-privacy.md
+    - Features:
+      - AI Chat:
+        - AI Chat: AI-chat.md
+        - Speech recognition: AI-speech-recognition.md
+      - Work with SQL:
+        - Query suggestion: AI-query-suggestion.md
+        - Explain query: AI-query-explanation.md
+        - Fix SQL errors: AI-error-explanation.md
+        - AI command: AI-command.md
+      - Work with objects:
+        - Describe object with AI: AI-smart-metadata-description.md
+    - Tutorials:
+      - Quick start with AI: Quick-start-with-AI-assistance.md
+    - Settings:
+      - AI Assistant settings: AI-Assistance-settings.md
+      - Providers:
+        - OpenAI: AI-integration-with-OpenAI.md
+        - GitHub Copilot: AI-integration-with-GitHub-Copilot.md
+        - Azure OpenAI: AI-integration-with-Azure-OpenAI.md
+        - Google Gemini: AI-integration-with-Google-Gemini.md
+        - Ollama: AI-integration-with-Ollama.md
+        - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
+      - Disable AI Assistant: Disable-AI-assistance.md
   - Data transfer and schema compare:
     - Data transfer:
         - Data transfer: Data-transfer.md

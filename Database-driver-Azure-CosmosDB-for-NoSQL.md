@@ -25,9 +25,13 @@ for guidance.
 ![](images/database/cosmosdb/cosmosdb-for-nosql-driver.png)
 
 <!-- PRO versions: [UE] start -->
+<!--
+
 
 > **Tip**: DBeaver can connect to the Azure Cosmos DB for NoSQL databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ## Azure Cosmos DB for NoSQL specialty
@@ -128,4 +132,4 @@ CosmosDB, but not exclusive to it:
 | Data Transfer | [Data Import](Data-import)                |
 |               | [Data Export](Data-export)                |
 | Dashboards    | [Dashboards](Dashboards)                  |
-| AI Assistance | [AI Assistance](AI-Smart-Assistance)      |
+| AI Assistant | [AI Assistant](AI-Smart-Assistance)      |

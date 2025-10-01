@@ -4,9 +4,6 @@
 #### Table of contents
 - [Properties](#properties)
   - [Query log storage and display settings](#query-log-storage-and-display-settings)
-  - [Filters](#filters)
-  - [SQL history database](#sql-history-database)
-    - [Cleanup old records](#cleanup-old-records)
 - [Clearing query history](#clearing-query-history)
 <!-- END doctoc -->
 
@@ -70,6 +67,8 @@ To store query logs in a file and control how many entries appear in the **Query
 > **Note**: Changes to storage settings take effect only after restarting the application.
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 
 ### Filters
 
@@ -115,6 +114,8 @@ DBeaver provides an option to automatically remove old query history records. To
 > **Tip**: If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
 > everything older than that during cleanup.
 
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 
 ## Clearing query history

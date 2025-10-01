@@ -4,7 +4,6 @@
 #### Table of contents
 - [DBeaver log files](#dbeaver-log-files)
   - [Standard log file paths](#standard-log-file-paths)
-  - [Log files for Team Edition](#log-files-for-team-edition)
   - [Customizing log files](#customizing-log-files)
   - [Gathering log files for error reporting](#gathering-log-files-for-error-reporting)
 - [Java fatal logs](#java-fatal-logs)
@@ -47,17 +46,6 @@ cannot start and there is no workspace. Two typical places to find emergency log
 - `<install-path>/configuration`
 - `${HOME}/.eclipse/org.jkiss.dbeaver.product_<dbeaver-version>`
 
-### Log files for Team Edition
-
-Log files usually reside in the `[your_workspace_location]/team-workspace/.metadata`. 
-
-> **Tip**: For detailed guidance on locating your workspace, refer to the [workspace location](Workspace-Location)
-> article.
-
-- On Windows, open Explorer and paste path `%APPDATA%\DBeaverData\team-workspace\.metadata`.  
-- On Linux, just type `cd $XDG_DATA_HOME/DBeaverData/team-workspace/.metadata`
-- On macOS, open path `~/Library/DBeaverData/team-workspace/.metadata` in Finder. To view hidden folders, press <kbd>
-  Cmd+Shift+.</kbd>.
 
 ### Customizing log files
 

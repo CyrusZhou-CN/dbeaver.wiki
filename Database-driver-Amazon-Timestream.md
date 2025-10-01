@@ -25,7 +25,11 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 ![](images/database/timestream/timestream-drivers.png)
 
 <!-- PRO versions: [UE, TE] start -->
+<!--
+
 > **Tip**: DBeaver can connect to the AWS Timestream databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+
+-->
 <!-- PRO versions: [UE] end -->
 
 ## Timestream specialty
