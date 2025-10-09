@@ -38,7 +38,7 @@ big data analytics. Its architecture is specially optimized for handling large-s
 analytics tasks. Databricks integrates with MLlib in Apache Spark, offering scalable algorithms and utilities
 for machine learning tasks. It also facilitates collaborative work through its notebooks, allowing teams to share
 code, visualizations, and insights effectively. For more detailed information and a comprehensive understanding of
-Databricks, please refer to the [official documentation](https://learn.microsoft.com/en-us/azure/databricks/).
+Databricks, please refer to the [official documentation](https://docs.databricks.com/aws/en/getting-started/).
 
 > **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
