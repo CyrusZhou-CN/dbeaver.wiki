@@ -2,6 +2,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Select driver](#select-driver)
 - [Databricks specialty](#databricks-specialty)
 - [Setting up](#setting-up)
 - [Databricks connection settings](#databricks-connection-settings)
@@ -21,16 +22,23 @@ Before you can start managing your database, it's essential to establish a conne
 selecting the `Databricks` option to connect to the Databricks database. If you have not yet created a
 connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
 
+## Select driver
+
+DBeaver supports two Databricks drivers:
+
+- **Databricks OSS** (`1.0.9-oss` and higher versions) – recommended for latest features, open source compliance, and long-term support  
+- **Databricks** (`2.7.4`) – use only if you rely on specific legacy features
+
 ![](images/database/databricks/databricks-drivers.png)
 
 ## Databricks specialty
 
-Azure Databricks, based on Apache Spark, is a distributed computing system primarily used for machine learning and
+Databricks, based on Apache Spark, is a distributed computing system primarily used for machine learning and
 big data analytics. Its architecture is specially optimized for handling large-scale data processing and advanced 
-analytics tasks. Azure Databricks integrates with MLlib in Apache Spark, offering scalable algorithms and utilities
+analytics tasks. Databricks integrates with MLlib in Apache Spark, offering scalable algorithms and utilities
 for machine learning tasks. It also facilitates collaborative work through its notebooks, allowing teams to share
 code, visualizations, and insights effectively. For more detailed information and a comprehensive understanding of
-Azure Databricks, please refer to the [official documentation](https://learn.microsoft.com/en-us/azure/databricks/).
+Databricks, please refer to the [official documentation](https://learn.microsoft.com/en-us/azure/databricks/).
 
 > **Warning**: This database may charge for metadata queries, such as listing tables or reading schema
 > information. These queries can trigger compute usage or per-request billing. You can turn off metadata queries to
@@ -50,10 +58,12 @@ The page of the connection settings requires you to fill in specific fields to e
 
 ![](images/database/databricks/databricks-connection-main.png)
 
-| Field                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **JDBC URL**              | Enter the URL of your Databricks database here.                                                                                                                                                                                                                                                                                                                      |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>   - OAuth authentication ![](images/commercial.png)<br>   - Personal Access Token ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| Field                     | Description                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Connect by (Host/URL)** | Choose whether you want to connect using a host or a URL.                                       |
+| **Host/Instance**         | If you are connecting via host or instance, enter the address of your Databricks database here. |
+| **Database**              | Enter the name of the Databricks database you want to connect to.                               |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Native Database Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>   - [OAuth (Machine to Machine)](Authentication-Databricks#machine-to-machine) ![](images/commercial.png)<br> - [OAuth (Machine to Machine)](Authentication-Databricks#user-to-machine) ![](images/commercial.png)<br>   - [Personal Access Token](Authentication-Databricks#personal-access-token) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                     |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#databricks-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
@@ -78,7 +88,7 @@ The settings for Databricks **Driver properties** enable you to adjust the perfo
 These adjustments can influence the efficiency, compatibility, and features of your Databricks database.
 
 For a complete walkthrough on setting up Databricks JDBC driver properties, you can refer to the official
-[Databricks JDBC documentation](https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc-odbc-bi).
+[Databricks JDBC documentation](https://learn.microsoft.com/en-us/azure/databricks/_extras/documents/databricks-jdbc-driver-install-and-configuration-guide.pdf).
 These guides detail each driver's properties and how they can be used to optimize Databricks database connections. 
 
 You can customize the Databricks driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver

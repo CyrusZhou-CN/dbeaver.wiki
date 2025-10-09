@@ -53,9 +53,9 @@
       - [Redshift](Database-driver-Amazon-Redshift)
       - [Timestream](Database-driver-Amazon-Timestream) ![](images/commercial.png)
     - Azure
-      - [CosmosDB](Database-driver-CosmosDB) ![](images/commercial.png)
+      - [Cosmos DB](Database-driver-CosmosDB) ![](images/commercial.png)
       - [Cosmos DB for NoSQL](Database-driver-Azure-CosmosDB-for-NoSQL) ![](images/commercial.png)
-      - [Databricks](Database-driver-Azure-Databricks)
+      - [Databricks](Database-driver-Databricks)
     - Google
       - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png)
       - [BigQuery](Database-driver-BigQuery)

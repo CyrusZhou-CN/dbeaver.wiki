@@ -168,7 +168,7 @@ information in SQL and data editors**.
 > - [Amazon Timestream](Database-driver-Amazon-Timestream)  
 > - [AWS DynamoDB](AWS-DynamoDB)  
 > - [AWS Keyspaces](AWS-Keyspaces)  
-> - [Azure Databricks](Database-driver-Azure-Databricks)  
+> - [Databricks](Database-driver-Databricks)  
 > - [Google BigQuery](Database-driver-BigQuery)  
 > - [Google Cloud Spanner](Database-driver-Google-Cloud-Spanner)  
 > - [Snowflake](Snowflake)  

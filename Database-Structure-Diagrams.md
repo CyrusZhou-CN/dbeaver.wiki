@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to view a database schema in the standard ERD (Entity-Relationship Diagram) form and relations between tables inside the schema." headline="DBeaver Documentation | Database Structure Diagram" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

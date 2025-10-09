@@ -117,9 +117,8 @@ nav:
               - Redshift: Database-driver-Amazon-Redshift.md
               - Timestream: Database-driver-Amazon-Timestream.md
           - Azure:
-              - CosmosDB: Database-driver-CosmosDB.md
-              - CosmosDB for NoSQL: Database-driver-Azure-CosmosDB-for-NoSQL.md
-              - Databricks: Database-driver-Azure-Databricks.md
+              - Cosmos DB: Database-driver-CosmosDB.md
+              - Cosmos DB for NoSQL: Database-driver-Azure-CosmosDB-for-NoSQL.md
           - Google:
               - AlloyDB for PostgreSQL: Database-driver-AlloyDB-for-PostgreSQL.md
               - BigQuery: Database-driver-BigQuery.md
@@ -129,6 +128,9 @@ nav:
               - Cloud SQL for SQL Server: Database-driver-Microsoft-SQL-Server-on-Google-Cloud.md
               - Firestore: Database-driver-Firestore.md
               - Spanner: Database-driver-Google-Cloud-Spanner.md
+          - Databricks:
+              - Databricks: Database-driver-Databricks.md
+              - Databricks authentication: Authentication-Databricks.md
           - Snowflake:
               - Snowflake: Snowflake.md
               - Snowflake native authentication: Authentication-Snowflake.md

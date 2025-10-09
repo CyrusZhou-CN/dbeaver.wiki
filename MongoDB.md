@@ -36,7 +36,7 @@ One of the standout features of DBeaver's MongoDB support is its flexibility in 
 collections as standard relational tables, JSON documents, or even in chart presentations. 
 
 DBeaver interacts with MongoDB servers using a specific driver, supporting versions from 2.x to the current version. DBeaver also
-supports MongoDB extension such as CosmosDB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
+supports MongoDB extension such as Cosmos DB, you can find more information about this driver in our [article](Database-driver-CosmosDB).
 
 Before you start, you must create a connection in DBeaver and select MongoDB. If you have not done this, please refer to
 our [Database Connection](Create-Connection) article.
