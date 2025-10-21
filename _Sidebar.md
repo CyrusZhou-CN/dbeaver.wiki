@@ -115,7 +115,6 @@
   - [Build from sources](Build-from-sources) <!--CMD:SKIP-->
   - [Develop in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
   - [Develop in IDEA](Develop-in-IDEA) <!--CMD:SKIP-->
-  - [Develop in VS Code](https://github.com/dbeaver/dbeaver-workspace-vscode) <!--CMD:SKIP-->
   - [Resources localization](Localization) <!--CMD:SKIP-->
   - [Unit Tests](Unit-Tests) <!--CMD:SKIP-->
   - [Code contribution](Contribute-your-code) <!--CMD:SKIP-->

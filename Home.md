@@ -26,7 +26,6 @@ Focused on usability, DBeaver offers:
 
 - ## [Getting started](Getting-started)
   - [Installation](Installation)
-  - [Import license](How-to-Import-License)
   - [Application overview](Application-Window-Overview)
   - [Basic operations](Basic-operations)
 - ## DBeaver configuration
@@ -37,8 +36,6 @@ Focused on usability, DBeaver offers:
   - [Database Object Editor](Database-Object-Editor)
   - [Reset UI settings](Reset-UI-settings)
   - [Shortcuts](Shortcuts)
-  - ### [License administration](License-Administration) ![](images/commercial.png)
-    - [How to reassign license](How-to-Reassign-License) ![](images/commercial.png)
 - ## Security
   - [Security in DBeaver PRO](Security-in-DBeaver-PRO) ![](images/commercial.png)
   - ### Password secure storage
@@ -294,13 +291,20 @@ Focused on usability, DBeaver offers:
     - [Posting issues](Posting-issues)
   - [Windows silent install](Windows-Silent-Install)
   - [Snap installation](Snap-installation)
+- ## Licenses
+  - [Import license](How-to-Import-License)
+  - [Update license](How-to-Update-License) ![](images/commercial.png)
+  - [License administration](License-Administration) ![](images/commercial.png)
+  - [Reassign license](How-to-Reassign-License) ![](images/commercial.png)
+  - ### License types
+    - [License types](Differences-between-license-types) ![](images/commercial.png)
+    - [Early Access Program license](Early-Access-Program-license) ![](images/commercial.png)
 - ## About DBeaver
   - ### Editions
-    - [Enterprise Edition](Enterprise-Edition)
-    - [Lite Edition](Lite-Edition)
-    - [Ultimate Edition](Ultimate-Edition)
+    - [Enterprise edition](Enterprise-Edition)
+    - [Lite edition](Lite-Edition)
+    - [Ultimate edition](Ultimate-Edition)
   - [Release cycles](DBeaver-release-cycles) ![](images/commercial.png)
-  - [License types](Differences-between-license-types) ![](images/commercial.png)
   - [Statistics collection](Statistics-Collection)
   - [Customer technical support](Customer-technical-support-information) ![](images/commercial.png)
 - ## [FAQ](FAQ)

@@ -11,6 +11,7 @@
   - [System parameters](#system-parameters)
     - [VM parameters](#vm-parameters)
     - [Connection parameters](#connection-parameters)
+  - [Install Eclipse extensions](#install-eclipse-extensions)
 <!-- END doctoc -->
 
 
@@ -141,3 +142,14 @@ See the table below for supported arguments.
 | `save`               | Saves new connection.                                                                                         | When `create=true`, then `save=false` (default) makes new connection temporary, `save=true` means that new connection will be saved and accessible between DBeaver launches. |
 
 > **Tip**: See how to [declare external variables in a file](Admin-Variables#declare-external-variables-in-a-file)
+
+### Install Eclipse extensions
+
+You can install additional Eclipse-compatible extensions directly from the command line using the built-in P2 Director.
+This method doesn’t require the graphical interface.
+
+| Name           | Value                                                                                                                                       | Example                                                                                                                                                                                                                                 |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `-application` | Defines which Eclipse application to run. Use `org.eclipse.equinox.p2.director` to install extensions via the built-in Eclipse P2 Director. | `-application org.eclipse.equinox.p2.director -repository https://wakatime.com/eclipse/update-site/ -repository https://download.eclipse.org/releases/2025-06/ -installIU com.wakatime.eclipse.feature.feature.group -followReferences` |
+
+> For details on Eclipse P2 Director syntax and available arguments, see the [official Eclipse documentation](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/guide/p2_director.html?cp=2_0_20_2)

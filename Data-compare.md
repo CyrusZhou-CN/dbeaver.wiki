@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to compare data in two tables in one or different databases. Identify changes, view differences, and sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" headline="DBeaver Documentation | Data Compare - Compare Table Data" -->
+<!-- frontmatter client=Desktop description="See how to compare table data or query results in DBeaver. Identify differences, export changes, and generate SQL scripts to sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" headline="DBeaver Documentation | Data Compare" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

@@ -134,5 +134,5 @@ If your team works on Microsoft Windows, you can organize DBeaver mass updates i
 
 You can place the license file in the user's workspace or store it elsewhere, and specify the license path on the command line or in the DBeaver configuration file.
 
-- [Learn more about lisense management automation](License-Administration#license-management-automation)
-- [How to specify license path in config](License-Administration#passing-license-file-through-command-line)
+- [Learn more about lisense management automation](License-Administration)
+- [How to specify license path in config](License-Administration#pass-the-license-file-via-command-line)

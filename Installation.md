@@ -84,3 +84,15 @@ available, it will prompt you to decide whether to upgrade. If you choose to upg
 and launched automatically upon completion. 
 
 > **Note**: DBeaver itself will be gracefully closed to avoid data loss.
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+## Activate license
+
+After installation, activate DBeaver to use commercial features.  
+
+> For details, see [Import license](How-to-Import-License).
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->

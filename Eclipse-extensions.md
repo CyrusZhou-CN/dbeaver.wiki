@@ -30,6 +30,10 @@ Most of the extensions can be found on the [Eclipse Marketplace](https://marketp
 # Install Process
 
 In DBeaver EE you can use drag-n-drop from the Marketplace web site (see button `Install`) in the DBeaver main window. This will launch the Marketplace installation wizard automatically.
+
+> **Tip**: You can also install Eclipse extensions from the command line using the built-in p2 Director Application.
+> For details, see [Install Eclipse extensions from the command line](Command-Line#install-eclipse-extensions).
+
 In the DBeaver Community or other DBeaver-based products which do not include marketplace clients, you can use the following instructions:
 
 ## Extension installation in CE version

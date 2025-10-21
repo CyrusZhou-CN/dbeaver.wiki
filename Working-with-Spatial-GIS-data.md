@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn to visualize spatial GIS data in DBeaver. Create interactive maps, manage tile layers, and analyze geodata visually." headline="DBeaver Documentation | Spatial GIS Data" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

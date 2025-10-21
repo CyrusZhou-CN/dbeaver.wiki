@@ -1,56 +1,72 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Manual license import](#manual-license-import)
-- [License management automation](#license-management-automation)
-  - [Put the license file to the predefined locations](#put-the-license-file-to-the-predefined-locations)
-  - [Passing license file through command line](#passing-license-file-through-command-line)
+- [Place the license file in predefined locations](#place-the-license-file-in-predefined-locations)
+- [Pass the license file via command line](#pass-the-license-file-via-command-line)
+  - [Command line option](#command-line-option)
+  - [Configuration file option](#configuration-file-option)
 <!-- END doctoc -->
-## Manual license import
 
-Commercial versions of DBeaver ask the user to import the license file if they cannot find it locally.
-It is the most simple and convenient way to import the product license for individual users.
+You can automate the license management process in DBeaver, which is especially useful in multi-user or
+enterprise environments.
 
-![](images/license-not-found.png)
+## Place the license file in predefined locations
 
-## License management automation
+1. [Install](Installation) DBeaver
+2. Save your license text to a file named either `.dbeaver-%PRODUCT_PREFIX%-license.dat` or `.dbeaver-%PRODUCT_PREFIX%-license.txt`
 
-There are several ways to automate the license management process. It makes sense for a multi-user environment.
+    | Product name                                | Prefix |
+    |---------------------------------------------|--------|
+    | DBeaver [Lite](Lite-Edition)             | le     |
+    | DBeaver [Enterprise](Enterprise-Edition) | ee     |
+    | DBeaver [Ultimate](Ultimate-Edition)     | ue     |
 
-### Put the license file to the predefined locations
+3. Copy the license file to one of the following locations, depending on your operating system:
 
-1. Install DBeaver
-2. Save license text to a file. It should be named as `.dbeaver-%PRODUCT_PREFIX%-license.dat` or `.dbeaver-%PRODUCT_PREFIX%-license.txt`.
-3. Add the license file to one of the following locations:
-   - Windows
-     - `%HOMEPATH%\`
-     - `%APPDATA%\DBeaverData\workspace6\.metadata\`
-   - MacOS X
-     - `~/` (user home)
-     - `~/Library/DBeaverData/workspace6/.metadata/`
-   - Linux
-     - `~/` (user home)
-     - `$XDG_DATA_HOME/DBeaverData/workspace6/.metadata/`
-4. Launch DBeaver from Start Menu
+    - Windows:
 
-Product prefixes:
+        - `%HOMEPATH%\`
+        - `%APPDATA%\DBeaverData\workspace6\.metadata\`
 
-Product name | Prefix
----|---
-DBeaver Enterprise | ee
-DBeaver Lite | le
-DBeaver Ultimate | ue
+    - macOS:
 
+        - `~/` (user home)
+        - `~/Library/DBeaverData/workspace6/.metadata/`
 
-### Passing license file through command line
+    - Linux:
 
-You can add the command line parameter `license <license-path>` to the DBeaver EE shortcut.
-Also, you can add this parameter to the `dbeaver.ini` config file.
+        - `~/` (user home)
+        - `$XDG_DATA_HOME/DBeaverData/workspace6/.metadata/`
 
-> **Tip**: Detailed instructions on finding `dbeaver.ini` are available
-> in [our article](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).
+4. Launch DBeaver from the Start Menu or your preferred shortcut.
 
-[Command line](Command-Line) reference.
+> **Tip**: Using predefined locations allows DBeaver to detect and import the license automatically on startup.
+
+## Pass the license file via command line
+
+You can pass the license path directly through the command line or the configuration file.
+
+### Command line option
+
+Add the parameter `-license <license-path>` to the DBeaver launch command or shortcut.  
+
+>**Example**:
+> 
+> ```bash
+> dbeaver -license "C:\licenses\dbeaver-ee-license.dat"
+> ```
+
+For a full list of available CLI parameters, see the [Command line](Command-Line) reference.
+
+### Configuration file option
+
+You can also add this parameter to your `dbeaver.ini` file:
+
+```
+-license "C:\licenses\dbeaver-ee-license.dat"
+```
+
+> **Tip**: For details on locating `dbeaver.ini`, see
+> [Configuration files in DBeaver](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini).

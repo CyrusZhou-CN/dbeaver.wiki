@@ -31,7 +31,7 @@ The SQL Assist feature provides auto-completion of database object names and SQL
 Also, you can use SQL Assist to fix errors. When the editor detects a problem (for example, an invalid column
 reference), it shows an annotation next to the SQL code.
 
-> **Note**: AI assistant must be activated first. [Learn how to enable it](AI-Smart-Assistance#ai-assistant-setup).
+> **Note**: AI assistant must be activated first. [Learn how to enable it](AI-Assistance-settings#ai-assistant-setup).
 
 1. Hover over the annotation to open **Quick Fix**, or press <kbd>Ctrl+1</kbd>
 

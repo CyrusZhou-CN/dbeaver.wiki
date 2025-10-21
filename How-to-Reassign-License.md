@@ -1,37 +1,56 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
+<!-- META products: [LE, EE, UE] -->
 <!-- START doctoc -->
+#### Table of contents
+- [Steps to reassign](#steps-to-reassign)
+- [Manage group licenses](#manage-group-licenses)
 <!-- END doctoc -->
-After purchasing a set of DBeaver licenses, you have to assign each license to an end user.
 
-If an employee subsequently is leaving the company or the team that is using DBeaver, the license admin may need to reassign the license to another employee.
 
-You can reassign the license to another user in your personal account.
+After purchasing a set of DBeaver licenses, you have to assign each license to an end user. If an employee leaves the
+company or the team that is using DBeaver, the license admin may need to reassign the license to another employee. You
+can reassign the license to another user in your personal account.
 
-Firstly, you need to [Sign in](https://dbeaver.com/signin/).
+## Steps to reassign
 
-Secondly, you should open the **Licenses tab**, where you can find all your licenses.
+1. [Sign in](https://dbeaver.com/signin/).
 
-![](images/license/tab.png)
+2. Open the **Licenses** tab to view all your licenses.
 
-Secondly, you click the Assignment subtab. Here you can manage the license end-users and track the license usage.
+    ![](images/license/tab.png)
 
-![](images/license/tab-assign.png)
+3. Click the **Assignment** subtab to manage license end-users and track license usage.
 
-You select which license you need to reassign and press the icon in the right column.
+    ![](images/license/tab-assign.png)
 
-A pop-up opens, and you can enter the new license end user's data: email; first and last name; and company. After filling in the form, you need to press the **SAVE** button and the license owner will be changed. The license key that contains the license end user’s name and company name will be changed too.
+4. Select the license you need to reassign and press the icon in the right column.
 
-> **Note**: When the license manager reassigns a license to another user, the license is completely recreated. The new
-> user receives a new license, and the old license becomes invalid and is no longer visible in the customer's account.
+5. In the pop-up window, enter the new license end user’s details:
 
-![](images/license/reassign.png)
+    - Email  
+    - First and last name  
+    - Company  
 
-If you have a group or unlimited license, it is also possible to assign users. In addition, if you click the checkbox 'Allow User 1 to manage license users', this user will become a license manager and will be able to assign users.
+    Then press **SAVE**. The license owner will be changed, and the license key (which contains the license end user’s
+    name and company) will be updated.
+
+    ![](images/license/reassign.png)
+
+    > **Note**: When the license manager reassigns a license to another user, the license is completely recreated.  
+    > The new user receives a new license, and the old license becomes invalid and is no longer visible in the customer’s account.
+   
+## Manage group licenses
+
+If you have a group license, you can add users to it. To let another user manage the license, check **Allow User 1 to
+manage license users**. This user becomes a **license manager** and can add or remove users.
 
 ![](images/license/as-group.png)
 
-The license will remain in your personal account. The end user's email will be in the end-user column on the Assignment tab.
-Also, the new license end user will be able to find the license in the personal account and [import it](How-to-Import-License) but the end user cannot change the license data. If the new license end-user has not been signed up on our website, the account will be created automatically. The new user will receive a welcome email with a link to set up a password while the previous user will receive an email that the license has been withdrawn.
+The license stays in your account, but the assigned user’s email appears in the **End user** column on the
+**Assignment** tab.
+
+The new user will also see the license in their account and can [import it](How-to-Import-License#import-from-email).
+They can’t change any license details.
+
+If the new user doesn’t have an account yet, it’s created automatically.
+They’ll get an email with a link to set a password, and the previous user will get an email that the license was removed.
